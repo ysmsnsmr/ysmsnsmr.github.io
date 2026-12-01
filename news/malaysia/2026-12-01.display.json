@@ -1,0 +1,315 @@
+{
+  "schema_version": 1,
+  "status": "applied",
+  "markdown_sha256": "26e51bc7acd2612e128f40e58e62305d10f7c380db3abef5fd51743e46ec58be",
+  "labels": {
+    "fdcc757a5bf5b4816467a981957a2634f7d725a3b4ca06927eed5d7d3cc6eb88": {
+      "id": 1,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "0817d2066d4f61d2643bf26134799d2a788371a64462ee2ad002cec28a4b2183": {
+      "id": 2,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "5913e5fb9211f620d35439e8a55063b0f2df0fd881dd6569139e932084f373bf": {
+      "id": 3,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "52cbb565e0aa60d4a4048ddbdbe405cbd57d4ee37dcb24710d48796172acefd3": {
+      "id": 4,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "2845dcb2dc4152b9015893488b6e787550838bad88c73c5f4aff1de02fc8eadd": {
+      "id": 5,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "b7caaff3617b5da4d3cd6b48d6ed06b340e8fa24ff352ca296a1b44c0f1283cc": {
+      "id": 6,
+      "kind": "disruption",
+      "area": "other",
+      "area_evidence": "クアラ・ランガットでは4カ所の避難所が運営されています"
+    },
+    "942ca14ddbb92fbbcfee44ac0c3a51c7c114b1791551eb494fd260d7b8c4dcb1": {
+      "id": 7,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "3ae2d31ecd289cce59c4f61f826d311c13ac65f194c11ac327ad9d9e23177137": {
+      "id": 8,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "152beee59030903dccf2ed275465093ec4308b79b110a6d9f75ed9c60e123ec5": {
+      "id": 9,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "ff5248d7a9cd4f3233bc7c970f99639a81f69f2dacb4387df4fadd7916de94ae": {
+      "id": 10,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "8a8e2e121d27975f8e65eacc836b40b6b122a8330fb6463dbc080087922a7b2a": {
+      "id": 11,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "41baaa189a9bc6d29cc9cdaf59e3aace93129e9645b64acbf991ce6a985d76d5": {
+      "id": 12,
+      "kind": "political_statement",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "7078d14b24046656990732fe0e692287ed3c47ea8a880f05ca719c844fe86177": {
+      "id": 13,
+      "kind": "political_statement",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "ccded0967e827d24b066b0ce5fa50356e86ad389003747b623d110488aa1c11b": {
+      "id": 14,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "63288d998ca5edcc7bc3cf61c82c132f987497e4089686fa8c8919ecb333637c": {
+      "id": 15,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "1396011f5e18680078054dd585b2f332b3ad220c95ed2c6eeac47044ab20ed46": {
+      "id": 16,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "cd9d05b758d0f8d38152209a9a0d4add5185337f0f2eb2685cc53853f6110eb8": {
+      "id": 17,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "2972c13a100690a567448e482877c5313053571dd5ed81db5a852537c943eb8c": {
+      "id": 18,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "9546153dd2798f90a469e29c98b347227967b697b437d8e73be944d422db4ff7": {
+      "id": 19,
+      "kind": "political_statement",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "2c77b70399fd29c64f630aac909e8eca24ccde169a0825a78f92fd876bb37267": {
+      "id": 20,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "73a06dddc5e984a51e414d096c05778861631e646f0bd02f7c4a20be725fa639": {
+      "id": 21,
+      "kind": "political_statement",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "ecb14aedde5cde24f605eca065e385235e12af0065d992247720ed38df6d04b6": {
+      "id": 22,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "a417af86585a1a09745ea921d5a7407f19a80be3e57301bd9eede7862d6b80c2": {
+      "id": 23,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "558f93a038474ceea3d3a1f083fb1cbe1cfd55e4b0aaffa52a7adc207f720ae2": {
+      "id": 24,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "1bd7928e0d9a2c70a5c3cd7a3dbfc61178a8ff1fd4ac3d22142505a56b0c0789": {
+      "id": 25,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "3501167cedc0e1d1604e9cea4b3dd2f1e18959aa29d43d78982d9e4e93ad6091": {
+      "id": 26,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "86c8be86290295f9ebe53c2845b00e60813b12427d88ad2d6dc6245c04f04e54": {
+      "id": 27,
+      "kind": "political_statement",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "841a78d0b9697a45430bf2b314224393b1bef7dda19013f8de7d8edd3a61ef65": {
+      "id": 28,
+      "kind": "political_statement",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "126b389701b49aa416262d0aa294adc5488675ffbb136b31b2772f4158c124a0": {
+      "id": 29,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "03666bcbff612305e3337cf414d53a9e762455832e994a95a76fcb1c9188fc98": {
+      "id": 30,
+      "kind": "political_statement",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "0c982002aabb2b05cf70083c46172ea4d89c14305c769f4a9516c09a4a6ae3d8": {
+      "id": 31,
+      "kind": "political_statement",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "b34c7ce555ca72d30023a267a3152140aefb31e645efd113d62e68a71c983e3e": {
+      "id": 32,
+      "kind": "political_statement",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "cf1676a80d6b4b452da664ac6fbd1b80cdca84cead3a52e41b89b0078faf16f6": {
+      "id": 33,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "8a73d1f8f527e0849c77beb7ca8636990092994f664a109184116f4387d8b872": {
+      "id": 34,
+      "kind": "political_statement",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "84764fa0cc7c9794220476869ade8504e668ea548ad328f615bd3fdbd1008aa3": {
+      "id": 35,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "1a6c52dd07a2cef67d33beac1f09f64d5facdacbed99466fddd836d058e815de": {
+      "id": 36,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "41a5297846136ad65425aef1134046fc293976d67723495682d547a3813b1594": {
+      "id": 37,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "5213b45377791be6d76ebbc63d38f3d086828b1d10f697445d6f73a71060759d": {
+      "id": 38,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "6a1cb8f334be9cde32e1e4640b03d4e7331521189b72c87eceb69fa8f64dcfc4": {
+      "id": 39,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "12e0e885997fe025aef1f6febca8c195ec3be1ab491cb66a6d177813ca53d479": {
+      "id": 40,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "de2301764a0f071603092640ad14b463221b601254050770dc52020ebe2566bf": {
+      "id": 41,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "d6e0cd2f1795268e9093b9c66957beac4c744eba08c98d29939c07e80fa39f48": {
+      "id": 42,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "10793a5a24d91533ece2cb8d0b96da01f71b8a3baa8909174d780b05867bf7a6": {
+      "id": 43,
+      "kind": "political_statement",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "b4896450045711c22f9f52e9929d06db9949b44a8628fccff6f5babdc20b5c65": {
+      "id": 44,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "ed96f341554bb856630ff0edb13880eb28761b5fc807eb84fe800d51ff58455c": {
+      "id": 45,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "cc79f2861ba748bd7d378b8826f889dd9b6c53ad5bb82355c24986915d129491": {
+      "id": 46,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "4e27a45af16bcd366ce1245bbdfe47c9aa9214e4080d5be6ffc2bd7cf22ce1d7": {
+      "id": 47,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "aed168083528448048badecd389b515f2cfdbbc2bf66a2603e35050fe1445318": {
+      "id": 48,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    }
+  },
+  "failure_class": "",
+  "validation_reason": "",
+  "warnings": [],
+  "diagnostic": {
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "reasoning_effort": "medium",
+    "elapsed_ms": 19643,
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 12472,
+      "completion_tokens": 2905,
+      "total_tokens": 15377
+    },
+    "transport_status": "success",
+    "failure_class": "none",
+    "json_contract_reason": ""
+  },
+  "classification_source": "model",
+  "policy_version": 3
+}
