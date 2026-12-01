@@ -323,29 +323,6 @@
         "error": null
       }
     },
-    "adsuploader-blog-4401eb9368e171bf9e22": {
-      "zh-Hans": {
-        "status": "machine",
-        "value": "12个最佳 Meta Ads MCP 服务器，适用于 Facebook 和 Instagram 广告（2026年）",
-        "inputHash": "e0434bbe3a3ccea485c5ae246187d53b84fe7641d7c728a25e57368bf9e8f6a1",
-        "generatedAt": "2026-11-26T11:45:21.421924Z",
-        "error": null
-      },
-      "es": {
-        "status": "machine",
-        "value": "12 mejores servidores MCP de Meta Ads para anuncios de Facebook e Instagram (2026)",
-        "inputHash": "0a0bb853d8b8b8f5bc6d99fba535c680f4f1c52978ef9bb4f1e258f5abf4b08b",
-        "generatedAt": "2026-11-26T11:45:21.421924Z",
-        "error": null
-      },
-      "ko": {
-        "status": "machine",
-        "value": "페이스북 및 인스타그램 광고를 위한 최고의 메타 광고 MCP 서버 12선 (2026)",
-        "inputHash": "900e3cc0f7a4232d224b002f576f7f2b9b02695660448b4cf5a8f7a1001ea5c6",
-        "generatedAt": "2026-11-26T11:45:21.421924Z",
-        "error": null
-      }
-    },
     "meta-business-help-discovered-74154ec4f4cfaa675f60": {
       "zh-Hans": {
         "status": "machine",
@@ -2140,121 +2117,6 @@
         "error": null
       }
     },
-    "jon-loomer-meta-ads-4d749c553b69bf363724": {
-      "zh-Hans": {
-        "status": "machine",
-        "value": "创建 Meta 广告的基本原则",
-        "inputHash": "215227f09ef64850a8fc6b6e553fcf6fab2152eaddeebc179d23e36bd6611d05",
-        "generatedAt": "2026-11-26T11:46:50.331852Z",
-        "error": null
-      },
-      "es": {
-        "status": "machine",
-        "value": "Los principios fundamentales para crear anuncios de Meta",
-        "inputHash": "986ae0e3289bb41686048e3f3ba9fb7251909136308827ce8285e4bb81ccc943",
-        "generatedAt": "2026-11-26T11:46:50.331852Z",
-        "error": null
-      },
-      "ko": {
-        "status": "machine",
-        "value": "Meta 광고 제작의 기본 원칙",
-        "inputHash": "ea1e1492592462e7c7cf007e1ec76ac6ba53af84f39e2779ead852a6f74d3d8d",
-        "generatedAt": "2026-11-26T11:46:50.331852Z",
-        "error": null
-      }
-    },
-    "adsuploader-blog-e42aaaa8929d65b4fb0e": {
-      "zh-Hans": {
-        "status": "machine",
-        "value": "按行业划分的 Facebook 广告：2026 年基准数据及各行业领域的有效做法",
-        "inputHash": "4b94073417dbefbbcedc53a4453100e39a7c31cb275a544e0d5f5328e1d6f48b",
-        "generatedAt": "2026-11-26T11:46:50.452396Z",
-        "error": null
-      },
-      "es": {
-        "status": "machine",
-        "value": "Anuncios de Facebook por sector: referencias de 2026 y qué funciona en cada vertical",
-        "inputHash": "f10e24c453899264c1840e9f8c8ecf4eca45b4066a9a7b10ca4f671d232e7113",
-        "generatedAt": "2026-11-26T11:46:50.452396Z",
-        "error": null
-      },
-      "ko": {
-        "status": "machine",
-        "value": "업종별 페이스북 광고: 2026년 벤치마크와 각 업종에서 효과적인 전략",
-        "inputHash": "4469920a4b9e31cedd3acdd4f3194361609044d30b6b6fe11dc97f77623edf08",
-        "generatedAt": "2026-11-26T11:46:50.452396Z",
-        "error": null
-      }
-    },
-    "jon-loomer-meta-ads-57736eb5316a3299a116": {
-      "zh-Hans": {
-        "status": "machine",
-        "value": "面向本地企业的 Meta 广告",
-        "inputHash": "3a277767b0b69ad398d9c8cab4ea481780f51721f299f4f77120ee570a7f19fb",
-        "generatedAt": "2026-11-26T11:46:54.442765Z",
-        "error": null
-      },
-      "es": {
-        "status": "machine",
-        "value": "Anuncios de Meta para negocios locales",
-        "inputHash": "dd97c56607fa2562683bbeef9024a75680464448f98ac08a61fa22906af9a8bc",
-        "generatedAt": "2026-11-26T11:46:54.442765Z",
-        "error": null
-      },
-      "ko": {
-        "status": "machine",
-        "value": "지역 비즈니스를 위한 Meta 광고",
-        "inputHash": "54d3d5f6f7432d4df65852be6a86cde660dad143a2b664cee38e9febdc0fd91f",
-        "generatedAt": "2026-11-26T11:46:54.442765Z",
-        "error": null
-      }
-    },
-    "social-media-today-meta-ads-29702f759b8334876c56": {
-      "zh-Hans": {
-        "status": "machine",
-        "value": "Meta 能否被信任将用户数据用于驱动其 AI 智能体？",
-        "inputHash": "f37670c07eb6b9e6e8e7bb6626c9bfe3612b84e87ac030f23ed98b40b69bb8cd",
-        "generatedAt": "2026-11-26T11:46:54.440070Z",
-        "error": null
-      },
-      "es": {
-        "status": "machine",
-        "value": "¿Se puede confiar en Meta para que utilice los datos de los usuarios con el fin de impulsar sus agentes de IA?",
-        "inputHash": "236755c18841ca81aacc5078044564569030fbc30915750d1229205f6d4d848d",
-        "generatedAt": "2026-11-26T11:46:54.440070Z",
-        "error": null
-      },
-      "ko": {
-        "status": "machine",
-        "value": "AI 에이전트를 구동하기 위해 사용자 데이터를 맡길 만큼 메타를 신뢰할 수 있을까?",
-        "inputHash": "6b6898d4713181fda24b9ff12bc9232b052d11237802f47dc87c6c7b55b4624d",
-        "generatedAt": "2026-11-26T11:46:54.440070Z",
-        "error": null
-      }
-    },
-    "adsuploader-blog-6b85c81589f8f2f2bd31": {
-      "zh-Hans": {
-        "status": "machine",
-        "value": "Facebook广告中的商品标签：如何打造可购物广告",
-        "inputHash": "d3a95b80f7d547503bef6349d3bdc4ada4f8e3555615a1da3d54b97e8f45e6d4",
-        "generatedAt": "2026-11-26T11:46:54.444427Z",
-        "error": null
-      },
-      "es": {
-        "status": "machine",
-        "value": "Etiquetas de productos en los anuncios de Facebook: cómo permitir comprar desde los anuncios",
-        "inputHash": "c05e8585e2d09bd045a265b5ae4c4d447161fa0aca3fe07a21c281e8effe4dcb",
-        "generatedAt": "2026-11-26T11:46:54.444427Z",
-        "error": null
-      },
-      "ko": {
-        "status": "machine",
-        "value": "Facebook 광고의 제품 태그: 광고를 쇼핑 가능하게 만드는 방법",
-        "inputHash": "24eeda6db9611dfefbd87a04e0b449d5d8a209b31f45ff82eed4a609dd7da5ed",
-        "generatedAt": "2026-11-26T11:46:54.444427Z",
-        "error": null
-      }
-    },
     "adsuploader-blog-5e88a3656a3cc3be07bd": {
       "zh-Hans": {
         "status": "machine",
@@ -2298,6 +2160,144 @@
         "value": "메타, 연말연시 발견의 핵심 동력은 소셜 미디어라고 밝혀",
         "inputHash": "f5a794f88dfd209082350f44fa62371d95f8c133a2196eb232348ef380c8366c",
         "generatedAt": "2026-11-27T00:40:10.067968Z",
+        "error": null
+      }
+    },
+    "jon-loomer-meta-ads-f946056086aaea6302af": {
+      "zh-Hans": {
+        "status": "machine",
+        "value": "点击归因报告更新将于11月5日生效",
+        "inputHash": "664dcc617f0fe44f32886ff2f80db8ad3dfe76a925cb0362b61980a9aaa09e3e",
+        "generatedAt": "2026-12-01T07:01:40.977081Z",
+        "error": null
+      },
+      "es": {
+        "status": "machine",
+        "value": "Actualización de los informes de atribución de clics, vigente desde el 5 de noviembre",
+        "inputHash": "0a8dd3083a95a01970db78d9d784893200dc799fc46e3f0f8a6a84a0c56efc68",
+        "generatedAt": "2026-12-01T07:01:40.977081Z",
+        "error": null
+      },
+      "ko": {
+        "status": "machine",
+        "value": "클릭 기여도 보고 업데이트, 11월 5일부터 적용",
+        "inputHash": "7b4cf20f24cb75726f59116479df7797c08e6e6d68b4dc4cb68295b1d51fef4e",
+        "generatedAt": "2026-12-01T07:01:40.977081Z",
+        "error": null
+      }
+    },
+    "jon-loomer-meta-ads-cd0115a6b350b1cf1ef8": {
+      "zh-Hans": {
+        "status": "machine",
+        "value": "在单条广告中推广最多5条帖子",
+        "inputHash": "9be7953d0033dfbf9710ba63b172ec9e39a690e9dfc7afbe53c1aee2fdd9b7ba",
+        "generatedAt": "2026-12-01T07:01:46.169508Z",
+        "error": null
+      },
+      "es": {
+        "status": "machine",
+        "value": "Promociona hasta 5 publicaciones en un solo anuncio",
+        "inputHash": "9301f4ed4e2fe571e57c872aa668201d9e549225f1269c26f04ef8ba8a84727e",
+        "generatedAt": "2026-12-01T07:01:46.169508Z",
+        "error": null
+      },
+      "ko": {
+        "status": "machine",
+        "value": "하나의 광고에서 게시물 최대 5개 홍보하기",
+        "inputHash": "0dc1e1fd9c2d796679ef0118c5b208dc1bb17a258115d2fce9925b59cee808cd",
+        "generatedAt": "2026-12-01T07:01:46.169508Z",
+        "error": null
+      }
+    },
+    "adsuploader-blog-f68b867d74ae6432e6d8": {
+      "zh-Hans": {
+        "status": "machine",
+        "value": "如何将 ChatGPT 连接到 Meta 广告（2026）：设置、套餐与限制",
+        "inputHash": "aef0ea3ef424fb7ccaf3dba37f7dd62f570aa2a7a1f0ea39cbf8a554e1cb45b8",
+        "generatedAt": "2026-12-01T07:01:50.060132Z",
+        "error": null
+      },
+      "es": {
+        "status": "machine",
+        "value": "Cómo conectar ChatGPT con Meta Ads (2026): configuración, planes y límites",
+        "inputHash": "8a298ae001c5644886cde200876a5ff8e6b496a005bbecab0087bcc9a486eb3d",
+        "generatedAt": "2026-12-01T07:01:50.060132Z",
+        "error": null
+      },
+      "ko": {
+        "status": "machine",
+        "value": "ChatGPT를 Meta Ads에 연결하는 방법(2026): 설정, 요금제 및 제한 사항",
+        "inputHash": "76045c3b9a89a61f1996b3394f2d4dde7a4553f1ca0e0105140cea5107046d4d",
+        "generatedAt": "2026-12-01T07:01:50.060132Z",
+        "error": null
+      }
+    },
+    "adsuploader-blog-9f73850411c9661b0ccc": {
+      "zh-Hans": {
+        "status": "machine",
+        "value": "2026 年 Facebook 和 Instagram 广告的 12 个最佳 Meta 广告 MCP 服务器",
+        "inputHash": "e0434bbe3a3ccea485c5ae246187d53b84fe7641d7c728a25e57368bf9e8f6a1",
+        "generatedAt": "2026-12-01T07:01:54.039732Z",
+        "error": null
+      },
+      "es": {
+        "status": "machine",
+        "value": "12 mejores servidores MCP de Meta Ads para anuncios de Facebook e Instagram (2026)",
+        "inputHash": "0a0bb853d8b8b8f5bc6d99fba535c680f4f1c52978ef9bb4f1e258f5abf4b08b",
+        "generatedAt": "2026-12-01T07:01:54.039732Z",
+        "error": null
+      },
+      "ko": {
+        "status": "machine",
+        "value": "페이스북 및 인스타그램 광고를 위한 최고의 메타 광고 MCP 서버 12선 (2026)",
+        "inputHash": "900e3cc0f7a4232d224b002f576f7f2b9b02695660448b4cf5a8f7a1001ea5c6",
+        "generatedAt": "2026-12-01T07:01:54.039732Z",
+        "error": null
+      }
+    },
+    "adsuploader-blog-3497e66d719a20d2fe63": {
+      "zh-Hans": {
+        "status": "machine",
+        "value": "Meta广告的7个Blip（withblip.com）替代方案（2026）",
+        "inputHash": "567c8b6b1f8579137954002da5785554174e680cbf9a59dabfe7b298cd205def",
+        "generatedAt": "2026-12-01T07:01:58.476648Z",
+        "error": null
+      },
+      "es": {
+        "status": "machine",
+        "value": "7 alternativas a Blip para Meta Ads (2026)",
+        "inputHash": "5a0db4799cd4c770ac56ce21a5bc90be83977202af64db23adaab01159dea81e",
+        "generatedAt": "2026-12-01T07:01:58.476648Z",
+        "error": null
+      },
+      "ko": {
+        "status": "machine",
+        "value": "Meta 광고를 위한 Blip(withblip.com) 대안 7가지 (2026년)",
+        "inputHash": "beeb0de2c62a105fd122fc505fba8c7f884041b9e68d37a01f7dc6b3fc5d65bd",
+        "generatedAt": "2026-12-01T07:01:58.476648Z",
+        "error": null
+      }
+    },
+    "adsuploader-blog-bd885fac9295702abde3": {
+      "zh-Hans": {
+        "status": "machine",
+        "value": "Meta Ads MCP 无法正常工作？10 种常见错误的解决方法（2026）",
+        "inputHash": "cb8858a741ac09fd7b90cddd5f773be1ebe45276f40e1697ca2ca3acddd6d3be",
+        "generatedAt": "2026-12-01T07:02:02.827898Z",
+        "error": null
+      },
+      "es": {
+        "status": "machine",
+        "value": "¿Meta Ads MCP no funciona? Soluciones para 10 errores comunes (2026)",
+        "inputHash": "5e4ebd663e37a470d33809673e3248746fefe603d2250139d3866a40819c42e2",
+        "generatedAt": "2026-12-01T07:02:02.827898Z",
+        "error": null
+      },
+      "ko": {
+        "status": "machine",
+        "value": "Meta Ads MCP가 작동하지 않나요? 자주 발생하는 오류 10가지 해결 방법 (2026)",
+        "inputHash": "13af01a2707b386a0b1a104ceb2a88793c6ef385135f9701cf8b3d2dbc6dae5d",
+        "generatedAt": "2026-12-01T07:02:02.827898Z",
         "error": null
       }
     }
