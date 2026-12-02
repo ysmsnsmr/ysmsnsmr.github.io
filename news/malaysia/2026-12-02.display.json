@@ -1,0 +1,327 @@
+{
+  "schema_version": 1,
+  "status": "applied",
+  "markdown_sha256": "df58cc0c409f5351a5aa56445bebd823a91ebfdedbad416f554e163b77be1d1a",
+  "labels": {
+    "80f544128fa25105a1a5128061bb95634b5c4c3bc59969f258f895463f530733": {
+      "id": 1,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "cbf08d093c9821629cdb06f7084f86c85ed719315636b37a3f80a6f05eab6e37": {
+      "id": 2,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "a5d201864d321b9739ea18630fd4b614614a56a45bb287ce0c1c6fd366b3339b": {
+      "id": 3,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "f9de2c7309fdb1e50430dfbcfa7b73ae80b50d7954ef25547a9c91ce03216861": {
+      "id": 4,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "228bb9a17929b9d19372d72052fd91a059aa841ce6308f7c69ca311b36c796a0": {
+      "id": 5,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "3c8275a86a80a112becb9061a4b7cb1f183bddd58870e74351d56306621c710a": {
+      "id": 6,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "5bdb8283547ac6e4b8f03ced19ec72ab8c8f216aab4534c5e953217b40c0c7f5": {
+      "id": 7,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "3a5f218648beb7c3805e75c44c0e51a7a179a73a7fe988a77f120c2360f9174c": {
+      "id": 8,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "ae31655bb3bc0555b51248f294646c9ee6ee05ac0e49ae2b41f12291d6b7e6ef": {
+      "id": 9,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "47d6cdbede2d3eca5008fe453ea7dce8dd331434813500c443b43d08038dbd13": {
+      "id": 10,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "acf6020c88e581e48249320f45c37b893f594728edf7447dc9a5ffe4c887b1a1": {
+      "id": 11,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "af95ea9c297745034964342ae9400c019cbe60c3adc1642ab0ef9205f8669862": {
+      "id": 12,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "510395caa63791d2dff966afc0193334b8fc57fa5f90889af11d34e6a8809e6a": {
+      "id": 13,
+      "kind": "political_statement",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "b0ad8f444f4d8903ffd04ac229c370f0c0f88b879b43b12d9423a4951077d0e2": {
+      "id": 14,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "42a447897dfc9d302c528017b8a0e076facd918b67893ad85594ab943204fe00": {
+      "id": 15,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "21092291e886830f5b970c6d996e8abc97931b2136d563cbc2a685ac97c8ce96": {
+      "id": 16,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "bfe3f5fa670dbdeaed9161d96cb75e91f276d877d2e4a821b37a9001bc0e6c3b": {
+      "id": 17,
+      "kind": "political_statement",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "5265536714dc3af9674fe81f17fdea3a7b63abfdb83d14cf29818a3f8a8b9575": {
+      "id": 18,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "277d6ded22b5c987c41e520e6fac390c6a541709cfeb6fb7d25e20ec6d8249d9": {
+      "id": 19,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "39ce677a682b4ae236b1cf0d7ccc1b26888575a2a3479eac6c7a4574a50152f2": {
+      "id": 20,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "dae099bdd6bfdbf4edc77603e68e7432290cfb0b19381ae5ecff09edae19f567": {
+      "id": 21,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "17177ce1e3066d28e72075a936a4da40bd5f84fcb1f2a0f66918e81c4602a2e6": {
+      "id": 22,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "83a51ad042d4b855944b1f2259ff85eda06ac0549414873c91f699f8bbd8d006": {
+      "id": 23,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "2b4ca6429d20fa942e578866423b4bdb7f97ce6b7079b46825d4037281f52734": {
+      "id": 24,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "c5e7a6fa44a1cb3c549341766c02caad2b990b96861b0417a2bb01f3d11cae6d": {
+      "id": 25,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "e9e7d9141f266883d4837fdb4ea6abae524cb1c1e161b4f38d58e3d96256efb7": {
+      "id": 26,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "2ab5f604f5df6d84f3b1f12ebce3d1b8881ed7ff253508c88af99178d8fdc79a": {
+      "id": 27,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "77429f201a1c470e59df42f0e2073d62507bff53d2372fca457b3abc65ceae32": {
+      "id": 28,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "dafe24822b8696c2c573ab0d657a85e24feca46c068e366b0828e9348e9e78bb": {
+      "id": 29,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "5b611a118d40999484d45308aeda4870b9055f03e2c7714b5e55f54dc22262b0": {
+      "id": 30,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "ce9936d9457f546901ec1d0cc8ae65f7b99f4654627a9821875e291973fe8178": {
+      "id": 31,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "9b3a487be16557bf7e8d2f48c40ce42a390df591e0bcd1f42c40dd485f023f1f": {
+      "id": 32,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "be5106e74cef0263944a8d78b8262ce3dc722861ea343421a674985be08ff61b": {
+      "id": 33,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "c96969fc095a66067b31d2299824b6d5ad4d47b96aa7d37b78132ce010249cad": {
+      "id": 34,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "3443758034c154845c939ea1403c05b9d16447f698bbf109ef913631c722ba6d": {
+      "id": 35,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "0a60508ad5d1b908c32ff4dce5a32331e2471fca45f5758f96e98f9261a83b27": {
+      "id": 36,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "9af0831482a583fecfcf4e5fc5b8c0c3ae4afd8e3b8af071c318dde06e2f00a5": {
+      "id": 37,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "7ee8a269e072202b6b1edbda22e0bf26dc1f0c0d559a48b2b48e95eac6e99bb3": {
+      "id": 38,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "23820ad3721e69b05e9254addb4090e96d89ae8566368239b17b50af6afeb087": {
+      "id": 39,
+      "kind": "political_statement",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "6afdeaab52a2d9f352aac4825794ee1ed52a25e87198611abd4bb8313a6c48af": {
+      "id": 40,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "9f0bafaf8028eb267f85c908ff482f00dcb34be34ba950ea455fb193fd38813b": {
+      "id": 41,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "2cda96c4f042a14040bff86606e9972ba533035b3a0d832262c6e7046cd194f3": {
+      "id": 42,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "ea2f0dcbc4f6da786bf74cca8a203587cbb00fa89be9857af05bc89af04aff0f": {
+      "id": 43,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "33e71a10ddbbb3b29f6ce43e7d4bbcae0d502b8ee7cbcee42835e2261c2787bd": {
+      "id": 44,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "ddd295cdd75685060d1845e43500057dd46b0dbd82f7046d6ed95942a267aa31": {
+      "id": 45,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "89b794fdcfd4bc5a904070c08e1b9ca2ff9d95662e51dfb65c865bf52f203876": {
+      "id": 46,
+      "kind": "political_statement",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "86d89d882ab3fbeee58c3a344d48b36895c780ca0f11388214dff51c9e2ff59b": {
+      "id": 47,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "3ba749422d05d07e0c591ebd3f06ef7312e0f263c528cabef3233a00de53f64c": {
+      "id": 48,
+      "kind": "political_statement",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "5d8557878d5449b35a0f010c38021dfc8207431cae183358f9e33a1bee20a453": {
+      "id": 49,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "5d2383402be53aa2598179ba53b5b9658af96159a986b4efad1f9db8eb878db9": {
+      "id": 50,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    }
+  },
+  "failure_class": "",
+  "validation_reason": "",
+  "warnings": [],
+  "diagnostic": {
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "reasoning_effort": "medium",
+    "elapsed_ms": 13906,
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 12893,
+      "completion_tokens": 1992,
+      "total_tokens": 14885
+    },
+    "transport_status": "success",
+    "failure_class": "none",
+    "json_contract_reason": ""
+  },
+  "classification_source": "model",
+  "policy_version": 3
+}
