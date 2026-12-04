@@ -77,7 +77,7 @@ class PublicImpactFireTests(unittest.TestCase):
             self.assertEqual([i for i, _ in builder.disaster_items(day)], [1, 2, 3, 4])
             for home in (True, False):
                 page = builder.render_daily_page(day, is_home=home)
-                self.assertIn("災害・火災関連 4件", page)
+                self.assertIn("災害関連 4件", page)
                 self.assertIn("関連ニュースをさらに読む 1件", page)
                 self.assertEqual(page.count('class="daily-item"'), len(CASES))
                 for i in range(1, len(CASES) + 1):

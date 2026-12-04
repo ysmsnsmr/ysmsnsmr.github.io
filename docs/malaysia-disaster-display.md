@@ -50,9 +50,24 @@ Deleting a sidecar and rebuilding restores the regular layout for that date.
 The initial November 16 sidecar is explicitly marked `human_review`; subsequent
 workflow labels are marked `model`. Human labels are not reported as API results.
 
-Scheduled runs classify the guarded publication output. Manual runs classify the
+Scheduled and explicit recovery runs classify the guarded publication output. Ordinary manual runs classify the
 Luna candidate and produce `disaster_display.json` and
 `disaster_display_preview.html` in the artifact; they never commit or publish.
+
+## Recover A Missing Daily Issue
+
+In Actions, open Malaysia RSS Summary, choose Run workflow on `main`, and enter
+today's Malaysia date (`YYYY-MM-DD`) in `recovery_publish_date`. Leave review
+and APIMS preview inputs unset. The run uses the scheduled production settings
+and validation, including the existing RSS fallback. Leaving the date blank
+keeps manual runs artifact-only.
+
+Both production routes check the current main branch before generation and
+before publishing. An existing daily Markdown or HTML file blocks publication.
+A run that crosses midnight also refuses to publish, and a concurrent change to
+main rejects the non-force push. If that happens, check the live issue and
+rerun from main only if today's issue is still missing. Recovery does not backfill
+past dates or change the schedule.
 Diagnostics retain labels, token usage and bounded transport status, not prompts,
 response bodies, provider error messages or keys. The existing article date and
 warning-expiry protections remain authoritative.

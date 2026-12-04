@@ -6,6 +6,11 @@ on:
     - cron: "45 19 * * *"
   workflow_dispatch:
     inputs:
+      recovery_publish_date:
+        description: "Publish a missing issue on main only: enter today's MYT date (YYYY-MM-DD). Leave blank for artifact-only review."
+        required: false
+        default: ""
+        type: string
       disaster_display_review_run:
         description: "Optional existing artifact run ID: review only disaster display labels without regenerating summaries or publishing"
         required: false
@@ -22,7 +27,7 @@ on:
         default: false
         type: boolean
       enable_groq_rendering:
-        description: "Run Luna editorial rendering and validation (manual runs never publish)"
+        description: "Run Luna editorial rendering and validation for artifact-only review"
         required: false
         default: true
         type: boolean
@@ -70,7 +75,7 @@ concurrency:
 
 jobs:
   display_review:
-    if: github.event_name == 'workflow_dispatch' && inputs.disaster_display_review_run != ''
+    if: github.event_name == 'workflow_dispatch' && inputs.disaster_display_review_run != '' && inputs.recovery_publish_date == ''
     permissions:
       contents: read
       actions: read
@@ -81,14 +86,40 @@ jobs:
       OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
 
   summarize:
-    if: github.event_name != 'workflow_dispatch' || inputs.disaster_display_review_run == ''
+    if: github.event_name == 'schedule' || inputs.disaster_display_review_run == '' || inputs.recovery_publish_date != ''
     runs-on: ubuntu-latest
+    env:
+      PUBLISH_ISSUE: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.recovery_publish_date != '') }}
 
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
+
+      - name: Check publication eligibility
+        id: issue
+        shell: bash
+        env:
+          RECOVERY_DATE: ${{ inputs.recovery_publish_date }}
+          REVIEW_RUN: ${{ inputs.disaster_display_review_run }}
+          APIMS_PREVIEW: ${{ inputs.enable_apims_snapshot }}
+        run: |
+          set -euo pipefail
+          today="$(TZ=Asia/Kuala_Lumpur date +%F)"
+          if [ "${PUBLISH_ISSUE}" = "true" ]; then
+            if [ "${GITHUB_REF}" != "refs/heads/main" ]; then
+              echo "::error::Publication is allowed only from main."
+              exit 1
+            fi
+            if [ "${GITHUB_EVENT_NAME}" = "workflow_dispatch" ] &&
+               { [ "${RECOVERY_DATE}" != "${today}" ] || [ -n "${REVIEW_RUN}" ] || [ "${APIMS_PREVIEW}" = "true" ]; }; then
+              echo "::error::Recovery requires today's MYT date and no preview inputs."
+              exit 1
+            fi
+            bash scripts/check_malaysia_issue_unpublished.sh "${today}"
+          fi
+          echo "date=${today}" >> "${GITHUB_OUTPUT}"
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -128,7 +159,7 @@ jobs:
             esac
           }
 
-          if [ "${EVENT_NAME}" = "workflow_dispatch" ]; then
+          if [ "${PUBLISH_ISSUE}" != "true" ]; then
             enable_body="$(bool_value "${INPUT_ENABLE_BODY_ENRICHMENT:-false}")"
             enable_groq="$(bool_value "${INPUT_ENABLE_GROQ_RENDERING:-false}")"
             enable_groq_model_comparison="false"
@@ -169,7 +200,7 @@ jobs:
           export MALAYSIA_NEWS_EDITORIAL_REQUEST_CAP="50"
           groq_request_cap="$(PYTHONPATH=scripts python3 -B -c 'from malaysia_groq_force_all_policy import force_all_request_cap; print(force_all_request_cap())')"
 
-          today="$(TZ=Asia/Kuala_Lumpur date +%F)"
+          today="${{ steps.issue.outputs.date }}"
           run_dir="${RUNNER_TEMP}/malaysia-rss-summary-optional-${today}-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
           mkdir -p "${run_dir}"
 
@@ -236,7 +267,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          today="$(TZ=Asia/Kuala_Lumpur date +%F)"
+          today="${{ steps.issue.outputs.date }}"
           output_path="news/malaysia/${today}.md"
           run_dir="${{ steps.optional.outputs.run_dir }}"
           baseline_output="${run_dir}/rss_selector_baseline.md"
@@ -652,7 +683,7 @@ jobs:
           run_dir="${{ steps.optional.outputs.run_dir }}"
           display_input="${{ steps.generate.outputs.output_path }}"
           # Manual runs remain artifact-only and inspect the Luna candidate.
-          if [ "${EVENT_NAME}" = "workflow_dispatch" ] && [ -s "${run_dir}/groq_json_render_candidate.md" ]; then
+          if [ "${EVENT_NAME}" = "workflow_dispatch" ] && [ "${PUBLISH_ISSUE}" != "true" ] && [ -s "${run_dir}/groq_json_render_candidate.md" ]; then
             display_input="${run_dir}/groq_json_render_candidate.md"
           fi
           if ! python3 -B scripts/malaysia_news_disaster_display.py \
@@ -689,11 +720,20 @@ jobs:
           path: ${{ runner.temp }}/malaysia-rss-summary-optional-*
           if-no-files-found: warn
 
-      - name: Commit generated scheduled summary
-        if: github.event_name == 'schedule'
+      - name: Publish generated summary
+        if: env.PUBLISH_ISSUE == 'true' && github.ref == 'refs/heads/main'
         shell: bash
+        env:
+          ISSUE_DATE: ${{ steps.issue.outputs.date }}
         run: |
           set -euo pipefail
+          if [ "${ISSUE_DATE}" != "$(TZ=Asia/Kuala_Lumpur date +%F)" ]; then
+            echo "::error::Malaysia date changed during generation; no issue published."
+            exit 1
+          fi
+          bash scripts/check_malaysia_issue_unpublished.sh "${ISSUE_DATE}"
+          test -s "news/malaysia/${ISSUE_DATE}.md"
+          test -s "news/malaysia/${ISSUE_DATE}.html"
           golden_fixture="scripts/fixtures/malaysia_groq_model_migration_failures.json"
           if git diff --quiet -- news/malaysia/ "${golden_fixture}" && [ -z "$(git ls-files --others --exclude-standard news/malaysia/ "${golden_fixture}")" ]; then
             echo "No Malaysia news or Groq migration fixture changes."
@@ -703,8 +743,9 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add news/malaysia/ "${golden_fixture}"
-          git commit -m "Add Malaysia RSS summary for $(TZ=Asia/Kuala_Lumpur date +%F)"
-          if ! git push; then
+          git commit -m "Add Malaysia RSS summary for ${ISSUE_DATE}"
+          # A concurrent main update must reject this push, not replay it.
+          if ! git push origin HEAD:refs/heads/main; then
             echo "::error::git push failed. Repository Settings > Actions > General > Workflow permissions を確認してください。"
             exit 1
           fi
