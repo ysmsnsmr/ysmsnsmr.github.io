@@ -2560,3 +2560,38 @@ must use `supersedes` instead of editing an earlier entry.
 - Action: Integrate bounded generation and headline-only views
 - Revisit when: Pause generation if cost, errors or translation quality become problematic.
 - Supersedes: `20261125-meta-ads-headline-translations-backend`
+
+<!-- idea-gate:20261205-malaysia-publish-recovery -->
+## Explicit same-day publication recovery
+
+- Record ID: `20261205-malaysia-publish-recovery`
+- Evaluated: 2026-12-05T00:00:00+08:00
+- Project: Malaysia News
+- Rubric: 1.1.0
+- Decision: **BUILD**
+- Score: 85/100
+- Confidence: high - Existing production pipeline and Git publication can be reused
+
+### Idea Card
+
+- Purpose: Recover missed morning issues
+- First experience: Owner can dispatch on main with today's MYT date when missing
+- Scope and cost: Reuse production pipeline only on demand; no recurring jobs
+- Continuation boundary: Owner Yas reviews first use; revert workflow change if unsuitable
+
+### Assessment
+
+| Axis | Score |
+|---|---:|
+| `personal_value` | 17/20 |
+| `reason_to_make` | 12/15 |
+| `evidence_and_learning` | 11/15 |
+| `expected_outcome` | 12/15 |
+| `scope_and_fit` | 14/15 |
+| `ownership_and_reversibility` | 19/20 |
+| **Total** | **85/100** |
+
+### Next Step
+
+- Action: Test and merge; do not trigger publication for verification
+- Revisit when: Recovery is needed frequently or dispatcher availability is insufficient
