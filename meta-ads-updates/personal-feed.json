@@ -5,7 +5,7 @@
     "en",
     "ja"
   ],
-  "generatedAt": "2026-12-01T06:58:11Z",
+  "generatedAt": "2026-12-04T08:57:06Z",
   "sources": [
     {
       "id": "meta-product-news-rss",
@@ -91,6 +91,420 @@
   ],
   "items": [
     {
+      "id": "adsuploader-blog-24a558095065d4532cc4",
+      "sourceId": "adsuploader-blog",
+      "title": "Meta Muse for Small Business: What It Means for Your Ads (2026)",
+      "url": "https://adsuploader.com/blog/muse-for-small-business",
+      "publishedDate": "2026-12-04",
+      "updatedDate": null,
+      "firstObservedAt": "2026-12-04T08:57:06Z",
+      "lastObservedAt": "2026-12-04T08:57:06Z",
+      "platformIds": [
+        "meta-ads"
+      ],
+      "matchEvidence": [],
+      "presentation": {
+        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
+        "sourceFingerprint": "24a558095065d4532cc4464df02662f5f61900f63a412cac9dfa0e8b66068b1f",
+        "generatorRevision": "bilingual-v1",
+        "locales": {
+          "en": {
+            "status": "machine",
+            "shortHeadline": "Meta Muse for Small Business and Ads",
+            "summary": "Muse for Small Business drafts campaigns from a Meta ad account. The coverage also discusses what Meta says about Muse and ads, and shopping in the US, UK and Australia.",
+            "inputHash": "77412ef5a9ea58336834bf569921fa722807f0ab00367f7777be8e08ef7e59ff",
+            "generatedAt": "2026-12-04T08:57:06Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "Meta Muse for Small Business and Ads",
+                "inputHash": "77412ef5a9ea58336834bf569921fa722807f0ab00367f7777be8e08ef7e59ff",
+                "generatedAt": "2026-12-04T08:57:06Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "Muse for Small Business drafts campaigns from a Meta ad account. The coverage also discusses what Meta says about Muse and ads, and shopping in the US, UK and Australia.",
+                "inputHash": "77412ef5a9ea58336834bf569921fa722807f0ab00367f7777be8e08ef7e59ff",
+                "generatedAt": "2026-12-04T08:57:06Z",
+                "reviewedAt": null
+              }
+            }
+          },
+          "ja": {
+            "status": "machine",
+            "shortHeadline": "MetaのMuse for Small Business、広告キャンペーン案を作成",
+            "summary": "Muse for Small Businessは、Metaの広告アカウントからキャンペーン案を作成する機能として紹介されています。記事では、MetaによるMuseと広告についての説明や、米国・英国・オーストラリアでのショッピングを取り上げています。",
+            "inputHash": "87f2c45f20bfc60db6dda2a02a418ef4e34e7bd2f98113dc67ef7384ddcacfd9",
+            "generatedAt": "2026-12-04T08:57:06Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "MetaのMuse for Small Business、広告キャンペーン案を作成",
+                "inputHash": "87f2c45f20bfc60db6dda2a02a418ef4e34e7bd2f98113dc67ef7384ddcacfd9",
+                "generatedAt": "2026-12-04T08:57:06Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "Muse for Small Businessは、Metaの広告アカウントからキャンペーン案を作成する機能として紹介されています。記事では、MetaによるMuseと広告についての説明や、米国・英国・オーストラリアでのショッピングを取り上げています。",
+                "inputHash": "87f2c45f20bfc60db6dda2a02a418ef4e34e7bd2f98113dc67ef7384ddcacfd9",
+                "generatedAt": "2026-12-04T08:57:06Z",
+                "reviewedAt": null
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "social-media-today-meta-ads-6052c4dc3b6d787ae28b",
+      "sourceId": "social-media-today-meta-ads",
+      "title": "More than 40% of LinkedIn posts flagged as AI-generated",
+      "url": "https://www.socialmediatoday.com/news/more-than-40-of-linkedin-posts-flagged-as-ai-generated/876372/",
+      "publishedDate": "2026-12-03",
+      "updatedDate": null,
+      "firstObservedAt": "2026-12-04T08:57:06Z",
+      "lastObservedAt": "2026-12-04T08:57:06Z",
+      "platformIds": [
+        "meta-ads"
+      ],
+      "matchEvidence": [],
+      "presentation": {
+        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
+        "sourceFingerprint": "6052c4dc3b6d787ae28b506fb4c005f126bd1f5f2e355749c0096a6ee8a3941f",
+        "generatorRevision": "bilingual-v1",
+        "locales": {
+          "en": {
+            "status": "machine",
+            "shortHeadline": "42% of LinkedIn posts showed signs of AI use",
+            "summary": "A GPTZero report found that 42% of LinkedIn posts checked from June to October showed signs of AI use. The report analyzed 43 million posts and reviews across LinkedIn and other platforms, using data collected through a browser extension.",
+            "inputHash": "39cecc1f913bdf89290f601ce865e85408dc49fba85b2f3b63e2054cca76ad05",
+            "generatedAt": "2026-12-04T08:57:06Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "42% of LinkedIn posts showed signs of AI use",
+                "inputHash": "39cecc1f913bdf89290f601ce865e85408dc49fba85b2f3b63e2054cca76ad05",
+                "generatedAt": "2026-12-04T08:57:06Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "A GPTZero report found that 42% of LinkedIn posts checked from June to October showed signs of AI use. The report analyzed 43 million posts and reviews across LinkedIn and other platforms, using data collected through a browser extension.",
+                "inputHash": "39cecc1f913bdf89290f601ce865e85408dc49fba85b2f3b63e2054cca76ad05",
+                "generatedAt": "2026-12-04T08:57:06Z",
+                "reviewedAt": null
+              }
+            }
+          },
+          "ja": {
+            "status": "machine",
+            "shortHeadline": "LinkedIn投稿の42%にAI利用の兆候、調査",
+            "summary": "GPTZeroの調査では、6～10月に確認したLinkedIn投稿の42%、Facebook投稿の25%にAI利用の兆候が見られました。調査データはブラウザー拡張機能で収集され、各プラットフォームで最低1万件の投稿を対象としています。",
+            "inputHash": "9ac26e3b7ac02a62bf1df5b60139664e67667e0ff545a717416e13fd13a1ffbf",
+            "generatedAt": "2026-12-04T08:57:06Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "LinkedIn投稿の42%にAI利用の兆候、調査",
+                "inputHash": "9ac26e3b7ac02a62bf1df5b60139664e67667e0ff545a717416e13fd13a1ffbf",
+                "generatedAt": "2026-12-04T08:57:06Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "GPTZeroの調査では、6～10月に確認したLinkedIn投稿の42%、Facebook投稿の25%にAI利用の兆候が見られました。調査データはブラウザー拡張機能で収集され、各プラットフォームで最低1万件の投稿を対象としています。",
+                "inputHash": "9ac26e3b7ac02a62bf1df5b60139664e67667e0ff545a717416e13fd13a1ffbf",
+                "generatedAt": "2026-12-04T08:57:06Z",
+                "reviewedAt": null
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "adsuploader-blog-e71e58db5cf7b19567fb",
+      "sourceId": "adsuploader-blog",
+      "title": "12 Best Meta Ads MCP Servers for Facebook & Instagram Ads (2026)",
+      "url": "https://adsuploader.com/blog/best-meta-ads-mcp",
+      "publishedDate": "2026-12-03",
+      "updatedDate": null,
+      "firstObservedAt": "2026-11-17T00:17:08Z",
+      "lastObservedAt": "2026-12-04T08:57:06Z",
+      "platformIds": [
+        "meta-ads"
+      ],
+      "matchEvidence": [],
+      "presentation": {
+        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
+        "sourceFingerprint": "e71e58db5cf7b19567fb68df9c743a7dde4baf0e8bbb964a7d7a474257441920",
+        "generatorRevision": "bilingual-v1",
+        "locales": {
+          "en": {
+            "status": "machine",
+            "shortHeadline": "12 Meta Ads MCP servers for Facebook and Instagram",
+            "summary": "A comparison of 12 Meta Ads MCP servers, including Meta’s official server, covering bulk launching, review before ads go live, working across client ad accounts, and pricing.",
+            "inputHash": "05dddbbd06eb76c9a7ac1c52cccfe9040f37ef12dd77ab983fef554d4fb170d5",
+            "generatedAt": "2026-12-04T08:57:06Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "12 Meta Ads MCP servers for Facebook and Instagram",
+                "inputHash": "05dddbbd06eb76c9a7ac1c52cccfe9040f37ef12dd77ab983fef554d4fb170d5",
+                "generatedAt": "2026-12-04T08:57:06Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "A comparison of 12 Meta Ads MCP servers, including Meta’s official server, covering bulk launching, review before ads go live, working across client ad accounts, and pricing.",
+                "inputHash": "05dddbbd06eb76c9a7ac1c52cccfe9040f37ef12dd77ab983fef554d4fb170d5",
+                "generatedAt": "2026-12-04T08:57:06Z",
+                "reviewedAt": null
+              }
+            }
+          },
+          "ja": {
+            "status": "machine",
+            "shortHeadline": "2026年版、Meta広告向けMCPサーバー12選",
+            "summary": "Meta公式を含む12のMeta Ads MCPサーバーを、一括配信、広告公開前の確認、クライアントの広告アカウント間での利用、料金の観点から比較しています。",
+            "inputHash": "243498fb702bdd133bb22ab77b432979fb7ab1bf48963801ac22e54317d2b157",
+            "generatedAt": "2026-12-04T08:57:06Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "2026年版、Meta広告向けMCPサーバー12選",
+                "inputHash": "243498fb702bdd133bb22ab77b432979fb7ab1bf48963801ac22e54317d2b157",
+                "generatedAt": "2026-12-04T08:57:06Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "Meta公式を含む12のMeta Ads MCPサーバーを、一括配信、広告公開前の確認、クライアントの広告アカウント間での利用、料金の観点から比較しています。",
+                "inputHash": "243498fb702bdd133bb22ab77b432979fb7ab1bf48963801ac22e54317d2b157",
+                "generatedAt": "2026-12-04T08:57:06Z",
+                "reviewedAt": null
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "social-media-today-meta-ads-d61f730962a1cc71f7bc",
+      "sourceId": "social-media-today-meta-ads",
+      "title": "Facebook expands AI disclosures",
+      "url": "https://www.socialmediatoday.com/news/facebook-expands-ai-disclosures/876232/",
+      "publishedDate": "2026-12-02",
+      "updatedDate": null,
+      "firstObservedAt": "2026-12-04T08:57:06Z",
+      "lastObservedAt": "2026-12-04T08:57:06Z",
+      "platformIds": [
+        "meta-ads"
+      ],
+      "matchEvidence": [],
+      "presentation": {
+        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
+        "sourceFingerprint": "d61f730962a1cc71f7bcebe1313dc76182ed45ef949826af92417479b1eb2b88",
+        "generatorRevision": "bilingual-v1",
+        "locales": {
+          "en": {
+            "status": "machine",
+            "shortHeadline": "Facebook expands AI disclosure rules",
+            "summary": "Facebook will limit recommendations for AI-generated content that it detects but creators have not labeled. Repeated failures to label may lead to profile or Page restrictions. Facebook is also replacing its AI Creator label for Pages with an “AI-generated Page” tag.",
+            "inputHash": "c1f31bafe12f59c7e85de31d04aafe108c2a290df90fde610550ec37214c84aa",
+            "generatedAt": "2026-12-04T08:57:06Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "Facebook expands AI disclosure rules",
+                "inputHash": "c1f31bafe12f59c7e85de31d04aafe108c2a290df90fde610550ec37214c84aa",
+                "generatedAt": "2026-12-04T08:57:06Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "Facebook will limit recommendations for AI-generated content that it detects but creators have not labeled. Repeated failures to label may lead to profile or Page restrictions. Facebook is also replacing its AI Creator label for Pages with an “AI-generated Page” tag.",
+                "inputHash": "c1f31bafe12f59c7e85de31d04aafe108c2a290df90fde610550ec37214c84aa",
+                "generatedAt": "2026-12-04T08:57:06Z",
+                "reviewedAt": null
+              }
+            }
+          },
+          "ja": {
+            "status": "machine",
+            "shortHeadline": "Facebook、AI生成コンテンツの表示ルールを拡大",
+            "summary": "Facebookは、AI生成要素を含むコンテンツの表示ルールを拡大します。ラベルのないAI生成コンテンツはおすすめ表示でのリーチが制限され、繰り返しラベルを付けない場合はプロフィールやページに制限が適用されることがあります。また、ページ向けに「AI生成ページ」ラベルを導入し、対象はプロフィールではなくページとしています。",
+            "inputHash": "d2d1651aa71c41c19c8c8455c1a4c7f3efb8c39fe34c50fd30b176c45fc225dd",
+            "generatedAt": "2026-12-04T08:57:06Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "Facebook、AI生成コンテンツの表示ルールを拡大",
+                "inputHash": "d2d1651aa71c41c19c8c8455c1a4c7f3efb8c39fe34c50fd30b176c45fc225dd",
+                "generatedAt": "2026-12-04T08:57:06Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "Facebookは、AI生成要素を含むコンテンツの表示ルールを拡大します。ラベルのないAI生成コンテンツはおすすめ表示でのリーチが制限され、繰り返しラベルを付けない場合はプロフィールやページに制限が適用されることがあります。また、ページ向けに「AI生成ページ」ラベルを導入し、対象はプロフィールではなくページとしています。",
+                "inputHash": "d2d1651aa71c41c19c8c8455c1a4c7f3efb8c39fe34c50fd30b176c45fc225dd",
+                "generatedAt": "2026-12-04T08:57:06Z",
+                "reviewedAt": null
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "adsuploader-blog-75b0d41502114d7efa98",
+      "sourceId": "adsuploader-blog",
+      "title": "Claude Meta Ads Skills (2026): SKILL.md Examples for Claude Code and Codex",
+      "url": "https://adsuploader.com/blog/meta-ads-agent-skills",
+      "publishedDate": "2026-12-02",
+      "updatedDate": null,
+      "firstObservedAt": "2026-12-04T08:57:06Z",
+      "lastObservedAt": "2026-12-04T08:57:06Z",
+      "platformIds": [
+        "meta-ads"
+      ],
+      "matchEvidence": [],
+      "presentation": {
+        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
+        "sourceFingerprint": "75b0d41502114d7efa98d18daa8d6fb14de9dbfd7620bcd23f74a0201c7a482c",
+        "generatorRevision": "bilingual-v1",
+        "locales": {
+          "en": {
+            "status": "machine",
+            "shortHeadline": "Claude Meta Ads Skills for 2026",
+            "summary": "Covers how Claude Meta Ads skills work, where SKILL.md files live, the launch skill included with Ads Uploader’s CLI, and four copy-paste skills.",
+            "inputHash": "51a14e2c26db4321cb9ea84a41696f93d6c6b61ccd6d306f22bc99744cf3d77d",
+            "generatedAt": "2026-12-04T08:57:06Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "Claude Meta Ads Skills for 2026",
+                "inputHash": "51a14e2c26db4321cb9ea84a41696f93d6c6b61ccd6d306f22bc99744cf3d77d",
+                "generatedAt": "2026-12-04T08:57:06Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "Covers how Claude Meta Ads skills work, where SKILL.md files live, the launch skill included with Ads Uploader’s CLI, and four copy-paste skills.",
+                "inputHash": "51a14e2c26db4321cb9ea84a41696f93d6c6b61ccd6d306f22bc99744cf3d77d",
+                "generatedAt": "2026-12-04T08:57:06Z",
+                "reviewedAt": null
+              }
+            }
+          },
+          "ja": {
+            "status": "machine",
+            "shortHeadline": "ClaudeのMeta広告スキル：SKILL.mdの例",
+            "summary": "Claude CodeとCodex向けのSKILL.mdの例を紹介。Meta広告スキルの仕組みやファイルの配置場所、Ads UploaderのCLIに同梱される起動スキル、コピーして使える4つのスキルを取り上げています。",
+            "inputHash": "e2e81d97d552121c205863f0b375326625d32d10669909bb0613be7a171928e6",
+            "generatedAt": "2026-12-04T08:57:06Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "ClaudeのMeta広告スキル：SKILL.mdの例",
+                "inputHash": "e2e81d97d552121c205863f0b375326625d32d10669909bb0613be7a171928e6",
+                "generatedAt": "2026-12-04T08:57:06Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "Claude CodeとCodex向けのSKILL.mdの例を紹介。Meta広告スキルの仕組みやファイルの配置場所、Ads UploaderのCLIに同梱される起動スキル、コピーして使える4つのスキルを取り上げています。",
+                "inputHash": "e2e81d97d552121c205863f0b375326625d32d10669909bb0613be7a171928e6",
+                "generatedAt": "2026-12-04T08:57:06Z",
+                "reviewedAt": null
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "jon-loomer-meta-ads-f35a2cd3b80e3fb23e50",
+      "sourceId": "jon-loomer-meta-ads",
+      "title": "Don’t Assume Intent From a Meta Ads Action",
+      "url": "https://www.jonloomer.com/assume-intent-meta-ads/",
+      "publishedDate": "2026-12-01",
+      "updatedDate": null,
+      "firstObservedAt": "2026-12-04T08:57:06Z",
+      "lastObservedAt": "2026-12-04T08:57:06Z",
+      "platformIds": [
+        "meta-ads"
+      ],
+      "matchEvidence": [],
+      "presentation": {
+        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
+        "sourceFingerprint": "f35a2cd3b80e3fb23e502761b0cbbb15807ca9dea960e195f6320a0b72b65b51",
+        "generatorRevision": "bilingual-v1",
+        "locales": {
+          "en": {
+            "status": "machine",
+            "shortHeadline": "A Meta ad action doesn’t always reveal intent",
+            "summary": "Meta’s delivery algorithm finds people likely to take the action selected for an ad objective. A page like or link click doesn’t necessarily mean someone cares about the content, will read it, or will engage further.",
+            "inputHash": "d94ff68b8756489f5469f4f586627dad5c5366ca4a35a2be094902c9b4279298",
+            "generatedAt": "2026-12-04T08:57:06Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "A Meta ad action doesn’t always reveal intent",
+                "inputHash": "d94ff68b8756489f5469f4f586627dad5c5366ca4a35a2be094902c9b4279298",
+                "generatedAt": "2026-12-04T08:57:06Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "Meta’s delivery algorithm finds people likely to take the action selected for an ad objective. A page like or link click doesn’t necessarily mean someone cares about the content, will read it, or will engage further.",
+                "inputHash": "d94ff68b8756489f5469f4f586627dad5c5366ca4a35a2be094902c9b4279298",
+                "generatedAt": "2026-12-04T08:57:06Z",
+                "reviewedAt": null
+              }
+            }
+          },
+          "ja": {
+            "status": "machine",
+            "shortHeadline": "Meta広告の行動から意図を決めつけない",
+            "summary": "Meta広告では、クリックや動画再生、フォーム送信などの行動が、関心や購入意欲を示すとは限らないと筆者は述べています。広告配信は設定した目的の行動をしやすい人に向けられるため、ページへの「いいね」が多くても投稿への関心があるとは限らず、リンククリックを最適化しても、記事を読んだり共有したりする人が増えるとは限らなかったと振り返っています。",
+            "inputHash": "50e0246593e69ace7fd8ee46f87b0f6fb2836304147819619bb2442056312b6a",
+            "generatedAt": "2026-12-04T08:57:06Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "Meta広告の行動から意図を決めつけない",
+                "inputHash": "50e0246593e69ace7fd8ee46f87b0f6fb2836304147819619bb2442056312b6a",
+                "generatedAt": "2026-12-04T08:57:06Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "Meta広告では、クリックや動画再生、フォーム送信などの行動が、関心や購入意欲を示すとは限らないと筆者は述べています。広告配信は設定した目的の行動をしやすい人に向けられるため、ページへの「いいね」が多くても投稿への関心があるとは限らず、リンククリックを最適化しても、記事を読んだり共有したりする人が増えるとは限らなかったと振り返っています。",
+                "inputHash": "50e0246593e69ace7fd8ee46f87b0f6fb2836304147819619bb2442056312b6a",
+                "generatedAt": "2026-12-04T08:57:06Z",
+                "reviewedAt": null
+              }
+            }
+          }
+        }
+      }
+    },
+    {
       "id": "jon-loomer-meta-ads-f946056086aaea6302af",
       "sourceId": "jon-loomer-meta-ads",
       "title": "Click Attribution Reporting Update Effective November 5th",
@@ -98,7 +512,7 @@
       "publishedDate": "2026-11-30",
       "updatedDate": null,
       "firstObservedAt": "2026-12-01T06:58:11Z",
-      "lastObservedAt": "2026-12-01T06:58:11Z",
+      "lastObservedAt": "2026-12-04T08:57:06Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -167,7 +581,7 @@
       "publishedDate": "2026-11-30",
       "updatedDate": null,
       "firstObservedAt": "2026-12-01T06:58:11Z",
-      "lastObservedAt": "2026-12-01T06:58:11Z",
+      "lastObservedAt": "2026-12-04T08:57:06Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -236,7 +650,7 @@
       "publishedDate": "2026-11-30",
       "updatedDate": null,
       "firstObservedAt": "2026-12-01T06:58:11Z",
-      "lastObservedAt": "2026-12-01T06:58:11Z",
+      "lastObservedAt": "2026-12-04T08:57:06Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -298,75 +712,6 @@
       }
     },
     {
-      "id": "adsuploader-blog-9f73850411c9661b0ccc",
-      "sourceId": "adsuploader-blog",
-      "title": "12 Best Meta Ads MCP Servers for Facebook & Instagram Ads (2026)",
-      "url": "https://adsuploader.com/blog/best-meta-ads-mcp",
-      "publishedDate": "2026-11-29",
-      "updatedDate": null,
-      "firstObservedAt": "2026-11-17T00:17:08Z",
-      "lastObservedAt": "2026-12-01T06:58:11Z",
-      "platformIds": [
-        "meta-ads"
-      ],
-      "matchEvidence": [],
-      "presentation": {
-        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
-        "sourceFingerprint": "9f73850411c9661b0cccd0f49c59967e5a6347ab984a2a423ca7a5ced0787411",
-        "generatorRevision": "bilingual-v1",
-        "locales": {
-          "en": {
-            "status": "machine",
-            "shortHeadline": "12 Meta Ads MCP Servers Compared",
-            "summary": "A comparison of 12 Meta Ads MCP servers, including Meta’s official server, covering bulk ad launches, review before ads go live, work across client ad accounts, and pricing.",
-            "inputHash": "7656f14778dbcd5fdf212314cd963e428367ef76a1bc765ea7d381420c13ed5c",
-            "generatedAt": "2026-12-01T06:58:11Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "12 Meta Ads MCP Servers Compared",
-                "inputHash": "7656f14778dbcd5fdf212314cd963e428367ef76a1bc765ea7d381420c13ed5c",
-                "generatedAt": "2026-12-01T06:58:11Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "A comparison of 12 Meta Ads MCP servers, including Meta’s official server, covering bulk ad launches, review before ads go live, work across client ad accounts, and pricing.",
-                "inputHash": "7656f14778dbcd5fdf212314cd963e428367ef76a1bc765ea7d381420c13ed5c",
-                "generatedAt": "2026-12-01T06:58:11Z",
-                "reviewedAt": null
-              }
-            }
-          },
-          "ja": {
-            "status": "machine",
-            "shortHeadline": "Facebook・Instagram広告向けMeta Ads MCPサーバー12選",
-            "summary": "Meta公式を含む12のMeta Ads MCPサーバーを、広告の一括配信、公開前の確認、複数のクライアント広告アカウントでの利用、価格などの観点から比較しています。",
-            "inputHash": "98f8fdbad67a440e12257092bbf2cd8246fa20ab375758998a5ad4822cd44310",
-            "generatedAt": "2026-12-01T06:58:11Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Facebook・Instagram広告向けMeta Ads MCPサーバー12選",
-                "inputHash": "98f8fdbad67a440e12257092bbf2cd8246fa20ab375758998a5ad4822cd44310",
-                "generatedAt": "2026-12-01T06:58:11Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "Meta公式を含む12のMeta Ads MCPサーバーを、広告の一括配信、公開前の確認、複数のクライアント広告アカウントでの利用、価格などの観点から比較しています。",
-                "inputHash": "98f8fdbad67a440e12257092bbf2cd8246fa20ab375758998a5ad4822cd44310",
-                "generatedAt": "2026-12-01T06:58:11Z",
-                "reviewedAt": null
-              }
-            }
-          }
-        }
-      }
-    },
-    {
       "id": "adsuploader-blog-3497e66d719a20d2fe63",
       "sourceId": "adsuploader-blog",
       "title": "7 Blip (withblip.com) Alternatives for Meta Ads (2026)",
@@ -374,7 +719,7 @@
       "publishedDate": "2026-11-29",
       "updatedDate": null,
       "firstObservedAt": "2026-12-01T06:58:11Z",
-      "lastObservedAt": "2026-12-01T06:58:11Z",
+      "lastObservedAt": "2026-12-04T08:57:06Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -443,7 +788,7 @@
       "publishedDate": "2026-11-28",
       "updatedDate": null,
       "firstObservedAt": "2026-12-01T06:58:11Z",
-      "lastObservedAt": "2026-12-01T06:58:11Z",
+      "lastObservedAt": "2026-12-04T08:57:06Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -512,7 +857,7 @@
       "publishedDate": "2026-11-26",
       "updatedDate": null,
       "firstObservedAt": "2026-11-27T00:38:39Z",
-      "lastObservedAt": "2026-12-01T06:58:11Z",
+      "lastObservedAt": "2026-12-04T08:57:06Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -581,7 +926,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-11-24T02:56:17Z",
-      "lastObservedAt": "2026-12-01T06:58:11Z",
+      "lastObservedAt": "2026-12-04T08:57:06Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -652,7 +997,7 @@
       "publishedDate": "2026-11-24",
       "updatedDate": null,
       "firstObservedAt": "2026-11-27T00:38:39Z",
-      "lastObservedAt": "2026-12-01T06:58:11Z",
+      "lastObservedAt": "2026-12-04T08:57:06Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -721,7 +1066,7 @@
       "publishedDate": "2026-11-24",
       "updatedDate": null,
       "firstObservedAt": "2026-11-24T02:56:17Z",
-      "lastObservedAt": "2026-12-01T06:58:11Z",
+      "lastObservedAt": "2026-12-04T08:57:06Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -790,7 +1135,7 @@
       "publishedDate": "2026-11-23",
       "updatedDate": null,
       "firstObservedAt": "2026-11-24T02:56:17Z",
-      "lastObservedAt": "2026-12-01T06:58:11Z",
+      "lastObservedAt": "2026-12-04T08:57:06Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -862,7 +1207,7 @@
       "publishedDate": "2026-11-23",
       "updatedDate": null,
       "firstObservedAt": "2026-11-24T02:56:17Z",
-      "lastObservedAt": "2026-12-01T06:58:11Z",
+      "lastObservedAt": "2026-12-04T08:57:06Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -934,7 +1279,7 @@
       "publishedDate": "2026-11-22",
       "updatedDate": null,
       "firstObservedAt": "2026-11-24T02:56:17Z",
-      "lastObservedAt": "2026-12-01T06:58:11Z",
+      "lastObservedAt": "2026-12-04T08:57:06Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1003,7 +1348,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-11-20T11:15:00Z",
-      "lastObservedAt": "2026-12-01T06:58:11Z",
+      "lastObservedAt": "2026-12-04T08:57:06Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1074,7 +1419,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-11-20T11:15:00Z",
-      "lastObservedAt": "2026-12-01T06:58:11Z",
+      "lastObservedAt": "2026-12-04T08:57:06Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1145,7 +1490,7 @@
       "publishedDate": "2026-11-20",
       "updatedDate": null,
       "firstObservedAt": "2026-11-20T11:15:00Z",
-      "lastObservedAt": "2026-12-01T06:58:11Z",
+      "lastObservedAt": "2026-12-04T08:57:06Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1283,7 +1628,7 @@
       "publishedDate": "2026-11-19",
       "updatedDate": null,
       "firstObservedAt": "2026-11-24T02:56:17Z",
-      "lastObservedAt": "2026-12-01T06:58:11Z",
+      "lastObservedAt": "2026-12-04T08:57:06Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1352,7 +1697,7 @@
       "publishedDate": "2026-11-18",
       "updatedDate": null,
       "firstObservedAt": "2026-11-20T11:15:00Z",
-      "lastObservedAt": "2026-12-01T06:58:11Z",
+      "lastObservedAt": "2026-12-04T08:57:06Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1421,7 +1766,7 @@
       "publishedDate": "2026-11-17",
       "updatedDate": null,
       "firstObservedAt": "2026-11-20T11:15:00Z",
-      "lastObservedAt": "2026-12-01T06:58:11Z",
+      "lastObservedAt": "2026-12-04T08:57:06Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1494,7 +1839,7 @@
       "publishedDate": "2026-11-16",
       "updatedDate": null,
       "firstObservedAt": "2026-11-17T00:17:08Z",
-      "lastObservedAt": "2026-12-01T06:58:11Z",
+      "lastObservedAt": "2026-12-04T08:57:06Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1563,7 +1908,7 @@
       "publishedDate": "2026-11-16",
       "updatedDate": null,
       "firstObservedAt": "2026-11-17T00:17:08Z",
-      "lastObservedAt": "2026-12-01T06:58:11Z",
+      "lastObservedAt": "2026-12-04T08:57:06Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1632,7 +1977,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-11-12T22:17:09Z",
-      "lastObservedAt": "2026-12-01T06:58:11Z",
+      "lastObservedAt": "2026-12-04T08:57:06Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1772,7 +2117,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-11-10T00:17:31Z",
-      "lastObservedAt": "2026-12-01T06:58:11Z",
+      "lastObservedAt": "2026-12-04T08:57:06Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1843,7 +2188,7 @@
       "publishedDate": "2026-11-10",
       "updatedDate": null,
       "firstObservedAt": "2026-11-12T22:17:09Z",
-      "lastObservedAt": "2026-12-01T06:58:11Z",
+      "lastObservedAt": "2026-12-04T08:57:06Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1984,7 +2329,7 @@
       "publishedDate": "2026-11-09",
       "updatedDate": null,
       "firstObservedAt": "2026-11-10T00:17:31Z",
-      "lastObservedAt": "2026-12-01T06:58:11Z",
+      "lastObservedAt": "2026-12-04T08:57:06Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -2056,7 +2401,7 @@
       "publishedDate": "2026-11-08",
       "updatedDate": null,
       "firstObservedAt": "2026-11-10T00:17:31Z",
-      "lastObservedAt": "2026-12-01T06:58:11Z",
+      "lastObservedAt": "2026-12-04T08:57:06Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -2263,7 +2608,7 @@
       "publishedDate": "2026-11-05",
       "updatedDate": null,
       "firstObservedAt": "2026-11-10T00:17:31Z",
-      "lastObservedAt": "2026-12-01T06:58:11Z",
+      "lastObservedAt": "2026-12-04T08:57:06Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -2332,7 +2677,7 @@
       "publishedDate": "2026-11-04",
       "updatedDate": null,
       "firstObservedAt": "2026-11-05T22:04:36Z",
-      "lastObservedAt": "2026-12-01T06:58:11Z",
+      "lastObservedAt": "2026-12-04T08:57:06Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -2401,7 +2746,7 @@
       "publishedDate": "2026-11-04",
       "updatedDate": null,
       "firstObservedAt": "2026-11-10T00:17:31Z",
-      "lastObservedAt": "2026-12-01T06:58:11Z",
+      "lastObservedAt": "2026-12-04T08:57:06Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -2541,7 +2886,7 @@
       "publishedDate": "2026-11-03",
       "updatedDate": null,
       "firstObservedAt": "2026-11-05T22:04:36Z",
-      "lastObservedAt": "2026-12-01T06:58:11Z",
+      "lastObservedAt": "2026-12-04T08:57:06Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -2610,7 +2955,7 @@
       "publishedDate": "2026-11-02",
       "updatedDate": null,
       "firstObservedAt": "2026-11-05T22:04:36Z",
-      "lastObservedAt": "2026-12-01T06:58:11Z",
+      "lastObservedAt": "2026-12-04T08:57:06Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -2679,7 +3024,7 @@
       "publishedDate": "2026-11-02",
       "updatedDate": null,
       "firstObservedAt": "2026-11-05T22:04:36Z",
-      "lastObservedAt": "2026-12-01T06:58:11Z",
+      "lastObservedAt": "2026-12-04T08:57:06Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -2748,7 +3093,7 @@
       "publishedDate": "2026-11-02",
       "updatedDate": null,
       "firstObservedAt": "2026-11-02T23:36:33Z",
-      "lastObservedAt": "2026-12-01T06:58:11Z",
+      "lastObservedAt": "2026-12-04T08:57:06Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -3028,7 +3373,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-10-31T02:08:43Z",
-      "lastObservedAt": "2026-12-01T06:58:11Z",
+      "lastObservedAt": "2026-12-04T08:57:06Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -3099,7 +3444,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-10-31T02:08:43Z",
-      "lastObservedAt": "2026-12-01T06:58:11Z",
+      "lastObservedAt": "2026-12-04T08:57:06Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -3305,14 +3650,14 @@
       }
     },
     {
-      "id": "meta-business-help-discovered-d03b347cd691b93841cc",
+      "id": "meta-business-help-discovered-d73edb7caf898909ff81",
       "sourceId": "meta-business-help-discovered",
-      "title": "About Automatic Events",
-      "url": "https://www.facebook.com/business/help/1292598407460746",
+      "title": "How to set up automatic events",
+      "url": "https://www.facebook.com/business/help/555177831677798",
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-10-31T02:08:43Z",
-      "lastObservedAt": "2026-12-01T06:58:11Z",
+      "lastObservedAt": "2026-12-04T08:57:06Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -3321,53 +3666,53 @@
       ],
       "presentation": {
         "schemaVersion": "meta-ads-personal-feed-presentation/v3",
-        "sourceFingerprint": "d03b347cd691b93841ccfc9132960e4bf193390ac5123db07761cd53911973b1",
+        "sourceFingerprint": "d73edb7caf898909ff811f621528970ff35b9913898bfb693d659ee68792bf80",
         "generatorRevision": "bilingual-v1",
         "locales": {
           "en": {
             "status": "machine",
-            "shortHeadline": "About Automatic Events",
-            "summary": "Automatic events are actions your Meta Pixel receives without requiring you to add additional code.",
-            "inputHash": "76ef3edf1f6f8f5aacfaaa912cb4f37ff16ab985843f9257da036c1e0063b39e",
-            "generatedAt": "2026-10-31T02:08:43Z",
+            "shortHeadline": "Set up automatic events",
+            "summary": "Learn how to turn automatic events on or off and review or delete events.",
+            "inputHash": "61941002c7e3841976dd22a37d2deaeef9b4bc9e7a34a97693eb1c108936865c",
+            "generatedAt": "2026-12-04T08:57:06Z",
             "reviewedAt": null,
             "fields": {
               "shortHeadline": {
                 "status": "machine",
-                "value": "About Automatic Events",
-                "inputHash": "76ef3edf1f6f8f5aacfaaa912cb4f37ff16ab985843f9257da036c1e0063b39e",
-                "generatedAt": "2026-10-31T02:08:43Z",
+                "value": "Set up automatic events",
+                "inputHash": "61941002c7e3841976dd22a37d2deaeef9b4bc9e7a34a97693eb1c108936865c",
+                "generatedAt": "2026-12-04T08:57:06Z",
                 "reviewedAt": null
               },
               "summary": {
                 "status": "machine",
-                "value": "Automatic events are actions your Meta Pixel receives without requiring you to add additional code.",
-                "inputHash": "76ef3edf1f6f8f5aacfaaa912cb4f37ff16ab985843f9257da036c1e0063b39e",
-                "generatedAt": "2026-10-31T02:08:43Z",
+                "value": "Learn how to turn automatic events on or off and review or delete events.",
+                "inputHash": "61941002c7e3841976dd22a37d2deaeef9b4bc9e7a34a97693eb1c108936865c",
+                "generatedAt": "2026-12-04T08:57:06Z",
                 "reviewedAt": null
               }
             }
           },
           "ja": {
             "status": "machine",
-            "shortHeadline": "自動イベントについて",
-            "summary": "自動イベントとは、追加のコードを記述しなくてもMeta Pixelが受信するアクションです。",
-            "inputHash": "280c767b190f336e5fd2457948ff4d56e9aa224298314987825a73f1bcefdb85",
-            "generatedAt": "2026-10-31T02:08:43Z",
+            "shortHeadline": "自動イベントの設定方法",
+            "summary": "自動イベントを有効または無効にする方法と、イベントの確認や削除について説明しています。",
+            "inputHash": "74e1fb0e9139f819edc7d4e69092c0b34215d0901d9b4d848345ebcb93306be1",
+            "generatedAt": "2026-12-04T08:57:06Z",
             "reviewedAt": null,
             "fields": {
               "shortHeadline": {
                 "status": "machine",
-                "value": "自動イベントについて",
-                "inputHash": "280c767b190f336e5fd2457948ff4d56e9aa224298314987825a73f1bcefdb85",
-                "generatedAt": "2026-10-31T02:08:43Z",
+                "value": "自動イベントの設定方法",
+                "inputHash": "74e1fb0e9139f819edc7d4e69092c0b34215d0901d9b4d848345ebcb93306be1",
+                "generatedAt": "2026-12-04T08:57:06Z",
                 "reviewedAt": null
               },
               "summary": {
                 "status": "machine",
-                "value": "自動イベントとは、追加のコードを記述しなくてもMeta Pixelが受信するアクションです。",
-                "inputHash": "280c767b190f336e5fd2457948ff4d56e9aa224298314987825a73f1bcefdb85",
-                "generatedAt": "2026-10-31T02:08:43Z",
+                "value": "自動イベントを有効または無効にする方法と、イベントの確認や削除について説明しています。",
+                "inputHash": "74e1fb0e9139f819edc7d4e69092c0b34215d0901d9b4d848345ebcb93306be1",
+                "generatedAt": "2026-12-04T08:57:06Z",
                 "reviewedAt": null
               }
             }
@@ -3383,7 +3728,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-10-31T02:08:43Z",
-      "lastObservedAt": "2026-12-01T06:58:11Z",
+      "lastObservedAt": "2026-12-04T08:57:06Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -3518,77 +3863,6 @@
       }
     },
     {
-      "id": "meta-business-help-discovered-ad575158846bcf435270",
-      "sourceId": "meta-business-help-discovered",
-      "title": "Set Up Automatic Events in Meta Events Manager",
-      "url": "https://www.facebook.com/business/help/555177831677798",
-      "publishedDate": null,
-      "updatedDate": null,
-      "firstObservedAt": "2026-10-31T02:08:43Z",
-      "lastObservedAt": "2026-12-01T06:58:11Z",
-      "platformIds": [
-        "meta-ads"
-      ],
-      "matchEvidence": [
-        "discovered-via:jon-loomer-meta-ads"
-      ],
-      "presentation": {
-        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
-        "sourceFingerprint": "ad575158846bcf435270b1451363dfc293656a6c58a5f5d0e42611b7049b0f6b",
-        "generatorRevision": "bilingual-v1",
-        "locales": {
-          "en": {
-            "status": "machine",
-            "shortHeadline": "Manage Automatic Events in Events Manager",
-            "summary": "Meta Pixel detects automatic events on your website. You can turn these events on or off in Events Manager.",
-            "inputHash": "2805ec4bce244cbd8ac7be0295e58b5a5ec4ed2ebb8028609f104c4e477551b8",
-            "generatedAt": "2026-10-31T02:08:43Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Manage Automatic Events in Events Manager",
-                "inputHash": "2805ec4bce244cbd8ac7be0295e58b5a5ec4ed2ebb8028609f104c4e477551b8",
-                "generatedAt": "2026-10-31T02:08:43Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "Meta Pixel detects automatic events on your website. You can turn these events on or off in Events Manager.",
-                "inputHash": "2805ec4bce244cbd8ac7be0295e58b5a5ec4ed2ebb8028609f104c4e477551b8",
-                "generatedAt": "2026-10-31T02:08:43Z",
-                "reviewedAt": null
-              }
-            }
-          },
-          "ja": {
-            "status": "machine",
-            "shortHeadline": "Metaイベントマネージャで自動イベントを設定",
-            "summary": "Metaピクセルがウェブサイト上で検出する自動イベントは、イベントマネージャでオン・オフを切り替えられます。設定方法を案内しています。",
-            "inputHash": "3f1a8dd49b411282bcd8ffe283d02398d73b4693cea91089ec8ba4edeb956bf1",
-            "generatedAt": "2026-10-31T02:08:43Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Metaイベントマネージャで自動イベントを設定",
-                "inputHash": "3f1a8dd49b411282bcd8ffe283d02398d73b4693cea91089ec8ba4edeb956bf1",
-                "generatedAt": "2026-10-31T02:08:43Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "Metaピクセルがウェブサイト上で検出する自動イベントは、イベントマネージャでオン・オフを切り替えられます。設定方法を案内しています。",
-                "inputHash": "3f1a8dd49b411282bcd8ffe283d02398d73b4693cea91089ec8ba4edeb956bf1",
-                "generatedAt": "2026-10-31T02:08:43Z",
-                "reviewedAt": null
-              }
-            }
-          }
-        }
-      }
-    },
-    {
       "id": "meta-business-help-discovered-72fe3824bad4d12b0792",
       "sourceId": "meta-business-help-discovered",
       "title": "What's new in placement settings in Meta Ads Manager",
@@ -3596,7 +3870,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-10-31T02:08:43Z",
-      "lastObservedAt": "2026-12-01T06:58:11Z",
+      "lastObservedAt": "2026-12-04T08:57:06Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -3667,7 +3941,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-10-31T02:08:43Z",
-      "lastObservedAt": "2026-12-01T06:58:11Z",
+      "lastObservedAt": "2026-12-04T08:57:06Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -3794,6 +4068,77 @@
                 "value": "Meta Ads Managerで広告クリエイティブのテストを作成し、クリエイティブの最適化に役立てる方法を紹介しています。",
                 "inputHash": "798dab60b9db47b69352100915a0d0ab308631689b52d85e4128c726ec05223e",
                 "generatedAt": "2026-10-31T02:08:43Z",
+                "reviewedAt": null
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "meta-business-help-discovered-08c675ee9fc3a6688b5d",
+      "sourceId": "meta-business-help-discovered",
+      "title": "About automatic events",
+      "url": "https://www.facebook.com/business/help/1292598407460746",
+      "publishedDate": null,
+      "updatedDate": null,
+      "firstObservedAt": "2026-10-31T02:08:43Z",
+      "lastObservedAt": "2026-12-04T08:57:06Z",
+      "platformIds": [
+        "meta-ads"
+      ],
+      "matchEvidence": [
+        "discovered-via:jon-loomer-meta-ads"
+      ],
+      "presentation": {
+        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
+        "sourceFingerprint": "08c675ee9fc3a6688b5d27820c7fcdeedc9424567cabd1bccb265a8ccf95b550",
+        "generatorRevision": "bilingual-v1",
+        "locales": {
+          "en": {
+            "status": "machine",
+            "shortHeadline": "About automatic events",
+            "summary": "Automatic events are actions your Meta Pixel receives without requiring you to add additional code.",
+            "inputHash": "ffed4c306d19f431e01df73a4a66be95cc93a91b25ca79d7fff0f138a9209046",
+            "generatedAt": "2026-12-04T08:57:06Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "About automatic events",
+                "inputHash": "ffed4c306d19f431e01df73a4a66be95cc93a91b25ca79d7fff0f138a9209046",
+                "generatedAt": "2026-12-04T08:57:06Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "Automatic events are actions your Meta Pixel receives without requiring you to add additional code.",
+                "inputHash": "ffed4c306d19f431e01df73a4a66be95cc93a91b25ca79d7fff0f138a9209046",
+                "generatedAt": "2026-12-04T08:57:06Z",
+                "reviewedAt": null
+              }
+            }
+          },
+          "ja": {
+            "status": "machine",
+            "shortHeadline": "自動イベントについて",
+            "summary": "自動イベントとは、追加のコードを加えなくてもMeta Pixelが受信するアクションです。",
+            "inputHash": "767a2e05f367df85d55fdcffaae69c16b812e2a4f5a768b7e3cb22bff2a06ebb",
+            "generatedAt": "2026-12-04T08:57:06Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "自動イベントについて",
+                "inputHash": "767a2e05f367df85d55fdcffaae69c16b812e2a4f5a768b7e3cb22bff2a06ebb",
+                "generatedAt": "2026-12-04T08:57:06Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "自動イベントとは、追加のコードを加えなくてもMeta Pixelが受信するアクションです。",
+                "inputHash": "767a2e05f367df85d55fdcffaae69c16b812e2a4f5a768b7e3cb22bff2a06ebb",
+                "generatedAt": "2026-12-04T08:57:06Z",
                 "reviewedAt": null
               }
             }
@@ -3947,7 +4292,7 @@
       "publishedDate": "2026-10-28",
       "updatedDate": null,
       "firstObservedAt": "2026-10-29T21:12:33Z",
-      "lastObservedAt": "2026-12-01T06:58:11Z",
+      "lastObservedAt": "2026-12-04T08:57:06Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -4227,7 +4572,7 @@
       "publishedDate": "2026-10-27",
       "updatedDate": null,
       "firstObservedAt": "2026-10-27T12:55:38Z",
-      "lastObservedAt": "2026-12-01T06:58:11Z",
+      "lastObservedAt": "2026-12-04T08:57:06Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -4368,7 +4713,7 @@
       "publishedDate": "2026-10-26",
       "updatedDate": null,
       "firstObservedAt": "2026-10-27T12:55:38Z",
-      "lastObservedAt": "2026-12-01T06:58:11Z",
+      "lastObservedAt": "2026-12-04T08:57:06Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -4923,7 +5268,7 @@
       "publishedDate": "2026-10-20",
       "updatedDate": null,
       "firstObservedAt": "2026-10-22T20:11:32Z",
-      "lastObservedAt": "2026-12-01T06:58:11Z",
+      "lastObservedAt": "2026-12-04T08:57:06Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -5066,7 +5411,7 @@
       "publishedDate": "2026-10-19",
       "updatedDate": null,
       "firstObservedAt": "2026-10-19T21:07:34Z",
-      "lastObservedAt": "2026-12-01T06:58:11Z",
+      "lastObservedAt": "2026-12-04T08:57:06Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -5620,7 +5965,7 @@
       "publishedDate": "2026-10-13",
       "updatedDate": null,
       "firstObservedAt": "2026-10-15T19:54:50Z",
-      "lastObservedAt": "2026-12-01T06:58:11Z",
+      "lastObservedAt": "2026-12-04T08:57:06Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -5830,7 +6175,7 @@
       "publishedDate": "2026-10-12",
       "updatedDate": null,
       "firstObservedAt": "2026-10-12T23:02:27Z",
-      "lastObservedAt": "2026-12-01T06:58:11Z",
+      "lastObservedAt": "2026-12-04T08:57:06Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -6455,7 +6800,7 @@
       "publishedDate": "2026-10-06",
       "updatedDate": null,
       "firstObservedAt": "2026-10-09T06:14:01Z",
-      "lastObservedAt": "2026-12-01T06:58:11Z",
+      "lastObservedAt": "2026-12-04T08:57:06Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -6527,7 +6872,7 @@
       "publishedDate": "2026-10-05",
       "updatedDate": null,
       "firstObservedAt": "2026-10-06T06:25:59Z",
-      "lastObservedAt": "2026-12-01T06:58:11Z",
+      "lastObservedAt": "2026-12-04T08:57:06Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -6719,351 +7064,6 @@
                 "value": "本稿では、歯科医院がFacebook広告を利用する際の実際の費用、施術別に効果的なオファー、そしてMetaが定める健康情報や患者データに関する規定で広告が却下されるケースについて概観します。",
                 "inputHash": "27dc9d7e0cb6752ba5a407fde50fd80a5d0fd5ba4092fa4a1e3894a4ecf7fc7a",
                 "generatedAt": "2026-10-06T06:25:59Z",
-                "reviewedAt": null
-              }
-            }
-          }
-        }
-      }
-    },
-    {
-      "id": "adsuploader-blog-6e0a5c7bfd87debec9d4",
-      "sourceId": "adsuploader-blog",
-      "title": "Facebook Ad Examples: 13 Real Ads by Format (2026)",
-      "url": "https://adsuploader.com/blog/facebook-ad-examples",
-      "publishedDate": "2026-10-01",
-      "updatedDate": null,
-      "firstObservedAt": "2026-10-06T06:25:59Z",
-      "lastObservedAt": "2026-10-22T20:11:32Z",
-      "platformIds": [
-        "meta-ads"
-      ],
-      "matchEvidence": [],
-      "presentation": {
-        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
-        "sourceFingerprint": "6e0a5c7bfd87debec9d4f59c4f0eb2730a99d6c0770007002e854c9aa29bc3aa",
-        "generatorRevision": "bilingual-v1",
-        "locales": {
-          "en": {
-            "status": "machine",
-            "shortHeadline": "13 Real Facebook Ads by Format (2026)",
-            "summary": "Thirteen real Facebook ad examples from the Meta Ad Library, organized by format and objective, showing each creative with its archive ID and how to find your own.",
-            "inputHash": "645009af2e6625ed4c00b383a2333bca6923c0c1522cefc1cb7c66483a754f3a",
-            "generatedAt": "2026-10-06T06:25:59Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "13 Real Facebook Ads by Format (2026)",
-                "inputHash": "645009af2e6625ed4c00b383a2333bca6923c0c1522cefc1cb7c66483a754f3a",
-                "generatedAt": "2026-10-06T06:25:59Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "Thirteen real Facebook ad examples from the Meta Ad Library, organized by format and objective, showing each creative with its archive ID and how to find your own.",
-                "inputHash": "645009af2e6625ed4c00b383a2333bca6923c0c1522cefc1cb7c66483a754f3a",
-                "generatedAt": "2026-10-06T06:25:59Z",
-                "reviewedAt": null
-              }
-            }
-          },
-          "ja": {
-            "status": "machine",
-            "shortHeadline": "Meta広告ライブラリから抽出した13件の実際のFacebook広告例",
-            "summary": "Meta広告ライブラリから取得した13件の実際のFacebook広告を、フォーマットと目的別に分類し、各広告のクリエイティブとアーカイブIDを掲載しています。また、ユーザー自身が同様の広告を検索・取得する方法も紹介しています。",
-            "inputHash": "ef39662fa8ad149433c337a86836157ca755bd1d4e638b218e58573af1952cbd",
-            "generatedAt": "2026-10-06T06:25:59Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Meta広告ライブラリから抽出した13件の実際のFacebook広告例",
-                "inputHash": "ef39662fa8ad149433c337a86836157ca755bd1d4e638b218e58573af1952cbd",
-                "generatedAt": "2026-10-06T06:25:59Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "Meta広告ライブラリから取得した13件の実際のFacebook広告を、フォーマットと目的別に分類し、各広告のクリエイティブとアーカイブIDを掲載しています。また、ユーザー自身が同様の広告を検索・取得する方法も紹介しています。",
-                "inputHash": "ef39662fa8ad149433c337a86836157ca755bd1d4e638b218e58573af1952cbd",
-                "generatedAt": "2026-10-06T06:25:59Z",
-                "reviewedAt": null
-              }
-            }
-          }
-        }
-      }
-    },
-    {
-      "id": "adsuploader-blog-b70ce5d3837f37840dd5",
-      "sourceId": "adsuploader-blog",
-      "title": "Meta Ads MCP Server: Setup, Tools, Limits and Safety (2026)",
-      "url": "https://adsuploader.com/blog/meta-ads-mcp",
-      "publishedDate": "2026-09-30",
-      "updatedDate": null,
-      "firstObservedAt": "2026-09-29T13:20:20Z",
-      "lastObservedAt": "2026-10-12T23:02:27Z",
-      "platformIds": [
-        "meta-ads"
-      ],
-      "matchEvidence": [],
-      "presentation": {
-        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
-        "sourceFingerprint": "b70ce5d3837f37840dd52310163399f0829ac75fead48a1a539d81575c2952b8",
-        "generatorRevision": "bilingual-v1",
-        "locales": {
-          "en": {
-            "status": "machine",
-            "shortHeadline": "Meta Ads MCP Server: Setup, Tools, Limits and Safety (2026)",
-            "summary": "The feed explains Meta Ads MCP, including the mcp.facebook.com/ads URL, how to set it up in Claude, ChatGPT and Perplexity, the functions of its tools, the July 2026 safety rules, and the system’s limits.",
-            "inputHash": "cc0f5b2fb39733de2f9eb862df54ae4cd8916ebe0244ef3a0327962b972c4ec0",
-            "generatedAt": "2026-10-06T06:25:59Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Meta Ads MCP Server: Setup, Tools, Limits and Safety (2026)",
-                "inputHash": "cc0f5b2fb39733de2f9eb862df54ae4cd8916ebe0244ef3a0327962b972c4ec0",
-                "generatedAt": "2026-10-06T06:25:59Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "The feed explains Meta Ads MCP, including the mcp.facebook.com/ads URL, how to set it up in Claude, ChatGPT and Perplexity, the functions of its tools, the July 2026 safety rules, and the system’s limits.",
-                "inputHash": "cc0f5b2fb39733de2f9eb862df54ae4cd8916ebe0244ef3a0327962b972c4ec0",
-                "generatedAt": "2026-10-06T06:25:59Z",
-                "reviewedAt": null
-              }
-            }
-          },
-          "ja": {
-            "status": "machine",
-            "shortHeadline": "Meta Ads MCPの概要と設定、ツール、2026年7月の安全ルールと制限",
-            "summary": "Meta Ads MCPはmcp.facebook.com/adsのURLで提供され、Claude、ChatGPT、Perplexityで設定可能です。ツールの機能や2026年7月の安全ルール、利用上の制限について説明されています。",
-            "inputHash": "330265b147982b10ccb907cd059f7af04d7a5124e6c0564b418eea781d014eeb",
-            "generatedAt": "2026-10-06T06:25:59Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Meta Ads MCPの概要と設定、ツール、2026年7月の安全ルールと制限",
-                "inputHash": "330265b147982b10ccb907cd059f7af04d7a5124e6c0564b418eea781d014eeb",
-                "generatedAt": "2026-10-06T06:25:59Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "Meta Ads MCPはmcp.facebook.com/adsのURLで提供され、Claude、ChatGPT、Perplexityで設定可能です。ツールの機能や2026年7月の安全ルール、利用上の制限について説明されています。",
-                "inputHash": "330265b147982b10ccb907cd059f7af04d7a5124e6c0564b418eea781d014eeb",
-                "generatedAt": "2026-10-06T06:25:59Z",
-                "reviewedAt": null
-              }
-            }
-          }
-        }
-      }
-    },
-    {
-      "id": "adsuploader-blog-809565cf26ad179a2736",
-      "sourceId": "adsuploader-blog",
-      "title": "Meta Ads CLI: Setup, Commands and Limits of Meta's Official Ads CLI (2026)",
-      "url": "https://adsuploader.com/blog/meta-ads-cli",
-      "publishedDate": "2026-09-30",
-      "updatedDate": null,
-      "firstObservedAt": "2026-09-29T13:20:20Z",
-      "lastObservedAt": "2026-10-12T23:02:27Z",
-      "platformIds": [
-        "meta-ads"
-      ],
-      "matchEvidence": [],
-      "presentation": {
-        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
-        "sourceFingerprint": "809565cf26ad179a27360bc99d86e83d3fe94c497da7723f90f8058e922a2f4b",
-        "generatorRevision": "bilingual-v1",
-        "locales": {
-          "en": {
-            "status": "machine",
-            "shortHeadline": "Meta Ads CLI: Setup, Commands, and Limits (2026)",
-            "summary": "The Meta Ads CLI offers installation guidance, system‑user token configuration, a complete command set, integration with Claude Code or Codex, details on current limits, and explains how the Ads Uploader integrates.",
-            "inputHash": "9514b857caebc1cb1380dc55ef61ed75cbcbf2488f9b3881cb7382e2392ec4b8",
-            "generatedAt": "2026-10-06T06:25:59Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Meta Ads CLI: Setup, Commands, and Limits (2026)",
-                "inputHash": "9514b857caebc1cb1380dc55ef61ed75cbcbf2488f9b3881cb7382e2392ec4b8",
-                "generatedAt": "2026-10-06T06:25:59Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "The Meta Ads CLI offers installation guidance, system‑user token configuration, a complete command set, integration with Claude Code or Codex, details on current limits, and explains how the Ads Uploader integrates.",
-                "inputHash": "9514b857caebc1cb1380dc55ef61ed75cbcbf2488f9b3881cb7382e2392ec4b8",
-                "generatedAt": "2026-10-06T06:25:59Z",
-                "reviewedAt": null
-              }
-            }
-          },
-          "ja": {
-            "status": "machine",
-            "shortHeadline": "Meta Ads CLI の設定・コマンド・制限（2026年）",
-            "summary": "Meta Ads CLI は Meta が提供する公式広告コマンドラインツールで、インストール方法、システムユーザートークンの設定、利用可能な全コマンド、Claude Code や Codex との連携方法、現在の利用上限、Ads Uploader との位置付けが説明されています。",
-            "inputHash": "26472b50953bb1d9ad40537b2bf27b4da2bb5afdcc821d6e1f158c7cc3f6e16a",
-            "generatedAt": "2026-10-06T06:25:59Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Meta Ads CLI の設定・コマンド・制限（2026年）",
-                "inputHash": "26472b50953bb1d9ad40537b2bf27b4da2bb5afdcc821d6e1f158c7cc3f6e16a",
-                "generatedAt": "2026-10-06T06:25:59Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "Meta Ads CLI は Meta が提供する公式広告コマンドラインツールで、インストール方法、システムユーザートークンの設定、利用可能な全コマンド、Claude Code や Codex との連携方法、現在の利用上限、Ads Uploader との位置付けが説明されています。",
-                "inputHash": "26472b50953bb1d9ad40537b2bf27b4da2bb5afdcc821d6e1f158c7cc3f6e16a",
-                "generatedAt": "2026-10-06T06:25:59Z",
-                "reviewedAt": null
-              }
-            }
-          }
-        }
-      }
-    },
-    {
-      "id": "social-media-today-meta-ads-bbaebd4d8fcfa00cf474",
-      "sourceId": "social-media-today-meta-ads",
-      "title": "Meta launches Muse AI for SMBs",
-      "url": "https://www.socialmediatoday.com/news/meta-launches-muse-ai-for-smbs/831714/",
-      "publishedDate": "2026-09-29",
-      "updatedDate": null,
-      "firstObservedAt": "2026-10-06T06:25:59Z",
-      "lastObservedAt": "2026-10-19T21:07:34Z",
-      "platformIds": [
-        "meta-ads"
-      ],
-      "matchEvidence": [],
-      "presentation": {
-        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
-        "sourceFingerprint": "bbaebd4d8fcfa00cf474682521b38691d2b7e90da64196ed5eb355fd50068543",
-        "generatorRevision": "bilingual-v1",
-        "locales": {
-          "en": {
-            "status": "missing",
-            "shortHeadline": null,
-            "summary": null,
-            "inputHash": "d57acab09a81cd788b3c08344e8e29a73d374d2ef124ccf1cf60b924f68ba926",
-            "generatedAt": null,
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "missing",
-                "value": null,
-                "inputHash": "d57acab09a81cd788b3c08344e8e29a73d374d2ef124ccf1cf60b924f68ba926",
-                "generatedAt": null,
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "missing",
-                "value": null,
-                "inputHash": "d57acab09a81cd788b3c08344e8e29a73d374d2ef124ccf1cf60b924f68ba926",
-                "generatedAt": null,
-                "reviewedAt": null
-              }
-            }
-          },
-          "ja": {
-            "status": "machine",
-            "shortHeadline": "Meta、SMB向けAIツール「Muse」を提供開始",
-            "summary": "Metaは中小企業向けにAIエージェント「Muse」をリリースし、ZoomやFigma、Canva、Stripe、GitHub、QuickBooks、Slack、Shopifyなどのパートナーアプリと連携できるコネクタを提供した。プランナーや財務管理、顧客対応、マーケティング支援などの機能で、業務効率化や自動化を支援する。利用者はデータ利用に明示的な同意が必要で、操作はユーザーが管理できるとされている。",
-            "inputHash": "61576cf2983407f0faa71cb8b7fa806dd1fa1c99b598ac869605365e91c098fe",
-            "generatedAt": "2026-10-06T06:25:59Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Meta、SMB向けAIツール「Muse」を提供開始",
-                "inputHash": "61576cf2983407f0faa71cb8b7fa806dd1fa1c99b598ac869605365e91c098fe",
-                "generatedAt": "2026-10-06T06:25:59Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "Metaは中小企業向けにAIエージェント「Muse」をリリースし、ZoomやFigma、Canva、Stripe、GitHub、QuickBooks、Slack、Shopifyなどのパートナーアプリと連携できるコネクタを提供した。プランナーや財務管理、顧客対応、マーケティング支援などの機能で、業務効率化や自動化を支援する。利用者はデータ利用に明示的な同意が必要で、操作はユーザーが管理できるとされている。",
-                "inputHash": "61576cf2983407f0faa71cb8b7fa806dd1fa1c99b598ac869605365e91c098fe",
-                "generatedAt": "2026-10-06T06:25:59Z",
-                "reviewedAt": null
-              }
-            }
-          }
-        }
-      }
-    },
-    {
-      "id": "meta-product-news-rss-5246d21d9b0bec1aaa7c",
-      "sourceId": "meta-product-news-rss",
-      "title": "The Future Is for Everyone: Muse for Small Business",
-      "url": "https://about.fb.com/news/2026/09/introducing-muse-small-business/",
-      "publishedDate": "2026-09-29",
-      "updatedDate": null,
-      "firstObservedAt": "2026-09-29T13:20:20Z",
-      "lastObservedAt": "2026-12-01T06:58:11Z",
-      "platformIds": [
-        "meta-platforms"
-      ],
-      "matchEvidence": [],
-      "presentation": {
-        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
-        "sourceFingerprint": "5246d21d9b0bec1aaa7cc2d1a4fc6fc647224b94bc170e314730f8ca94dc7a5a",
-        "generatorRevision": "bilingual-v1",
-        "locales": {
-          "en": {
-            "status": "machine",
-            "shortHeadline": "Muse expands with new skills and connectors for small businesses",
-            "summary": "Earlier this month Muse, a personal AI agent for the US and Canada, added new skills and dozens of connectors—including Instagram, Facebook, Meta ads and Canva—to help small businesses automate tasks with tools they already use. The service is free for most features, offers subscription plans, and partners can apply via muse.ai/platform.",
-            "inputHash": "d66da284a2a68bf2a0c65ce06e44304f37165c44889c9e9cbcb3405c063748cd",
-            "generatedAt": "2026-10-09T06:14:01Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Muse expands with new skills and connectors for small businesses",
-                "inputHash": "d66da284a2a68bf2a0c65ce06e44304f37165c44889c9e9cbcb3405c063748cd",
-                "generatedAt": "2026-10-09T06:14:01Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "Earlier this month Muse, a personal AI agent for the US and Canada, added new skills and dozens of connectors—including Instagram, Facebook, Meta ads and Canva—to help small businesses automate tasks with tools they already use. The service is free for most features, offers subscription plans, and partners can apply via muse.ai/platform.",
-                "inputHash": "d66da284a2a68bf2a0c65ce06e44304f37165c44889c9e9cbcb3405c063748cd",
-                "generatedAt": "2026-10-09T06:14:01Z",
-                "reviewedAt": null
-              }
-            }
-          },
-          "ja": {
-            "status": "machine",
-            "shortHeadline": "小規模事業向けAIエージェントMuse、ツール連携で業務支援",
-            "summary": "Museは米国・カナダ向けに提供されている個人AIエージェントで、今回小規模事業者向けに新しいスキルとコネクタを追加した。InstagramやFacebookページ、Meta広告、Canvaなど既存のツールと数クリックで連携し、売上分析や広告改善、財務チェックなどのタスクを代行できる。カスタムコネクタも作成可能で、基本機能は無料、上位機能はサブスクリプションで提供される。パートナーはmuse.ai/platformから応募できる。",
-            "inputHash": "24f023969cfd86b1c320e3de38054decdac457396ba568ee95e6d4a16bbefe4d",
-            "generatedAt": "2026-10-15T19:54:50Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "小規模事業向けAIエージェントMuse、ツール連携で業務支援",
-                "inputHash": "24f023969cfd86b1c320e3de38054decdac457396ba568ee95e6d4a16bbefe4d",
-                "generatedAt": "2026-10-15T19:54:50Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "Museは米国・カナダ向けに提供されている個人AIエージェントで、今回小規模事業者向けに新しいスキルとコネクタを追加した。InstagramやFacebookページ、Meta広告、Canvaなど既存のツールと数クリックで連携し、売上分析や広告改善、財務チェックなどのタスクを代行できる。カスタムコネクタも作成可能で、基本機能は無料、上位機能はサブスクリプションで提供される。パートナーはmuse.ai/platformから応募できる。",
-                "inputHash": "24f023969cfd86b1c320e3de38054decdac457396ba568ee95e6d4a16bbefe4d",
-                "generatedAt": "2026-10-15T19:54:50Z",
                 "reviewedAt": null
               }
             }
