@@ -160,75 +160,6 @@
       }
     },
     {
-      "id": "social-media-today-meta-ads-6052c4dc3b6d787ae28b",
-      "sourceId": "social-media-today-meta-ads",
-      "title": "More than 40% of LinkedIn posts flagged as AI-generated",
-      "url": "https://www.socialmediatoday.com/news/more-than-40-of-linkedin-posts-flagged-as-ai-generated/876372/",
-      "publishedDate": "2026-12-03",
-      "updatedDate": null,
-      "firstObservedAt": "2026-12-04T08:57:06Z",
-      "lastObservedAt": "2026-12-04T08:57:06Z",
-      "platformIds": [
-        "meta-ads"
-      ],
-      "matchEvidence": [],
-      "presentation": {
-        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
-        "sourceFingerprint": "6052c4dc3b6d787ae28b506fb4c005f126bd1f5f2e355749c0096a6ee8a3941f",
-        "generatorRevision": "bilingual-v1",
-        "locales": {
-          "en": {
-            "status": "machine",
-            "shortHeadline": "42% of LinkedIn posts showed signs of AI use",
-            "summary": "A GPTZero report found that 42% of LinkedIn posts checked from June to October showed signs of AI use. The report analyzed 43 million posts and reviews across LinkedIn and other platforms, using data collected through a browser extension.",
-            "inputHash": "39cecc1f913bdf89290f601ce865e85408dc49fba85b2f3b63e2054cca76ad05",
-            "generatedAt": "2026-12-04T08:57:06Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "42% of LinkedIn posts showed signs of AI use",
-                "inputHash": "39cecc1f913bdf89290f601ce865e85408dc49fba85b2f3b63e2054cca76ad05",
-                "generatedAt": "2026-12-04T08:57:06Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "A GPTZero report found that 42% of LinkedIn posts checked from June to October showed signs of AI use. The report analyzed 43 million posts and reviews across LinkedIn and other platforms, using data collected through a browser extension.",
-                "inputHash": "39cecc1f913bdf89290f601ce865e85408dc49fba85b2f3b63e2054cca76ad05",
-                "generatedAt": "2026-12-04T08:57:06Z",
-                "reviewedAt": null
-              }
-            }
-          },
-          "ja": {
-            "status": "machine",
-            "shortHeadline": "LinkedIn投稿の42%にAI利用の兆候、調査",
-            "summary": "GPTZeroの調査では、6～10月に確認したLinkedIn投稿の42%、Facebook投稿の25%にAI利用の兆候が見られました。調査データはブラウザー拡張機能で収集され、各プラットフォームで最低1万件の投稿を対象としています。",
-            "inputHash": "9ac26e3b7ac02a62bf1df5b60139664e67667e0ff545a717416e13fd13a1ffbf",
-            "generatedAt": "2026-12-04T08:57:06Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "LinkedIn投稿の42%にAI利用の兆候、調査",
-                "inputHash": "9ac26e3b7ac02a62bf1df5b60139664e67667e0ff545a717416e13fd13a1ffbf",
-                "generatedAt": "2026-12-04T08:57:06Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "GPTZeroの調査では、6～10月に確認したLinkedIn投稿の42%、Facebook投稿の25%にAI利用の兆候が見られました。調査データはブラウザー拡張機能で収集され、各プラットフォームで最低1万件の投稿を対象としています。",
-                "inputHash": "9ac26e3b7ac02a62bf1df5b60139664e67667e0ff545a717416e13fd13a1ffbf",
-                "generatedAt": "2026-12-04T08:57:06Z",
-                "reviewedAt": null
-              }
-            }
-          }
-        }
-      }
-    },
-    {
       "id": "adsuploader-blog-e71e58db5cf7b19567fb",
       "sourceId": "adsuploader-blog",
       "title": "12 Best Meta Ads MCP Servers for Facebook & Instagram Ads (2026)",
@@ -7063,6 +6994,75 @@
                 "status": "machine",
                 "value": "本稿では、歯科医院がFacebook広告を利用する際の実際の費用、施術別に効果的なオファー、そしてMetaが定める健康情報や患者データに関する規定で広告が却下されるケースについて概観します。",
                 "inputHash": "27dc9d7e0cb6752ba5a407fde50fd80a5d0fd5ba4092fa4a1e3894a4ecf7fc7a",
+                "generatedAt": "2026-10-06T06:25:59Z",
+                "reviewedAt": null
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "adsuploader-blog-6e0a5c7bfd87debec9d4",
+      "sourceId": "adsuploader-blog",
+      "title": "Facebook Ad Examples: 13 Real Ads by Format (2026)",
+      "url": "https://adsuploader.com/blog/facebook-ad-examples",
+      "publishedDate": "2026-10-01",
+      "updatedDate": null,
+      "firstObservedAt": "2026-10-06T06:25:59Z",
+      "lastObservedAt": "2026-10-22T20:11:32Z",
+      "platformIds": [
+        "meta-ads"
+      ],
+      "matchEvidence": [],
+      "presentation": {
+        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
+        "sourceFingerprint": "6e0a5c7bfd87debec9d4f59c4f0eb2730a99d6c0770007002e854c9aa29bc3aa",
+        "generatorRevision": "bilingual-v1",
+        "locales": {
+          "en": {
+            "status": "machine",
+            "shortHeadline": "13 Real Facebook Ads by Format (2026)",
+            "summary": "Thirteen real Facebook ad examples from the Meta Ad Library, organized by format and objective, showing each creative with its archive ID and how to find your own.",
+            "inputHash": "645009af2e6625ed4c00b383a2333bca6923c0c1522cefc1cb7c66483a754f3a",
+            "generatedAt": "2026-10-06T06:25:59Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "13 Real Facebook Ads by Format (2026)",
+                "inputHash": "645009af2e6625ed4c00b383a2333bca6923c0c1522cefc1cb7c66483a754f3a",
+                "generatedAt": "2026-10-06T06:25:59Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "Thirteen real Facebook ad examples from the Meta Ad Library, organized by format and objective, showing each creative with its archive ID and how to find your own.",
+                "inputHash": "645009af2e6625ed4c00b383a2333bca6923c0c1522cefc1cb7c66483a754f3a",
+                "generatedAt": "2026-10-06T06:25:59Z",
+                "reviewedAt": null
+              }
+            }
+          },
+          "ja": {
+            "status": "machine",
+            "shortHeadline": "Meta広告ライブラリから抽出した13件の実際のFacebook広告例",
+            "summary": "Meta広告ライブラリから取得した13件の実際のFacebook広告を、フォーマットと目的別に分類し、各広告のクリエイティブとアーカイブIDを掲載しています。また、ユーザー自身が同様の広告を検索・取得する方法も紹介しています。",
+            "inputHash": "ef39662fa8ad149433c337a86836157ca755bd1d4e638b218e58573af1952cbd",
+            "generatedAt": "2026-10-06T06:25:59Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "Meta広告ライブラリから抽出した13件の実際のFacebook広告例",
+                "inputHash": "ef39662fa8ad149433c337a86836157ca755bd1d4e638b218e58573af1952cbd",
+                "generatedAt": "2026-10-06T06:25:59Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "Meta広告ライブラリから取得した13件の実際のFacebook広告を、フォーマットと目的別に分類し、各広告のクリエイティブとアーカイブIDを掲載しています。また、ユーザー自身が同様の広告を検索・取得する方法も紹介しています。",
+                "inputHash": "ef39662fa8ad149433c337a86836157ca755bd1d4e638b218e58573af1952cbd",
                 "generatedAt": "2026-10-06T06:25:59Z",
                 "reviewedAt": null
               }
