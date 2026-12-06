@@ -1,0 +1,687 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026年12月6日のニュースまとめ | マレーシア生活ニュース</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&amp;family=Noto+Sans+JP:wght@400..800&amp;display=swap" referrerpolicy="no-referrer">
+  <meta name="theme-color" content="#006b5f">
+  <meta name="apple-mobile-web-app-title" content="MY生活ニュース">
+  <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32-v1.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon-180-v1.png">
+  <link rel="apple-touch-icon" sizes="167x167" href="./apple-touch-icon-167-v1.png">
+  <link rel="apple-touch-icon" sizes="152x152" href="./apple-touch-icon-152-v1.png">
+  <link rel="manifest" href="./site.webmanifest">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous">
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f5f7f4;
+      --panel: #ffffff;
+      --panel-subtle: #fbfcfa;
+      --panel-translucent: rgba(255, 255, 255, 0.68);
+      --ink: #1b2420;
+      --muted: #65716c;
+      --line: #dce3dd;
+      --accent: #006b5f;
+      --accent-strong: #004c45;
+      --accent-soft: #e5f3ef;
+      --warn: #8f4c00;
+      --focus: #f4c04d;
+      --font-sans: "Inter", "Noto Sans JP", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --radius-control: 6px;
+      --radius-card: 8px;
+      --radius-pill: 999px;
+      --target-min: 44px;
+      --shadow: 0 12px 28px rgba(27, 36, 32, 0.07);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      line-height: 1.7;
+    }
+    main { width: min(880px, calc(100% - 32px)); margin: 0 auto; padding: 28px 0 56px; }
+    h1, h2, h3, p { margin-top: 0; }
+    h1 { margin-bottom: 8px; font-size: 1.65rem; line-height: 1.3; }
+    h2 { margin: 0; font-size: 1.25rem; }
+    h3 { margin: 0; font-size: 1.1rem; line-height: 1.55; overflow-wrap: anywhere; }
+    a { color: var(--accent); text-underline-offset: 0.18em; }
+    a:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: var(--radius-control); }
+    .page-header { margin-bottom: 28px; }
+    .page-nav { display: flex; justify-content: space-between; gap: 16px; align-items: center; margin-bottom: 28px; }
+    .back-link { font-weight: 700; }
+    .markdown-link { color: var(--muted); font-size: .9rem; }
+    .eyebrow { margin-bottom: 3px; color: var(--accent); font-size: .78rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+    .subhead { max-width: 650px; margin-bottom: 0; color: var(--muted); }
+    .category-nav { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+    .category-nav a { border: 1px solid var(--line); border-radius: var(--radius-pill); background: var(--panel); padding: 6px 11px; color: var(--accent-strong); font-size: .9rem; font-weight: 700; text-decoration: none; }
+    .daily-category + .daily-category { margin-top: 32px; }
+    .daily-category-head { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; border-bottom: 2px solid var(--accent-soft); padding-bottom: 9px; }
+    .daily-category-head span { color: var(--muted); font-size: .9rem; }
+    .daily-item-list { display: grid; gap: 12px; margin-top: 12px; }
+    .daily-item { border: 1px solid var(--line); border-radius: var(--radius-card); background: var(--panel); padding: 18px; box-shadow: var(--shadow); }
+    .daily-item-head { display: flex; gap: 8px; align-items: center; margin-bottom: 10px; }
+    .item-number { display: inline-grid; width: 1.6rem; height: 1.6rem; place-items: center; border-radius: 50%; background: var(--accent-soft); color: var(--accent-strong); font-size: .8rem; font-weight: 700; }
+    .item-category { margin: 0; color: var(--accent-strong); font-size: .85rem; font-weight: 700; }
+    .daily-summary { margin: 16px 0 0; overflow-wrap: anywhere; }
+    .place-link { text-decoration-style: dotted; text-underline-offset: .17em; }
+    .term-trigger { display: inline; border: 0; padding: 0; background: none; color: inherit; font: inherit; cursor: pointer; text-decoration: underline; text-decoration-style: dashed; text-decoration-color: #a26236; text-underline-offset: .18em; }
+    .term-trigger:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+    .term-icon { display: inline-block; margin-left: .18em; color: #8b4e27; font-size: .7em; vertical-align: super; }
+    .term-popover { position: fixed; inset: auto 16px 16px auto; width: min(20rem, calc(100vw - 32px)); margin: 0; border: 1px solid var(--line); border-radius: 6px; padding: 14px 16px; background: var(--panel); color: var(--ink); box-shadow: 0 4px 18px #0003; font-size: .9rem; line-height: 1.6; }
+    .location-map { margin: 0 0 26px; border-block: 1px solid var(--line); padding: 12px 0; }
+    .location-map > h2 { color: var(--accent-strong); font-size: 1rem; }
+    .location-map > h2 span { margin-left: 8px; color: var(--muted); font-size: .86rem; font-weight: 400; }
+    .back-to-top { position: fixed; right: max(16px, env(safe-area-inset-right)); bottom: max(16px, env(safe-area-inset-bottom)); z-index: 1001; display: grid; place-items: center; width: 48px; height: 48px; border: 1px solid var(--line); border-radius: 50%; background: var(--accent-strong); color: #fff; box-shadow: var(--shadow); text-decoration: none; font-size: 1.6rem; line-height: 1; }
+    .back-to-top[hidden] { display: none; }
+    .map-note { margin: 10px 0; color: var(--muted); font-size: .86rem; }
+    .map-layout { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(180px, 1fr); gap: 12px; }
+    #location-map-canvas { min-height: 320px; background: var(--panel-subtle); }
+    .map-index { max-height: 320px; overflow: auto; padding: 4px 12px; }
+    .map-index h2 { font-size: 1rem; }
+    .map-index > ul { margin: 8px 0; padding-left: 20px; }
+    .map-place { margin-bottom: 10px; }
+    .map-place ul { padding-left: 16px; font-size: .84rem; }
+    .map-status { margin: 10px 0 0; color: var(--muted); font-size: .86rem; }
+    .leaflet-popup-content a { display: block; margin-top: 5px; }
+    .item-asof { margin: 10px 0 0; color: var(--muted); font-size: .8rem; }
+    .source-link, .source-note { display: block; margin: 16px 0 0; font-size: .88rem; overflow-wrap: anywhere; }
+    .source-note { color: var(--muted); }
+    .source-only { margin-top: 32px; }
+    .source-only-list { width: 100%; max-width: 100%; margin: 12px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+    .source-only-list li { display: block; width: 100%; min-width: 0; max-width: 100%; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: .88rem; overflow-wrap: anywhere; }
+    .source-only-title { display: block; width: 100%; min-width: 0; max-width: 100%; color: var(--ink); white-space: normal; overflow-wrap: anywhere; word-break: break-all; }
+    .source-only-meta { color: var(--muted); font-size: .82rem; }
+    .muted { color: var(--muted); }
+    @media (max-width: 600px) {
+      h1 { font-size: 1.4rem; }
+      main { width: min(100% - 20px, 880px); padding-top: 20px; }
+      .page-nav { align-items: flex-start; flex-direction: column; gap: 6px; margin-bottom: 24px; }
+      .daily-item { padding: 15px; }
+      .map-layout { grid-template-columns: 1fr; }
+      #location-map-canvas { min-height: 260px; }
+      .map-index { max-height: 170px; padding: 4px 0; }
+    }
+
+    :is(.disaster-group, .statement-group) { border-block: 1px solid var(--line); padding: 18px 0; margin-bottom: 28px; }
+    :is(.disaster-heading, .statement-heading) { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 8px; }
+    :is(.disaster-heading, .statement-heading) h2 { font-size: 1.15rem; }
+    :is(.disaster-heading, .statement-heading) > span { color: var(--muted); font-size: .85rem; }
+    :is(.disaster-story, .statement-story) { border-bottom: 1px solid var(--line); }
+    :is(.disaster-story, .statement-story) > summary { position: relative; list-style: none; cursor: pointer; padding: 14px 30px 14px 0; min-height: 44px; font-weight: 700; overflow-wrap: anywhere; }
+    :is(.disaster-story, .statement-story, .disaster-more, .statement-more) > summary::-webkit-details-marker { display: none; }
+    :is(.disaster-story, .statement-story) > summary::after { content: '+'; position: absolute; right: 4px; top: 14px; color: var(--accent); font-size: 1.2rem; }
+    :is(.disaster-story, .statement-story)[open] > summary::after { content: '\2212'; }
+    .disaster-region { display: block; color: var(--accent-strong); font-size: .8rem; font-weight: 400; margin-bottom: 3px; }
+    :is(.disaster-story, .statement-story) > .daily-item { border: 0; border-radius: 0; box-shadow: none; background: transparent; padding: 0 0 18px; }
+    :is(.disaster-story, .statement-story) > .daily-item > h3 { display: none; }
+    :is(.disaster-story, .statement-story) .daily-item-head { display: none; }
+    :is(.disaster-more, .statement-more) { margin-top: 8px; }
+    :is(.disaster-more, .statement-more) > summary { cursor: pointer; list-style: none; min-height: 44px; padding: 8px 0; font-size: .9rem; color: var(--accent); font-weight: 700; }
+    :is(.disaster-more, .statement-more) > summary::before { content: '+ '; }
+    :is(.disaster-more, .statement-more)[open] > summary::before { content: '\2212 '; }
+    :is(.disaster-story, .statement-story, .disaster-more, .statement-more) > summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+  </style>
+</head>
+<body>
+  <main id="page-top" tabindex="-1">
+    <header class="page-header">
+      <nav class="page-nav" aria-label="ページ内ナビゲーション">
+        <a class="back-link" href="./index.html">← マレーシア生活ニュース</a>
+        <a class="markdown-link" href="./2026-12-06.md">Markdown版</a>
+      </nav>
+      <p class="eyebrow">Daily summary</p>
+      <h1>2026年12月6日のニュースまとめ</h1>
+      <p class="subhead">2026年12月6日 09:16 MYT 時点のまとめ。期限付きの警報・運行案内は掲載時点の記録です。現在の発表は出典で確認してください。</p>
+    </header>
+    <nav class="category-nav" aria-label="カテゴリへ移動">
+      <a href="#disaster-heading">災害関連 1件</a><a href="#category-1">暮らしに関わる更新 8件</a><a href="#category-2">社会・経済の動き 22件</a><a href="#statement-heading">政治・行政の発言 10件</a>
+    </nav>
+
+    <section class="location-map" id="news-map" aria-labelledby="map-heading">
+      <h2 id="map-heading">記事の場所を地図で見る <span>13地域</span></h2>
+      <p class="map-note">地図の印は地域の概略位置です。記事の発生地点を示すものではありません。地図データ: <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a></p>
+      <div class="map-layout">
+        <div id="location-map-canvas" role="region" aria-label="記事に登場する地域の地図"></div>
+        <div class="map-index"><h2>地域と記事</h2><ul><li class="map-place" data-place-key="perak" data-lat="4.8" data-lon="101.1" data-zoom="8"><strong>ペラ州</strong><ul><li><a href="#article-3">ペラ州など3州の洪水避難所に522人、ペラ州で新設</a></li>
+<li><a href="#article-18">ペラ州の漁業従事者にRM11.981 millionの支援・奨励金</a></li>
+<li><a href="#article-34">マレーシアとシンガポール、ジョホール海峡の境界座標更新で合意</a></li>
+<li><a href="#article-37">SPM問題用紙漏えい事件、拘束中の3人の勾留を12月8日まで延長</a></li></ul></li>
+<li class="map-place" data-place-key="selangor" data-lat="3.1" data-lon="101.5" data-zoom="9"><strong>セランゴール州</strong><ul><li><a href="#article-3">ペラ州など3州の洪水避難所に522人、ペラ州で新設</a></li></ul></li>
+<li class="map-place" data-place-key="terengganu" data-lat="5.0" data-lon="103.0" data-zoom="8"><strong>トレンガヌ州</strong><ul><li><a href="#article-3">ペラ州など3州の洪水避難所に522人、ペラ州で新設</a></li>
+<li><a href="#article-13">ECRL開業に期待、トレンガヌの商店主は売上増を見込む</a></li></ul></li>
+<li class="map-place" data-place-key="kuala-lumpur" data-lat="3.14" data-lon="101.69" data-zoom="11"><strong>クアラルンプール</strong><ul><li><a href="#article-6">SIAとマレーシア航空、KL―シンガポール間の柔軟運賃を2027年初め導入へ</a></li></ul></li>
+<li class="map-place" data-place-key="kota-bharu" data-lat="6.13" data-lon="102.24" data-zoom="11"><strong>コタバル</strong><ul><li><a href="#article-7">ECRL乗車券販売で公式サイトに最大4時間待ち</a></li></ul></li>
+<li class="map-place" data-place-key="sarawak" data-lat="3.1" data-lon="113.0" data-zoom="7"><strong>サラワク州</strong><ul><li><a href="#article-11">サラワク州選でティオン氏、イバン票は金で買えるとの見方を批判</a></li>
+<li><a href="#article-15">パン・ボルネオ高速道路、ラチャウの経済活性化に期待</a></li>
+<li><a href="#article-16">サラワク州のインド系住民5,100人、寺院や祭りで文化継承</a></li>
+<li><a href="#article-28">サラワク州選、29議席が無投票で決まり投票率に注目</a></li>
+<li><a href="#article-30">マレーシアとシンガポール、環境・教育などの協力強化を確認</a></li>
+<li><a href="#article-31">シンガポール、2027年にサバ州とサラワク州で領事館開設へ</a></li></ul></li>
+<li class="map-place" data-place-key="klang-valley" data-lat="3.1" data-lon="101.55" data-zoom="9"><strong>クランバレー</strong><ul><li><a href="#article-13">ECRL開業に期待、トレンガヌの商店主は売上増を見込む</a></li></ul></li>
+<li class="map-place" data-place-key="putrajaya" data-lat="2.93" data-lon="101.68" data-zoom="11"><strong>プトラジャヤ</strong><ul><li><a href="#article-13">ECRL開業に期待、トレンガヌの商店主は売上増を見込む</a></li></ul></li>
+<li class="map-place" data-place-key="kedah" data-lat="6.1" data-lon="100.5" data-zoom="8"><strong>ケダ州</strong><ul><li><a href="#article-14">年末の学校休暇でマレーシア人のタイ越境が活発に</a></li></ul></li>
+<li class="map-place" data-place-key="kuching" data-lat="1.55" data-lon="110.35" data-zoom="11"><strong>クチン</strong><ul><li><a href="#article-16">サラワク州のインド系住民5,100人、寺院や祭りで文化継承</a></li>
+<li><a href="#article-28">サラワク州選、29議席が無投票で決まり投票率に注目</a></li></ul></li>
+<li class="map-place" data-place-key="ipoh" data-lat="4.6" data-lon="101.09" data-zoom="11"><strong>イポー</strong><ul><li><a href="#article-25">SPM試験問題の流出、アンワル首相「深く遺憾」</a></li>
+<li><a href="#article-37">SPM問題用紙漏えい事件、拘束中の3人の勾留を12月8日まで延長</a></li></ul></li>
+<li class="map-place" data-place-key="sabah" data-lat="5.6" data-lon="116.5" data-zoom="7"><strong>サバ州</strong><ul><li><a href="#article-30">マレーシアとシンガポール、環境・教育などの協力強化を確認</a></li>
+<li><a href="#article-31">シンガポール、2027年にサバ州とサラワク州で領事館開設へ</a></li></ul></li>
+<li class="map-place" data-place-key="johor-bahru" data-lat="1.49" data-lon="103.76" data-zoom="11"><strong>ジョホールバル</strong><ul><li><a href="#article-35">JB・シンガポールRTS、2027年2月の開業へ前進</a></li>
+<li><a href="#article-39">ウッドランズ問題は解決、RTSリンクは27年2月末以降開業見込みとアンワル首相</a></li></ul></li></ul></div>
+      </div>
+      <p id="location-map-status" class="map-status" hidden>地図を読み込めませんでした。右の地域一覧から記事を開けます。</p>
+    </section>
+
+    <section class="disaster-group" aria-labelledby="disaster-heading"><div class="disaster-heading"><h2 id="disaster-heading">災害関連</h2><span>1件</span></div><details class="disaster-story"><summary><span>ペラ州など3州の洪水避難所に522人、ペラ州で新設</span></summary>
+      <article class="daily-item" id="article-3">
+        <div class="daily-item-head">
+          <span class="item-number">3</span>
+          <p class="item-category">暮らしに関わる更新</p>
+        </div>
+        <h3><a class="place-link" data-place-key="perak" href="https://www.openstreetmap.org/?mlat=4.8&amp;mlon=101.1#map=8/4.8/101.1" title="ペラ州の概略位置を地図で見る">ペラ州</a>など3州の洪水避難所に522人、<a class="place-link" data-place-key="perak" href="https://www.openstreetmap.org/?mlat=4.8&amp;mlon=101.1#map=8/4.8/101.1" title="ペラ州の概略位置を地図で見る">ペラ州</a>で新設</h3>
+        <p class="daily-summary">12月5日午後4時時点で、<a class="place-link" data-place-key="perak" href="https://www.openstreetmap.org/?mlat=4.8&amp;mlon=101.1#map=8/4.8/101.1" title="ペラ州の概略位置を地図で見る">ペラ州</a>、<a class="place-link" data-place-key="selangor" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=101.5#map=9/3.1/101.5" title="セランゴール州の概略位置を地図で見る">セランゴール州</a>、<a class="place-link" data-place-key="terengganu" href="https://www.openstreetmap.org/?mlat=5.0&amp;mlon=103.0#map=8/5.0/103.0" title="トレンガヌ州の概略位置を地図で見る">トレンガヌ州</a>の避難所には、146世帯522人が避難していました。<a class="place-link" data-place-key="perak" href="https://www.openstreetmap.org/?mlat=4.8&amp;mlon=101.1#map=8/4.8/101.1" title="ペラ州の概略位置を地図で見る">ペラ州</a>では州災害管理委員会事務局によると、6カ所の避難所に102世帯338人が滞在。キンタのタンジュン・トゥアラン多目的ホールが同日午後2時に新たに開設され、カンプン・エア・パパンとカンプン・タンジュン・ティンで洪水の影響を受けた5世帯11人を受け入れました。<a class="place-link" data-place-key="selangor" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=101.5#map=9/3.1/101.5" title="セランゴール州の概略位置を地図で見る">セランゴール州</a>では33世帯129人が避難所に滞在し、クアラ・ランガットの2カ所が運営されていました。<a class="place-link" data-place-key="terengganu" href="https://www.openstreetmap.org/?mlat=5.0&amp;mlon=103.0#map=8/5.0/103.0" title="トレンガヌ州の概略位置を地図で見る">トレンガヌ州</a>の避難者は55人でした。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/05/when-it-rains-and-floods-perak-shelters-338-evacuees-at-relief-centres-selangor-129-and-terengganu-55/246111">出典: Malay Mail（2026年12月5日）</a>
+      </article>
+    </details></section>
+            <section class="daily-category" aria-labelledby="category-1">
+              <div class="daily-category-head">
+                <h2 id="category-1">暮らしに関わる更新</h2>
+                <span>8件</span>
+              </div>
+              <div class="daily-item-list">
+
+      <article class="daily-item" id="article-1">
+        <div class="daily-item-head">
+          <span class="item-number">1</span>
+          <p class="item-category">暮らしに関わる更新</p>
+        </div>
+        <h3>シャーアラムの学校近くで深さ1.2mの陥没、道路1車線を閉鎖</h3>
+        <p class="daily-summary">12月4日（金）午後7時ごろ、シャーアラムのカンポン・ブキット・チェラカ・ジャヤ、セクションU15にあるJalan U15/46交差点で、道路の一部が陥没しました。ペタリン公共事業局（JKR）のFacebook投稿によると、陥没の深さは推定1.2mで、近くにはSekolah Agama Menengah Nurul Imanがあります。予備調査では、道路下の円形カルバートの損傷と破断が原因の可能性が示されました。午後8時30分ごろの現場確認で道路1車線への影響が確認され、その車線は通行止めとなりました。交通管理措置が実施され、残る車線を使って車両が通行でき、交通の流れは管理されていたといいます。ペタリンJKRと道路管理会社Infrasel Sdn Bhdは現場の監視と交通・安全対策を続け、速やかに補修工事を行うとしています。けが人は報告されていません。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/06/public-works-dept-12m-sinkhole-opens-up-near-school-in-shah-alam-forcing-lane-closure/246130">出典: Malay Mail（2026年12月6日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-2">
+        <div class="daily-item-head">
+          <span class="item-number">2</span>
+          <p class="item-category">暮らしに関わる更新</p>
+        </div>
+        <h3>2026年SPMの再設定日程、2027年1月11〜18日に実施</h3>
+        <p class="daily-summary">試験委員会（LP）は、2026年のマレーシア教育修了試験（SPM）の再設定日程を発表しました。試験は2027年1月11〜18日に行われ、当初の日程だった1月11〜21日から短縮されます。数学ペーパー2は1月11日、理科ペーパー1・2と物理ペーパー1は1月12日、歴史ペーパー1とビジネス・ペーパー2は1月13日、生物ペーパー1・2は1月18日に実施されます。LPは、試験の安全性と完全性を損なわず、祝日も考慮しながら、可能な限り早く試験を終えるために日程を設定したと説明しています。試験資料の機密印刷・梱包・配送、人員の任命や調整、試験会場の準備に必要な期間と、受験者が学業面・身体面・精神面で準備するための期間も考慮したとしています。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/05/new-spm-dates-are-out-maths-paper-2-kicks-off-on-jan-11-2027/246118">出典: Malay Mail（2026年12月5日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-4">
+        <div class="daily-item-head">
+          <span class="item-number">4</span>
+          <p class="item-category">暮らしに関わる更新</p>
+        </div>
+        <h3>Batik Air、スバン発着でミリなど4路線を開設</h3>
+        <p class="daily-summary">Batik Airはスバンのスルタン・アブドゥル・アジズ・シャー空港から、ミリ、シブ、バリ、インドのティルチラパリを結ぶ4路線を開設する。スバン―バリ線は2026年12月4日に就航し、週4便で運航。ミリ線とシブ線は同年12月1日に運航を開始し、それぞれ週3便となっている。スバン―ティルチラパリ線は同年12月16日に就航予定で、インド南部への直行便となる。同社のダトゥク・チャンドラン・ラマ・ムティ最高経営責任者は、路線拡充はスバン空港の潜在力への期待と、スバン空港再生計画の下での空港の変革を支援する姿勢を示すものだと述べた。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/money/2026/12/05/batik-air-adds-four-subang-routes-to-miri-sibu-bali-and-trichy/246091">出典: Malay Mail（2026年12月5日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-5">
+        <div class="daily-item-head">
+          <span class="item-number">5</span>
+          <p class="item-category">暮らしに関わる更新</p>
+        </div>
+        <h3>カーシェアのTrevo、マレーシアで新規予約を停止</h3>
+        <p class="daily-summary">8月にSocarがサービスを終了したのに続き、個人間カーシェアサービスのTrevoもマレーシアで終了に向けた対応を進めています。Trevoは12月5日から新規予約の受付を停止すると利用者に通知しました。2027年1月3日以降に開始する予約はすべてキャンセルされ、返金されます。車両オーナーへの支払いは、未払い分がすべて完了するまで通常の支払いサイクルに沿って続けるとのことです。ホスト向けのTrevo Track契約は解約され、預かり金は登録済みの決済口座に返金されます。GPS追跡機器は返却せず、保有できます。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/05/after-socar-trevo-car-sharing-platform-is-shutting-down-in-malaysia/246066">出典: Malay Mail（2026年12月5日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-6">
+        <div class="daily-item-head">
+          <span class="item-number">6</span>
+          <p class="item-category">暮らしに関わる更新</p>
+        </div>
+        <h3>SIAとマレーシア航空、KL―シンガポール間の柔軟運賃を2027年初め導入へ</h3>
+        <p class="daily-summary">シンガポール航空（SIA）とマレーシア航空は、<a class="place-link" data-place-key="kuala-lumpur" href="https://www.openstreetmap.org/?mlat=3.14&amp;mlon=101.69#map=11/3.14/101.69" title="クアラルンプールの概略位置を地図で見る">クアラルンプール</a>―シンガポール間の旅行者向けに、運賃の選択肢を広げる仕組みを開発しています。シンガポールのローレンス・ウォン首相によると、旅行予定が変わった対象旅客は、いずれかの航空会社が運航する、より早い便に変更できる内容で、2027年初めの導入を目指しています。ウォン氏は、両国間の移動の利便性を高める取り組みの一環だと説明しました。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/05/sia-malaysia-airlines-developing-enhanced-fare-option-for-kl-singapore-travellers/246063">出典: Malay Mail（2026年12月5日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-7">
+        <div class="daily-item-head">
+          <span class="item-number">7</span>
+          <p class="item-category">暮らしに関わる更新</p>
+        </div>
+        <h3>ECRL乗車券販売で公式サイトに最大4時間待ち</h3>
+        <p class="daily-summary">東海岸鉄道（ECRL）の乗車券を購入しようとした人が、公式サイトへのアクセス集中でオンライン予約システムの不具合に直面しました。ベルナマの確認では、利用者は仮想待機列に案内され、待ち時間は一時最大4時間と表示された後、徐々に短くなりました。サイトは閲覧を円滑にするためアクセス人数を調整しており、ページは自動更新されるためブラウザーを閉じないよう案内していました。ゴンバック―<a class="place-link" data-place-key="kota-bharu" href="https://www.openstreetmap.org/?mlat=6.13&amp;mlon=102.24#map=11/6.13/102.24" title="コタバルの概略位置を地図で見る">コタバル</a>線と<a class="place-link" data-place-key="kota-bharu" href="https://www.openstreetmap.org/?mlat=6.13&amp;mlon=102.24#map=11/6.13/102.24" title="コタバルの概略位置を地図で見る">コタバル</a>―ゴンバック線の一般向け乗車券販売は12月5日に始まり、商業運行は12月12日に開始予定です。運営会社のマレーシア・レール・リンク（MRL）は、公式サイトで12月5日正午から購入できると発表していました。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/05/ecrl-ticket-buyers-face-hours-long-wait-as-website-sees-surge-in-traffic/246060">出典: Malay Mail（2026年12月5日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-8">
+        <div class="daily-item-head">
+          <span class="item-number">8</span>
+          <p class="item-category">暮らしに関わる更新</p>
+        </div>
+        <h3>ガーニー・ドライブ、成木31本を撤去へ 2028年までに一方通行化</h3>
+        <p class="daily-summary">ペナン島市議会のA・ラジェンドラン市長によると、ガーニー・ドライブの全長1.9キロ区間を、市中心部へ向かう一方通行にする計画です。道路拡幅に伴い、成木31本が撤去される見通しです。市長は、今後開発されるアンダマン地区の住宅やマンション、オフィスビルにより交通量の大幅な増加が予想されるため、対応が必要だと説明しました。ペルシアラン・ガーニー区間を最大6車線に拡幅する案も検討中ですが、既存の中央分離帯を撤去するかはまだ決まっていません。全体の改造は2028年までの完了を目標としています。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/05/one-way-by-2028-up-to-six-lanes-penangs-gurney-drive-makeover-starts-with-31-mature-trees-to-come-down/246051">出典: Malay Mail（2026年12月5日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-9">
+        <div class="daily-item-head">
+          <span class="item-number">9</span>
+          <p class="item-category">暮らしに関わる更新</p>
+        </div>
+        <h3>政府退職者の最低年金を月RM1,350に引き上げ</h3>
+        <p class="daily-summary">政府はBudget 2027で最低年金額を月RM1,000からRM1,350に引き上げた。アミール・ハムザ・アジザン第2財務相によると、2026年には年金受給資格のある退職者と資格のない退役軍人を含む100万人超に、RM750の特別金融支援を提供する。アミール・ハムザ氏は、退職者の福祉には政府機関と民間部門の連携を含む、全国的で包括的な取り組みが必要だと述べた。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/05/what-govt-retirees-get-under-budget-2027-rm1350-pension-floor-and-rm750-aid/246039">出典: Malay Mail（2026年12月5日）</a>
+      </article>
+
+              </div>
+            </section>
+
+
+            <section class="daily-category" aria-labelledby="category-2">
+              <div class="daily-category-head">
+                <h2 id="category-2">社会・経済の動き</h2>
+                <span>22件</span>
+              </div>
+              <div class="daily-item-list">
+
+      <article class="daily-item" id="article-10">
+        <div class="daily-item-head">
+          <span class="item-number">10</span>
+          <p class="item-category">社会・経済の動き</p>
+        </div>
+        <h3>ペタリンジャヤ警察、未成年女子のAI生成わいせつ画像を捜査</h3>
+        <p class="daily-summary">ペタリンジャヤ警察は、未成年の少女が写ったとされるAI生成の偽わいせつ画像が拡散した疑いについて、捜査を開始した。警察は通報を受け、刑法509条と1998年通信・マルチメディア法233条に基づき捜査書類を作成したと発表。M・フシン・ソレフディン・ゾルキフリー副地区警察署長は、12月5日の声明で捜査中だと述べた。 Threadsの投稿では、10代の少年5人が複数の未成年女子の偽のヌード画像をAIで作成し、Telegramのグループで共有したと主張している。投稿は、行為が2026年4月から続いており、関係者はいずれも17歳とみられるとも述べている。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/06/pj-police-probe-alleged-ai-generated-nude-images-of-underage-girls-shared-on-telegram/246129">出典: Malay Mail（2026年12月6日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-12">
+        <div class="daily-item-head">
+          <span class="item-number">12</span>
+          <p class="item-category">社会・経済の動き</p>
+        </div>
+        <h3>SPM試験問題漏えい、警察の要請あればMCMCが技術支援へ</h3>
+        <p class="daily-summary">テオ・ニー・チン副通信相は、SPM（マレーシア教育資格試験）の試験問題漏えいをめぐる捜査で、警察から要請または指示があればマレーシア通信・マルチメディア委員会（MCMC）が支援すると述べた。支援には、事件に関与したソーシャルメディア・プラットフォームに連絡し、必要な情報を得ることが含まれる可能性がある。捜査は警察が主導し、MCMCは要請があった場合に補助的な役割を担うという。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/06/deputy-minister-mcmc-could-help-trace-digital-trail-behind-spm-exam-leaks-if-police-seek-assistance/246126">出典: Malay Mail（2026年12月6日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-13">
+        <div class="daily-item-head">
+          <span class="item-number">13</span>
+          <p class="item-category">社会・経済の動き</p>
+        </div>
+        <h3>ECRL開業に期待、トレンガヌの商店主は売上増を見込む</h3>
+        <p class="daily-summary">12月12日に開業予定の東海岸鉄道（ECRL）をめぐり、<a class="place-link" data-place-key="terengganu" href="https://www.openstreetmap.org/?mlat=5.0&amp;mlon=103.0#map=8/5.0/103.0" title="トレンガヌ州の概略位置を地図で見る">トレンガヌ州</a>の商店主、とりわけパサール・パヤンの店主らの期待が高まっている。<a class="place-link" data-place-key="klang-valley" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=101.55#map=9/3.1/101.55" title="クランバレーの概略位置を地図で見る">クランバレー</a>と東海岸の移動時間が大幅に短縮され、クアラ・トレンガヌへの日帰り旅行がしやすくなると見込まれているためだ。ベルナマ通信の調査では、名物のロソン産魚のすり身揚げ「ケロポック・レコル」などが観光客を引きつけ、運行開始後に需要が伸びると期待されている。開業前の試乗には<a class="place-link" data-place-key="putrajaya" href="https://www.openstreetmap.org/?mlat=2.93&amp;mlon=101.68#map=11/2.93/101.68" title="プトラジャヤの概略位置を地図で見る">プトラジャヤ</a>・メディア・クラブの15人が参加し、ゴンバック統合ターミナルを午前7時に出発して午前10時にクアラ・トレンガヌ駅に到着。市中心部やパサール・パヤン、ケロポック店を訪れ、午後6時に戻った。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/06/next-stop-pasar-payang-for-lekor-and-more-ecrl-has-terengganu-traders-dreaming-of-bigger-sales/246057">出典: Malay Mail（2026年12月6日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-14">
+        <div class="daily-item-head">
+          <span class="item-number">14</span>
+          <p class="item-category">社会・経済の動き</p>
+        </div>
+        <h3>年末の学校休暇でマレーシア人のタイ越境が活発に</h3>
+        <p class="daily-summary">年末の学校休暇が始まり、休暇や買い物、家族訪問のためタイへ向かうマレーシア人が増えています。ランタウ・パンジャンの出入国管理施設では、12月5日早朝からタイへ入国する車両が列をつくり、国境を越えるバイクタクシーも忙しくなっていました。<a class="place-link" data-place-key="kedah" href="https://www.openstreetmap.org/?mlat=6.1&amp;mlon=100.5#map=8/6.1/100.5" title="ケダ州の概略位置を地図で見る">ケダ州</a>アロースター出身の学生ヌル・アイン・シャワニ・アブ・バカルさん（23）は、学期休みに友人4人とハートヤイを訪れ、講義や課題で忙しかった日々を離れて過ごすと話しました。タイ旅行は初めてで、友人と新しい場所や経験を楽しむ機会だといいます。同行するモハマド・カイルル・ハイカル・モハマド・ラザリさん（23）は、アルバイトで少しずつ貯めた more than RM500 を旅費として用意したと話しています。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/05/hat-yai-here-we-come-school-break-sends-malaysians-streaming-across-the-border-for-thai-getaways/246065">出典: Malay Mail（2026年12月5日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-15">
+        <div class="daily-item-head">
+          <span class="item-number">15</span>
+          <p class="item-category">社会・経済の動き</p>
+        </div>
+        <h3>パン・ボルネオ高速道路、ラチャウの経済活性化に期待</h3>
+        <p class="daily-summary">パン・ボルネオ高速道路によるアクセス向上は、<a class="place-link" data-place-key="sarawak" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=113.0#map=7/3.1/113.0" title="サラワク州の概略位置を地図で見る">サラワク州</a>内の小さな町の経済を変える可能性があり、ラチャウもその一つとされる。第13回<a class="place-link" data-place-key="sarawak" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=113.0#map=7/3.1/113.0" title="サラワク州の概略位置を地図で見る">サラワク州</a>議会選挙を前に、住民は町の立地を生かし、収入を得る機会や地域経済を拡大できるよう期待している。ベルナマの調査では、訪問客を生かすために商業スペースを増やしてほしいという声があった。小規模商店主のキャロライン・ベレダイ・アバンさんは、州選挙で選ばれる代表者と地方当局に対応を求めた。北へ向かう訪問客が買い物や食事休憩のために立ち寄ることから、週末は特ににぎわうという。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/05/stopover-town-big-hopes-sarawaks-lachau-eyes-a-boost-from-the-pan-borneo-highway/246062">出典: Malay Mail（2026年12月5日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-16">
+        <div class="daily-item-head">
+          <span class="item-number">16</span>
+          <p class="item-category">社会・経済の動き</p>
+        </div>
+        <h3><a class="place-link" data-place-key="sarawak" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=113.0#map=7/3.1/113.0" title="サラワク州の概略位置を地図で見る">サラワク州</a>のインド系住民5,100人、寺院や祭りで文化継承</h3>
+        <p class="daily-summary"><a class="place-link" data-place-key="sarawak" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=113.0#map=7/3.1/113.0" title="サラワク州の概略位置を地図で見る">サラワク州</a>のインド系住民は約5,100人で、人口254万人の同州の約0.2％を占める。寺院や祭り、タミル語の授業を通じて文化を受け継いでいる。マレーシア統計局によると、2026年時点で多くは<a class="place-link" data-place-key="kuching" href="https://www.openstreetmap.org/?mlat=1.55&amp;mlon=110.35#map=11/1.55/110.35" title="クチンの概略位置を地図で見る">クチン</a>に暮らし、ミリやシブにも小規模なコミュニティがある。<a class="place-link" data-place-key="kuching" href="https://www.openstreetmap.org/?mlat=1.55&amp;mlon=110.35#map=11/1.55/110.35" title="クチンの概略位置を地図で見る">クチン</a>・ヒンドゥー寺院協会の会長で、69歳のV・サフンダララジュ氏は、伝統を次世代へ伝えながら、<a class="place-link" data-place-key="sarawak" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=113.0#map=7/3.1/113.0" title="サラワク州の概略位置を地図で見る">サラワク州</a>の多文化環境の中で暮らしていると語った。同氏は市内のスリ・スリニヴァサガル・カーリアマン寺院と、歴史あるマタン山のスリ・マハ・マリアマン寺院を管理している。記事によると、同州のインド系住民の祖先は1867年ごろ、ブルック時代に茶やコーヒーの農園で働くため、南インドやスリランカから直接渡ってきた。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/05/temples-festivals-tamil-classes-how-sarawaks-5100-indians-keep-their-heritage-alive/246033">出典: Malay Mail（2026年12月5日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-17">
+        <div class="daily-item-head">
+          <span class="item-number">17</span>
+          <p class="item-category">社会・経済の動き</p>
+        </div>
+        <h3>ECRL乗車券の購入に待機列、Khairul Amingも並ぶ</h3>
+        <p class="daily-summary">12月5日、東海岸鉄道（ECRL）の乗車券を求めて購入希望者がオンラインに集まり、Khairul Amingも仮想待機列に並んだ。SNSでは、待ち時間が45分から1時間超に及んだとの投稿があった。ThreadsのRazlan Saifuddinは、当初は待ち時間が1時間超と表示されたものの、45分以内にサイトのメインページへ進めたと説明。閲覧やページ更新は滞りなく、登録も比較的簡単だったとし、支払い方法にはカード、オンラインバンキング、QRコードがあり、予約内容はすぐに印刷でき、メールでも受け取れると述べた。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/05/not-even-khairul-aming-is-spared-the-virtual-queue-as-malaysians-rush-for-ecrl-tickets/246123">出典: Malay Mail（2026年12月5日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-18">
+        <div class="daily-item-head">
+          <span class="item-number">18</span>
+          <p class="item-category">社会・経済の動き</p>
+        </div>
+        <h3><a class="place-link" data-place-key="perak" href="https://www.openstreetmap.org/?mlat=4.8&amp;mlon=101.1#map=8/4.8/101.1" title="ペラ州の概略位置を地図で見る">ペラ州</a>の漁業従事者にRM11.981 millionの支援・奨励金</h3>
+        <p class="daily-summary">政府は、<a class="place-link" data-place-key="perak" href="https://www.openstreetmap.org/?mlat=4.8&amp;mlon=101.1#map=8/4.8/101.1" title="ペラ州の概略位置を地図で見る">ペラ州</a>の漁業従事者の福祉と地域社会の社会経済的地位の向上に向け、RM11.981 millionの支援・奨励金を承認した。アンワル首相によると、農業・食料安全保障省とマレーシア漁業開発庁を通じて支給される。内訳は、漁業従事者向け生活費手当がRM11.07 million、所得向上プログラムと漁具支援がRM450,000、自然災害・福祉支援制度がRM231,320、漁業従事者向け特別住宅事業がRM228,000。アンワル首相は12月5日、セリ・マンジュン近郊で開かれた「2026 <a class="place-link" data-place-key="perak" href="https://www.openstreetmap.org/?mlat=4.8&amp;mlon=101.1#map=8/4.8/101.1" title="ペラ州の概略位置を地図で見る">Perak</a> Yakin Madani Programme」で式典を執り行った。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/05/perak-fishermen-to-get-nearly-rm12m-in-aid-and-incentives/246122">出典: Malay Mail（2026年12月5日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-19">
+        <div class="daily-item-head">
+          <span class="item-number">19</span>
+          <p class="item-category">社会・経済の動き</p>
+        </div>
+        <h3>SPM試験問題漏えい、捜査書類を法務長官室に送付 起訴近くか</h3>
+        <p class="daily-summary">SPM（マレーシア教育資格試験）の問題漏えいをめぐり、3人が関与した捜査の書類が法務長官室（AGC）に送られたと、サイフディン・ナスティオン・イスマイル内相が12月5日に述べた。内相は、起訴は近く行われるとの見通しを示した。警察は拘束した3人のほか、20人から事情聴取を行ったという。警察は引き続き証拠を調べており、電子機器から抽出したデータや監視カメラ映像の鑑定結果などによっては、追加の逮捕もあり得るとしている。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/05/spm-leak-investigation-papers-sent-to-agc-charges-expected-soon-says-home-minister/246120">出典: Malay Mail（2026年12月5日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-21">
+        <div class="daily-item-head">
+          <span class="item-number">21</span>
+          <p class="item-category">社会・経済の動き</p>
+        </div>
+        <h3>MH370捜索、Ocean Infinityが12月6日に再開予定 遺族に期待</h3>
+        <p class="daily-summary">消息を絶ってから約12年となるマレーシア航空MH370便について、深海探査会社Ocean Infinityは2026年12月6日にインド洋で捜索を再開する予定です。乗員の妻Nurlaila Ngahは、MAS Family Support Centreから再開予定を知らせるメールを受け取ったと説明。捜索再開を前向きな動きと受け止め、機体の残骸が見つかれば長年の疑問に答えが得られると期待し、捜索が順調に進み成果が出ることを願っています。乗客の娘Grace Subathirai Nathanも再開決定を歓迎しました。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/05/twelve-years-and-counting-ocean-infinity-to-resume-mh370-search-tomorrow-families-hope-for-answers/246113">出典: Malay Mail（2026年12月5日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-22">
+        <div class="daily-item-head">
+          <span class="item-number">22</span>
+          <p class="item-category">社会・経済の動き</p>
+        </div>
+        <h3>リンギット、来週は対米ドルでRM4.20を試す可能性</h3>
+        <p class="daily-summary">リンギットは、12月8〜9日の米連邦公開市場委員会（FOMC）で利上げが見込まれるなか、来週も対米ドルで軟調に推移する見通しです。Bank Muamalat Malaysiaのチーフエコノミスト、モハド・アフザニザム・アブドゥル・ラシッド氏はベルナマに対し、米経済の底堅さを示す指標が利上げ観測を支えるとして、リンギットは対米ドルでRM4.16〜RM4.20前後で取引されるとの見方を示しました。市場参加者は来週、米国の輸出入統計や消費者物価指数、新規失業保険申請件数にも注目するとみられます。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/money/2026/12/05/ringgit-could-test-rm420-against-us-dollar-next-week-as-fed-decision-looms/246098">出典: Malay Mail（2026年12月5日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-23">
+        <div class="daily-item-head">
+          <span class="item-number">23</span>
+          <p class="item-category">社会・経済の動き</p>
+        </div>
+        <h3>米経済指標とFRB判断を前に、マレーシア株は慎重な展開か</h3>
+        <p class="daily-summary">投資家が米国の主要経済指標と連邦準備制度理事会（FRB）の金融政策判断を見極めるため、Bursa Malaysiaは来週、慎重な取引になると予想されています。Rakuten Tradeの株式調査担当副社長、Thong Pak Leng氏は、米雇用統計が世界の株式市場の方向を左右する可能性があると述べました。投資家は水曜日のFRBの金利判断に続き、木曜日の米インフレ指標にも注目するとしています。同氏は、外部環境を踏まえて業績改善が見込まれ、株価評価に魅力のある企業を選別する姿勢が必要だと指摘。最近の買いの勢いの弱まりを受け、FBM KLCIは来週1,570～1,600の範囲で推移し、1,600が当面の上値抵抗線になるとの見通しを示しました。FBM KLCIは金曜日までの1週間で6.83ポイント下落し、1,582.41となりました。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/money/2026/12/05/bursa-malaysia-likely-to-tread-cautiously-next-week-as-global-monetary-policy-takes-centre-stage/246099">出典: Malay Mail（2026年12月5日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-26">
+        <div class="daily-item-head">
+          <span class="item-number">26</span>
+          <p class="item-category">社会・経済の動き</p>
+        </div>
+        <h3>ファーミ氏、自治体のMySiren登録を進め洪水警報迅速化へ</h3>
+        <p class="daily-summary">通信相のファーミ・ファジル氏は、洪水などの災害時にMySirenを通じて情報を迅速に伝えるには、自治体との連携が不可欠だと述べた。自治体にシステムへのアクセス権を付与する手続きは現在進行中で、利用できるようになれば住民へ速やかに通知を送れるという。通信・マルチメディア委員会、国家災害管理庁、自治体との会合を経て、現在は自治体の登録段階にある。MySirenは通信塔を使い、それぞれの塔のカバーエリア内にいる利用者へメッセージを送る緊急警報システム。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/05/flood-alerts-faster-fahmi-says-councils-are-being-plugged-into-mysiren/246102">出典: Malay Mail（2026年12月5日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-28">
+        <div class="daily-item-head">
+          <span class="item-number">28</span>
+          <p class="item-category">社会・経済の動き</p>
+        </div>
+        <h3><a class="place-link" data-place-key="sarawak" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=113.0#map=7/3.1/113.0" title="サラワク州の概略位置を地図で見る">サラワク州</a>選、29議席が無投票で決まり投票率に注目</h3>
+        <p class="daily-summary">第13回<a class="place-link" data-place-key="sarawak" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=113.0#map=7/3.1/113.0" title="サラワク州の概略位置を地図で見る">サラワク州</a>議会選挙の選挙運動は、12月5日に2週目に入りました。<a class="place-link" data-place-key="kuching" href="https://www.openstreetmap.org/?mlat=1.55&amp;mlon=110.35#map=11/1.55/110.35" title="クチンの概略位置を地図で見る">クチン</a>では選挙の熱気は比較的低く、旗やポスターを掲げる動きも目立たず、対面での活動も穏やかなペースだったといいます。候補者は戸別訪問や地域住民との会合、主に夕方の集会、SNSなどを通じて有権者に働きかけています。現職や元議員は、再び信任を得ようと在任中の実績をアピールしています。州議会82議席のうち29議席は、立候補届出日にガブンガン・パルティ・サラワク（GPS）が無投票で確保しており、今回の選挙では投票率にも関心が集まっています。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/05/sarawak-polls-with-29-seats-already-decided-attention-turns-to-voter-turnout/246089">出典: Malay Mail（2026年12月5日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-29">
+        <div class="daily-item-head">
+          <span class="item-number">29</span>
+          <p class="item-category">社会・経済の動き</p>
+        </div>
+        <h3>SARA支援金、RM200mが未使用 利用期限は12月31日</h3>
+        <p class="daily-summary">SARA for Allの支援金は引き換え率が98％に達したものの、約RM200 millionが未使用で、受給者は2026年12月31日の期限まで利用できます。財務相第2大臣のAmir Hamzah Azizan氏によると、これまでに利用された支援額はRM1.98 billionで、年末にかけて引き換え率はさらに上がる見通しです。期限後に使われなかった分は、昨年と同様に国民のためになる他の事業に充てると同氏は述べました。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/05/rm200m-in-sara-aid-remains-unspent-have-you-used-your-rm100/246083">出典: Malay Mail（2026年12月5日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-32">
+        <div class="daily-item-head">
+          <span class="item-number">32</span>
+          <p class="item-category">社会・経済の動き</p>
+        </div>
+        <h3>マレーシアとシンガポール、原子力安全の協力覚書を締結</h3>
+        <p class="daily-summary">マレーシア原子力庁（Atom Malaysia）とシンガポール国家環境庁（NEA）は、原子力安全と放射線防護に関する協力覚書を交わしました。両国が長期的なエネルギー需要における原子力の役割を検討するなか、覚書には技術情報の交換や、放射線防護、原子力安全、セキュリティ、保障措置での協力が盛り込まれています。アンワル首相とシンガポールのローレンス・ウォン首相は、民生用原子力技術を含む科学技術分野での協力拡大も探ることで合意したと、2026年12月5日の共同声明で発表しました。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/05/malaysia-singapore-exchange-nuclear-safety-pact-as-both-weigh-nuclear-power-options-say-anwar-and-wong/246077">出典: Malay Mail（2026年12月5日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-33">
+        <div class="daily-item-head">
+          <span class="item-number">33</span>
+          <p class="item-category">社会・経済の動き</p>
+        </div>
+        <h3>ジョホール・シンガポール経済特区、次段階へ 承認投資RM88.83b</h3>
+        <p class="daily-summary">マレーシアとシンガポールは、ジョホール・シンガポール特別経済区（JS-SEZ）の次段階に向け、開発計画の策定や、対象となる外国人専門職の国境を越えた移動を円滑にする取り組みを進めています。アンワル首相とシンガポールのローレンス・ウォン首相は、12月5日に発表した共同声明で経済特区の進展を歓迎し、JS-SEZのブループリント発表に期待を示しました。ブループリントには、長期ビジョン、戦略的機会、実施ロードマップが盛り込まれる予定です。マレーシア投資開発庁（Mida）の管轄下で承認された投資額は、2025年1月から2026年6月までにRM88.83 billionで、このうちRM40.3 billion（約45％）は実施済みです。承認されたプロジェクトには、実施済みプロジェクト分の12,796人を含む、28,755人分の雇用機会が見込まれるとしています。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/05/with-rm8883b-in-approved-investments-anwar-and-wong-eye-next-phase-of-johor-singapore-special-economic-zone/246074">出典: Malay Mail（2026年12月5日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-34">
+        <div class="daily-item-head">
+          <span class="item-number">34</span>
+          <p class="item-category">社会・経済の動き</p>
+        </div>
+        <h3>マレーシアとシンガポール、ジョホール海峡の境界座標更新で合意</h3>
+        <p class="daily-summary">マレーシアとシンガポールは、ジョホール海峡の領海境界の地理座標を更新する補足協定に署名した。両国の首相、アンワル・イブラヒム氏とローレンス・ウォン氏が、<a class="place-link" data-place-key="perak" href="https://www.openstreetmap.org/?mlat=4.8&amp;mlon=101.1#map=8/4.8/101.1" title="ペラ州の概略位置を地図で見る">ペラ州</a>タンブンで開かれた第13回マレーシア・シンガポール首脳会談後の共同声明で発表した。更新は、1995年の二国間協定に基づく技術作業を経て行われ、境界の座標を旧測地系の「Revised Kertau Datum」から、国際的に認められ、GPSやデジタル地図の基盤となる「WGS84」に移す。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/05/malaysia-singapore-update-johor-strait-boundary-coordinates-in-new-pact-say-anwar-and-wong/246072">出典: Malay Mail（2026年12月5日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-35">
+        <div class="daily-item-head">
+          <span class="item-number">35</span>
+          <p class="item-category">社会・経済の動き</p>
+        </div>
+        <h3>JB・シンガポールRTS、2027年2月の開業へ前進</h3>
+        <p class="daily-summary"><a class="place-link" data-place-key="johor-bahru" href="https://www.openstreetmap.org/?mlat=1.49&amp;mlon=103.76#map=11/1.49/103.76" title="ジョホールバルの概略位置を地図で見る">ジョホールバル</a>とシンガポールを結ぶ高速輸送システム（RTS）リンクは、2027年2月の旅客サービス開始が見込まれています。アンワル首相とシンガポールのローレンス・ウォン首相が2026年12月5日に発表した共同声明によると、両国のインフラ工事は大部分が完了し、鉄道の運行に必要な国内法も施行されました。残る試験・試運転が問題なく完了することが、運行開始の条件です。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/05/jb-singapore-rts-link-clears-key-hurdles-ahead-of-expected-february-2027-opening-say-anwar-and-wong/246071">出典: Malay Mail（2026年12月5日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-37">
+        <div class="daily-item-head">
+          <span class="item-number">37</span>
+          <p class="item-category">社会・経済の動き</p>
+        </div>
+        <h3>SPM問題用紙漏えい事件、拘束中の3人の勾留を12月8日まで延長</h3>
+        <p class="daily-summary">2026年のマレーシア教育修了試験（SPM）の問題用紙漏えいをめぐり、拘束されている3人の勾留が12月6日から8日までの3日間延長された。捜査を進めるための措置で、<a class="place-link" data-place-key="ipoh" href="https://www.openstreetmap.org/?mlat=4.6&amp;mlon=101.09#map=11/4.6/101.09" title="イポーの概略位置を地図で見る">イポー</a>警察のモハマド・サジダン・アブドゥル・スコル署長代行が明らかにした。<a class="place-link" data-place-key="perak" href="https://www.openstreetmap.org/?mlat=4.8&amp;mlon=101.1#map=8/4.8/101.1" title="ペラ州の概略位置を地図で見る">ペラ州</a>警察本部長は12月4日、捜査書類を検事総長室に送付したと説明。23人から事情を聴き、なお更新・確認が必要な情報があるとしていた。3人は教師1人とSPM試験会場の監督者2人で、12月2日に逮捕された。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/05/remand-for-trio-in-spm-paper-leak-case-extended-until-dec-8/246056">出典: Malay Mail（2026年12月5日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-39">
+        <div class="daily-item-head">
+          <span class="item-number">39</span>
+          <p class="item-category">社会・経済の動き</p>
+        </div>
+        <h3>ウッドランズ問題は解決、RTSリンクは27年2月末以降開業見込みとアンワル首相</h3>
+        <p class="daily-summary">アンワル首相は、マレーシアとシンガポールがウッドランズを巡る問題を解決し、長年の懸案事項の解決に向けて着実に進展していると述べた。両国は海上境界、空域管理、交通接続などについて協議し、互いの国益を守りながら友好的に懸案を解決する方針を確認したという。ジョホール・シンガポール経済特区は2027年1月または2月の立ち上げが見込まれる。<a class="place-link" data-place-key="johor-bahru" href="https://www.openstreetmap.org/?mlat=1.49&amp;mlon=103.76#map=11/1.49/103.76" title="ジョホールバルの概略位置を地図で見る">ジョホールバル</a>・シンガポールRTSリンクは、専門家の評価を条件に、2027年2月末まで、または少し後の運行開始が見込まれるとアンワル首相は述べた。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/05/woodlands-settled-rts-link-expected-to-open-by-end-feb-2027-or-slightly-later-says-anwar/246043">出典: Malay Mail（2026年12月5日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-40">
+        <div class="daily-item-head">
+          <span class="item-number">40</span>
+          <p class="item-category">社会・経済の動き</p>
+        </div>
+        <h3>アミル・ハムザ氏、KWAPは年金受給者と政府をつなぐ役割</h3>
+        <p class="daily-summary">アミル・ハムザ第2財務相は、KWAPは政府の年金債務管理を支援する基金にとどまらず、年金受給者と政府をつなぐ役割も担うと述べました。12月5日に開かれた「MyPesara Carnival 2026」は、年金受給者が政府機関や民間団体から、退職後のニーズに応じた情報やサービスを得る機会を提供したといいます。また、参加機関や協力団体が専門知識を共有し、年金受給者の暮らしの向上を目指すサービスを提供する場にもなったと説明しました。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/05/amir-hamzah-kwap-is-not-just-a-pension-fund-but-pensioners-link-to-the-govt/246042">出典: Malay Mail（2026年12月5日）</a>
+      </article>
+
+              </div>
+            </section>
+            <section class="statement-group" aria-labelledby="statement-heading"><div class="statement-heading"><h2 id="statement-heading">政治・行政の発言</h2><span>10件</span></div><details class="statement-story"><summary><span>サラワク州選でティオン氏、イバン票は金で買えるとの見方を批判</span></summary>
+      <article class="daily-item" id="article-11">
+        <div class="daily-item-head">
+          <span class="item-number">11</span>
+          <p class="item-category">社会・経済の動き</p>
+        </div>
+        <h3><a class="place-link" data-place-key="sarawak" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=113.0#map=7/3.1/113.0" title="サラワク州の概略位置を地図で見る">サラワク州</a>選でティオン氏、イバン票は金で買えるとの見方を批判</h3>
+        <p class="daily-summary">進歩民主党（PDP）のティオン・キンシン党首は、イバン人社会で票を買おうとする行為を警告し、金で票を動かせるとみなすのは誤りだと述べました。こうした行為は選挙の公正さを損ない、コミュニティーの尊厳を傷つけるとして、汚職対策では選挙不正にも取り組むべきで、票の買収は決して容認できないと訴えました。また、企業関係者が裏で関与している可能性にも言及しましたが、得た情報はまだ確認されていないとしています。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/06/sarawak-polls-tiong-king-sing-hits-out-at-perception-that-iban-votes-can-be-bought-with-money/246127">出典: Malay Mail（2026年12月6日）</a>
+      </article>
+    </details><details class="statement-story"><summary><span>ザヒド副首相、中堅国は信頼構築で世界秩序に貢献できると発言</span></summary>
+      <article class="daily-item" id="article-20">
+        <div class="daily-item-head">
+          <span class="item-number">20</span>
+          <p class="item-category">社会・経済の動き</p>
+        </div>
+        <h3>ザヒド副首相、中堅国は信頼構築で世界秩序に貢献できると発言</h3>
+        <p class="daily-summary">アハマド・ザヒド・ハミディ副首相は12月5日、ドーハ・フォーラム2026に合わせて開かれた円卓会議で、マレーシアは中堅国が意見の違いを越えて信頼を築き、分断を招く問題でも協力することで、世界秩序の形成により大きな役割を果たすことを期待していると述べました。各国が自国の見解を聞いてもらえ、合意が守られると分かれば、意見が分かれる問題でも協力しやすくなると説明しました。ASEANの経験を引き合いに、戦略的な見解が異なっていても各国は協力できるとし、中堅国が海上交通路の安全確保、サプライチェーンの多様化、エネルギー・食料安全保障の強化、連結性の向上に向けて連携できると述べました。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/05/middle-powers-like-malaysia-matter-because-they-help-build-trust-zahid-says-at-doha-forum-roundtable/246116">出典: Malay Mail（2026年12月5日）</a>
+      </article>
+    </details><details class="statement-story"><summary><span>資金規模RM1.3bに、テクンへ新規起業家の発掘を要請</span></summary>
+      <article class="daily-item" id="article-24">
+        <div class="daily-item-head">
+          <span class="item-number">24</span>
+          <p class="item-category">社会・経済の動き</p>
+        </div>
+        <h3>資金規模RM1.3bに、テクンへ新規起業家の発掘を要請</h3>
+        <p class="daily-summary">起業家・協同組合開発相のスティーブン・シム氏は、テクン・ナショナルに新たな起業家の発掘にも力を入れるよう求めた。2026年11月時点で、同機関は全国の起業家4万5,000人にRM1.13 billionの融資を承認し、そのうち2万1,000人が新規受益者だった。シム氏によると、受給者のほぼ半数は同機関から初めて融資を受ける人で、支援が同じ起業家に偏らず、より多くの人に届くことを目指している。記事の見出しは、資金規模がRM1.3bに増えるとしている。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/05/same-faces-same-loans-minister-wants-tekun-nasional-to-find-new-entrepreneurs-too-as-funding-rises-to-rm13b/246107">出典: Malay Mail（2026年12月5日）</a>
+      </article>
+    </details><details class="statement-more"><summary>関連ニュースをさらに読む 7件</summary><details class="statement-story"><summary><span>SPM試験問題の流出、アンワル首相「深く遺憾」</span></summary>
+      <article class="daily-item" id="article-25">
+        <div class="daily-item-head">
+          <span class="item-number">25</span>
+          <p class="item-category">社会・経済の動き</p>
+        </div>
+        <h3>SPM試験問題の流出、アンワル首相「深く遺憾」</h3>
+        <p class="daily-summary">アンワル首相は、公務部門で信頼を裏切る最近の事案に失望と悲しみを表明しました。<a class="place-link" data-place-key="ipoh" href="https://www.openstreetmap.org/?mlat=4.6&amp;mlon=101.09#map=11/4.6/101.09" title="イポーの概略位置を地図で見る">イポー</a>で起きたSPM試験問題の流出では、試験問題保管庫へのアクセスを守る立場にあった人物が関与し、影響を受けた科目を受験した候補者は再受験を余儀なくされたと述べました。首相はまた、マレーシア空軍の航空機が麻薬の密輸に使われたとの発覚や、国境・入国地点の一部の執行担当者をめぐる漏洩や汚職の問題についても、失望と恥ずかしさを示しました。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/05/spm-leak-by-trusted-insiders-is-deeply-regrettable-says-anwar/246103">出典: Malay Mail（2026年12月5日）</a>
+      </article>
+    </details><details class="statement-story"><summary><span>アミル・ハムザ氏、上院議員任期終了の12月11日まで職務に専念</span></summary>
+      <article class="daily-item" id="article-27">
+        <div class="daily-item-head">
+          <span class="item-number">27</span>
+          <p class="item-category">社会・経済の動き</p>
+        </div>
+        <h3>アミル・ハムザ氏、上院議員任期終了の12月11日まで職務に専念</h3>
+        <p class="daily-summary">第2財務相のアミル・ハムザ・アジザン氏は、上院議員としての1期目が2026年12月11日に終わるまで、担当業務を完了させることに専念すると述べた。任期延長の可能性など、今後についての憶測には応じず、任期終了後に検討するとしている。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/05/amir-hamzah-says-focusing-on-the-job-until-senator-term-ends-on-dec-11-no-speculation-on-whats-next/246090">出典: Malay Mail（2026年12月5日）</a>
+      </article>
+    </details><details class="statement-story"><summary><span>マレーシアとシンガポール、環境・教育などの協力強化を確認</span></summary>
+      <article class="daily-item" id="article-30">
+        <div class="daily-item-head">
+          <span class="item-number">30</span>
+          <p class="item-category">社会・経済の動き</p>
+        </div>
+        <h3>マレーシアとシンガポール、環境・教育などの協力強化を確認</h3>
+        <p class="daily-summary">マレーシアのアンワル・イブラヒム首相とシンガポールのローレンス・ウォン首相は、12月5日の第13回マレーシア・シンガポール首脳会談後の共同声明で、環境の持続可能性、教育、社会開発での二国間協力を強化する方針を改めて確認しました。両首脳は、シンガポールが<a class="place-link" data-place-key="sabah" href="https://www.openstreetmap.org/?mlat=5.6&amp;mlon=116.5#map=7/5.6/116.5" title="サバ州の概略位置を地図で見る">サバ州</a>と<a class="place-link" data-place-key="sarawak" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=113.0#map=7/3.1/113.0" title="サラワク州の概略位置を地図で見る">サラワク州</a>に領事館を設置する取り組みの進展も歓迎しました。また、越境炭素回収・貯留（CCS）に関する協定のほか、ハラール認証・表示の相互承認とサプライチェーンの強靭化に関する覚書について、両国は協議を続けています。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/05/climate-classrooms-and-communities-malaysia-and-singapore-chart-closer-cooperation/246081">出典: Malay Mail（2026年12月5日）</a>
+      </article>
+    </details><details class="statement-story"><summary><span>シンガポール、2027年にサバ州とサラワク州で領事館開設へ</span></summary>
+      <article class="daily-item" id="article-31">
+        <div class="daily-item-head">
+          <span class="item-number">31</span>
+          <p class="item-category">社会・経済の動き</p>
+        </div>
+        <h3>シンガポール、2027年に<a class="place-link" data-place-key="sabah" href="https://www.openstreetmap.org/?mlat=5.6&amp;mlon=116.5#map=7/5.6/116.5" title="サバ州の概略位置を地図で見る">サバ州</a>と<a class="place-link" data-place-key="sarawak" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=113.0#map=7/3.1/113.0" title="サラワク州の概略位置を地図で見る">サラワク州</a>で領事館開設へ</h3>
+        <p class="daily-summary">シンガポールのローレンス・ウォン首相は、<a class="place-link" data-place-key="sabah" href="https://www.openstreetmap.org/?mlat=5.6&amp;mlon=116.5#map=7/5.6/116.5" title="サバ州の概略位置を地図で見る">サバ州</a>と<a class="place-link" data-place-key="sarawak" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=113.0#map=7/3.1/113.0" title="サラワク州の概略位置を地図で見る">サラワク州</a>に2027年、シンガポール領事館を開設する見通しを示した。アンワル首相との共同記者会見で明らかにしたもので、両首脳は共同声明で、領事館の設置に向けた進展を歓迎。外交や観光、経済面での結びつきを強めるとともに、両州政府や地域社会との連携を深めるとしている。シンガポールは東マレーシアとの航空便も拡充している。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/05/singapore-expects-to-open-sabah-sarawak-consulates-in-2027-as-air-links-expand-says-pm-lawrence-wong/246078">出典: Malay Mail（2026年12月5日）</a>
+      </article>
+    </details><details class="statement-story"><summary><span>マレーシアとシンガポール、関税・半導体規制への共同対応を探る</span></summary>
+      <article class="daily-item" id="article-36">
+        <div class="daily-item-head">
+          <span class="item-number">36</span>
+          <p class="item-category">社会・経済の動き</p>
+        </div>
+        <h3>マレーシアとシンガポール、関税・半導体規制への共同対応を探る</h3>
+        <p class="daily-summary">アンワル首相は12月5日、世界的に貿易障壁が強まり、関税や半導体規制が課されるなか、マレーシアとシンガポールは情報交換を続け、可能であれば共同戦略を探ると述べた。両国は自由貿易を支持し、一方的な決定に反対する一方、現状を踏まえて連携し、それぞれの経済への影響を抑える必要があるという。マレーシアも半導体・チップの拠点となっているとして、シンガポールのローレンス・ウォン首相が同国のチップ製造業者と対話を試みたのと同様に、マレーシアも製造業者の話を聞き、影響を和らげる方法を探る考えを示した。両国の投資・貿易・産業担当省と財務省が緊密に連携するという。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/05/anwar-malaysia-singapore-to-compare-notes-on-tariffs-semiconductor-restrictions/246069">出典: Malay Mail（2026年12月5日）</a>
+      </article>
+    </details><details class="statement-story"><summary><span>マレーシア、2027年にパーム油の市場アクセス拡大目指す</span></summary>
+      <article class="daily-item" id="article-38">
+        <div class="daily-item-head">
+          <span class="item-number">38</span>
+          <p class="item-category">社会・経済の動き</p>
+        </div>
+        <h3>マレーシア、2027年にパーム油の市場アクセス拡大目指す</h3>
+        <p class="daily-summary">マレーシアは2027年にパーム油生産国評議会（CPOPC）の議長国となり、小規模農家の利益を守りながら、パーム油の国際市場へのアクセス拡大を目指す。ノライニ・アフマド農園・商品相は、生産国が貿易や持続可能性の基準をめぐる協議に初期段階から参加する必要があると述べた。加盟国と共通の立場をまとめ、データや研究成果を基に貿易相手国と協議する方針で、マレーシア持続可能なパーム油（MSPO）認証など各国の制度について、国際的な認知を広げることも優先課題に挙げた。マレーシアの議長任期は、2027年1月1日に始まる。ノライニ氏はまた、EU森林破壊規則（EUDR）について、既存の追跡データや認証制度をめぐり、欧州連合（EU）との対話を続けると述べた。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/money/2026/12/05/malaysia-to-push-for-wider-palm-oil-market-access-as-it-takes-global-producers-council-chair-in-2027/246046">出典: Malay Mail（2026年12月5日）</a>
+      </article>
+    </details><details class="statement-story"><summary><span>アンワル首相、シンガポールとの海上境界協議で国益守る姿勢</span></summary>
+      <article class="daily-item" id="article-41">
+        <div class="daily-item-head">
+          <span class="item-number">41</span>
+          <p class="item-category">社会・経済の動き</p>
+        </div>
+        <h3>アンワル首相、シンガポールとの海上境界協議で国益守る姿勢</h3>
+        <p class="daily-summary">アンワル首相は12月5日、シンガポールとの海上境界問題について、マレーシアは国益を守る姿勢を維持しつつ、建設的な解決に向けて協議を実りあるものにする必要があると述べた。国境問題は複雑で、敏感または意見が対立する場合もあるとしたうえで、マレーシアは自国の利益を守りながら、相手の意見に耳を傾け、解決策を話し合う考えを示した。発言は、タンブンで開かれた第13回マレーシア・シンガポール首脳会談に合わせた、ローレンス・ウォン首相との共同記者会見で行われた。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/05/anwar-malaysia-will-stand-firm-on-singapore-border-issues-but-talks-must-stay-productive/246030">出典: Malay Mail（2026年12月5日）</a>
+      </article>
+    </details></details></section>
+
+  </main>
+  <a class="back-to-top" href="#page-top" aria-label="ページの先頭へ戻る" title="ページの先頭へ戻る" hidden><span aria-hidden="true">↑</span></a>
+  <script src="./daily-page.js" defer></script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous" defer></script>
+<script src="./location-map.js" defer></script>
+</body>
+</html>
