@@ -1,6 +1,6 @@
 {
   "schemaVersion": "meta-ads-personal-feed-state/v5",
-  "updatedAt": "2026-12-04T08:57:06Z",
+  "updatedAt": "2026-12-08T05:07:07Z",
   "sources": {
     "meta-product-news-rss": {
       "relevanceRevision": "meta-ads-lanes-v1",
@@ -1121,7 +1121,7 @@
           ],
           "fingerprint": "37c9fe7686b0a7083c37639fa74bbb69f3bf42280b4fc41cf5e56352607c98af",
           "firstObservedAt": "2026-10-15T19:54:50Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "37c9fe7686b0a7083c37639fa74bbb69f3bf42280b4fc41cf5e56352607c98af",
@@ -1259,7 +1259,7 @@
           ],
           "fingerprint": "2e93b8e8311c3f32ea128b2aca39f058b1c1015b5fa128b49ece07ebd6524cba",
           "firstObservedAt": "2026-10-27T12:55:38Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "2e93b8e8311c3f32ea128b2aca39f058b1c1015b5fa128b49ece07ebd6524cba",
@@ -1328,7 +1328,7 @@
           ],
           "fingerprint": "d04eda5bc8b0d1612863ca51f85a8e55c27a4c8b79839bb1d9947863d093a9f5",
           "firstObservedAt": "2026-11-05T22:04:36Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "d04eda5bc8b0d1612863ca51f85a8e55c27a4c8b79839bb1d9947863d093a9f5",
@@ -1397,7 +1397,7 @@
           ],
           "fingerprint": "4a58572ffe672198587dd52569d21380d143af9cc1b456ea0cb712359c6733f7",
           "firstObservedAt": "2026-11-05T22:04:36Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "4a58572ffe672198587dd52569d21380d143af9cc1b456ea0cb712359c6733f7",
@@ -1466,7 +1466,7 @@
           ],
           "fingerprint": "20e0f10a25f66e1304915af0c773507fbdf9d2246c02593f4e9a1eb0e3fb978a",
           "firstObservedAt": "2026-11-10T00:17:31Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "20e0f10a25f66e1304915af0c773507fbdf9d2246c02593f4e9a1eb0e3fb978a",
@@ -1535,7 +1535,7 @@
           ],
           "fingerprint": "57af0f4300593fb53bfcedb110f54b8358f33641fe06d8f505da81853a1b6d9e",
           "firstObservedAt": "2026-11-20T11:15:00Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "57af0f4300593fb53bfcedb110f54b8358f33641fe06d8f505da81853a1b6d9e",
@@ -1604,7 +1604,7 @@
           ],
           "fingerprint": "7a88a7ca147fe9dc0d80c2967cb4d2a0deabe4c70ba0b07bf7e9a5e32d2be1f8",
           "firstObservedAt": "2026-12-04T08:57:06Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "7a88a7ca147fe9dc0d80c2967cb4d2a0deabe4c70ba0b07bf7e9a5e32d2be1f8",
@@ -1673,7 +1673,7 @@
           ],
           "fingerprint": "6b4266ac874095974507c3778cb46b6873f6dfc535348247539c1be9bd5dbad4",
           "firstObservedAt": "2026-12-04T08:57:06Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "6b4266ac874095974507c3778cb46b6873f6dfc535348247539c1be9bd5dbad4",
@@ -1742,7 +1742,7 @@
           ],
           "fingerprint": "841f4a969a403265585f50213706944bb33456b28a835ebc42a97c325919a783",
           "firstObservedAt": "2026-12-04T08:57:06Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "841f4a969a403265585f50213706944bb33456b28a835ebc42a97c325919a783",
@@ -1767,6 +1767,75 @@
                     "status": "missing",
                     "value": null,
                     "inputHash": "cc05c88045f66b20edab048cf1bba28a39eee6c2d0aa99c058667c6d1e97faca",
+                    "generatedAt": null,
+                    "reviewedAt": null
+                  }
+                }
+              },
+              "ja": {
+                "status": "missing",
+                "shortHeadline": null,
+                "summary": null,
+                "inputHash": "61576cf2983407f0faa71cb8b7fa806dd1fa1c99b598ac869605365e91c098fe",
+                "generatedAt": null,
+                "reviewedAt": null,
+                "fields": {
+                  "shortHeadline": {
+                    "status": "missing",
+                    "value": null,
+                    "inputHash": "61576cf2983407f0faa71cb8b7fa806dd1fa1c99b598ac869605365e91c098fe",
+                    "generatedAt": null,
+                    "reviewedAt": null
+                  },
+                  "summary": {
+                    "status": "missing",
+                    "value": null,
+                    "inputHash": "61576cf2983407f0faa71cb8b7fa806dd1fa1c99b598ac869605365e91c098fe",
+                    "generatedAt": null,
+                    "reviewedAt": null
+                  }
+                }
+              }
+            }
+          }
+        },
+        "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/": {
+          "url": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/",
+          "title": "Introducing Scam Alert on WhatsApp",
+          "publishedDate": "2026-12-08",
+          "updatedDate": null,
+          "matchEvidence": [],
+          "publicationStatus": "drop",
+          "publicationEvidence": [
+            "jev:unrelated"
+          ],
+          "fingerprint": "1c8981d799d36bdc25befcf392282b1d4c7bae0dae52ba359f0868edb2f81ed4",
+          "firstObservedAt": "2026-12-08T05:07:07Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
+          "presentation": {
+            "schemaVersion": "meta-ads-personal-feed-presentation/v3",
+            "sourceFingerprint": "1c8981d799d36bdc25befcf392282b1d4c7bae0dae52ba359f0868edb2f81ed4",
+            "generatorRevision": "bilingual-v1",
+            "locales": {
+              "en": {
+                "status": "missing",
+                "shortHeadline": null,
+                "summary": null,
+                "inputHash": "e73e1840e1921c1a622e8cc9500ffa247974c02e3d9aa2c8fbfbea6acdc009e7",
+                "generatedAt": null,
+                "reviewedAt": null,
+                "fields": {
+                  "shortHeadline": {
+                    "status": "missing",
+                    "value": null,
+                    "inputHash": "e73e1840e1921c1a622e8cc9500ffa247974c02e3d9aa2c8fbfbea6acdc009e7",
+                    "generatedAt": null,
+                    "reviewedAt": null
+                  },
+                  "summary": {
+                    "status": "missing",
+                    "value": null,
+                    "inputHash": "e73e1840e1921c1a622e8cc9500ffa247974c02e3d9aa2c8fbfbea6acdc009e7",
                     "generatedAt": null,
                     "reviewedAt": null
                   }
@@ -6108,7 +6177,7 @@
           ],
           "fingerprint": "59db08bd7ada8d8ac84322ba8ea3827a5898a97bbaa35ec87d4208252829eeb4",
           "firstObservedAt": "2026-11-02T23:36:33Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "59db08bd7ada8d8ac84322ba8ea3827a5898a97bbaa35ec87d4208252829eeb4",
@@ -6177,7 +6246,7 @@
           ],
           "fingerprint": "e050377e208621f0d2ccb1962585909b6deaa9c27146fb7e2d493252a12ae047",
           "firstObservedAt": "2026-11-05T22:04:36Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "e050377e208621f0d2ccb1962585909b6deaa9c27146fb7e2d493252a12ae047",
@@ -6246,7 +6315,7 @@
           ],
           "fingerprint": "31b8230cd8d18a8f406bf29f370da5b03d6ce4d8c9d6012b6bbf8cc9b1c2bf29",
           "firstObservedAt": "2026-11-05T22:04:36Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "31b8230cd8d18a8f406bf29f370da5b03d6ce4d8c9d6012b6bbf8cc9b1c2bf29",
@@ -6315,7 +6384,7 @@
           ],
           "fingerprint": "3d1154c7eb921aec81d805deda0d176695096fb47fc27b69def10d937d59e659",
           "firstObservedAt": "2026-11-05T22:04:36Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "3d1154c7eb921aec81d805deda0d176695096fb47fc27b69def10d937d59e659",
@@ -6384,7 +6453,7 @@
           ],
           "fingerprint": "5ce336ec96b92002f2413b548f71790d17f16d88165fe11c75bc6e3bef5922e7",
           "firstObservedAt": "2026-11-10T00:17:31Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "5ce336ec96b92002f2413b548f71790d17f16d88165fe11c75bc6e3bef5922e7",
@@ -6453,7 +6522,7 @@
           ],
           "fingerprint": "6caca36084a7f1a0b6a00c740cbc3301560b1ec0f3c8624f3d54d14a42de2631",
           "firstObservedAt": "2026-11-10T00:17:31Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "6caca36084a7f1a0b6a00c740cbc3301560b1ec0f3c8624f3d54d14a42de2631",
@@ -6522,7 +6591,7 @@
           ],
           "fingerprint": "164345463805a9d7d7d26b3fdd53ec2ff8d01eeadadc5cf0eccce3a4788781e7",
           "firstObservedAt": "2026-11-10T00:17:31Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "164345463805a9d7d7d26b3fdd53ec2ff8d01eeadadc5cf0eccce3a4788781e7",
@@ -6591,7 +6660,7 @@
           ],
           "fingerprint": "b58e5af82711a0bb2d9c2530512e2f36f7d27e03bb64ed5812ffe6d9e35578ba",
           "firstObservedAt": "2026-11-10T00:17:31Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "b58e5af82711a0bb2d9c2530512e2f36f7d27e03bb64ed5812ffe6d9e35578ba",
@@ -6660,7 +6729,7 @@
           ],
           "fingerprint": "84f03e5a1f064d299db857bd9c2526948dbbd9f6e8e528c4af96efb359e8e5ee",
           "firstObservedAt": "2026-11-10T00:17:31Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "84f03e5a1f064d299db857bd9c2526948dbbd9f6e8e528c4af96efb359e8e5ee",
@@ -6729,7 +6798,7 @@
           ],
           "fingerprint": "f530e1f6f7ec46c22d09f298ca5373f5e18de1939c1c499bd1020376f4b41439",
           "firstObservedAt": "2026-11-12T22:17:09Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "f530e1f6f7ec46c22d09f298ca5373f5e18de1939c1c499bd1020376f4b41439",
@@ -6798,7 +6867,7 @@
           ],
           "fingerprint": "542f2811d8cca22137c48f421790156224c75a8dcf7ee9504fe18625689045ef",
           "firstObservedAt": "2026-11-12T22:17:09Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "542f2811d8cca22137c48f421790156224c75a8dcf7ee9504fe18625689045ef",
@@ -6867,7 +6936,7 @@
           ],
           "fingerprint": "c22f540ec6306da4843cddcb4c07c0795a5e99807e455497d6a5403e29ecf871",
           "firstObservedAt": "2026-11-17T00:17:08Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "c22f540ec6306da4843cddcb4c07c0795a5e99807e455497d6a5403e29ecf871",
@@ -6936,7 +7005,7 @@
           ],
           "fingerprint": "390adedfa51a98156521977c69ac2d6472b84d03ec85c5cc7813f357649549cd",
           "firstObservedAt": "2026-11-17T00:17:08Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "390adedfa51a98156521977c69ac2d6472b84d03ec85c5cc7813f357649549cd",
@@ -7074,7 +7143,7 @@
           ],
           "fingerprint": "cf1ca5c9c52908d28d3b3d2f94eda119be840fb84638c7c5242a009d80140b80",
           "firstObservedAt": "2026-11-20T11:15:00Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "cf1ca5c9c52908d28d3b3d2f94eda119be840fb84638c7c5242a009d80140b80",
@@ -7143,7 +7212,7 @@
           ],
           "fingerprint": "1500492ef6aebc509130bb01386881ff27c464e97273df5fc5807599dcb3255c",
           "firstObservedAt": "2026-11-24T02:56:17Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "1500492ef6aebc509130bb01386881ff27c464e97273df5fc5807599dcb3255c",
@@ -7212,7 +7281,7 @@
           ],
           "fingerprint": "e681328a806258c69bbc9ed6e1fb5fbf2c8201c366bf49e67c80dad9f645ad4a",
           "firstObservedAt": "2026-11-27T00:38:39Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "e681328a806258c69bbc9ed6e1fb5fbf2c8201c366bf49e67c80dad9f645ad4a",
@@ -7281,7 +7350,7 @@
           ],
           "fingerprint": "1ac5be3c70198194b788f8e75d15e2c6a4a95f1dce0df78c38aa51dd4d020c9c",
           "firstObservedAt": "2026-12-01T06:58:11Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "1ac5be3c70198194b788f8e75d15e2c6a4a95f1dce0df78c38aa51dd4d020c9c",
@@ -7350,7 +7419,7 @@
           ],
           "fingerprint": "6052c4dc3b6d787ae28b506fb4c005f126bd1f5f2e355749c0096a6ee8a3941f",
           "firstObservedAt": "2026-12-04T08:57:06Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "6052c4dc3b6d787ae28b506fb4c005f126bd1f5f2e355749c0096a6ee8a3941f",
@@ -7419,7 +7488,7 @@
           ],
           "fingerprint": "d61f730962a1cc71f7bcebe1313dc76182ed45ef949826af92417479b1eb2b88",
           "firstObservedAt": "2026-12-04T08:57:06Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "d61f730962a1cc71f7bcebe1313dc76182ed45ef949826af92417479b1eb2b88",
@@ -7475,6 +7544,75 @@
               }
             }
           }
+        },
+        "https://www.socialmediatoday.com/news/meta-says-it-has-banned-more-than-15m-teen-accounts-in-australia/876633/": {
+          "url": "https://www.socialmediatoday.com/news/meta-says-it-has-banned-more-than-15m-teen-accounts-in-australia/876633/",
+          "title": "Meta says it has banned more than 1.5M teen accounts in Australia",
+          "publishedDate": "2026-12-07",
+          "updatedDate": null,
+          "matchEvidence": [],
+          "publicationStatus": "included",
+          "publicationEvidence": [
+            "jev:strategic_signal"
+          ],
+          "fingerprint": "a6cc9c8b8014dea7225260642f0fcaea9df7bf67d640e03cb861c39b0837f17c",
+          "firstObservedAt": "2026-12-08T05:07:07Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
+          "presentation": {
+            "schemaVersion": "meta-ads-personal-feed-presentation/v3",
+            "sourceFingerprint": "a6cc9c8b8014dea7225260642f0fcaea9df7bf67d640e03cb861c39b0837f17c",
+            "generatorRevision": "bilingual-v1",
+            "locales": {
+              "en": {
+                "status": "machine",
+                "shortHeadline": "Meta says it removed 1.5M teen accounts in Australia",
+                "summary": "Meta says it has removed more than 1.5 million teen accounts across Facebook and Instagram in Australia. It also says it uses AI to identify possible underage users, makes it easier to report suspected accounts, and works to prevent removed users from creating new accounts.",
+                "inputHash": "3c0e334b95b49490eabe1377883d0e43bf467254461123cf73cf2001afb27f3a",
+                "generatedAt": "2026-12-08T05:07:07Z",
+                "reviewedAt": null,
+                "fields": {
+                  "shortHeadline": {
+                    "status": "machine",
+                    "value": "Meta says it removed 1.5M teen accounts in Australia",
+                    "inputHash": "3c0e334b95b49490eabe1377883d0e43bf467254461123cf73cf2001afb27f3a",
+                    "generatedAt": "2026-12-08T05:07:07Z",
+                    "reviewedAt": null
+                  },
+                  "summary": {
+                    "status": "machine",
+                    "value": "Meta says it has removed more than 1.5 million teen accounts across Facebook and Instagram in Australia. It also says it uses AI to identify possible underage users, makes it easier to report suspected accounts, and works to prevent removed users from creating new accounts.",
+                    "inputHash": "3c0e334b95b49490eabe1377883d0e43bf467254461123cf73cf2001afb27f3a",
+                    "generatedAt": "2026-12-08T05:07:07Z",
+                    "reviewedAt": null
+                  }
+                }
+              },
+              "ja": {
+                "status": "machine",
+                "shortHeadline": "Meta、豪州で10代のアカウント150万件超を削除",
+                "summary": "Metaは、豪州のFacebookとInstagramで、16歳未満の利用を禁じる規制への対応として、10代のアカウントを150万件超削除したと発表しました。",
+                "inputHash": "97338d59d5c21dfaf18d88c49444d3e30df4842d83c92e4ea8eaa1998b350861",
+                "generatedAt": "2026-12-08T05:07:07Z",
+                "reviewedAt": null,
+                "fields": {
+                  "shortHeadline": {
+                    "status": "machine",
+                    "value": "Meta、豪州で10代のアカウント150万件超を削除",
+                    "inputHash": "97338d59d5c21dfaf18d88c49444d3e30df4842d83c92e4ea8eaa1998b350861",
+                    "generatedAt": "2026-12-08T05:07:07Z",
+                    "reviewedAt": null
+                  },
+                  "summary": {
+                    "status": "machine",
+                    "value": "Metaは、豪州のFacebookとInstagramで、16歳未満の利用を禁じる規制への対応として、10代のアカウントを150万件超削除したと発表しました。",
+                    "inputHash": "97338d59d5c21dfaf18d88c49444d3e30df4842d83c92e4ea8eaa1998b350861",
+                    "generatedAt": "2026-12-08T05:07:07Z",
+                    "reviewedAt": null
+                  }
+                }
+              }
+            }
+          }
         }
       }
     },
@@ -7493,7 +7631,7 @@
           ],
           "fingerprint": "1d7817ec1f2ea9cdd05e9d657548b760a84b400d1245ca481458e86e09142547",
           "firstObservedAt": "2026-09-02T04:36:59Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "1d7817ec1f2ea9cdd05e9d657548b760a84b400d1245ca481458e86e09142547",
@@ -7566,7 +7704,7 @@
           ],
           "fingerprint": "3ce7456cf5a0fb23730c8249bfc0a10913485292c0de9604a59c4e3daae886c7",
           "firstObservedAt": "2026-08-29T09:59:42Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "3ce7456cf5a0fb23730c8249bfc0a10913485292c0de9604a59c4e3daae886c7",
@@ -7635,7 +7773,7 @@
           ],
           "fingerprint": "d244cc3298bed37cd7fb31bc5f8af71dfd11e5db2330d04ade874510a9d80438",
           "firstObservedAt": "2026-08-29T09:59:42Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "d244cc3298bed37cd7fb31bc5f8af71dfd11e5db2330d04ade874510a9d80438",
@@ -7704,7 +7842,7 @@
           ],
           "fingerprint": "31a647f219704abc5612c41ca329a2faa515f344ae31536f976101a592bc23bd",
           "firstObservedAt": "2026-08-29T09:59:42Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "31a647f219704abc5612c41ca329a2faa515f344ae31536f976101a592bc23bd",
@@ -7773,7 +7911,7 @@
           ],
           "fingerprint": "43e38784bd796ab199234bc5cbf7d8095c9fad8538d0c21652962374d0681023",
           "firstObservedAt": "2026-08-29T09:59:42Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "43e38784bd796ab199234bc5cbf7d8095c9fad8538d0c21652962374d0681023",
@@ -7842,7 +7980,7 @@
           ],
           "fingerprint": "57b0bdaec5991d06611178681298430fe3bae98aadfb1dbab03fa32f8118287b",
           "firstObservedAt": "2026-08-29T09:59:42Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "57b0bdaec5991d06611178681298430fe3bae98aadfb1dbab03fa32f8118287b",
@@ -7911,7 +8049,7 @@
           ],
           "fingerprint": "41445e57f0d4463c3b0f2e43f698930a82efb831194647d5009ca72449d7446d",
           "firstObservedAt": "2026-08-29T09:59:42Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "41445e57f0d4463c3b0f2e43f698930a82efb831194647d5009ca72449d7446d",
@@ -7983,7 +8121,7 @@
           ],
           "fingerprint": "36ef70aa6065feea758659a2e41a385edc0c370f353b3285990dc55c5d293459",
           "firstObservedAt": "2026-08-29T09:59:42Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "36ef70aa6065feea758659a2e41a385edc0c370f353b3285990dc55c5d293459",
@@ -8052,7 +8190,7 @@
           ],
           "fingerprint": "152caae0169d70f7130eb540d71b1fdc49210cfa37569abc5d5d77ba4009685f",
           "firstObservedAt": "2026-08-29T09:59:42Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "152caae0169d70f7130eb540d71b1fdc49210cfa37569abc5d5d77ba4009685f",
@@ -8121,7 +8259,7 @@
           ],
           "fingerprint": "d72c544077adb9a78d9647a0272d69e216e7b4266c858e76ee4193bdfc6b6565",
           "firstObservedAt": "2026-08-29T09:59:42Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "d72c544077adb9a78d9647a0272d69e216e7b4266c858e76ee4193bdfc6b6565",
@@ -8190,7 +8328,7 @@
           ],
           "fingerprint": "e09a122675845e3c27ec77302c7fd16cad9d591ef0a8bb4adbc09641b780cd0d",
           "firstObservedAt": "2026-08-29T09:59:42Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "e09a122675845e3c27ec77302c7fd16cad9d591ef0a8bb4adbc09641b780cd0d",
@@ -8259,7 +8397,7 @@
           ],
           "fingerprint": "fb3d929dd60ff6ac44fac66315969524dea7e1da3b0029a7b676d90f7be88479",
           "firstObservedAt": "2026-08-29T09:59:42Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "fb3d929dd60ff6ac44fac66315969524dea7e1da3b0029a7b676d90f7be88479",
@@ -9733,7 +9871,7 @@
           ],
           "fingerprint": "d457987942b9d8c7373586e699d8364794b43e2687d0897fb23bf05d2774d2a8",
           "firstObservedAt": "2026-09-09T04:45:10Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "d457987942b9d8c7373586e699d8364794b43e2687d0897fb23bf05d2774d2a8",
@@ -9802,7 +9940,7 @@
           ],
           "fingerprint": "74b238dbbb04827cdb2d64569cd4c163327eb6afef9a9093c58ac3c2bdbbdb53",
           "firstObservedAt": "2026-09-16T07:17:13Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "74b238dbbb04827cdb2d64569cd4c163327eb6afef9a9093c58ac3c2bdbbdb53",
@@ -9871,7 +10009,7 @@
           ],
           "fingerprint": "5f109c4c8b7d031b8c6931e0f1123ecb9efb5f69a574fa911e466c43661f43b3",
           "firstObservedAt": "2026-09-23T10:27:45Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "5f109c4c8b7d031b8c6931e0f1123ecb9efb5f69a574fa911e466c43661f43b3",
@@ -9943,7 +10081,7 @@
           ],
           "fingerprint": "4aa58a1d9015c2e87532ffcf67da05612a70ab2224562cbe10a554a8efb30049",
           "firstObservedAt": "2026-09-23T10:27:45Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "4aa58a1d9015c2e87532ffcf67da05612a70ab2224562cbe10a554a8efb30049",
@@ -10012,7 +10150,7 @@
           ],
           "fingerprint": "7b84af3e65c26a3c2facace38301e1a3b57887ef09a34e1cfa0008852dcd1f8c",
           "firstObservedAt": "2026-09-23T10:27:45Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "7b84af3e65c26a3c2facace38301e1a3b57887ef09a34e1cfa0008852dcd1f8c",
@@ -10081,7 +10219,7 @@
           ],
           "fingerprint": "7e118c18c9a7eafed3392219c9c930ab728955ad17119f4b83752bb90596e63a",
           "firstObservedAt": "2026-09-23T10:27:45Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "7e118c18c9a7eafed3392219c9c930ab728955ad17119f4b83752bb90596e63a",
@@ -10150,7 +10288,7 @@
           ],
           "fingerprint": "36c97d1dd653bebefad321d32289082419452d7186bd74a6ac68a8b102dd120b",
           "firstObservedAt": "2026-09-23T10:27:45Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "36c97d1dd653bebefad321d32289082419452d7186bd74a6ac68a8b102dd120b",
@@ -10219,7 +10357,7 @@
           ],
           "fingerprint": "d790a87e09995a2a2cf0915ce0591603fcd637c1b64d7b13b65c94db0913c672",
           "firstObservedAt": "2026-09-23T10:27:45Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "d790a87e09995a2a2cf0915ce0591603fcd637c1b64d7b13b65c94db0913c672",
@@ -10288,7 +10426,7 @@
           ],
           "fingerprint": "41dc1cabbe623895d31d313a75c3064ada1f1d29a0ca5dbeb4bdb50276c27cf7",
           "firstObservedAt": "2026-09-23T10:27:45Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "41dc1cabbe623895d31d313a75c3064ada1f1d29a0ca5dbeb4bdb50276c27cf7",
@@ -10357,7 +10495,7 @@
           ],
           "fingerprint": "25aec168c1f57351dbfd3a86804e99fa13ff72d105be645f00614eb2c5774753",
           "firstObservedAt": "2026-09-23T10:27:45Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "25aec168c1f57351dbfd3a86804e99fa13ff72d105be645f00614eb2c5774753",
@@ -10426,7 +10564,7 @@
           ],
           "fingerprint": "2b92989d8e83f9d6a4e793958554dcf47ff39977e08bb8078a17f8ee2d7ca70f",
           "firstObservedAt": "2026-09-23T10:27:45Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "2b92989d8e83f9d6a4e793958554dcf47ff39977e08bb8078a17f8ee2d7ca70f",
@@ -10498,7 +10636,7 @@
           ],
           "fingerprint": "740954a5f394867bf9fe5eb3e01abe0ae085d6f24477c5c260af08363e10ac76",
           "firstObservedAt": "2026-09-23T10:27:45Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "740954a5f394867bf9fe5eb3e01abe0ae085d6f24477c5c260af08363e10ac76",
@@ -10567,7 +10705,7 @@
           ],
           "fingerprint": "71ba278f719424a43f5e5b3edf7b2b5db300c1033f3f3bea14595c68e91b4a8f",
           "firstObservedAt": "2026-09-23T10:27:45Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "71ba278f719424a43f5e5b3edf7b2b5db300c1033f3f3bea14595c68e91b4a8f",
@@ -10636,7 +10774,7 @@
           ],
           "fingerprint": "bcd54ad6dad960c22cd207d1c9480c82c88d455d2161303c3ab0ea69ade9d260",
           "firstObservedAt": "2026-09-23T10:27:45Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "bcd54ad6dad960c22cd207d1c9480c82c88d455d2161303c3ab0ea69ade9d260",
@@ -10705,7 +10843,7 @@
           ],
           "fingerprint": "ed38006cc4837fe23ac660bf174e18b9a2bd7f250705e0a27997c323cc136b53",
           "firstObservedAt": "2026-09-23T10:27:45Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "ed38006cc4837fe23ac660bf174e18b9a2bd7f250705e0a27997c323cc136b53",
@@ -11260,7 +11398,7 @@
           ],
           "fingerprint": "57736eb5316a3299a1161d64d8be94c9e2e7083572a4d70ee15783c022ecf4c6",
           "firstObservedAt": "2026-09-29T05:47:38Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "57736eb5316a3299a1161d64d8be94c9e2e7083572a4d70ee15783c022ecf4c6",
@@ -11329,7 +11467,7 @@
           ],
           "fingerprint": "4d749c553b69bf36372452f017309a3b51ad63b6e1bc65eae5ef113590eff47d",
           "firstObservedAt": "2026-09-29T13:20:20Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "4d749c553b69bf36372452f017309a3b51ad63b6e1bc65eae5ef113590eff47d",
@@ -11398,7 +11536,7 @@
           ],
           "fingerprint": "fc3ed58fb62c4b0612cdab6041acb27a164e4d3089b6ffbca62063518953f3c9",
           "firstObservedAt": "2026-10-06T06:25:59Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "fc3ed58fb62c4b0612cdab6041acb27a164e4d3089b6ffbca62063518953f3c9",
@@ -11467,7 +11605,7 @@
           ],
           "fingerprint": "c416f019212a3f04fec6308c4b416dc3382280279f22d72225ba2b149dc6ca51",
           "firstObservedAt": "2026-10-09T06:14:01Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "c416f019212a3f04fec6308c4b416dc3382280279f22d72225ba2b149dc6ca51",
@@ -11539,7 +11677,7 @@
           ],
           "fingerprint": "eead0251a70d1bb6b63799b2c81cc151f15289a3c338e4b9bb07a8200f990a72",
           "firstObservedAt": "2026-10-12T23:02:27Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "eead0251a70d1bb6b63799b2c81cc151f15289a3c338e4b9bb07a8200f990a72",
@@ -11608,7 +11746,7 @@
           ],
           "fingerprint": "ced6b82ff8729175718e510ec2e2ba41d1301c596d2fef17b509608098732228",
           "firstObservedAt": "2026-10-15T19:54:50Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "ced6b82ff8729175718e510ec2e2ba41d1301c596d2fef17b509608098732228",
@@ -11680,7 +11818,7 @@
           ],
           "fingerprint": "9c21e8eb6a68d8b37cf082dfcd35b8170238aa51547968578a1948b2b41ec384",
           "firstObservedAt": "2026-10-19T21:07:34Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "9c21e8eb6a68d8b37cf082dfcd35b8170238aa51547968578a1948b2b41ec384",
@@ -11749,7 +11887,7 @@
           ],
           "fingerprint": "ea07503f9d2f7797aec11c3c6bac1e76383775bc37c0dd7ef7c690a80afd2f5d",
           "firstObservedAt": "2026-10-22T20:11:32Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "ea07503f9d2f7797aec11c3c6bac1e76383775bc37c0dd7ef7c690a80afd2f5d",
@@ -11821,7 +11959,7 @@
           ],
           "fingerprint": "d96c4f062767fe7b4d3e08cfb3ea443ce2a32d2a1990a00e018dc989bb77d9e8",
           "firstObservedAt": "2026-10-27T12:55:38Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "d96c4f062767fe7b4d3e08cfb3ea443ce2a32d2a1990a00e018dc989bb77d9e8",
@@ -11893,7 +12031,7 @@
           ],
           "fingerprint": "d6b20c1d6e103dbcdeb60ef8a7bea2a2bc9f152a6393ce16ae5247f9053e164c",
           "firstObservedAt": "2026-10-27T12:55:38Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "d6b20c1d6e103dbcdeb60ef8a7bea2a2bc9f152a6393ce16ae5247f9053e164c",
@@ -11965,7 +12103,7 @@
           ],
           "fingerprint": "469235a3a796139fa3837a7b07c7d32a2271c1c03973c7303c392689f8bdc737",
           "firstObservedAt": "2026-11-02T23:36:33Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "469235a3a796139fa3837a7b07c7d32a2271c1c03973c7303c392689f8bdc737",
@@ -12034,7 +12172,7 @@
           ],
           "fingerprint": "a5a8fdc7b1196fc5a71600f2d967d6fd1463f1705bc09804fad723990a7b34a7",
           "firstObservedAt": "2026-11-05T22:04:36Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "a5a8fdc7b1196fc5a71600f2d967d6fd1463f1705bc09804fad723990a7b34a7",
@@ -12103,7 +12241,7 @@
           ],
           "fingerprint": "6e893207a2d51a9861891d8ace50d65c728dbfaf42217a42aa6d368beef92a6f",
           "firstObservedAt": "2026-11-10T00:17:31Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "6e893207a2d51a9861891d8ace50d65c728dbfaf42217a42aa6d368beef92a6f",
@@ -12175,7 +12313,7 @@
           ],
           "fingerprint": "9e5779dd812fb56ad4122a2cd63a99f55327dc0bfd38499838b9470d21f9d2ea",
           "firstObservedAt": "2026-11-12T22:17:09Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "9e5779dd812fb56ad4122a2cd63a99f55327dc0bfd38499838b9470d21f9d2ea",
@@ -12247,7 +12385,7 @@
           ],
           "fingerprint": "e52e3d87d33073b580057cbd018c95be2dc4163c71ac44857ca04a450a58f2dd",
           "firstObservedAt": "2026-11-17T00:17:08Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "e52e3d87d33073b580057cbd018c95be2dc4163c71ac44857ca04a450a58f2dd",
@@ -12316,7 +12454,7 @@
           ],
           "fingerprint": "0d25e2c444891f3c74ef943e8c41addef804ca30916082d6e741a3bd99a2e2e8",
           "firstObservedAt": "2026-11-20T11:15:00Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "0d25e2c444891f3c74ef943e8c41addef804ca30916082d6e741a3bd99a2e2e8",
@@ -12389,7 +12527,7 @@
           ],
           "fingerprint": "69798ec2e9be5a620c174730b08f83b3afdd986782cab299bddefe613133ce15",
           "firstObservedAt": "2026-11-24T02:56:17Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "69798ec2e9be5a620c174730b08f83b3afdd986782cab299bddefe613133ce15",
@@ -12461,7 +12599,7 @@
           ],
           "fingerprint": "018c47d0ee29544fa2d78ffbd0d39f1c808dde5d25705ffd6c759c4c8159ee70",
           "firstObservedAt": "2026-11-24T02:56:17Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "018c47d0ee29544fa2d78ffbd0d39f1c808dde5d25705ffd6c759c4c8159ee70",
@@ -12533,7 +12671,7 @@
           ],
           "fingerprint": "cd0115a6b350b1cf1ef8c4f387e74fb75e643487560dcf93f9756aafd160100d",
           "firstObservedAt": "2026-12-01T06:58:11Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "cd0115a6b350b1cf1ef8c4f387e74fb75e643487560dcf93f9756aafd160100d",
@@ -12602,7 +12740,7 @@
           ],
           "fingerprint": "f946056086aaea6302af0481cf66aeb27beadabd94276870bef1fc9ec7ea35da",
           "firstObservedAt": "2026-12-01T06:58:11Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "f946056086aaea6302af0481cf66aeb27beadabd94276870bef1fc9ec7ea35da",
@@ -12671,7 +12809,7 @@
           ],
           "fingerprint": "f35a2cd3b80e3fb23e502761b0cbbb15807ca9dea960e195f6320a0b72b65b51",
           "firstObservedAt": "2026-12-04T08:57:06Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "f35a2cd3b80e3fb23e502761b0cbbb15807ca9dea960e195f6320a0b72b65b51",
@@ -12721,6 +12859,144 @@
                     "value": "Meta広告では、クリックや動画再生、フォーム送信などの行動が、関心や購入意欲を示すとは限らないと筆者は述べています。広告配信は設定した目的の行動をしやすい人に向けられるため、ページへの「いいね」が多くても投稿への関心があるとは限らず、リンククリックを最適化しても、記事を読んだり共有したりする人が増えるとは限らなかったと振り返っています。",
                     "inputHash": "50e0246593e69ace7fd8ee46f87b0f6fb2836304147819619bb2442056312b6a",
                     "generatedAt": "2026-12-04T08:57:06Z",
+                    "reviewedAt": null
+                  }
+                }
+              }
+            }
+          }
+        },
+        "https://www.jonloomer.com/qvt/customer-lifecycle-strategy-updates/": {
+          "url": "https://www.jonloomer.com/qvt/customer-lifecycle-strategy-updates/",
+          "title": "Customer Lifecycle Strategy Updates",
+          "publishedDate": "2026-12-07",
+          "updatedDate": null,
+          "matchEvidence": [],
+          "publicationStatus": "included",
+          "publicationEvidence": [
+            "jev:direct_impact"
+          ],
+          "fingerprint": "b5a45d73d41a33b78d3e6d9f72261329c75b529239e6f8f3efc51d85a9d96335",
+          "firstObservedAt": "2026-12-08T05:07:07Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
+          "presentation": {
+            "schemaVersion": "meta-ads-personal-feed-presentation/v3",
+            "sourceFingerprint": "b5a45d73d41a33b78d3e6d9f72261329c75b529239e6f8f3efc51d85a9d96335",
+            "generatorRevision": "bilingual-v1",
+            "locales": {
+              "en": {
+                "status": "machine",
+                "shortHeadline": "Meta Updates Customer Lifecycle Strategy",
+                "summary": "Reported changes let advertisers remove the automatically created customer-exclusion audience and give more prominence to Customer-labeled audiences. Meta also suggests reviewing audiences it detects as customers. It’s unclear whether these changes are official or available to all advertisers.",
+                "inputHash": "108905a2da7a08186d70ca3d6ee6ad737f6391ab4b558639a99a82121796eea2",
+                "generatedAt": "2026-12-08T05:07:07Z",
+                "reviewedAt": null,
+                "fields": {
+                  "shortHeadline": {
+                    "status": "machine",
+                    "value": "Meta Updates Customer Lifecycle Strategy",
+                    "inputHash": "108905a2da7a08186d70ca3d6ee6ad737f6391ab4b558639a99a82121796eea2",
+                    "generatedAt": "2026-12-08T05:07:07Z",
+                    "reviewedAt": null
+                  },
+                  "summary": {
+                    "status": "machine",
+                    "value": "Reported changes let advertisers remove the automatically created customer-exclusion audience and give more prominence to Customer-labeled audiences. Meta also suggests reviewing audiences it detects as customers. It’s unclear whether these changes are official or available to all advertisers.",
+                    "inputHash": "108905a2da7a08186d70ca3d6ee6ad737f6391ab4b558639a99a82121796eea2",
+                    "generatedAt": "2026-12-08T05:07:07Z",
+                    "reviewedAt": null
+                  }
+                }
+              },
+              "ja": {
+                "status": "machine",
+                "shortHeadline": "Metaの顧客ライフサイクル戦略に変更",
+                "summary": "顧客ライフサイクル戦略で新規顧客の獲得を選ぶ際、購入イベントデータに基づく顧客除外をオーディエンスとして作成し、削除できるようになったと報告されています。また、顧客ラベル付きのカスタムオーディエンスが優先表示され、Metaが顧客と推定したオーディエンスへのラベル付けを確認する案内も表示されるとのことです。変更が公式なものか、広告主によって表示が異なるかは不明です。",
+                "inputHash": "99e0371f6db7dbe21ed8bd04fbb5e81d71e3180b584f83931e476cb0c709288c",
+                "generatedAt": "2026-12-08T05:07:07Z",
+                "reviewedAt": null,
+                "fields": {
+                  "shortHeadline": {
+                    "status": "machine",
+                    "value": "Metaの顧客ライフサイクル戦略に変更",
+                    "inputHash": "99e0371f6db7dbe21ed8bd04fbb5e81d71e3180b584f83931e476cb0c709288c",
+                    "generatedAt": "2026-12-08T05:07:07Z",
+                    "reviewedAt": null
+                  },
+                  "summary": {
+                    "status": "machine",
+                    "value": "顧客ライフサイクル戦略で新規顧客の獲得を選ぶ際、購入イベントデータに基づく顧客除外をオーディエンスとして作成し、削除できるようになったと報告されています。また、顧客ラベル付きのカスタムオーディエンスが優先表示され、Metaが顧客と推定したオーディエンスへのラベル付けを確認する案内も表示されるとのことです。変更が公式なものか、広告主によって表示が異なるかは不明です。",
+                    "inputHash": "99e0371f6db7dbe21ed8bd04fbb5e81d71e3180b584f83931e476cb0c709288c",
+                    "generatedAt": "2026-12-08T05:07:07Z",
+                    "reviewedAt": null
+                  }
+                }
+              }
+            }
+          }
+        },
+        "https://www.jonloomer.com/qvt/28-day-conversion-window-value-optimization-app-ads/": {
+          "url": "https://www.jonloomer.com/qvt/28-day-conversion-window-value-optimization-app-ads/",
+          "title": "28-Day Conversion Window for Value Optimization of App Ads",
+          "publishedDate": "2026-12-07",
+          "updatedDate": null,
+          "matchEvidence": [],
+          "publicationStatus": "included",
+          "publicationEvidence": [
+            "jev:direct_impact"
+          ],
+          "fingerprint": "5552a416aff041d8ef1ce483e3fa087a181e37289ec65b8e3189d0779388b5de",
+          "firstObservedAt": "2026-12-08T05:07:07Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
+          "presentation": {
+            "schemaVersion": "meta-ads-personal-feed-presentation/v3",
+            "sourceFingerprint": "5552a416aff041d8ef1ce483e3fa087a181e37289ec65b8e3189d0779388b5de",
+            "generatorRevision": "bilingual-v1",
+            "locales": {
+              "en": {
+                "status": "machine",
+                "shortHeadline": "Meta expands app ad value optimization window to 28 days",
+                "summary": "Meta is expanding the purchase conversion window for value optimization in app promotion from 7 to 28 days. This lets optimization include in-app purchases made later after installation.",
+                "inputHash": "d698ad61f40cdeccbe964a7f073a694fc03312d3c480367513efc5b9133002a5",
+                "generatedAt": "2026-12-08T05:07:07Z",
+                "reviewedAt": null,
+                "fields": {
+                  "shortHeadline": {
+                    "status": "machine",
+                    "value": "Meta expands app ad value optimization window to 28 days",
+                    "inputHash": "d698ad61f40cdeccbe964a7f073a694fc03312d3c480367513efc5b9133002a5",
+                    "generatedAt": "2026-12-08T05:07:07Z",
+                    "reviewedAt": null
+                  },
+                  "summary": {
+                    "status": "machine",
+                    "value": "Meta is expanding the purchase conversion window for value optimization in app promotion from 7 to 28 days. This lets optimization include in-app purchases made later after installation.",
+                    "inputHash": "d698ad61f40cdeccbe964a7f073a694fc03312d3c480367513efc5b9133002a5",
+                    "generatedAt": "2026-12-08T05:07:07Z",
+                    "reviewedAt": null
+                  }
+                }
+              },
+              "ja": {
+                "status": "machine",
+                "shortHeadline": "アプリ広告の価値最適化、購入計測期間を28日に拡大",
+                "summary": "Metaは、アプリ内購入を目的とするアプリ広告の価値最適化で、購入の計測期間を従来の7日間から28日間に拡大しました。広告主はコンバージョン数またはコンバージョン価値を基準に最適化できます。",
+                "inputHash": "62fa12503d6de30936d83f0935be916d475c2cebc27c799a374cbb0ba287874b",
+                "generatedAt": "2026-12-08T05:07:07Z",
+                "reviewedAt": null,
+                "fields": {
+                  "shortHeadline": {
+                    "status": "machine",
+                    "value": "アプリ広告の価値最適化、購入計測期間を28日に拡大",
+                    "inputHash": "62fa12503d6de30936d83f0935be916d475c2cebc27c799a374cbb0ba287874b",
+                    "generatedAt": "2026-12-08T05:07:07Z",
+                    "reviewedAt": null
+                  },
+                  "summary": {
+                    "status": "machine",
+                    "value": "Metaは、アプリ内購入を目的とするアプリ広告の価値最適化で、購入の計測期間を従来の7日間から28日間に拡大しました。広告主はコンバージョン数またはコンバージョン価値を基準に最適化できます。",
+                    "inputHash": "62fa12503d6de30936d83f0935be916d475c2cebc27c799a374cbb0ba287874b",
+                    "generatedAt": "2026-12-08T05:07:07Z",
                     "reviewedAt": null
                   }
                 }
@@ -15229,7 +15505,7 @@
           ],
           "fingerprint": "97177e0c940eb79a628e6e57fceac7869bb94f427a3f11066ac5fa8806c651da",
           "firstObservedAt": "2026-11-20T11:15:00Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "97177e0c940eb79a628e6e57fceac7869bb94f427a3f11066ac5fa8806c651da",
@@ -15298,7 +15574,7 @@
           ],
           "fingerprint": "c04c6e7ddbab523f5a7f37d8cbcd6cdf56e53e5c144c3b67d44ddca128a0d874",
           "firstObservedAt": "2026-11-20T11:15:00Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "c04c6e7ddbab523f5a7f37d8cbcd6cdf56e53e5c144c3b67d44ddca128a0d874",
@@ -15367,7 +15643,7 @@
           ],
           "fingerprint": "a813c55a02419290cb545718f0f041a1e5224535f16586c317e90a33d7a50bf1",
           "firstObservedAt": "2026-11-24T02:56:17Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "a813c55a02419290cb545718f0f041a1e5224535f16586c317e90a33d7a50bf1",
@@ -15436,7 +15712,7 @@
           ],
           "fingerprint": "846fdba368a1c19b534363c990f6ab91afc49c552977a6ad6cf490be2e7ea549",
           "firstObservedAt": "2026-11-24T02:56:17Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "846fdba368a1c19b534363c990f6ab91afc49c552977a6ad6cf490be2e7ea549",
@@ -15505,7 +15781,7 @@
           ],
           "fingerprint": "5e88a3656a3cc3be07bdbc522932641558fe7f8e304b40f534cee38df1e9b140",
           "firstObservedAt": "2026-11-27T00:38:39Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "5e88a3656a3cc3be07bdbc522932641558fe7f8e304b40f534cee38df1e9b140",
@@ -15574,7 +15850,7 @@
           ],
           "fingerprint": "f68b867d74ae6432e6d83a58644f138cc447c82993313d6ec85c33fadf8d40df",
           "firstObservedAt": "2026-12-01T06:58:11Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "f68b867d74ae6432e6d83a58644f138cc447c82993313d6ec85c33fadf8d40df",
@@ -15643,7 +15919,7 @@
           ],
           "fingerprint": "3497e66d719a20d2fe633037887919ef84feaddb456fe7f2745f0cbb65d9a7cf",
           "firstObservedAt": "2026-12-01T06:58:11Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "3497e66d719a20d2fe633037887919ef84feaddb456fe7f2745f0cbb65d9a7cf",
@@ -15712,7 +15988,7 @@
           ],
           "fingerprint": "bd885fac9295702abde302f7f78d99b18ec98d1b05a60d3f143280109f3873a7",
           "firstObservedAt": "2026-12-01T06:58:11Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "bd885fac9295702abde302f7f78d99b18ec98d1b05a60d3f143280109f3873a7",
@@ -15781,7 +16057,7 @@
           ],
           "fingerprint": "24a558095065d4532cc4464df02662f5f61900f63a412cac9dfa0e8b66068b1f",
           "firstObservedAt": "2026-12-04T08:57:06Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "24a558095065d4532cc4464df02662f5f61900f63a412cac9dfa0e8b66068b1f",
@@ -15850,7 +16126,7 @@
           ],
           "fingerprint": "75b0d41502114d7efa98d18daa8d6fb14de9dbfd7620bcd23f74a0201c7a482c",
           "firstObservedAt": "2026-12-04T08:57:06Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "75b0d41502114d7efa98d18daa8d6fb14de9dbfd7620bcd23f74a0201c7a482c",
@@ -15900,6 +16176,144 @@
                     "value": "Claude CodeとCodex向けのSKILL.mdの例を紹介。Meta広告スキルの仕組みやファイルの配置場所、Ads UploaderのCLIに同梱される起動スキル、コピーして使える4つのスキルを取り上げています。",
                     "inputHash": "e2e81d97d552121c205863f0b375326625d32d10669909bb0613be7a171928e6",
                     "generatedAt": "2026-12-04T08:57:06Z",
+                    "reviewedAt": null
+                  }
+                }
+              }
+            }
+          }
+        },
+        "https://adsuploader.com/blog/thruplay": {
+          "url": "https://adsuploader.com/blog/thruplay",
+          "title": "What Is ThruPlay? 6-Second vs 15-Second ThruPlay in Meta Ads",
+          "publishedDate": "2026-12-08",
+          "updatedDate": null,
+          "matchEvidence": [],
+          "publicationStatus": "included",
+          "publicationEvidence": [
+            "jev:direct_impact"
+          ],
+          "fingerprint": "5d41830eb4fbc0b88fb873bb69818d21bee3b0b1bd602f1f1c57ede6929a3c65",
+          "firstObservedAt": "2026-12-08T05:07:07Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
+          "presentation": {
+            "schemaVersion": "meta-ads-personal-feed-presentation/v3",
+            "sourceFingerprint": "5d41830eb4fbc0b88fb873bb69818d21bee3b0b1bd602f1f1c57ede6929a3c65",
+            "generatorRevision": "bilingual-v1",
+            "locales": {
+              "en": {
+                "status": "machine",
+                "shortHeadline": "Meta Ads ThruPlay: 6-Second and 15-Second Versions",
+                "summary": "An overview of what a ThruPlay counts, where to choose its length, how 6-second and 15-second versions compare with other video metrics, and how to benchmark it.",
+                "inputHash": "46882bda0726ff96dfa83294ca66644b46dd0a1a3783f62ff6570ff7ea45469d",
+                "generatedAt": "2026-12-08T05:07:07Z",
+                "reviewedAt": null,
+                "fields": {
+                  "shortHeadline": {
+                    "status": "machine",
+                    "value": "Meta Ads ThruPlay: 6-Second and 15-Second Versions",
+                    "inputHash": "46882bda0726ff96dfa83294ca66644b46dd0a1a3783f62ff6570ff7ea45469d",
+                    "generatedAt": "2026-12-08T05:07:07Z",
+                    "reviewedAt": null
+                  },
+                  "summary": {
+                    "status": "machine",
+                    "value": "An overview of what a ThruPlay counts, where to choose its length, how 6-second and 15-second versions compare with other video metrics, and how to benchmark it.",
+                    "inputHash": "46882bda0726ff96dfa83294ca66644b46dd0a1a3783f62ff6570ff7ea45469d",
+                    "generatedAt": "2026-12-08T05:07:07Z",
+                    "reviewedAt": null
+                  }
+                }
+              },
+              "ja": {
+                "status": "machine",
+                "shortHeadline": "Meta広告のThruPlayとは？6秒版と15秒版",
+                "summary": "Meta広告のThruPlayについて、6秒版と15秒版の違い、カウント方法、長さの選択場所、ほかの動画指標との比較、ベンチマークを取り上げています。",
+                "inputHash": "2c61ad8edae250a79d66af93ae3db8a8f37b566c95e385982d7dc45c594ff4b1",
+                "generatedAt": "2026-12-08T05:07:07Z",
+                "reviewedAt": null,
+                "fields": {
+                  "shortHeadline": {
+                    "status": "machine",
+                    "value": "Meta広告のThruPlayとは？6秒版と15秒版",
+                    "inputHash": "2c61ad8edae250a79d66af93ae3db8a8f37b566c95e385982d7dc45c594ff4b1",
+                    "generatedAt": "2026-12-08T05:07:07Z",
+                    "reviewedAt": null
+                  },
+                  "summary": {
+                    "status": "machine",
+                    "value": "Meta広告のThruPlayについて、6秒版と15秒版の違い、カウント方法、長さの選択場所、ほかの動画指標との比較、ベンチマークを取り上げています。",
+                    "inputHash": "2c61ad8edae250a79d66af93ae3db8a8f37b566c95e385982d7dc45c594ff4b1",
+                    "generatedAt": "2026-12-08T05:07:07Z",
+                    "reviewedAt": null
+                  }
+                }
+              }
+            }
+          }
+        },
+        "https://adsuploader.com/blog/personal-agent-protocol": {
+          "url": "https://adsuploader.com/blog/personal-agent-protocol",
+          "title": "Personal Agent Protocol: What Merchants Need to Know",
+          "publishedDate": "2026-12-06",
+          "updatedDate": null,
+          "matchEvidence": [],
+          "publicationStatus": "included",
+          "publicationEvidence": [
+            "jev:strategic_signal"
+          ],
+          "fingerprint": "3a97fa91679703dcda7d466f7469cd8701fee603255106ac2d895abf1f6f8b15",
+          "firstObservedAt": "2026-12-08T05:07:07Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
+          "presentation": {
+            "schemaVersion": "meta-ads-personal-feed-presentation/v3",
+            "sourceFingerprint": "3a97fa91679703dcda7d466f7469cd8701fee603255106ac2d895abf1f6f8b15",
+            "generatorRevision": "bilingual-v1",
+            "locales": {
+              "en": {
+                "status": "machine",
+                "shortHeadline": "What Merchants Need to Know About Poppy",
+                "summary": "An overview of the Personal Agent Protocol (Poppy), including how AI agents like Meta’s Muse interact with stores, what version 1.0 changed, and what Shopify merchants already have.",
+                "inputHash": "50df5268ce42643b33a433d14f105f325b2e875496bf4d25a5d5ba01ca831f33",
+                "generatedAt": "2026-12-08T05:07:07Z",
+                "reviewedAt": null,
+                "fields": {
+                  "shortHeadline": {
+                    "status": "machine",
+                    "value": "What Merchants Need to Know About Poppy",
+                    "inputHash": "50df5268ce42643b33a433d14f105f325b2e875496bf4d25a5d5ba01ca831f33",
+                    "generatedAt": "2026-12-08T05:07:07Z",
+                    "reviewedAt": null
+                  },
+                  "summary": {
+                    "status": "machine",
+                    "value": "An overview of the Personal Agent Protocol (Poppy), including how AI agents like Meta’s Muse interact with stores, what version 1.0 changed, and what Shopify merchants already have.",
+                    "inputHash": "50df5268ce42643b33a433d14f105f325b2e875496bf4d25a5d5ba01ca831f33",
+                    "generatedAt": "2026-12-08T05:07:07Z",
+                    "reviewedAt": null
+                  }
+                }
+              },
+              "ja": {
+                "status": "machine",
+                "shortHeadline": "Poppyプロトコルと加盟店向け情報",
+                "summary": "Personal Agent Protocol（Poppy）が、MetaのMuseなどのAIエージェントによる店舗の扱いを定める仕組みとして紹介されています。記事では、バージョン1.0での変更点や、Shopify加盟店がすでに利用できるものも取り上げています。",
+                "inputHash": "a607e6a10ab959dc05eba0e91f69e5b9741d9afc3cbd17aff86251f1ec53499d",
+                "generatedAt": "2026-12-08T05:07:07Z",
+                "reviewedAt": null,
+                "fields": {
+                  "shortHeadline": {
+                    "status": "machine",
+                    "value": "Poppyプロトコルと加盟店向け情報",
+                    "inputHash": "a607e6a10ab959dc05eba0e91f69e5b9741d9afc3cbd17aff86251f1ec53499d",
+                    "generatedAt": "2026-12-08T05:07:07Z",
+                    "reviewedAt": null
+                  },
+                  "summary": {
+                    "status": "machine",
+                    "value": "Personal Agent Protocol（Poppy）が、MetaのMuseなどのAIエージェントによる店舗の扱いを定める仕組みとして紹介されています。記事では、バージョン1.0での変更点や、Shopify加盟店がすでに利用できるものも取り上げています。",
+                    "inputHash": "a607e6a10ab959dc05eba0e91f69e5b9741d9afc3cbd17aff86251f1ec53499d",
+                    "generatedAt": "2026-12-08T05:07:07Z",
                     "reviewedAt": null
                   }
                 }
@@ -16854,7 +17268,7 @@
           ],
           "fingerprint": "f33605e9c6ed38be3440fc2122af8dac2e5cf41e0515afc39d0b6c4fa17413b7",
           "firstObservedAt": "2026-11-10T00:17:31Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "f33605e9c6ed38be3440fc2122af8dac2e5cf41e0515afc39d0b6c4fa17413b7",
@@ -16930,7 +17344,7 @@
           ],
           "fingerprint": "72fe3824bad4d12b0792796a4772781b3fd8bb5f28b9bd8cd82db9c8564e0622",
           "firstObservedAt": "2026-10-31T02:08:43Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "72fe3824bad4d12b0792796a4772781b3fd8bb5f28b9bd8cd82db9c8564e0622",
@@ -17001,7 +17415,7 @@
           ],
           "fingerprint": "dda0b96cd0050d7b9c296233601ee97e4dc501c2b4ebd28fefff95f977578fbe",
           "firstObservedAt": "2026-10-31T02:08:43Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "dda0b96cd0050d7b9c296233601ee97e4dc501c2b4ebd28fefff95f977578fbe",
@@ -17072,7 +17486,7 @@
           ],
           "fingerprint": "572d7b9ceebdccc05974b2154aee3caa8191f074de516482ed71d3f8196855f9",
           "firstObservedAt": "2026-10-31T02:08:43Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "572d7b9ceebdccc05974b2154aee3caa8191f074de516482ed71d3f8196855f9",
@@ -17143,7 +17557,7 @@
           ],
           "fingerprint": "08c675ee9fc3a6688b5d27820c7fcdeedc9424567cabd1bccb265a8ccf95b550",
           "firstObservedAt": "2026-10-31T02:08:43Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "08c675ee9fc3a6688b5d27820c7fcdeedc9424567cabd1bccb265a8ccf95b550",
@@ -17214,7 +17628,7 @@
           ],
           "fingerprint": "d73edb7caf898909ff811f621528970ff35b9913898bfb693d659ee68792bf80",
           "firstObservedAt": "2026-10-31T02:08:43Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "d73edb7caf898909ff811f621528970ff35b9913898bfb693d659ee68792bf80",
@@ -17285,7 +17699,7 @@
           ],
           "fingerprint": "c31b0550d860c88bbcf089e13ebb460e6ba205c80991c87892f8c76f09076276",
           "firstObservedAt": "2026-10-31T02:08:43Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "c31b0550d860c88bbcf089e13ebb460e6ba205c80991c87892f8c76f09076276",
@@ -17356,7 +17770,7 @@
           ],
           "fingerprint": "fb4a1a125ac4feef548401eca2aadbaa3c573e0203c2b4edb3c30ad7afc35ec4",
           "firstObservedAt": "2026-10-31T02:08:43Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "fb4a1a125ac4feef548401eca2aadbaa3c573e0203c2b4edb3c30ad7afc35ec4",
@@ -17711,7 +18125,7 @@
           ],
           "fingerprint": "19a1c652b1559c7d4d5daf23d082039b626cb78ea6bb7fb4a4ef7e22103b7e4c",
           "firstObservedAt": "2026-11-05T22:04:36Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "19a1c652b1559c7d4d5daf23d082039b626cb78ea6bb7fb4a4ef7e22103b7e4c",
@@ -17782,7 +18196,7 @@
           ],
           "fingerprint": "e3da71d0dc97dfdc62774665097a848556736a3a4ad1de4761260eb3a017b9eb",
           "firstObservedAt": "2026-11-10T00:17:31Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "e3da71d0dc97dfdc62774665097a848556736a3a4ad1de4761260eb3a017b9eb",
@@ -17853,7 +18267,7 @@
           ],
           "fingerprint": "74154ec4f4cfaa675f609d75e441f5ee8a894a8bf47370599c4817f85e9592f4",
           "firstObservedAt": "2026-11-12T22:17:09Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "74154ec4f4cfaa675f609d75e441f5ee8a894a8bf47370599c4817f85e9592f4",
@@ -17924,7 +18338,7 @@
           ],
           "fingerprint": "25c2c205373c405cf2c3a6735dea0e0f81753e4356f6d25337b791b9a93cbc5b",
           "firstObservedAt": "2026-11-20T11:15:00Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "25c2c205373c405cf2c3a6735dea0e0f81753e4356f6d25337b791b9a93cbc5b",
@@ -17991,11 +18405,11 @@
           ],
           "publicationStatus": "included",
           "publicationEvidence": [
-            "jev:unclear"
+            "jev:direct_impact"
           ],
           "fingerprint": "a6fbbdd05256e71d50d2c3db952faed36e42e78b117689b4493ea8b05401ff04",
           "firstObservedAt": "2026-11-20T11:15:00Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "a6fbbdd05256e71d50d2c3db952faed36e42e78b117689b4493ea8b05401ff04",
@@ -18066,7 +18480,7 @@
           ],
           "fingerprint": "207f30d0c75941ff72df6de98ce70a4d8dc86fb85bcd5a3baa891c1b135aa266",
           "firstObservedAt": "2026-11-24T02:56:17Z",
-          "lastObservedAt": "2026-12-04T08:57:06Z",
+          "lastObservedAt": "2026-12-08T05:07:07Z",
           "presentation": {
             "schemaVersion": "meta-ads-personal-feed-presentation/v3",
             "sourceFingerprint": "207f30d0c75941ff72df6de98ce70a4d8dc86fb85bcd5a3baa891c1b135aa266",
@@ -18128,36 +18542,35 @@
   },
   "articlePageScans": {
     "social-media-today-meta-ads": {
-      "49e0764267fe8be8bbdfea1f5661474fe13d201d83d906ef5679cba3620cda80": "2026-12-04T08:57:06Z",
       "7faa26c5281915b0c2418fffc9fc9b31c47d4a00ad4f70dd24fe0388e4efe825": "2026-12-04T08:57:06Z",
-      "b2e678302909ffcd62fb6e025c071ed2246674107af3562e885ae78530c62b84": "2026-12-01T06:58:11Z",
+      "b2e678302909ffcd62fb6e025c071ed2246674107af3562e885ae78530c62b84": "2026-12-08T05:07:07Z",
       "02f9de8ecd0bc2cb296ce38d622e642b5df6567a8f10fc916d68afc43a7ba52a": "2026-12-04T08:57:06Z",
-      "81f9f02f4b3acd0827dd8134065fe7fa87e0aec540862e955be5b1eecb90498d": "2026-12-01T06:58:11Z",
+      "81f9f02f4b3acd0827dd8134065fe7fa87e0aec540862e955be5b1eecb90498d": "2026-12-08T05:07:07Z",
       "28655bc45e91edf029cbe5c19304eb7a3a2c866299df868c05ec6fdb3f5e68b8": "2026-12-04T08:57:06Z",
       "e54b131a21ad0d457a6d79f1cd12a732712d1fe220652200069af3181cded140": "2026-12-04T08:57:06Z",
-      "ca8d5f2b0182f8057250ec19ae0fd70a6ae0552e43c3355b0ec569332021f739": "2026-12-01T06:58:11Z",
-      "f78f89cc95afeda8e9fdd836d2c53e57c2201d3706b13ddf9021f046f131a6d8": "2026-12-01T06:58:11Z",
-      "705913cae67310ea583003bb1fb3afba4fe261a339dc25587f2754702032aceb": "2026-12-01T06:58:11Z",
+      "ca8d5f2b0182f8057250ec19ae0fd70a6ae0552e43c3355b0ec569332021f739": "2026-12-08T05:07:07Z",
+      "f78f89cc95afeda8e9fdd836d2c53e57c2201d3706b13ddf9021f046f131a6d8": "2026-12-08T05:07:07Z",
+      "705913cae67310ea583003bb1fb3afba4fe261a339dc25587f2754702032aceb": "2026-12-08T05:07:07Z",
       "c2e950f5250df75887fca1d6f6b0cdbda5d0b63dadb1fa34197fbb2988ad3795": "2026-12-04T08:57:06Z",
-      "cb19976cd11eb46e7d0feedf011bd8833b37d9067ed69457322346b9240c497c": "2026-12-01T06:58:11Z",
+      "cb19976cd11eb46e7d0feedf011bd8833b37d9067ed69457322346b9240c497c": "2026-12-08T05:07:07Z",
       "944f5c65fe4518105c1773781e8952256edf8d33ed320351be5adb76aff02f5f": "2026-12-04T08:57:06Z",
-      "94916e0fb9f6c90309956f2889452dd983b70ba6d115d784b05b17e782aea2b3": "2026-12-01T06:58:11Z",
-      "0e2d29fb088850bd11f184251346c5231471de4bf507c7a29778289f382fde0b": "2026-12-01T06:58:11Z",
+      "94916e0fb9f6c90309956f2889452dd983b70ba6d115d784b05b17e782aea2b3": "2026-12-08T05:07:07Z",
+      "0e2d29fb088850bd11f184251346c5231471de4bf507c7a29778289f382fde0b": "2026-12-08T05:07:07Z",
       "d178312686883496ab0bb9eddef86d97eb8deaa1734694c8a6e732673fbd6ff6": "2026-12-04T08:57:06Z",
-      "0d4f658609062ac30115dbd3773aa04b0b7d6f7a1c872efc8d6270629a604ef6": "2026-12-04T08:57:06Z",
-      "c4dea093fc183bd84e7667e2098f1bdf985e1492a902fd78804154bfb243e11e": "2026-12-04T08:57:06Z"
+      "c4dea093fc183bd84e7667e2098f1bdf985e1492a902fd78804154bfb243e11e": "2026-12-08T05:07:07Z",
+      "7ac28a680535f6d043eb748d6be96be4a1382065e5298f35a5a5acea07d8e230": "2026-12-08T05:07:07Z"
     },
     "jon-loomer-meta-ads": {
       "c02865c594cb77e7f91e237135e0e966a0795d5bf0854ee6c000a5399ae778a8": "2026-11-27T00:38:39Z",
       "a3c91b783869d62d65fe403f8bb0be3ea4f83f834b2f7e2275210cecb58a53ca": "2026-11-27T00:38:39Z",
-      "eecdd2c4c7b550e96dddb3d46fbb5646284863c800529b58d9f0faebd5767e6c": "2026-11-24T02:56:17Z",
+      "eecdd2c4c7b550e96dddb3d46fbb5646284863c800529b58d9f0faebd5767e6c": "2026-12-08T05:07:07Z",
       "2acb78f17521a3ca06b43166efe6b41ae6736dafeee0a9528f073b215f6e410d": "2026-12-01T06:58:11Z",
-      "e8b0b6e46c9192a51793549f1de2c8686207a17592024cac94c89e36a1ebb20c": "2026-11-24T02:56:17Z",
+      "e8b0b6e46c9192a51793549f1de2c8686207a17592024cac94c89e36a1ebb20c": "2026-12-08T05:07:07Z",
       "29cfe5fe5b61632767c24bc2e1aa0ffa74fc605fa84de4a8354c658efdf7fcc6": "2026-12-01T06:58:11Z",
-      "b81c6f90747b72ed131032630e293d040349f11fe08ae271f87636a732a68779": "2026-11-24T02:56:17Z",
-      "f8db73d840c221fd2a9bd375a2f82e7259299c9082d00f4b833f2c6582e415a8": "2026-11-24T02:56:17Z",
-      "2e2dd94c3cda6be160162fdf7938b65c022985834e946f6ac316371fe628fe4f": "2026-11-24T02:56:17Z",
-      "dda4539bea31d6357947139ea5bbc9a8d0770de8153c00262ad087cb95b59c25": "2026-11-24T02:56:17Z",
+      "b81c6f90747b72ed131032630e293d040349f11fe08ae271f87636a732a68779": "2026-12-08T05:07:07Z",
+      "f8db73d840c221fd2a9bd375a2f82e7259299c9082d00f4b833f2c6582e415a8": "2026-12-08T05:07:07Z",
+      "2e2dd94c3cda6be160162fdf7938b65c022985834e946f6ac316371fe628fe4f": "2026-12-08T05:07:07Z",
+      "dda4539bea31d6357947139ea5bbc9a8d0770de8153c00262ad087cb95b59c25": "2026-12-08T05:07:07Z",
       "01b6c0d98d5c0170726bd3f8ed40bb6d6188d5375170008e58e5961787833d8b": "2026-11-27T00:38:39Z",
       "3d8a86c0dddc0fc4aab1cc95490df0f81fa48f94ff1c807444b0ac4438494be0": "2026-11-27T00:38:39Z",
       "973f5c8f453a1d12cef6de78edb4537cd0db01b2455d78f79309640bebd63c41": "2026-11-27T00:38:39Z",
@@ -18178,17 +18591,18 @@
       "ea951199df11c941b572fd29c428522ffccbc9edb7a39bda43e46cceff58c1a7": "2026-12-04T08:57:06Z",
       "214b008a8b3306b376fb62ffa4f237394631e7c2d0a5b356da136d9e6923c306": "2026-12-04T08:57:06Z",
       "9d985ff8184484fd4368c922dbfca3f882ac14916997d1e726155bb55ed07756": "2026-12-04T08:57:06Z",
-      "97e8eda3309647a975930e724975e475fb69c70b6415aae99e4ac0a19b620083": "2026-11-20T11:15:00Z",
-      "567887d1ad885dab7ea934312494dd814cd5d4980fc98b6662a1c57b5026eb53": "2026-11-24T02:56:17Z",
+      "97e8eda3309647a975930e724975e475fb69c70b6415aae99e4ac0a19b620083": "2026-12-08T05:07:07Z",
       "64adba5259bab72740f318afeb2d374e26f0d66f1c7128c1b0dd5dcf2eb71824": "2026-11-24T02:56:17Z",
       "20de98269450a5f97bb7c3ec06786b38f722e3c77172c4efd5d372ac20737cc3": "2026-11-27T00:38:39Z",
       "9f4c2071fbb39cfabf8506c8ae00707b57bdd61bb27a6cbe0bbf2ca4bb5a4ab8": "2026-12-01T06:58:11Z",
       "9645a574b6ed9eaaf64a56d4780483265d6e3abaa72a4d05563b2041612345d4": "2026-12-04T08:57:06Z",
-      "910ff1e172bfcc1fa55d3e07b8c9e1a378600d0f12be1f6fe316838bc7ddf7a3": "2026-11-24T02:56:17Z",
+      "910ff1e172bfcc1fa55d3e07b8c9e1a378600d0f12be1f6fe316838bc7ddf7a3": "2026-12-08T05:07:07Z",
       "59703ced33bda5737450eb203f161a3fc93c11e9ce80194b365a3268d9fbeeb0": "2026-11-24T02:56:17Z",
       "1f9e02c6cef3d2a41b93b7449b0580e77a0f26ab34736dd6d7dc046915fa6010": "2026-12-01T06:58:11Z",
       "5f6599df183897f76d621ffab0984a367e193bcdd878b605ab5de5557cbb1c3e": "2026-12-01T06:58:11Z",
-      "65dfb679c2ffe8a244e21497671bac8f0c8140eb785f41d2ee48fb962ee66e22": "2026-12-04T08:57:06Z"
+      "65dfb679c2ffe8a244e21497671bac8f0c8140eb785f41d2ee48fb962ee66e22": "2026-12-04T08:57:06Z",
+      "b598dc36c9ec8213ca3ad802151e48ec83bf3bb704e73465e7244ed1c3ae834a": "2026-12-08T05:07:07Z",
+      "ca402d5e18fa25c4e33e74177ac8329a3f05fde795758e2074912903d0045045": "2026-12-08T05:07:07Z"
     }
   },
   "presentationRetryQueue": {

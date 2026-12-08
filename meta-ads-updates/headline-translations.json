@@ -1864,98 +1864,6 @@
         "error": null
       }
     },
-    "jon-loomer-meta-ads-c416f019212a3f04fec6": {
-      "zh-Hans": {
-        "status": "machine",
-        "value": "Meta 序列事件：针对合格的网站潜在客户进行优化",
-        "inputHash": "72697a2873eaaf90144f68da19be0ece00c05202d31bf2a8500a89cf1675edfd",
-        "generatedAt": "2026-11-26T11:46:41.848715Z",
-        "error": null
-      },
-      "es": {
-        "status": "machine",
-        "value": "Eventos secuenciados de Meta: optimiza para obtener clientes potenciales cualificados en el sitio web",
-        "inputHash": "011e2449c8b357bf51c39ae2bd7e6a554dba8a6d732a5316fb0d59814605e4fc",
-        "generatedAt": "2026-11-26T11:46:41.848715Z",
-        "error": null
-      },
-      "ko": {
-        "status": "machine",
-        "value": "Meta 순차 이벤트: 적격 웹사이트 리드에 최적화",
-        "inputHash": "115edbf332553fc08227fb80ec3159db9c35a4ca5b1dc715b77334bf2b7abdaa",
-        "generatedAt": "2026-11-26T11:46:41.848715Z",
-        "error": null
-      }
-    },
-    "jon-loomer-meta-ads-fc3ed58fb62c4b0612cd": {
-      "zh-Hans": {
-        "status": "machine",
-        "value": "你应该针对自定义转化进行优化吗？",
-        "inputHash": "5fa84d036cfd39c9afe6171e13fdf2811d26a28b19fffec69788e6cadc02860f",
-        "generatedAt": "2026-11-26T11:46:42.454750Z",
-        "error": null
-      },
-      "es": {
-        "status": "machine",
-        "value": "¿Deberías optimizar para una conversión personalizada?",
-        "inputHash": "c24b144a053005386023baf82ed9eb06ec4feb33408c7694f8499a1f309a0059",
-        "generatedAt": "2026-11-26T11:46:42.454750Z",
-        "error": null
-      },
-      "ko": {
-        "status": "machine",
-        "value": "맞춤 전환에 최적화해야 할까요?",
-        "inputHash": "608374455b2b94469352433b422d5e450742e5cf8a0061ed8ecca9c6fb7cfc53",
-        "generatedAt": "2026-11-26T11:46:42.454750Z",
-        "error": null
-      }
-    },
-    "adsuploader-blog-edb482d367dd7aba3c57": {
-      "zh-Hans": {
-        "status": "machine",
-        "value": "太阳能 Facebook 广告案例：2026 年正在投放的 6 个经验证广告",
-        "inputHash": "a5fa5d59533e13f86f39a9134d503a099aae071c61dd2f2179e8c48375e17b1f",
-        "generatedAt": "2026-11-26T11:46:42.726896Z",
-        "error": null
-      },
-      "es": {
-        "status": "machine",
-        "value": "Ejemplos de anuncios solares en Facebook: 6 anuncios probados en circulación en 2026",
-        "inputHash": "5d013e7c1e578af3ab75f39f33250c7a36b517d917f584aa4011a71616afbce1",
-        "generatedAt": "2026-11-26T11:46:42.726896Z",
-        "error": null
-      },
-      "ko": {
-        "status": "machine",
-        "value": "태양광 페이스북 광고 사례: 2026년에 집행 중인 검증된 광고 6개",
-        "inputHash": "87a7a93abe578c2d5318dda398ab7fcad5fcca59ec164fa4a3d528c17fd9586c",
-        "generatedAt": "2026-11-26T11:46:42.726896Z",
-        "error": null
-      }
-    },
-    "adsuploader-blog-4538ab0e720c5f348571": {
-      "zh-Hans": {
-        "status": "machine",
-        "value": "牙科诊所的 Facebook 广告：优惠、成本与合规",
-        "inputHash": "4cdc4662cae65be5ba9535784f3d21b8e145ac8be50999c40a2677fcd0819844",
-        "generatedAt": "2026-11-26T11:46:46.574432Z",
-        "error": null
-      },
-      "es": {
-        "status": "machine",
-        "value": "Anuncios de Facebook para consultorios dentales: ofertas, costos y cumplimiento",
-        "inputHash": "7bad113196ea6b3b3f1424d909154761f05d618a1ca17298353d0f0659478819",
-        "generatedAt": "2026-11-26T11:46:46.574432Z",
-        "error": null
-      },
-      "ko": {
-        "status": "machine",
-        "value": "치과 병원을 위한 페이스북 광고: 프로모션, 비용 및 규정 준수",
-        "inputHash": "27e7c33d31c163237df84445958b0eab0840670b4afdcb5640fd8cd0e03e07bb",
-        "generatedAt": "2026-11-26T11:46:46.574432Z",
-        "error": null
-      }
-    },
     "adsuploader-blog-5e88a3656a3cc3be07bd": {
       "zh-Hans": {
         "status": "machine",
@@ -2140,29 +2048,6 @@
         "error": null
       }
     },
-    "social-media-today-meta-ads-6052c4dc3b6d787ae28b": {
-      "zh-Hans": {
-        "status": "machine",
-        "value": "超过40%的领英帖子被标记为由人工智能生成",
-        "inputHash": "67affc2c819d55ad0e8e7c1dac47118d2c2da6d79904c93f977219b5ac1ad265",
-        "generatedAt": "2026-12-04T09:01:17.592364Z",
-        "error": null
-      },
-      "es": {
-        "status": "machine",
-        "value": "Más del 40 % de las publicaciones de LinkedIn marcadas como generadas por IA",
-        "inputHash": "306e8f50e8207ce946e661733d41ee8ebc8a5c28b24de43117ca3de5a6434647",
-        "generatedAt": "2026-12-04T09:01:17.592364Z",
-        "error": null
-      },
-      "ko": {
-        "status": "machine",
-        "value": "링크드인 게시물의 40% 이상이 AI 생성 콘텐츠로 표시됐다",
-        "inputHash": "7e50d0e960c7c34c76c47bddaa2515d860562503c9506d0c2ec21a72a2dcc3a9",
-        "generatedAt": "2026-12-04T09:01:17.592364Z",
-        "error": null
-      }
-    },
     "adsuploader-blog-e71e58db5cf7b19567fb": {
       "zh-Hans": {
         "status": "machine",
@@ -2298,6 +2183,121 @@
         "value": "자동 이벤트 정보",
         "inputHash": "1f1eaf4614ea2bbbbdff9b4c595c0897e3c2d9c3d810f14dba6fe11f587cd042",
         "generatedAt": "2026-12-04T09:01:44.411891Z",
+        "error": null
+      }
+    },
+    "adsuploader-blog-5d41830eb4fbc0b88fb8": {
+      "zh-Hans": {
+        "status": "machine",
+        "value": "什么是 ThruPlay？Meta 广告中的 6 秒与 15 秒 ThruPlay",
+        "inputHash": "103f6d674857ddc9bca6c978df0d804aaf6cf8fcf57d3770e9d7d9aeb6771c40",
+        "generatedAt": "2026-12-08T05:09:59.526289Z",
+        "error": null
+      },
+      "es": {
+        "status": "machine",
+        "value": "¿Qué es ThruPlay? ThruPlay de 6 segundos frente a ThruPlay de 15 segundos en Meta Ads",
+        "inputHash": "e8c0f2fc6dc175a2e4702fcc3258a2a1e401e52df57bad4039b8a2c3fb654988",
+        "generatedAt": "2026-12-08T05:09:59.526289Z",
+        "error": null
+      },
+      "ko": {
+        "status": "machine",
+        "value": "ThruPlay란 무엇인가요? 메타 광고의 6초 ThruPlay와 15초 ThruPlay",
+        "inputHash": "87079e3bcd8be9e0e9079d085c14c5c2214864ee74e3f9e5eb006d3bf8de88a0",
+        "generatedAt": "2026-12-08T05:09:59.526289Z",
+        "error": null
+      }
+    },
+    "social-media-today-meta-ads-a6cc9c8b8014dea72252": {
+      "zh-Hans": {
+        "status": "machine",
+        "value": "Meta称已在澳大利亚封禁超过150万个青少年账户",
+        "inputHash": "5336b84c25f95b708681e81221bc1fae478e4aa4ab426740231799b0179273a0",
+        "generatedAt": "2026-12-08T05:10:04.136668Z",
+        "error": null
+      },
+      "es": {
+        "status": "machine",
+        "value": "Meta afirma que ha bloqueado más de 1,5 millones de cuentas de adolescentes en Australia",
+        "inputHash": "fe6d3181d2ecfea385f761f20b251872e8ce9ccd3f996704afc139413ba28c0c",
+        "generatedAt": "2026-12-08T05:10:04.136668Z",
+        "error": null
+      },
+      "ko": {
+        "status": "machine",
+        "value": "메타는 호주에서 청소년 계정 150만 개 이상을 차단했다고 밝혔다",
+        "inputHash": "521845216a7be873388c0b3368fa8a7e6b42139b1fd92d496637967cf7fe8388",
+        "generatedAt": "2026-12-08T05:10:04.136668Z",
+        "error": null
+      }
+    },
+    "jon-loomer-meta-ads-b5a45d73d41a33b78d3e": {
+      "zh-Hans": {
+        "status": "machine",
+        "value": "客户生命周期战略更新",
+        "inputHash": "2d354668f1f69f284b7234cd72c22e78f66d033e20769c2ade5169a7684bab6c",
+        "generatedAt": "2026-12-08T05:10:08.505914Z",
+        "error": null
+      },
+      "es": {
+        "status": "machine",
+        "value": "Actualizaciones de la estrategia del ciclo de vida del cliente",
+        "inputHash": "ca19dc779f4387d4b6c713d530947e8bb2a6e1a4f5e14e7edc11800d3d08a6dd",
+        "generatedAt": "2026-12-08T05:10:08.505914Z",
+        "error": null
+      },
+      "ko": {
+        "status": "machine",
+        "value": "고객 생애주기 전략 업데이트",
+        "inputHash": "1f3b42f39a3892a871e3d367a970949f38ed3d9929b845e26aa141fd6134740b",
+        "generatedAt": "2026-12-08T05:10:08.505914Z",
+        "error": null
+      }
+    },
+    "jon-loomer-meta-ads-5552a416aff041d8ef1c": {
+      "zh-Hans": {
+        "status": "machine",
+        "value": "应用广告价值优化的28天转化窗口",
+        "inputHash": "8d5a948ff47a3c6d3c86de53332a4f32c92f31c2379bab843b6c17841e9f0c5d",
+        "generatedAt": "2026-12-08T05:10:12.027553Z",
+        "error": null
+      },
+      "es": {
+        "status": "machine",
+        "value": "Ventana de conversión de 28 días para la optimización del valor de los anuncios de aplicaciones",
+        "inputHash": "ecd2bfbe01259ff1596f32524b34fcb951b56850e2ef6fd9865e97df1047725f",
+        "generatedAt": "2026-12-08T05:10:12.027553Z",
+        "error": null
+      },
+      "ko": {
+        "status": "machine",
+        "value": "앱 광고 가치 최적화를 위한 28일 전환 기간",
+        "inputHash": "a876199520c7207a93a6a5f1dd36e0875bb6f5bd8913a6e8c1e9e8f300ee2019",
+        "generatedAt": "2026-12-08T05:10:12.027553Z",
+        "error": null
+      }
+    },
+    "adsuploader-blog-3a97fa91679703dcda7d": {
+      "zh-Hans": {
+        "status": "machine",
+        "value": "个人代理协议：商家需要了解的内容",
+        "inputHash": "8b513a578f70eb84c3eadfca49c0e482c00e469990a0910f8ee47a276ea0c5a7",
+        "generatedAt": "2026-12-08T05:10:16.960345Z",
+        "error": null
+      },
+      "es": {
+        "status": "machine",
+        "value": "Protocolo de agentes personales: lo que los comerciantes deben saber",
+        "inputHash": "584c5d25e1084306fc8a9a8f4a929cdaa5cca52983dc5e123c97f89004d08f14",
+        "generatedAt": "2026-12-08T05:10:16.960345Z",
+        "error": null
+      },
+      "ko": {
+        "status": "machine",
+        "value": "개인 에이전트 프로토콜: 판매자가 알아야 할 사항",
+        "inputHash": "d0fe9fe848daec0a5070348725161be470a797b42004514bc1155a88469746fe",
+        "generatedAt": "2026-12-08T05:10:16.960345Z",
         "error": null
       }
     }
