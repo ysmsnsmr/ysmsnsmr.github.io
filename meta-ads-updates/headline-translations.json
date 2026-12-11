@@ -1818,52 +1818,6 @@
         "error": null
       }
     },
-    "social-media-today-meta-ads-c0fafb06c7f24db9471c": {
-      "zh-Hans": {
-        "status": "machine",
-        "value": "Meta在广告周推出新的人工智能驱动工具",
-        "inputHash": "cbbc97c6f3ec046d22422d68bdfcecfc5f0f7ce10563e1874d8cb19fcc64a2fd",
-        "generatedAt": "2026-11-26T11:46:38.367970Z",
-        "error": null
-      },
-      "es": {
-        "status": "machine",
-        "value": "Meta presenta nuevas herramientas impulsadas por IA en Advertising Week",
-        "inputHash": "0b7c4aeaf4ddee26358ddaef5488b73bcdae83539763e850fe05d20fd7d80a90",
-        "generatedAt": "2026-11-26T11:46:38.367970Z",
-        "error": null
-      },
-      "ko": {
-        "status": "machine",
-        "value": "메타, 애드버타이징 위크에서 새로운 AI 기반 도구 선보여",
-        "inputHash": "220e9e248984699caa52a9215441e541fa242eb206a3c5afdf4798d03639cfa2",
-        "generatedAt": "2026-11-26T11:46:38.367970Z",
-        "error": null
-      }
-    },
-    "meta-business-news-discovered-8970dc3ea43579bc67fe": {
-      "zh-Hans": {
-        "status": "machine",
-        "value": "纽约广告周2026：全新人工智能功能将为广告活动提供指导并触达客户",
-        "inputHash": "9f5fad6dc19302c59401a86ca677896086b995df91b88036c229ba6f9aaf6b9b",
-        "generatedAt": "2026-11-26T11:46:41.820864Z",
-        "error": null
-      },
-      "es": {
-        "status": "machine",
-        "value": "Advertising Week New York 2026: nuevas capacidades de IA para orientar campañas y llegar a los clientes",
-        "inputHash": "7444af9de7584eb54914606e98d9d00dec755f7ca544200dadd66af6f67bd973",
-        "generatedAt": "2026-11-26T11:46:41.820864Z",
-        "error": null
-      },
-      "ko": {
-        "status": "machine",
-        "value": "Advertising Week New York 2026: 캠페인을 이끌고 고객에게 도달하도록 지원하는 새로운 AI 기능",
-        "inputHash": "7dafd8dbef6ac4f968d3ed4c6ed162d6746ef3982fde3fb2fbcb1074382fa0d1",
-        "generatedAt": "2026-11-26T11:46:41.820864Z",
-        "error": null
-      }
-    },
     "adsuploader-blog-5e88a3656a3cc3be07bd": {
       "zh-Hans": {
         "status": "machine",
@@ -2298,6 +2252,52 @@
         "value": "개인 에이전트 프로토콜: 판매자가 알아야 할 사항",
         "inputHash": "d0fe9fe848daec0a5070348725161be470a797b42004514bc1155a88469746fe",
         "generatedAt": "2026-12-08T05:10:16.960345Z",
+        "error": null
+      }
+    },
+    "adsuploader-blog-7e7d4baf4825bdad34f0": {
+      "zh-Hans": {
+        "status": "machine",
+        "value": "在 Facebook 上投放广告的最佳时间：真正重要的因素",
+        "inputHash": "e5c5e8d1d7f79ea44ecfb0b2048a499c1641f7187713ce4b4aa6c558f3883533",
+        "generatedAt": "2026-12-11T08:07:31.975114Z",
+        "error": null
+      },
+      "es": {
+        "status": "machine",
+        "value": "El mejor momento para publicar anuncios en Facebook: lo que realmente importa",
+        "inputHash": "0e67a027883f0011cb076c5544edced77fc89e288c6da4e5fc29c28349a91fde",
+        "generatedAt": "2026-12-11T08:07:31.975114Z",
+        "error": null
+      },
+      "ko": {
+        "status": "machine",
+        "value": "페이스북 광고를 게재하기 가장 좋은 시간: 실제로 중요한 것은 무엇인가",
+        "inputHash": "b072f661bb2006995aaae723900d9886de2c22dabee93308bae8e8460538f64c",
+        "generatedAt": "2026-12-11T08:07:31.975114Z",
+        "error": null
+      }
+    },
+    "jon-loomer-meta-ads-0f11cca69640c337716e": {
+      "zh-Hans": {
+        "status": "machine",
+        "value": "检查你的细分数据：Meta 可能正在使用你已关闭的 AI 文本功能",
+        "inputHash": "c2e9d95c4bbd7b0c5387187c5987221d59056c20c272efbbf80a1130e73cd970",
+        "generatedAt": "2026-12-11T08:07:35.894681Z",
+        "error": null
+      },
+      "es": {
+        "status": "machine",
+        "value": "Revisa tus desgloses: Meta podría estar usando la función de texto con IA que desactivaste",
+        "inputHash": "75112c135aff86302940c1187e19574d3b35acd4bd1c49e6a978b5e503c67ef6",
+        "generatedAt": "2026-12-11T08:07:35.894681Z",
+        "error": null
+      },
+      "ko": {
+        "status": "machine",
+        "value": "세분화 내역을 확인하세요: Meta가 꺼 둔 AI 문구를 사용하고 있을 수 있습니다",
+        "inputHash": "226e3f9605c1e8df06707b89a211981a3ca463cf71a0b19c9235d981156418c1",
+        "generatedAt": "2026-12-11T08:07:35.894681Z",
         "error": null
       }
     }

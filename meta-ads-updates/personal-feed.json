@@ -5,7 +5,7 @@
     "en",
     "ja"
   ],
-  "generatedAt": "2026-12-08T05:07:07Z",
+  "generatedAt": "2026-12-11T08:06:17Z",
   "sources": [
     {
       "id": "meta-product-news-rss",
@@ -91,6 +91,144 @@
   ],
   "items": [
     {
+      "id": "adsuploader-blog-7e7d4baf4825bdad34f0",
+      "sourceId": "adsuploader-blog",
+      "title": "Best Time to Run Ads on Facebook: What Actually Matters",
+      "url": "https://adsuploader.com/blog/best-time-to-run-facebook-ads",
+      "publishedDate": "2026-12-10",
+      "updatedDate": null,
+      "firstObservedAt": "2026-12-11T08:06:17Z",
+      "lastObservedAt": "2026-12-11T08:06:17Z",
+      "platformIds": [
+        "meta-ads"
+      ],
+      "matchEvidence": [],
+      "presentation": {
+        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
+        "sourceFingerprint": "7e7d4baf4825bdad34f027599ce7ad45e64a36efa7329be4a40d7ed9a12debcd",
+        "generatorRevision": "bilingual-v1",
+        "locales": {
+          "en": {
+            "status": "machine",
+            "shortHeadline": "When to Run Facebook Ads: What Matters",
+            "summary": "The article distinguishes when to launch ads from when to deliver them, and discusses what Meta’s auction decides and what advertisers control.",
+            "inputHash": "03af47323297a346eae202cd4b11c7b1b4e1747927ff9e8f4d3564ece05bc65d",
+            "generatedAt": "2026-12-11T08:06:17Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "When to Run Facebook Ads: What Matters",
+                "inputHash": "03af47323297a346eae202cd4b11c7b1b4e1747927ff9e8f4d3564ece05bc65d",
+                "generatedAt": "2026-12-11T08:06:17Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "The article distinguishes when to launch ads from when to deliver them, and discusses what Meta’s auction decides and what advertisers control.",
+                "inputHash": "03af47323297a346eae202cd4b11c7b1b4e1747927ff9e8f4d3564ece05bc65d",
+                "generatedAt": "2026-12-11T08:06:17Z",
+                "reviewedAt": null
+              }
+            }
+          },
+          "ja": {
+            "status": "machine",
+            "shortHeadline": "Facebook広告の配信タイミングで重要なこと",
+            "summary": "Facebook広告の最適なタイミングについて、広告をいつ開始するか、いつ配信するかという2つの問いを取り上げ、Metaのオークションが決めることと広告主が調整できることを説明します。",
+            "inputHash": "c019cc8ef365a6112398a595deb533640759b16afb941ed9c4ce4b9fc9f443c7",
+            "generatedAt": "2026-12-11T08:06:17Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "Facebook広告の配信タイミングで重要なこと",
+                "inputHash": "c019cc8ef365a6112398a595deb533640759b16afb941ed9c4ce4b9fc9f443c7",
+                "generatedAt": "2026-12-11T08:06:17Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "Facebook広告の最適なタイミングについて、広告をいつ開始するか、いつ配信するかという2つの問いを取り上げ、Metaのオークションが決めることと広告主が調整できることを説明します。",
+                "inputHash": "c019cc8ef365a6112398a595deb533640759b16afb941ed9c4ce4b9fc9f443c7",
+                "generatedAt": "2026-12-11T08:06:17Z",
+                "reviewedAt": null
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "jon-loomer-meta-ads-0f11cca69640c337716e",
+      "sourceId": "jon-loomer-meta-ads",
+      "title": "Check Your Breakdowns: Meta May Be Using AI Text You Turned Off",
+      "url": "https://www.jonloomer.com/meta-ai-generated-text-turned-off/",
+      "publishedDate": "2026-12-08",
+      "updatedDate": null,
+      "firstObservedAt": "2026-12-11T08:06:17Z",
+      "lastObservedAt": "2026-12-11T08:06:17Z",
+      "platformIds": [
+        "meta-ads"
+      ],
+      "matchEvidence": [],
+      "presentation": {
+        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
+        "sourceFingerprint": "0f11cca69640c337716ee9d7bba201f255be4e5422ecad6b2d18d197441a2002",
+        "generatorRevision": "bilingual-v1",
+        "locales": {
+          "en": {
+            "status": "machine",
+            "shortHeadline": "AI Text Appeared in Ads Despite Being Turned Off",
+            "summary": "The author found AI-generated text, including “Unlock” and emojis, in breakdowns for nine active ads where the options were off. Claude reported 10 primary text options for one ad, although the author said they had supplied only five.",
+            "inputHash": "3c6c067b850be985384582574fb7256acef2959bad2fd84793fdb0ab16231221",
+            "generatedAt": "2026-12-11T08:06:17Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "AI Text Appeared in Ads Despite Being Turned Off",
+                "inputHash": "3c6c067b850be985384582574fb7256acef2959bad2fd84793fdb0ab16231221",
+                "generatedAt": "2026-12-11T08:06:17Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "The author found AI-generated text, including “Unlock” and emojis, in breakdowns for nine active ads where the options were off. Claude reported 10 primary text options for one ad, although the author said they had supplied only five.",
+                "inputHash": "3c6c067b850be985384582574fb7256acef2959bad2fd84793fdb0ab16231221",
+                "generatedAt": "2026-12-11T08:06:17Z",
+                "reviewedAt": null
+              }
+            }
+          },
+          "ja": {
+            "status": "machine",
+            "shortHeadline": "オフにしたAI生成文がMeta広告に表示されたと筆者が報告",
+            "summary": "筆者は、AI生成テキストの選択肢をオフにしていた9件の広告で、「Unlock」や絵文字を含む文面が表示されたと報告。広告の内訳を確認したところ、Claudeはメインテキストが10件あると示したが、筆者が入力したのは5件だったという。採用しなかったAI生成文とも、表示された文面は異なっていた。",
+            "inputHash": "41e5205f1f69b7096401f4705755da021311c68078bde7219cfa51c941631cac",
+            "generatedAt": "2026-12-11T08:06:17Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "オフにしたAI生成文がMeta広告に表示されたと筆者が報告",
+                "inputHash": "41e5205f1f69b7096401f4705755da021311c68078bde7219cfa51c941631cac",
+                "generatedAt": "2026-12-11T08:06:17Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "筆者は、AI生成テキストの選択肢をオフにしていた9件の広告で、「Unlock」や絵文字を含む文面が表示されたと報告。広告の内訳を確認したところ、Claudeはメインテキストが10件あると示したが、筆者が入力したのは5件だったという。採用しなかったAI生成文とも、表示された文面は異なっていた。",
+                "inputHash": "41e5205f1f69b7096401f4705755da021311c68078bde7219cfa51c941631cac",
+                "generatedAt": "2026-12-11T08:06:17Z",
+                "reviewedAt": null
+              }
+            }
+          }
+        }
+      }
+    },
+    {
       "id": "adsuploader-blog-5d41830eb4fbc0b88fb8",
       "sourceId": "adsuploader-blog",
       "title": "What Is ThruPlay? 6-Second vs 15-Second ThruPlay in Meta Ads",
@@ -98,7 +236,7 @@
       "publishedDate": "2026-12-08",
       "updatedDate": null,
       "firstObservedAt": "2026-12-08T05:07:07Z",
-      "lastObservedAt": "2026-12-08T05:07:07Z",
+      "lastObservedAt": "2026-12-11T08:06:17Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -167,7 +305,7 @@
       "publishedDate": "2026-12-07",
       "updatedDate": null,
       "firstObservedAt": "2026-12-08T05:07:07Z",
-      "lastObservedAt": "2026-12-08T05:07:07Z",
+      "lastObservedAt": "2026-12-11T08:06:17Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -236,7 +374,7 @@
       "publishedDate": "2026-12-07",
       "updatedDate": null,
       "firstObservedAt": "2026-12-08T05:07:07Z",
-      "lastObservedAt": "2026-12-08T05:07:07Z",
+      "lastObservedAt": "2026-12-11T08:06:17Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -305,7 +443,7 @@
       "publishedDate": "2026-12-07",
       "updatedDate": null,
       "firstObservedAt": "2026-12-08T05:07:07Z",
-      "lastObservedAt": "2026-12-08T05:07:07Z",
+      "lastObservedAt": "2026-12-11T08:06:17Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -374,7 +512,7 @@
       "publishedDate": "2026-12-06",
       "updatedDate": null,
       "firstObservedAt": "2026-12-08T05:07:07Z",
-      "lastObservedAt": "2026-12-08T05:07:07Z",
+      "lastObservedAt": "2026-12-11T08:06:17Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -443,7 +581,7 @@
       "publishedDate": "2026-12-04",
       "updatedDate": null,
       "firstObservedAt": "2026-12-04T08:57:06Z",
-      "lastObservedAt": "2026-12-08T05:07:07Z",
+      "lastObservedAt": "2026-12-11T08:06:17Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -581,7 +719,7 @@
       "publishedDate": "2026-12-02",
       "updatedDate": null,
       "firstObservedAt": "2026-12-04T08:57:06Z",
-      "lastObservedAt": "2026-12-08T05:07:07Z",
+      "lastObservedAt": "2026-12-11T08:06:17Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -650,7 +788,7 @@
       "publishedDate": "2026-12-02",
       "updatedDate": null,
       "firstObservedAt": "2026-12-04T08:57:06Z",
-      "lastObservedAt": "2026-12-08T05:07:07Z",
+      "lastObservedAt": "2026-12-11T08:06:17Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -719,7 +857,7 @@
       "publishedDate": "2026-12-01",
       "updatedDate": null,
       "firstObservedAt": "2026-12-04T08:57:06Z",
-      "lastObservedAt": "2026-12-08T05:07:07Z",
+      "lastObservedAt": "2026-12-11T08:06:17Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -788,7 +926,7 @@
       "publishedDate": "2026-11-30",
       "updatedDate": null,
       "firstObservedAt": "2026-12-01T06:58:11Z",
-      "lastObservedAt": "2026-12-08T05:07:07Z",
+      "lastObservedAt": "2026-12-11T08:06:17Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -857,7 +995,7 @@
       "publishedDate": "2026-11-30",
       "updatedDate": null,
       "firstObservedAt": "2026-12-01T06:58:11Z",
-      "lastObservedAt": "2026-12-08T05:07:07Z",
+      "lastObservedAt": "2026-12-11T08:06:17Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -926,7 +1064,7 @@
       "publishedDate": "2026-11-30",
       "updatedDate": null,
       "firstObservedAt": "2026-12-01T06:58:11Z",
-      "lastObservedAt": "2026-12-08T05:07:07Z",
+      "lastObservedAt": "2026-12-11T08:06:17Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -995,7 +1133,7 @@
       "publishedDate": "2026-11-29",
       "updatedDate": null,
       "firstObservedAt": "2026-12-01T06:58:11Z",
-      "lastObservedAt": "2026-12-08T05:07:07Z",
+      "lastObservedAt": "2026-12-11T08:06:17Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1064,7 +1202,7 @@
       "publishedDate": "2026-11-28",
       "updatedDate": null,
       "firstObservedAt": "2026-12-01T06:58:11Z",
-      "lastObservedAt": "2026-12-08T05:07:07Z",
+      "lastObservedAt": "2026-12-11T08:06:17Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1133,7 +1271,7 @@
       "publishedDate": "2026-11-26",
       "updatedDate": null,
       "firstObservedAt": "2026-11-27T00:38:39Z",
-      "lastObservedAt": "2026-12-08T05:07:07Z",
+      "lastObservedAt": "2026-12-11T08:06:17Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1202,7 +1340,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-11-24T02:56:17Z",
-      "lastObservedAt": "2026-12-08T05:07:07Z",
+      "lastObservedAt": "2026-12-11T08:06:17Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1273,7 +1411,7 @@
       "publishedDate": "2026-11-24",
       "updatedDate": null,
       "firstObservedAt": "2026-11-27T00:38:39Z",
-      "lastObservedAt": "2026-12-08T05:07:07Z",
+      "lastObservedAt": "2026-12-11T08:06:17Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1342,7 +1480,7 @@
       "publishedDate": "2026-11-24",
       "updatedDate": null,
       "firstObservedAt": "2026-11-24T02:56:17Z",
-      "lastObservedAt": "2026-12-08T05:07:07Z",
+      "lastObservedAt": "2026-12-11T08:06:17Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1411,7 +1549,7 @@
       "publishedDate": "2026-11-23",
       "updatedDate": null,
       "firstObservedAt": "2026-11-24T02:56:17Z",
-      "lastObservedAt": "2026-12-08T05:07:07Z",
+      "lastObservedAt": "2026-12-11T08:06:17Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1483,7 +1621,7 @@
       "publishedDate": "2026-11-23",
       "updatedDate": null,
       "firstObservedAt": "2026-11-24T02:56:17Z",
-      "lastObservedAt": "2026-12-08T05:07:07Z",
+      "lastObservedAt": "2026-12-11T08:06:17Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1555,7 +1693,7 @@
       "publishedDate": "2026-11-22",
       "updatedDate": null,
       "firstObservedAt": "2026-11-24T02:56:17Z",
-      "lastObservedAt": "2026-12-08T05:07:07Z",
+      "lastObservedAt": "2026-12-11T08:06:17Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1624,7 +1762,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-11-20T11:15:00Z",
-      "lastObservedAt": "2026-12-08T05:07:07Z",
+      "lastObservedAt": "2026-12-11T08:06:17Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1695,7 +1833,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-11-20T11:15:00Z",
-      "lastObservedAt": "2026-12-08T05:07:07Z",
+      "lastObservedAt": "2026-12-11T08:06:17Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1766,7 +1904,7 @@
       "publishedDate": "2026-11-20",
       "updatedDate": null,
       "firstObservedAt": "2026-11-20T11:15:00Z",
-      "lastObservedAt": "2026-12-08T05:07:07Z",
+      "lastObservedAt": "2026-12-11T08:06:17Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1904,7 +2042,7 @@
       "publishedDate": "2026-11-19",
       "updatedDate": null,
       "firstObservedAt": "2026-11-24T02:56:17Z",
-      "lastObservedAt": "2026-12-08T05:07:07Z",
+      "lastObservedAt": "2026-12-11T08:06:17Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -2042,7 +2180,7 @@
       "publishedDate": "2026-11-17",
       "updatedDate": null,
       "firstObservedAt": "2026-11-20T11:15:00Z",
-      "lastObservedAt": "2026-12-08T05:07:07Z",
+      "lastObservedAt": "2026-12-11T08:06:17Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -2115,7 +2253,7 @@
       "publishedDate": "2026-11-16",
       "updatedDate": null,
       "firstObservedAt": "2026-11-17T00:17:08Z",
-      "lastObservedAt": "2026-12-08T05:07:07Z",
+      "lastObservedAt": "2026-12-11T08:06:17Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -2253,7 +2391,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-11-12T22:17:09Z",
-      "lastObservedAt": "2026-12-08T05:07:07Z",
+      "lastObservedAt": "2026-12-11T08:06:17Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -2393,7 +2531,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-11-10T00:17:31Z",
-      "lastObservedAt": "2026-12-08T05:07:07Z",
+      "lastObservedAt": "2026-12-11T08:06:17Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -2464,7 +2602,7 @@
       "publishedDate": "2026-11-10",
       "updatedDate": null,
       "firstObservedAt": "2026-11-12T22:17:09Z",
-      "lastObservedAt": "2026-12-08T05:07:07Z",
+      "lastObservedAt": "2026-12-11T08:06:17Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -2605,7 +2743,7 @@
       "publishedDate": "2026-11-09",
       "updatedDate": null,
       "firstObservedAt": "2026-11-10T00:17:31Z",
-      "lastObservedAt": "2026-12-08T05:07:07Z",
+      "lastObservedAt": "2026-12-11T08:06:17Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -2677,7 +2815,7 @@
       "publishedDate": "2026-11-08",
       "updatedDate": null,
       "firstObservedAt": "2026-11-10T00:17:31Z",
-      "lastObservedAt": "2026-12-08T05:07:07Z",
+      "lastObservedAt": "2026-12-11T08:06:17Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -2884,7 +3022,7 @@
       "publishedDate": "2026-11-05",
       "updatedDate": null,
       "firstObservedAt": "2026-11-10T00:17:31Z",
-      "lastObservedAt": "2026-12-08T05:07:07Z",
+      "lastObservedAt": "2026-12-11T08:06:17Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -2953,7 +3091,7 @@
       "publishedDate": "2026-11-04",
       "updatedDate": null,
       "firstObservedAt": "2026-11-05T22:04:36Z",
-      "lastObservedAt": "2026-12-08T05:07:07Z",
+      "lastObservedAt": "2026-12-11T08:06:17Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -3022,7 +3160,7 @@
       "publishedDate": "2026-11-04",
       "updatedDate": null,
       "firstObservedAt": "2026-11-10T00:17:31Z",
-      "lastObservedAt": "2026-12-08T05:07:07Z",
+      "lastObservedAt": "2026-12-11T08:06:17Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -3162,7 +3300,7 @@
       "publishedDate": "2026-11-03",
       "updatedDate": null,
       "firstObservedAt": "2026-11-05T22:04:36Z",
-      "lastObservedAt": "2026-12-08T05:07:07Z",
+      "lastObservedAt": "2026-12-11T08:06:17Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -3231,7 +3369,7 @@
       "publishedDate": "2026-11-02",
       "updatedDate": null,
       "firstObservedAt": "2026-11-05T22:04:36Z",
-      "lastObservedAt": "2026-12-08T05:07:07Z",
+      "lastObservedAt": "2026-12-11T08:06:17Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -3300,7 +3438,7 @@
       "publishedDate": "2026-11-02",
       "updatedDate": null,
       "firstObservedAt": "2026-11-05T22:04:36Z",
-      "lastObservedAt": "2026-12-08T05:07:07Z",
+      "lastObservedAt": "2026-12-11T08:06:17Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -3369,7 +3507,7 @@
       "publishedDate": "2026-11-02",
       "updatedDate": null,
       "firstObservedAt": "2026-11-02T23:36:33Z",
-      "lastObservedAt": "2026-12-08T05:07:07Z",
+      "lastObservedAt": "2026-12-11T08:06:17Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -3649,7 +3787,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-10-31T02:08:43Z",
-      "lastObservedAt": "2026-12-08T05:07:07Z",
+      "lastObservedAt": "2026-12-11T08:06:17Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -3720,7 +3858,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-10-31T02:08:43Z",
-      "lastObservedAt": "2026-12-08T05:07:07Z",
+      "lastObservedAt": "2026-12-11T08:06:17Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -3933,7 +4071,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-10-31T02:08:43Z",
-      "lastObservedAt": "2026-12-08T05:07:07Z",
+      "lastObservedAt": "2026-12-11T08:06:17Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -4004,7 +4142,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-10-31T02:08:43Z",
-      "lastObservedAt": "2026-12-08T05:07:07Z",
+      "lastObservedAt": "2026-12-11T08:06:17Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -4146,7 +4284,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-10-31T02:08:43Z",
-      "lastObservedAt": "2026-12-08T05:07:07Z",
+      "lastObservedAt": "2026-12-11T08:06:17Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -4217,7 +4355,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-10-31T02:08:43Z",
-      "lastObservedAt": "2026-12-08T05:07:07Z",
+      "lastObservedAt": "2026-12-11T08:06:17Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -4359,7 +4497,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-10-31T02:08:43Z",
-      "lastObservedAt": "2026-12-08T05:07:07Z",
+      "lastObservedAt": "2026-12-11T08:06:17Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -4848,7 +4986,7 @@
       "publishedDate": "2026-10-27",
       "updatedDate": null,
       "firstObservedAt": "2026-10-27T12:55:38Z",
-      "lastObservedAt": "2026-12-08T05:07:07Z",
+      "lastObservedAt": "2026-12-11T08:06:17Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -4989,7 +5127,7 @@
       "publishedDate": "2026-10-26",
       "updatedDate": null,
       "firstObservedAt": "2026-10-27T12:55:38Z",
-      "lastObservedAt": "2026-12-08T05:07:07Z",
+      "lastObservedAt": "2026-12-11T08:06:17Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -5544,7 +5682,7 @@
       "publishedDate": "2026-10-20",
       "updatedDate": null,
       "firstObservedAt": "2026-10-22T20:11:32Z",
-      "lastObservedAt": "2026-12-08T05:07:07Z",
+      "lastObservedAt": "2026-12-11T08:06:17Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -5687,7 +5825,7 @@
       "publishedDate": "2026-10-19",
       "updatedDate": null,
       "firstObservedAt": "2026-10-19T21:07:34Z",
-      "lastObservedAt": "2026-12-08T05:07:07Z",
+      "lastObservedAt": "2026-12-11T08:06:17Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -6241,7 +6379,7 @@
       "publishedDate": "2026-10-13",
       "updatedDate": null,
       "firstObservedAt": "2026-10-15T19:54:50Z",
-      "lastObservedAt": "2026-12-08T05:07:07Z",
+      "lastObservedAt": "2026-12-11T08:06:17Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -6451,7 +6589,7 @@
       "publishedDate": "2026-10-12",
       "updatedDate": null,
       "firstObservedAt": "2026-10-12T23:02:27Z",
-      "lastObservedAt": "2026-12-08T05:07:07Z",
+      "lastObservedAt": "2026-12-11T08:06:17Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -6920,146 +7058,6 @@
                 "status": "machine",
                 "value": "MetaはインドのFacebookユーザー向けに、アプリ起動時にニュースフィードではなくリールのおすすめフィードを最初に表示する「リール優先」体験をテストしている。利用者には「Reels are now front and center」のポップアップが表示され、従来のニュースフィードは別タブで閲覧可能。Metaは2023年7月にこの実験を発表し、来年米国への展開も検討中。動画視聴が全利用時間の約60％を占め、日々35億件以上のリールが共有されていることから、エンゲージメント向上を狙っている。",
                 "inputHash": "57b8b33ac7ebfa7417b37cfc6ada24ed326e4df2ff446f7bcdaeb10602f79852",
-                "generatedAt": "2026-10-09T06:14:01Z",
-                "reviewedAt": null
-              }
-            }
-          }
-        }
-      }
-    },
-    {
-      "id": "social-media-today-meta-ads-c0fafb06c7f24db9471c",
-      "sourceId": "social-media-today-meta-ads",
-      "title": "Meta introduces new AI-powered tools at Advertising Week",
-      "url": "https://www.socialmediatoday.com/news/meta-introduces-new-ai-powered-tools-at-advertising-week/832288/",
-      "publishedDate": "2026-10-06",
-      "updatedDate": null,
-      "firstObservedAt": "2026-10-09T06:14:01Z",
-      "lastObservedAt": "2026-10-22T20:11:32Z",
-      "platformIds": [
-        "meta-ads"
-      ],
-      "matchEvidence": [],
-      "presentation": {
-        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
-        "sourceFingerprint": "c0fafb06c7f24db9471cee794a2113704fc914a70da1d67170f9963c3c7a3d44",
-        "generatorRevision": "bilingual-v1",
-        "locales": {
-          "en": {
-            "status": "missing",
-            "shortHeadline": null,
-            "summary": null,
-            "inputHash": "df857d3d3641f31bff1f1d725a0a46ff06379acf1c7af63e569ebb92cec10dbf",
-            "generatedAt": null,
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "missing",
-                "value": null,
-                "inputHash": "df857d3d3641f31bff1f1d725a0a46ff06379acf1c7af63e569ebb92cec10dbf",
-                "generatedAt": null,
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "missing",
-                "value": null,
-                "inputHash": "df857d3d3641f31bff1f1d725a0a46ff06379acf1c7af63e569ebb92cec10dbf",
-                "generatedAt": null,
-                "reviewedAt": null
-              }
-            }
-          },
-          "ja": {
-            "status": "machine",
-            "shortHeadline": "Meta、Advertising WeekでAI広告ツール群を拡充",
-            "summary": "Metaはニューヨークで開催されたAdvertising Weekで、AI搭載のビジネスアシスタントの記憶量・文脈理解を強化し、クリエイティブインサイトやブランドガイドラインのインポート機能、ターゲティングや予算変更を会話で指示できるエージェント機能、定期レポートのスケジュールタスクを追加したと発表した。また、Ads Creative Studioをより多くの広告主に提供し、第三者AIツール向けのMeta Ads MCPサーバーを拡張、Customer Lifecycle Strategyを全広告主に公開した。さらに、静止画から動画を生成する機能やカタログからの動画生成、関連商品レコメンドを導入し、Shopifyや決済パートナーと連携したMessenger上での直接購入体験のテストも開始した。",
-            "inputHash": "61576cf2983407f0faa71cb8b7fa806dd1fa1c99b598ac869605365e91c098fe",
-            "generatedAt": "2026-10-12T23:02:27Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Meta、Advertising WeekでAI広告ツール群を拡充",
-                "inputHash": "61576cf2983407f0faa71cb8b7fa806dd1fa1c99b598ac869605365e91c098fe",
-                "generatedAt": "2026-10-12T23:02:27Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "Metaはニューヨークで開催されたAdvertising Weekで、AI搭載のビジネスアシスタントの記憶量・文脈理解を強化し、クリエイティブインサイトやブランドガイドラインのインポート機能、ターゲティングや予算変更を会話で指示できるエージェント機能、定期レポートのスケジュールタスクを追加したと発表した。また、Ads Creative Studioをより多くの広告主に提供し、第三者AIツール向けのMeta Ads MCPサーバーを拡張、Customer Lifecycle Strategyを全広告主に公開した。さらに、静止画から動画を生成する機能やカタログからの動画生成、関連商品レコメンドを導入し、Shopifyや決済パートナーと連携したMessenger上での直接購入体験のテストも開始した。",
-                "inputHash": "61576cf2983407f0faa71cb8b7fa806dd1fa1c99b598ac869605365e91c098fe",
-                "generatedAt": "2026-10-12T23:02:27Z",
-                "reviewedAt": null
-              }
-            }
-          }
-        }
-      }
-    },
-    {
-      "id": "meta-business-news-discovered-8970dc3ea43579bc67fe",
-      "sourceId": "meta-business-news-discovered",
-      "title": "Advertising Week New York 2026: New AI Capabilities to Guide Campaigns and Reach Customers",
-      "url": "https://www.facebook.com/business/news/advertising-week-new-york-2026",
-      "publishedDate": "2026-10-06",
-      "updatedDate": null,
-      "firstObservedAt": "2026-10-09T06:14:01Z",
-      "lastObservedAt": "2026-10-22T20:11:32Z",
-      "platformIds": [
-        "meta-ads"
-      ],
-      "matchEvidence": [
-        "discovered-via:social-media-today-meta-ads"
-      ],
-      "presentation": {
-        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
-        "sourceFingerprint": "8970dc3ea43579bc67fe7f4fbdd0830e9e378e10585f949db07afb91c316631f",
-        "generatorRevision": "bilingual-v1",
-        "locales": {
-          "en": {
-            "status": "machine",
-            "shortHeadline": "Meta unveils new AI ad tools at Advertising Week New York 2026",
-            "summary": "Meta announced new AI advertising tools at Advertising Week New York 2026, featuring Ads Creative Studio, AI audience discovery, generative AI video, and in‑conversation checkout.",
-            "inputHash": "a262639895aba7e3c08b01539cc7642bf0328c88116612a09bbe04afd0a3f007",
-            "generatedAt": "2026-10-09T06:14:01Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Meta unveils new AI ad tools at Advertising Week New York 2026",
-                "inputHash": "a262639895aba7e3c08b01539cc7642bf0328c88116612a09bbe04afd0a3f007",
-                "generatedAt": "2026-10-09T06:14:01Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "Meta announced new AI advertising tools at Advertising Week New York 2026, featuring Ads Creative Studio, AI audience discovery, generative AI video, and in‑conversation checkout.",
-                "inputHash": "a262639895aba7e3c08b01539cc7642bf0328c88116612a09bbe04afd0a3f007",
-                "generatedAt": "2026-10-09T06:14:01Z",
-                "reviewedAt": null
-              }
-            }
-          },
-          "ja": {
-            "status": "machine",
-            "shortHeadline": "Meta、Advertising Week NYで新AI広告ツールを発表",
-            "summary": "MetaはAdvertising Week New York 2026で新しいAI広告ツールを公開した。ツールはAds Creative Studio、AI audience discovery、生成AI動画、会話中チェックアウト機能を含む。これらはキャンペーン作成や顧客リーチを支援することを目的としている。",
-            "inputHash": "808008b9128835839dd50a49abfc5f7ddc7e201e35d5ddbe0748b065945d4e0e",
-            "generatedAt": "2026-10-09T06:14:01Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Meta、Advertising Week NYで新AI広告ツールを発表",
-                "inputHash": "808008b9128835839dd50a49abfc5f7ddc7e201e35d5ddbe0748b065945d4e0e",
-                "generatedAt": "2026-10-09T06:14:01Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "MetaはAdvertising Week New York 2026で新しいAI広告ツールを公開した。ツールはAds Creative Studio、AI audience discovery、生成AI動画、会話中チェックアウト機能を含む。これらはキャンペーン作成や顧客リーチを支援することを目的としている。",
-                "inputHash": "808008b9128835839dd50a49abfc5f7ddc7e201e35d5ddbe0748b065945d4e0e",
                 "generatedAt": "2026-10-09T06:14:01Z",
                 "reviewedAt": null
               }
