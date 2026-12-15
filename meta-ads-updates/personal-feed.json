@@ -5,7 +5,7 @@
     "en",
     "ja"
   ],
-  "generatedAt": "2026-12-11T08:06:17Z",
+  "generatedAt": "2026-12-15T13:23:18Z",
   "sources": [
     {
       "id": "meta-product-news-rss",
@@ -91,6 +91,420 @@
   ],
   "items": [
     {
+      "id": "jon-loomer-meta-ads-38a76324eec1593b28f3",
+      "sourceId": "jon-loomer-meta-ads",
+      "title": "Should You Turn Off Meta’s Automatic Events?",
+      "url": "https://www.jonloomer.com/should-you-turn-off-meta-automatic-events/",
+      "publishedDate": "2026-12-15",
+      "updatedDate": null,
+      "firstObservedAt": "2026-12-15T13:23:18Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
+      "platformIds": [
+        "meta-ads"
+      ],
+      "matchEvidence": [],
+      "presentation": {
+        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
+        "sourceFingerprint": "38a76324eec1593b28f38d901b56f7dbb8f080180e2774a1b4fb9265fbf17a72",
+        "generatorRevision": "bilingual-v1",
+        "locales": {
+          "en": {
+            "status": "missing",
+            "shortHeadline": null,
+            "summary": null,
+            "inputHash": "9b81003fb98811ebf8548e7f6908a02fac9e3cad74e57b3abf09e878ddba0080",
+            "generatedAt": null,
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "missing",
+                "value": null,
+                "inputHash": "9b81003fb98811ebf8548e7f6908a02fac9e3cad74e57b3abf09e878ddba0080",
+                "generatedAt": null,
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "missing",
+                "value": null,
+                "inputHash": "9b81003fb98811ebf8548e7f6908a02fac9e3cad74e57b3abf09e878ddba0080",
+                "generatedAt": null,
+                "reviewedAt": null
+              }
+            }
+          },
+          "ja": {
+            "status": "machine",
+            "shortHeadline": "Metaの自動イベント機能と旧機能の置き換え",
+            "summary": "Metaの自動イベント機能は、AIでウェブサイト上の標準イベントを検出して追加します。記事では、既存のイベントと重複する可能性がある推奨イベントが表示された事例を紹介。追加後にはサンプルURLが表示される一方、追加前の一覧にはページ情報がなかったとしています。また、旧機能「コードなしでイベントを自動追跡」は自動イベントに置き換わり、筆者のイベントマネージャーからなくなったと述べています。",
+            "inputHash": "61576cf2983407f0faa71cb8b7fa806dd1fa1c99b598ac869605365e91c098fe",
+            "generatedAt": "2026-12-15T13:23:18Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "Metaの自動イベント機能と旧機能の置き換え",
+                "inputHash": "61576cf2983407f0faa71cb8b7fa806dd1fa1c99b598ac869605365e91c098fe",
+                "generatedAt": "2026-12-15T13:23:18Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "Metaの自動イベント機能は、AIでウェブサイト上の標準イベントを検出して追加します。記事では、既存のイベントと重複する可能性がある推奨イベントが表示された事例を紹介。追加後にはサンプルURLが表示される一方、追加前の一覧にはページ情報がなかったとしています。また、旧機能「コードなしでイベントを自動追跡」は自動イベントに置き換わり、筆者のイベントマネージャーからなくなったと述べています。",
+                "inputHash": "61576cf2983407f0faa71cb8b7fa806dd1fa1c99b598ac869605365e91c098fe",
+                "generatedAt": "2026-12-15T13:23:18Z",
+                "reviewedAt": null
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "jon-loomer-meta-ads-58e1a9cbdd99fe2bfcc1",
+      "sourceId": "jon-loomer-meta-ads",
+      "title": "Lead Quality Preference",
+      "url": "https://www.jonloomer.com/qvt/lead-quality-preference/",
+      "publishedDate": "2026-12-14",
+      "updatedDate": null,
+      "firstObservedAt": "2026-12-15T13:23:18Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
+      "platformIds": [
+        "meta-ads"
+      ],
+      "matchEvidence": [],
+      "presentation": {
+        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
+        "sourceFingerprint": "58e1a9cbdd99fe2bfcc134a43aa810b6a34159d6f539bf88f09afad90dcadd79",
+        "generatorRevision": "bilingual-v1",
+        "locales": {
+          "en": {
+            "status": "machine",
+            "shortHeadline": "Meta Tests Lead Quality Preference",
+            "summary": "Some advertisers are seeing a Lead Quality Preference option when optimizing instant-form campaigns for qualified leads. It offers five settings: Max volume, Higher volume, Balanced, Higher quality, and Max quality.",
+            "inputHash": "17468006480ed17e678b47235adcb5f2c4243d09a5ca69d3a991dc289436e6db",
+            "generatedAt": "2026-12-15T13:23:18Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "Meta Tests Lead Quality Preference",
+                "inputHash": "17468006480ed17e678b47235adcb5f2c4243d09a5ca69d3a991dc289436e6db",
+                "generatedAt": "2026-12-15T13:23:18Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "Some advertisers are seeing a Lead Quality Preference option when optimizing instant-form campaigns for qualified leads. It offers five settings: Max volume, Higher volume, Balanced, Higher quality, and Max quality.",
+                "inputHash": "17468006480ed17e678b47235adcb5f2c4243d09a5ca69d3a991dc289436e6db",
+                "generatedAt": "2026-12-15T13:23:18Z",
+                "reviewedAt": null
+              }
+            }
+          },
+          "ja": {
+            "status": "machine",
+            "shortHeadline": "Metaのリード品質設定に5段階の選択肢",
+            "summary": "一部の広告主に、インスタントフォームで質の高いリード向けに最適化する際、「リード品質の優先度」を設定する新しい選択肢が表示されています。選択肢は「量を最大化」「量を増やす」「バランス」「質を高める」「質を最大化」の5つです。",
+            "inputHash": "680938783f88d90bddb59a756a1ffffd9d74a39f5ddc36c6738f13b45697745f",
+            "generatedAt": "2026-12-15T13:23:18Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "Metaのリード品質設定に5段階の選択肢",
+                "inputHash": "680938783f88d90bddb59a756a1ffffd9d74a39f5ddc36c6738f13b45697745f",
+                "generatedAt": "2026-12-15T13:23:18Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "一部の広告主に、インスタントフォームで質の高いリード向けに最適化する際、「リード品質の優先度」を設定する新しい選択肢が表示されています。選択肢は「量を最大化」「量を増やす」「バランス」「質を高める」「質を最大化」の5つです。",
+                "inputHash": "680938783f88d90bddb59a756a1ffffd9d74a39f5ddc36c6738f13b45697745f",
+                "generatedAt": "2026-12-15T13:23:18Z",
+                "reviewedAt": null
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "jon-loomer-meta-ads-529ad69e0e0e3b3469c1",
+      "sourceId": "jon-loomer-meta-ads",
+      "title": "Value Rules for Placements Update When Lowering Bids",
+      "url": "https://www.jonloomer.com/qvt/value-rules-placements-lowering-bids/",
+      "publishedDate": "2026-12-14",
+      "updatedDate": null,
+      "firstObservedAt": "2026-12-15T13:23:18Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
+      "platformIds": [
+        "meta-ads"
+      ],
+      "matchEvidence": [],
+      "presentation": {
+        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
+        "sourceFingerprint": "529ad69e0e0e3b3469c115649a8a0d467b2ea0183cce6642f1214024354ecb59",
+        "generatorRevision": "bilingual-v1",
+        "locales": {
+          "en": {
+            "status": "machine",
+            "shortHeadline": "Placement Bid Reduction Limit Changes to 50%",
+            "summary": "Placement value rules now appear to cap bid reductions at 50%, down from 90%. Entering 90% automatically changes it to 50%. The update applies to placements and affects Sales, Leads, Engagement, and App Promotion campaigns.",
+            "inputHash": "262f9a6f6be3d010ef8aad7e1cf23b0f6bfb01a0ecef026897dcc5906417d5ab",
+            "generatedAt": "2026-12-15T13:23:18Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "Placement Bid Reduction Limit Changes to 50%",
+                "inputHash": "262f9a6f6be3d010ef8aad7e1cf23b0f6bfb01a0ecef026897dcc5906417d5ab",
+                "generatedAt": "2026-12-15T13:23:18Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "Placement value rules now appear to cap bid reductions at 50%, down from 90%. Entering 90% automatically changes it to 50%. The update applies to placements and affects Sales, Leads, Engagement, and App Promotion campaigns.",
+                "inputHash": "262f9a6f6be3d010ef8aad7e1cf23b0f6bfb01a0ecef026897dcc5906417d5ab",
+                "generatedAt": "2026-12-15T13:23:18Z",
+                "reviewedAt": null
+              }
+            }
+          },
+          "ja": {
+            "status": "machine",
+            "shortHeadline": "配置先への入札引き下げ上限が50％に変更",
+            "summary": "配置先の入札額を引き下げる際、最大値が90％から50％に変更されました。90％を入力しても自動的に50％に戻るとされています。この変更は配置先に限られるようです。広告セットから配置先を除外する機能は、Sales、Leads、Engagement、App Promotionキャンペーンで廃止されると説明されています。",
+            "inputHash": "b3dd9892fbc54abb0b294631110e69541f3efde7e41cde7622b8fb2f231663ba",
+            "generatedAt": "2026-12-15T13:23:18Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "配置先への入札引き下げ上限が50％に変更",
+                "inputHash": "b3dd9892fbc54abb0b294631110e69541f3efde7e41cde7622b8fb2f231663ba",
+                "generatedAt": "2026-12-15T13:23:18Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "配置先の入札額を引き下げる際、最大値が90％から50％に変更されました。90％を入力しても自動的に50％に戻るとされています。この変更は配置先に限られるようです。広告セットから配置先を除外する機能は、Sales、Leads、Engagement、App Promotionキャンペーンで廃止されると説明されています。",
+                "inputHash": "b3dd9892fbc54abb0b294631110e69541f3efde7e41cde7622b8fb2f231663ba",
+                "generatedAt": "2026-12-15T13:23:18Z",
+                "reviewedAt": null
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "adsuploader-blog-2da36b190cb62092391c",
+      "sourceId": "adsuploader-blog",
+      "title": "Meta Ads API Rate Limits (2026): Limits, Errors and How Bulk Launches Stay Under Them",
+      "url": "https://adsuploader.com/blog/meta-ads-api-rate-limits",
+      "publishedDate": "2026-12-14",
+      "updatedDate": null,
+      "firstObservedAt": "2026-12-15T13:23:18Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
+      "platformIds": [
+        "meta-ads"
+      ],
+      "matchEvidence": [],
+      "presentation": {
+        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
+        "sourceFingerprint": "2da36b190cb62092391c0cffd71f7266991eda377f5a4740589f0d198d0b6e31",
+        "generatorRevision": "bilingual-v1",
+        "locales": {
+          "en": {
+            "status": "machine",
+            "shortHeadline": "Meta Ads API Rate Limits Explained",
+            "summary": "An overview of Meta Ads API rate limits, headers to read, errors 17, 613 and 80004, and how bulk launches and AI agents stay within limits.",
+            "inputHash": "490329c6e07923f056f2a22cf52b2cdd6ed054de49e073fecf1ac4ec40c89e80",
+            "generatedAt": "2026-12-15T13:23:18Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "Meta Ads API Rate Limits Explained",
+                "inputHash": "490329c6e07923f056f2a22cf52b2cdd6ed054de49e073fecf1ac4ec40c89e80",
+                "generatedAt": "2026-12-15T13:23:18Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "An overview of Meta Ads API rate limits, headers to read, errors 17, 613 and 80004, and how bulk launches and AI agents stay within limits.",
+                "inputHash": "490329c6e07923f056f2a22cf52b2cdd6ed054de49e073fecf1ac4ec40c89e80",
+                "generatedAt": "2026-12-15T13:23:18Z",
+                "reviewedAt": null
+              }
+            }
+          },
+          "ja": {
+            "status": "machine",
+            "shortHeadline": "Meta Ads APIのレート制限とエラーを解説",
+            "summary": "Meta Ads APIのレート制限や確認用ヘッダー、エラーコード17・613・80004の意味を扱います。バルク起動やAIエージェントが制限内に収まる方法も紹介しています。",
+            "inputHash": "298b6cb95339e20cac0bb2cd1daf216070a958ef849868aaeb472322e80f650d",
+            "generatedAt": "2026-12-15T13:23:18Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "Meta Ads APIのレート制限とエラーを解説",
+                "inputHash": "298b6cb95339e20cac0bb2cd1daf216070a958ef849868aaeb472322e80f650d",
+                "generatedAt": "2026-12-15T13:23:18Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "Meta Ads APIのレート制限や確認用ヘッダー、エラーコード17・613・80004の意味を扱います。バルク起動やAIエージェントが制限内に収まる方法も紹介しています。",
+                "inputHash": "298b6cb95339e20cac0bb2cd1daf216070a958ef849868aaeb472322e80f650d",
+                "generatedAt": "2026-12-15T13:23:18Z",
+                "reviewedAt": null
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "social-media-today-meta-ads-6ac65fd434d2b24bc759",
+      "sourceId": "social-media-today-meta-ads",
+      "title": "Algorithmic feeds fuel regret among US social media users",
+      "url": "https://www.socialmediatoday.com/news/algorithmic-feeds-fuel-regret-among-us-social-media-users/877173/",
+      "publishedDate": "2026-12-13",
+      "updatedDate": null,
+      "firstObservedAt": "2026-12-15T13:23:18Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
+      "platformIds": [
+        "meta-ads"
+      ],
+      "matchEvidence": [],
+      "presentation": {
+        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
+        "sourceFingerprint": "6ac65fd434d2b24bc759ba80ab52cd66e4608fbf98be71174aa61058ddf03ca5",
+        "generatorRevision": "bilingual-v1",
+        "locales": {
+          "en": {
+            "status": "machine",
+            "shortHeadline": "Social media scrolling ranks high for regret among US adults",
+            "summary": "A poll of 1,000 Americans found the highest levels of regret for time spent on Instagram, TikTok and Facebook. YouTube ranked lower, while gambling was the only other activity where more than 20% of respondents reported regret.",
+            "inputHash": "16b453cdece97cac74b8ae760d4389cfb8f8f680af56d9017c4e5efd8c44aa01",
+            "generatedAt": "2026-12-15T13:23:18Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "Social media scrolling ranks high for regret among US adults",
+                "inputHash": "16b453cdece97cac74b8ae760d4389cfb8f8f680af56d9017c4e5efd8c44aa01",
+                "generatedAt": "2026-12-15T13:23:18Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "A poll of 1,000 Americans found the highest levels of regret for time spent on Instagram, TikTok and Facebook. YouTube ranked lower, while gambling was the only other activity where more than 20% of respondents reported regret.",
+                "inputHash": "16b453cdece97cac74b8ae760d4389cfb8f8f680af56d9017c4e5efd8c44aa01",
+                "generatedAt": "2026-12-15T13:23:18Z",
+                "reviewedAt": null
+              }
+            }
+          },
+          "ja": {
+            "status": "machine",
+            "shortHeadline": "米国のSNS利用者、Instagramなどに後悔を感じるとの調査",
+            "summary": "米国人1,000人を対象にした調査では、余暇の活動のうち、Instagram、TikTok、Facebookの利用に後悔を感じる人が最も多かったと報告されました。YouTubeはそれらより下位で、後悔を感じる人が20％を超えた他の活動はギャンブルでした。",
+            "inputHash": "6bccb6e5ecc626042cbc02a9b7f0579447e1ace41a34c1fc5a599b51833e846a",
+            "generatedAt": "2026-12-15T13:23:18Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "米国のSNS利用者、Instagramなどに後悔を感じるとの調査",
+                "inputHash": "6bccb6e5ecc626042cbc02a9b7f0579447e1ace41a34c1fc5a599b51833e846a",
+                "generatedAt": "2026-12-15T13:23:18Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "米国人1,000人を対象にした調査では、余暇の活動のうち、Instagram、TikTok、Facebookの利用に後悔を感じる人が最も多かったと報告されました。YouTubeはそれらより下位で、後悔を感じる人が20％を超えた他の活動はギャンブルでした。",
+                "inputHash": "6bccb6e5ecc626042cbc02a9b7f0579447e1ace41a34c1fc5a599b51833e846a",
+                "generatedAt": "2026-12-15T13:23:18Z",
+                "reviewedAt": null
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "adsuploader-blog-1c6b0dc93a48fdba2c4e",
+      "sourceId": "adsuploader-blog",
+      "title": "Meta Ads Audit With AI: How to Audit Your Account With Claude and ChatGPT (2026)",
+      "url": "https://adsuploader.com/blog/ai-facebook-ads-audit",
+      "publishedDate": "2026-12-12",
+      "updatedDate": null,
+      "firstObservedAt": "2026-12-15T13:23:18Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
+      "platformIds": [
+        "meta-ads"
+      ],
+      "matchEvidence": [],
+      "presentation": {
+        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
+        "sourceFingerprint": "1c6b0dc93a48fdba2c4e215037ad568aecf2d4a4399ae9604f44a8156061589f",
+        "generatorRevision": "bilingual-v1",
+        "locales": {
+          "en": {
+            "status": "machine",
+            "shortHeadline": "Audit Meta Ads With Claude or ChatGPT",
+            "summary": "A 2026 guide to auditing a Meta Ads account with Claude or ChatGPT, using an MCP, a seven-step audit, and copy-paste prompts to review numbers and fixes.",
+            "inputHash": "51bbe9c62939688ac997c7f9e1f575f726edd6ad7af19edf5b068699fda76609",
+            "generatedAt": "2026-12-15T13:23:18Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "Audit Meta Ads With Claude or ChatGPT",
+                "inputHash": "51bbe9c62939688ac997c7f9e1f575f726edd6ad7af19edf5b068699fda76609",
+                "generatedAt": "2026-12-15T13:23:18Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "A 2026 guide to auditing a Meta Ads account with Claude or ChatGPT, using an MCP, a seven-step audit, and copy-paste prompts to review numbers and fixes.",
+                "inputHash": "51bbe9c62939688ac997c7f9e1f575f726edd6ad7af19edf5b068699fda76609",
+                "generatedAt": "2026-12-15T13:23:18Z",
+                "reviewedAt": null
+              }
+            }
+          },
+          "ja": {
+            "status": "machine",
+            "shortHeadline": "ClaudeやChatGPTを使ったMeta広告監査",
+            "summary": "ClaudeまたはChatGPTをMCP経由で接続し、コピー＆ペーストできるプロンプトを使って7段階でMeta広告アカウントを監査する方法を紹介。数値を確認し、修正を承認する流れが説明されています。",
+            "inputHash": "0de76c454805c2829bcb3d9dc1afc802ebb72ef5e2648221a34f2eeb33088652",
+            "generatedAt": "2026-12-15T13:23:18Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "ClaudeやChatGPTを使ったMeta広告監査",
+                "inputHash": "0de76c454805c2829bcb3d9dc1afc802ebb72ef5e2648221a34f2eeb33088652",
+                "generatedAt": "2026-12-15T13:23:18Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "ClaudeまたはChatGPTをMCP経由で接続し、コピー＆ペーストできるプロンプトを使って7段階でMeta広告アカウントを監査する方法を紹介。数値を確認し、修正を承認する流れが説明されています。",
+                "inputHash": "0de76c454805c2829bcb3d9dc1afc802ebb72ef5e2648221a34f2eeb33088652",
+                "generatedAt": "2026-12-15T13:23:18Z",
+                "reviewedAt": null
+              }
+            }
+          }
+        }
+      }
+    },
+    {
       "id": "adsuploader-blog-7e7d4baf4825bdad34f0",
       "sourceId": "adsuploader-blog",
       "title": "Best Time to Run Ads on Facebook: What Actually Matters",
@@ -98,7 +512,7 @@
       "publishedDate": "2026-12-10",
       "updatedDate": null,
       "firstObservedAt": "2026-12-11T08:06:17Z",
-      "lastObservedAt": "2026-12-11T08:06:17Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -167,7 +581,7 @@
       "publishedDate": "2026-12-08",
       "updatedDate": null,
       "firstObservedAt": "2026-12-11T08:06:17Z",
-      "lastObservedAt": "2026-12-11T08:06:17Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -236,7 +650,7 @@
       "publishedDate": "2026-12-08",
       "updatedDate": null,
       "firstObservedAt": "2026-12-08T05:07:07Z",
-      "lastObservedAt": "2026-12-11T08:06:17Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -305,7 +719,7 @@
       "publishedDate": "2026-12-07",
       "updatedDate": null,
       "firstObservedAt": "2026-12-08T05:07:07Z",
-      "lastObservedAt": "2026-12-11T08:06:17Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -374,7 +788,7 @@
       "publishedDate": "2026-12-07",
       "updatedDate": null,
       "firstObservedAt": "2026-12-08T05:07:07Z",
-      "lastObservedAt": "2026-12-11T08:06:17Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -443,7 +857,7 @@
       "publishedDate": "2026-12-07",
       "updatedDate": null,
       "firstObservedAt": "2026-12-08T05:07:07Z",
-      "lastObservedAt": "2026-12-11T08:06:17Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -512,7 +926,7 @@
       "publishedDate": "2026-12-06",
       "updatedDate": null,
       "firstObservedAt": "2026-12-08T05:07:07Z",
-      "lastObservedAt": "2026-12-11T08:06:17Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -581,7 +995,7 @@
       "publishedDate": "2026-12-04",
       "updatedDate": null,
       "firstObservedAt": "2026-12-04T08:57:06Z",
-      "lastObservedAt": "2026-12-11T08:06:17Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -719,7 +1133,7 @@
       "publishedDate": "2026-12-02",
       "updatedDate": null,
       "firstObservedAt": "2026-12-04T08:57:06Z",
-      "lastObservedAt": "2026-12-11T08:06:17Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -788,7 +1202,7 @@
       "publishedDate": "2026-12-02",
       "updatedDate": null,
       "firstObservedAt": "2026-12-04T08:57:06Z",
-      "lastObservedAt": "2026-12-11T08:06:17Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -857,7 +1271,7 @@
       "publishedDate": "2026-12-01",
       "updatedDate": null,
       "firstObservedAt": "2026-12-04T08:57:06Z",
-      "lastObservedAt": "2026-12-11T08:06:17Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -926,7 +1340,7 @@
       "publishedDate": "2026-11-30",
       "updatedDate": null,
       "firstObservedAt": "2026-12-01T06:58:11Z",
-      "lastObservedAt": "2026-12-11T08:06:17Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -995,7 +1409,7 @@
       "publishedDate": "2026-11-30",
       "updatedDate": null,
       "firstObservedAt": "2026-12-01T06:58:11Z",
-      "lastObservedAt": "2026-12-11T08:06:17Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1064,7 +1478,7 @@
       "publishedDate": "2026-11-30",
       "updatedDate": null,
       "firstObservedAt": "2026-12-01T06:58:11Z",
-      "lastObservedAt": "2026-12-11T08:06:17Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1133,7 +1547,7 @@
       "publishedDate": "2026-11-29",
       "updatedDate": null,
       "firstObservedAt": "2026-12-01T06:58:11Z",
-      "lastObservedAt": "2026-12-11T08:06:17Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1202,7 +1616,7 @@
       "publishedDate": "2026-11-28",
       "updatedDate": null,
       "firstObservedAt": "2026-12-01T06:58:11Z",
-      "lastObservedAt": "2026-12-11T08:06:17Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1271,7 +1685,7 @@
       "publishedDate": "2026-11-26",
       "updatedDate": null,
       "firstObservedAt": "2026-11-27T00:38:39Z",
-      "lastObservedAt": "2026-12-11T08:06:17Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1340,7 +1754,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-11-24T02:56:17Z",
-      "lastObservedAt": "2026-12-11T08:06:17Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1411,7 +1825,7 @@
       "publishedDate": "2026-11-24",
       "updatedDate": null,
       "firstObservedAt": "2026-11-27T00:38:39Z",
-      "lastObservedAt": "2026-12-11T08:06:17Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1480,7 +1894,7 @@
       "publishedDate": "2026-11-24",
       "updatedDate": null,
       "firstObservedAt": "2026-11-24T02:56:17Z",
-      "lastObservedAt": "2026-12-11T08:06:17Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1549,7 +1963,7 @@
       "publishedDate": "2026-11-23",
       "updatedDate": null,
       "firstObservedAt": "2026-11-24T02:56:17Z",
-      "lastObservedAt": "2026-12-11T08:06:17Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1621,7 +2035,7 @@
       "publishedDate": "2026-11-23",
       "updatedDate": null,
       "firstObservedAt": "2026-11-24T02:56:17Z",
-      "lastObservedAt": "2026-12-11T08:06:17Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1762,7 +2176,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-11-20T11:15:00Z",
-      "lastObservedAt": "2026-12-11T08:06:17Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1833,7 +2247,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-11-20T11:15:00Z",
-      "lastObservedAt": "2026-12-11T08:06:17Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -2042,7 +2456,7 @@
       "publishedDate": "2026-11-19",
       "updatedDate": null,
       "firstObservedAt": "2026-11-24T02:56:17Z",
-      "lastObservedAt": "2026-12-11T08:06:17Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -2180,7 +2594,7 @@
       "publishedDate": "2026-11-17",
       "updatedDate": null,
       "firstObservedAt": "2026-11-20T11:15:00Z",
-      "lastObservedAt": "2026-12-11T08:06:17Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -2253,7 +2667,7 @@
       "publishedDate": "2026-11-16",
       "updatedDate": null,
       "firstObservedAt": "2026-11-17T00:17:08Z",
-      "lastObservedAt": "2026-12-11T08:06:17Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -2391,7 +2805,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-11-12T22:17:09Z",
-      "lastObservedAt": "2026-12-11T08:06:17Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -2531,7 +2945,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-11-10T00:17:31Z",
-      "lastObservedAt": "2026-12-11T08:06:17Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -2602,7 +3016,7 @@
       "publishedDate": "2026-11-10",
       "updatedDate": null,
       "firstObservedAt": "2026-11-12T22:17:09Z",
-      "lastObservedAt": "2026-12-11T08:06:17Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -2743,7 +3157,7 @@
       "publishedDate": "2026-11-09",
       "updatedDate": null,
       "firstObservedAt": "2026-11-10T00:17:31Z",
-      "lastObservedAt": "2026-12-11T08:06:17Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -2815,7 +3229,7 @@
       "publishedDate": "2026-11-08",
       "updatedDate": null,
       "firstObservedAt": "2026-11-10T00:17:31Z",
-      "lastObservedAt": "2026-12-11T08:06:17Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -3022,7 +3436,7 @@
       "publishedDate": "2026-11-05",
       "updatedDate": null,
       "firstObservedAt": "2026-11-10T00:17:31Z",
-      "lastObservedAt": "2026-12-11T08:06:17Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -3091,7 +3505,7 @@
       "publishedDate": "2026-11-04",
       "updatedDate": null,
       "firstObservedAt": "2026-11-05T22:04:36Z",
-      "lastObservedAt": "2026-12-11T08:06:17Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -3160,7 +3574,7 @@
       "publishedDate": "2026-11-04",
       "updatedDate": null,
       "firstObservedAt": "2026-11-10T00:17:31Z",
-      "lastObservedAt": "2026-12-11T08:06:17Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -3300,7 +3714,7 @@
       "publishedDate": "2026-11-03",
       "updatedDate": null,
       "firstObservedAt": "2026-11-05T22:04:36Z",
-      "lastObservedAt": "2026-12-11T08:06:17Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -3438,7 +3852,7 @@
       "publishedDate": "2026-11-02",
       "updatedDate": null,
       "firstObservedAt": "2026-11-05T22:04:36Z",
-      "lastObservedAt": "2026-12-11T08:06:17Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -3507,7 +3921,7 @@
       "publishedDate": "2026-11-02",
       "updatedDate": null,
       "firstObservedAt": "2026-11-02T23:36:33Z",
-      "lastObservedAt": "2026-12-11T08:06:17Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -3787,7 +4201,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-10-31T02:08:43Z",
-      "lastObservedAt": "2026-12-11T08:06:17Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -3858,7 +4272,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-10-31T02:08:43Z",
-      "lastObservedAt": "2026-12-11T08:06:17Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -4071,7 +4485,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-10-31T02:08:43Z",
-      "lastObservedAt": "2026-12-11T08:06:17Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -4142,7 +4556,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-10-31T02:08:43Z",
-      "lastObservedAt": "2026-12-11T08:06:17Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -4284,7 +4698,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-10-31T02:08:43Z",
-      "lastObservedAt": "2026-12-11T08:06:17Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -4355,7 +4769,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-10-31T02:08:43Z",
-      "lastObservedAt": "2026-12-11T08:06:17Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -4497,7 +4911,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-10-31T02:08:43Z",
-      "lastObservedAt": "2026-12-11T08:06:17Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -4986,7 +5400,7 @@
       "publishedDate": "2026-10-27",
       "updatedDate": null,
       "firstObservedAt": "2026-10-27T12:55:38Z",
-      "lastObservedAt": "2026-12-11T08:06:17Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -5127,7 +5541,7 @@
       "publishedDate": "2026-10-26",
       "updatedDate": null,
       "firstObservedAt": "2026-10-27T12:55:38Z",
-      "lastObservedAt": "2026-12-11T08:06:17Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -5682,7 +6096,7 @@
       "publishedDate": "2026-10-20",
       "updatedDate": null,
       "firstObservedAt": "2026-10-22T20:11:32Z",
-      "lastObservedAt": "2026-12-11T08:06:17Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -5825,7 +6239,7 @@
       "publishedDate": "2026-10-19",
       "updatedDate": null,
       "firstObservedAt": "2026-10-19T21:07:34Z",
-      "lastObservedAt": "2026-12-11T08:06:17Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -6379,7 +6793,7 @@
       "publishedDate": "2026-10-13",
       "updatedDate": null,
       "firstObservedAt": "2026-10-15T19:54:50Z",
-      "lastObservedAt": "2026-12-11T08:06:17Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -6589,7 +7003,7 @@
       "publishedDate": "2026-10-12",
       "updatedDate": null,
       "firstObservedAt": "2026-10-12T23:02:27Z",
-      "lastObservedAt": "2026-12-11T08:06:17Z",
+      "lastObservedAt": "2026-12-15T13:23:18Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -6643,422 +7057,6 @@
                 "value": "Metaは広告作成時に「See details」をデフォルトのCTAとして表示し、これが「Learn more」より最大2.3%高いコンバージョン率を示すとしています。差は小さいとされ、予算に余裕がある場合を除きCTAボタンのA/Bテストは必須ではないとの見解です。Metaは他のCTA（「Shop Now」や「Sign Up」等）についてのデータを公開していません。",
                 "inputHash": "3f9280e3c7dbcd922d042f2579e357ecac4a5d5bd1518fc25add2d2fef6dae6d",
                 "generatedAt": "2026-10-12T23:02:27Z",
-                "reviewedAt": null
-              }
-            }
-          }
-        }
-      }
-    },
-    {
-      "id": "social-media-today-meta-ads-c6e4ce6fc637053911a6",
-      "sourceId": "social-media-today-meta-ads",
-      "title": "Meta removes access verification for developers",
-      "url": "https://www.socialmediatoday.com/news/meta-removes-access-verification-for-developers/832678/",
-      "publishedDate": "2026-10-11",
-      "updatedDate": null,
-      "firstObservedAt": "2026-10-12T23:02:27Z",
-      "lastObservedAt": "2026-10-27T12:55:38Z",
-      "platformIds": [
-        "meta-ads"
-      ],
-      "matchEvidence": [],
-      "presentation": {
-        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
-        "sourceFingerprint": "c6e4ce6fc637053911a64e3eb025da08b072675e85321fe872af5bec24e65cd2",
-        "generatorRevision": "bilingual-v1",
-        "locales": {
-          "en": {
-            "status": "machine",
-            "shortHeadline": "Meta drops access verification for developers using business data",
-            "summary": "Meta quietly updated its business usage rules, removing the access verification requirement for developers accessing Meta business data. Previously developers submitted business details for a separate review. Meta says its Business Verification and App Review processes have matured, enabling the change as it expands AI tool adoption.",
-            "inputHash": "3a41ece6e8dab7e5fcece94915b3584d4aca02c3878a52e3ecda613ebff58d7b",
-            "generatedAt": "2026-10-19T21:07:34Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Meta drops access verification for developers using business data",
-                "inputHash": "3a41ece6e8dab7e5fcece94915b3584d4aca02c3878a52e3ecda613ebff58d7b",
-                "generatedAt": "2026-10-19T21:07:34Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "Meta quietly updated its business usage rules, removing the access verification requirement for developers accessing Meta business data. Previously developers submitted business details for a separate review. Meta says its Business Verification and App Review processes have matured, enabling the change as it expands AI tool adoption.",
-                "inputHash": "3a41ece6e8dab7e5fcece94915b3584d4aca02c3878a52e3ecda613ebff58d7b",
-                "generatedAt": "2026-10-19T21:07:34Z",
-                "reviewedAt": null
-              }
-            }
-          },
-          "ja": {
-            "status": "machine",
-            "shortHeadline": "Meta、開発者向けデータアクセスの認証要件を撤廃",
-            "summary": "Metaは先週、ビジネス利用規則を改訂し、クライアントのビジネスデータにアクセスする開発者向けのアクセス認証要件を撤廃した。これにより、別途ビジネス情報の審査を提出したり、審査結果を待つ必要がなくなる。Metaは、事業者認証とアプリ審査が成熟し、より高度なシグナルを用いていることを理由に挙げている。この変更は、過去のデータ不正利用問題を受けた規制対応の一環で、AIツールの導入拡大を狙うものとみられる。",
-            "inputHash": "19235ea0ec43dd318e16a0551c0f50d11a77b957895470e2b9b46a4df059b91f",
-            "generatedAt": "2026-10-19T21:07:34Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Meta、開発者向けデータアクセスの認証要件を撤廃",
-                "inputHash": "19235ea0ec43dd318e16a0551c0f50d11a77b957895470e2b9b46a4df059b91f",
-                "generatedAt": "2026-10-19T21:07:34Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "Metaは先週、ビジネス利用規則を改訂し、クライアントのビジネスデータにアクセスする開発者向けのアクセス認証要件を撤廃した。これにより、別途ビジネス情報の審査を提出したり、審査結果を待つ必要がなくなる。Metaは、事業者認証とアプリ審査が成熟し、より高度なシグナルを用いていることを理由に挙げている。この変更は、過去のデータ不正利用問題を受けた規制対応の一環で、AIツールの導入拡大を狙うものとみられる。",
-                "inputHash": "19235ea0ec43dd318e16a0551c0f50d11a77b957895470e2b9b46a4df059b91f",
-                "generatedAt": "2026-10-19T21:07:34Z",
-                "reviewedAt": null
-              }
-            }
-          }
-        }
-      }
-    },
-    {
-      "id": "adsuploader-blog-7b2d5018d4e41e838f50",
-      "sourceId": "adsuploader-blog",
-      "title": "Facebook Ads for Chiropractors: Offers, Compliance, and Show Rates",
-      "url": "https://adsuploader.com/blog/facebook-ads-for-chiropractors",
-      "publishedDate": "2026-10-11",
-      "updatedDate": null,
-      "firstObservedAt": "2026-10-12T23:02:27Z",
-      "lastObservedAt": "2026-11-02T23:36:33Z",
-      "platformIds": [
-        "meta-ads"
-      ],
-      "matchEvidence": [],
-      "presentation": {
-        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
-        "sourceFingerprint": "7b2d5018d4e41e838f501f7b78cfa2375a1fa50a619be657754f22f4fccf4fca",
-        "generatorRevision": "bilingual-v1",
-        "locales": {
-          "en": {
-            "status": "machine",
-            "shortHeadline": "Facebook Ads for Chiropractors: Offers, Compliance, and Show Rates",
-            "summary": "The feed explains how chiropractic clinics run Facebook ads that get approved and fill their schedules by using compliant copy, offer economics, HIPAA‑safe tracking, and a show‑rate system.",
-            "inputHash": "c0c10149c64ede0d77e239a239b3c682d566c76af188ec15858d26fe446b2615",
-            "generatedAt": "2026-10-12T23:02:27Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Facebook Ads for Chiropractors: Offers, Compliance, and Show Rates",
-                "inputHash": "c0c10149c64ede0d77e239a239b3c682d566c76af188ec15858d26fe446b2615",
-                "generatedAt": "2026-10-12T23:02:27Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "The feed explains how chiropractic clinics run Facebook ads that get approved and fill their schedules by using compliant copy, offer economics, HIPAA‑safe tracking, and a show‑rate system.",
-                "inputHash": "c0c10149c64ede0d77e239a239b3c682d566c76af188ec15858d26fe446b2615",
-                "generatedAt": "2026-10-12T23:02:27Z",
-                "reviewedAt": null
-              }
-            }
-          },
-          "ja": {
-            "status": "machine",
-            "shortHeadline": "カイロプラクティック向けFacebook広告：オファー・コンプライアンス・来院率",
-            "summary": "カイロプラクティック診療所が、承認されスケジュールを埋めるために実施しているFacebook広告の手法を紹介します。法令やHIPAAに準拠したコピー作成、オファーの経済性、プライバシーに配慮したトラッキング、そして来院率を高めるショー率システムについて説明しています。",
-            "inputHash": "b88e7e12a371a0181bce87e5c7b1856a8070f9a48a0e8ed2f3a91f4abf88a3b3",
-            "generatedAt": "2026-10-12T23:02:27Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "カイロプラクティック向けFacebook広告：オファー・コンプライアンス・来院率",
-                "inputHash": "b88e7e12a371a0181bce87e5c7b1856a8070f9a48a0e8ed2f3a91f4abf88a3b3",
-                "generatedAt": "2026-10-12T23:02:27Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "カイロプラクティック診療所が、承認されスケジュールを埋めるために実施しているFacebook広告の手法を紹介します。法令やHIPAAに準拠したコピー作成、オファーの経済性、プライバシーに配慮したトラッキング、そして来院率を高めるショー率システムについて説明しています。",
-                "inputHash": "b88e7e12a371a0181bce87e5c7b1856a8070f9a48a0e8ed2f3a91f4abf88a3b3",
-                "generatedAt": "2026-10-12T23:02:27Z",
-                "reviewedAt": null
-              }
-            }
-          }
-        }
-      }
-    },
-    {
-      "id": "meta-developer-blog-discovered-b0401be977f82a8365a3",
-      "sourceId": "meta-developer-blog-discovered",
-      "title": "Retiring Access Verification for Tech Provider Apps",
-      "url": "https://developers.facebook.com/blog/post/2026/10/09/retiring-access-verification-for-tech-provider-apps/",
-      "publishedDate": "2026-10-09",
-      "updatedDate": null,
-      "firstObservedAt": "2026-10-12T23:02:27Z",
-      "lastObservedAt": "2026-10-27T12:55:38Z",
-      "platformIds": [
-        "meta-ads"
-      ],
-      "matchEvidence": [
-        "discovered-via:social-media-today-meta-ads"
-      ],
-      "presentation": {
-        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
-        "sourceFingerprint": "b0401be977f82a8365a32b229f8afecae225c55167d06d01a350f6c38a7906b8",
-        "generatorRevision": "bilingual-v1",
-        "locales": {
-          "en": {
-            "status": "machine",
-            "shortHeadline": "Access verification retiring for tech provider apps",
-            "summary": "Facebook for Developers is retiring the access verification process for technology provider applications.",
-            "inputHash": "b8bc34bb23d98ce65c7abd1b5d7ae5fdbfc12788ee8cbee8730227501d85a995",
-            "generatedAt": "2026-10-12T23:02:27Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Access verification retiring for tech provider apps",
-                "inputHash": "b8bc34bb23d98ce65c7abd1b5d7ae5fdbfc12788ee8cbee8730227501d85a995",
-                "generatedAt": "2026-10-12T23:02:27Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "Facebook for Developers is retiring the access verification process for technology provider applications.",
-                "inputHash": "b8bc34bb23d98ce65c7abd1b5d7ae5fdbfc12788ee8cbee8730227501d85a995",
-                "generatedAt": "2026-10-12T23:02:27Z",
-                "reviewedAt": null
-              }
-            }
-          },
-          "ja": {
-            "status": "machine",
-            "shortHeadline": "テックプロバイダーアプリのアクセス検証を廃止",
-            "summary": "Facebook for Developersは、テックプロバイダー向けアプリのアクセス検証機能を段階的に廃止することを発表しました。対象アプリは今後この検証を受ける必要がなくなり、既存の設定や手順は変更されます。詳細なスケジュールや影響範囲は公式ドキュメントをご参照ください。",
-            "inputHash": "ef3bf24d85ad2b42a8345f18bb25f52c50bd3e9467c301683d2d00e069be5664",
-            "generatedAt": "2026-10-12T23:02:27Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "テックプロバイダーアプリのアクセス検証を廃止",
-                "inputHash": "ef3bf24d85ad2b42a8345f18bb25f52c50bd3e9467c301683d2d00e069be5664",
-                "generatedAt": "2026-10-12T23:02:27Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "Facebook for Developersは、テックプロバイダー向けアプリのアクセス検証機能を段階的に廃止することを発表しました。対象アプリは今後この検証を受ける必要がなくなり、既存の設定や手順は変更されます。詳細なスケジュールや影響範囲は公式ドキュメントをご参照ください。",
-                "inputHash": "ef3bf24d85ad2b42a8345f18bb25f52c50bd3e9467c301683d2d00e069be5664",
-                "generatedAt": "2026-10-12T23:02:27Z",
-                "reviewedAt": null
-              }
-            }
-          }
-        }
-      }
-    },
-    {
-      "id": "adsuploader-blog-ca9230e43ba0221eef6e",
-      "sourceId": "adsuploader-blog",
-      "title": "Facebook Ads Copywriting: A 2026 Operator's Guide",
-      "url": "https://adsuploader.com/blog/facebook-ads-copywriting",
-      "publishedDate": "2026-10-09",
-      "updatedDate": null,
-      "firstObservedAt": "2026-10-09T06:14:01Z",
-      "lastObservedAt": "2026-10-31T02:08:43Z",
-      "platformIds": [
-        "meta-ads"
-      ],
-      "matchEvidence": [],
-      "presentation": {
-        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
-        "sourceFingerprint": "ca9230e43ba0221eef6eec5606856796b9794aa76d81f129c85a783dfece3559",
-        "generatorRevision": "bilingual-v1",
-        "locales": {
-          "en": {
-            "status": "machine",
-            "shortHeadline": "Facebook Ads Copywriting Guide 2026",
-            "summary": "A 2026 guide covering how to write Facebook ad copy that converts and passes review, including hooks, frameworks, CTA buttons, Meta policy considerations, and AI-driven rewrites.",
-            "inputHash": "85c1767fdb85b6c20ca0f7a029db76edb37c0a2ef51625581268782496c9ba0c",
-            "generatedAt": "2026-10-09T06:14:01Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Facebook Ads Copywriting Guide 2026",
-                "inputHash": "85c1767fdb85b6c20ca0f7a029db76edb37c0a2ef51625581268782496c9ba0c",
-                "generatedAt": "2026-10-09T06:14:01Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "A 2026 guide covering how to write Facebook ad copy that converts and passes review, including hooks, frameworks, CTA buttons, Meta policy considerations, and AI-driven rewrites.",
-                "inputHash": "85c1767fdb85b6c20ca0f7a029db76edb37c0a2ef51625581268782496c9ba0c",
-                "generatedAt": "2026-10-09T06:14:01Z",
-                "reviewedAt": null
-              }
-            }
-          },
-          "ja": {
-            "status": "machine",
-            "shortHeadline": "Facebook広告コピー作成の2026年版ガイド",
-            "summary": "本ガイドは、Facebook広告のコピーを効果的に作成し、コンバージョンを高めつつMetaの審査を通過させる方法を解説します。魅力的なフックの作り方、汎用的なコピー構成フレームワーク、適切なCTAボタンの選択、Metaポリシーの落とし穴、そしてAIが自動で書き換える際の留意点について具体例を交えて紹介しています。",
-            "inputHash": "6ad86dc0732199183b1ea1a1579959148fd8c14a20a7190a2ff861d5bcceb0e1",
-            "generatedAt": "2026-10-09T06:14:01Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Facebook広告コピー作成の2026年版ガイド",
-                "inputHash": "6ad86dc0732199183b1ea1a1579959148fd8c14a20a7190a2ff861d5bcceb0e1",
-                "generatedAt": "2026-10-09T06:14:01Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "本ガイドは、Facebook広告のコピーを効果的に作成し、コンバージョンを高めつつMetaの審査を通過させる方法を解説します。魅力的なフックの作り方、汎用的なコピー構成フレームワーク、適切なCTAボタンの選択、Metaポリシーの落とし穴、そしてAIが自動で書き換える際の留意点について具体例を交えて紹介しています。",
-                "inputHash": "6ad86dc0732199183b1ea1a1579959148fd8c14a20a7190a2ff861d5bcceb0e1",
-                "generatedAt": "2026-10-09T06:14:01Z",
-                "reviewedAt": null
-              }
-            }
-          }
-        }
-      }
-    },
-    {
-      "id": "adsuploader-blog-00edc71a77fe43551912",
-      "sourceId": "adsuploader-blog",
-      "title": "Real Estate Ads for Facebook: Rules, Formats, and Benchmarks (2026)",
-      "url": "https://adsuploader.com/blog/real-estate-ads-for-facebook",
-      "publishedDate": "2026-10-07",
-      "updatedDate": null,
-      "firstObservedAt": "2026-10-09T06:14:01Z",
-      "lastObservedAt": "2026-10-29T21:12:33Z",
-      "platformIds": [
-        "meta-ads"
-      ],
-      "matchEvidence": [],
-      "presentation": {
-        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
-        "sourceFingerprint": "00edc71a77fe435519120ad15fff728ce4bc460cb3256d751b90b642f81d4b52",
-        "generatorRevision": "bilingual-v1",
-        "locales": {
-          "en": {
-            "status": "machine",
-            "shortHeadline": "Real Estate Ads for Facebook: Rules, Formats, and Benchmarks (2026)",
-            "summary": "An overview of Facebook real estate advertising in 2026, covering Housing category rules, lead‑generating offers, format specifications, CPL benchmarks, and managing multiple listings.",
-            "inputHash": "15576dbed88f2d636d1ae1eed3dc9c195c97d59b5a0c73d63f42d35457327442",
-            "generatedAt": "2026-10-09T06:14:01Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Real Estate Ads for Facebook: Rules, Formats, and Benchmarks (2026)",
-                "inputHash": "15576dbed88f2d636d1ae1eed3dc9c195c97d59b5a0c73d63f42d35457327442",
-                "generatedAt": "2026-10-09T06:14:01Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "An overview of Facebook real estate advertising in 2026, covering Housing category rules, lead‑generating offers, format specifications, CPL benchmarks, and managing multiple listings.",
-                "inputHash": "15576dbed88f2d636d1ae1eed3dc9c195c97d59b5a0c73d63f42d35457327442",
-                "generatedAt": "2026-10-09T06:14:01Z",
-                "reviewedAt": null
-              }
-            }
-          },
-          "ja": {
-            "status": "machine",
-            "shortHeadline": "2026年版 Facebook不動産広告のルール・フォーマット・ベンチマーク",
-            "summary": "2026年におけるFacebookの住宅カテゴリ広告の規定、リード獲得に適したオファー、広告フォーマットの仕様、実績のCPLベンチマーク、複数物件の掲載方法について説明しています。",
-            "inputHash": "d28c53d0e99e42d131090508cb25c80768d570d513004f8d1851148505bc3f5a",
-            "generatedAt": "2026-10-09T06:14:01Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "2026年版 Facebook不動産広告のルール・フォーマット・ベンチマーク",
-                "inputHash": "d28c53d0e99e42d131090508cb25c80768d570d513004f8d1851148505bc3f5a",
-                "generatedAt": "2026-10-09T06:14:01Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "2026年におけるFacebookの住宅カテゴリ広告の規定、リード獲得に適したオファー、広告フォーマットの仕様、実績のCPLベンチマーク、複数物件の掲載方法について説明しています。",
-                "inputHash": "d28c53d0e99e42d131090508cb25c80768d570d513004f8d1851148505bc3f5a",
-                "generatedAt": "2026-10-09T06:14:01Z",
-                "reviewedAt": null
-              }
-            }
-          }
-        }
-      }
-    },
-    {
-      "id": "social-media-today-meta-ads-f9e2816e53d1636250a2",
-      "sourceId": "social-media-today-meta-ads",
-      "title": "Meta tests Reels-first Facebook feed in India",
-      "url": "https://www.socialmediatoday.com/news/meta-tests-reels-first-facebook-feed-in-india/832295/",
-      "publishedDate": "2026-10-06",
-      "updatedDate": null,
-      "firstObservedAt": "2026-10-09T06:14:01Z",
-      "lastObservedAt": "2026-10-22T20:11:32Z",
-      "platformIds": [
-        "meta-ads"
-      ],
-      "matchEvidence": [],
-      "presentation": {
-        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
-        "sourceFingerprint": "f9e2816e53d1636250a29388812698f38eef70c6793473fd289dd93e60d71b58",
-        "generatorRevision": "bilingual-v1",
-        "locales": {
-          "en": {
-            "status": "machine",
-            "shortHeadline": "Meta tests Reels-first Facebook feed in India",
-            "summary": "Meta is expanding a trial in India that opens the Facebook app directly to a recommended Reels feed, with the traditional News Feed moved to a separate tab. The change was first announced in July and is planned for U.S. users next year. Meta says video accounts for 60% of time spent on Facebook and Instagram, with over 3.5 billion Reels shared daily.",
-            "inputHash": "e0d95014645a03f6629503482b91947c4798c10820f3d838d00330cb59bd49b6",
-            "generatedAt": "2026-10-09T06:14:01Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Meta tests Reels-first Facebook feed in India",
-                "inputHash": "e0d95014645a03f6629503482b91947c4798c10820f3d838d00330cb59bd49b6",
-                "generatedAt": "2026-10-09T06:14:01Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "Meta is expanding a trial in India that opens the Facebook app directly to a recommended Reels feed, with the traditional News Feed moved to a separate tab. The change was first announced in July and is planned for U.S. users next year. Meta says video accounts for 60% of time spent on Facebook and Instagram, with over 3.5 billion Reels shared daily.",
-                "inputHash": "e0d95014645a03f6629503482b91947c4798c10820f3d838d00330cb59bd49b6",
-                "generatedAt": "2026-10-09T06:14:01Z",
-                "reviewedAt": null
-              }
-            }
-          },
-          "ja": {
-            "status": "machine",
-            "shortHeadline": "Meta、インドのFacebookでリール優先フィードをテスト開始",
-            "summary": "MetaはインドのFacebookユーザー向けに、アプリ起動時にニュースフィードではなくリールのおすすめフィードを最初に表示する「リール優先」体験をテストしている。利用者には「Reels are now front and center」のポップアップが表示され、従来のニュースフィードは別タブで閲覧可能。Metaは2023年7月にこの実験を発表し、来年米国への展開も検討中。動画視聴が全利用時間の約60％を占め、日々35億件以上のリールが共有されていることから、エンゲージメント向上を狙っている。",
-            "inputHash": "57b8b33ac7ebfa7417b37cfc6ada24ed326e4df2ff446f7bcdaeb10602f79852",
-            "generatedAt": "2026-10-09T06:14:01Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Meta、インドのFacebookでリール優先フィードをテスト開始",
-                "inputHash": "57b8b33ac7ebfa7417b37cfc6ada24ed326e4df2ff446f7bcdaeb10602f79852",
-                "generatedAt": "2026-10-09T06:14:01Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "MetaはインドのFacebookユーザー向けに、アプリ起動時にニュースフィードではなくリールのおすすめフィードを最初に表示する「リール優先」体験をテストしている。利用者には「Reels are now front and center」のポップアップが表示され、従来のニュースフィードは別タブで閲覧可能。Metaは2023年7月にこの実験を発表し、来年米国への展開も検討中。動画視聴が全利用時間の約60％を占め、日々35億件以上のリールが共有されていることから、エンゲージメント向上を狙っている。",
-                "inputHash": "57b8b33ac7ebfa7417b37cfc6ada24ed326e4df2ff446f7bcdaeb10602f79852",
-                "generatedAt": "2026-10-09T06:14:01Z",
                 "reviewedAt": null
               }
             }

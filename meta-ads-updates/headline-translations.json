@@ -1680,144 +1680,6 @@
         "error": null
       }
     },
-    "social-media-today-meta-ads-c6e4ce6fc637053911a6": {
-      "zh-Hans": {
-        "status": "machine",
-        "value": "Meta取消对开发者的访问验证",
-        "inputHash": "a1a05f94d4807286fb014d4900fe81593c6dc74e7da12231263e647a0b6c1e1d",
-        "generatedAt": "2026-11-26T11:46:32.209190Z",
-        "error": null
-      },
-      "es": {
-        "status": "machine",
-        "value": "Meta elimina la verificación de acceso para desarrolladores",
-        "inputHash": "ff8c79b24c1aa4a656a0d5178105c556c4ef682f965402d38469d14169a4f20a",
-        "generatedAt": "2026-11-26T11:46:32.209190Z",
-        "error": null
-      },
-      "ko": {
-        "status": "machine",
-        "value": "메타, 개발자 대상 액세스 인증 폐지",
-        "inputHash": "1f0115a3d77e86c79339a65148bfee505fc2ecc265391b9cc45c543163f1691f",
-        "generatedAt": "2026-11-26T11:46:32.209190Z",
-        "error": null
-      }
-    },
-    "adsuploader-blog-7b2d5018d4e41e838f50": {
-      "zh-Hans": {
-        "status": "machine",
-        "value": "脊椎按摩师的 Facebook 广告：优惠方案、合规要求与到诊率",
-        "inputHash": "5796cb6906cad0f14f66bc40aa4977ff86c950d53e98010e05bbdaf2fd022fb1",
-        "generatedAt": "2026-11-26T11:46:32.948116Z",
-        "error": null
-      },
-      "es": {
-        "status": "machine",
-        "value": "Anuncios de Facebook para quiroprácticos: ofertas, cumplimiento normativo y tasas de asistencia",
-        "inputHash": "d2ad43fbe4af40efb36a9e92ccc5e0acc428a39654136b8630997437805c33a4",
-        "generatedAt": "2026-11-26T11:46:32.948116Z",
-        "error": null
-      },
-      "ko": {
-        "status": "machine",
-        "value": "카이로프랙터를 위한 페이스북 광고: 오퍼, 규정 준수 및 예약 참석률",
-        "inputHash": "1fb4a7c85e551eda97872731239d954c840c067bf0ba5cb7d169ee477f08bf4b",
-        "generatedAt": "2026-11-26T11:46:32.948116Z",
-        "error": null
-      }
-    },
-    "meta-developer-blog-discovered-b0401be977f82a8365a3": {
-      "zh-Hans": {
-        "status": "machine",
-        "value": "停用技术服务提供商应用的访问验证",
-        "inputHash": "b6dad163264f53273e27e98e57d5a2bbd0abe270d671bc8de916913681eebf29",
-        "generatedAt": "2026-11-26T11:46:33.688282Z",
-        "error": null
-      },
-      "es": {
-        "status": "machine",
-        "value": "Retirada de la verificación de acceso para las aplicaciones de proveedores tecnológicos",
-        "inputHash": "1c7b6ed6570bc79ef5add0b0652625ab0ace7a89776abfcde9fed468ec1235e0",
-        "generatedAt": "2026-11-26T11:46:33.688282Z",
-        "error": null
-      },
-      "ko": {
-        "status": "machine",
-        "value": "기술 제공업체 앱에 대한 액세스 확인 폐지",
-        "inputHash": "0c40e687c1839e05c5e169fd123885784727a9650794be1ddbf1428fc174ea15",
-        "generatedAt": "2026-11-26T11:46:33.688282Z",
-        "error": null
-      }
-    },
-    "adsuploader-blog-ca9230e43ba0221eef6e": {
-      "zh-Hans": {
-        "status": "machine",
-        "value": "Facebook广告文案撰写：2026年运营者指南",
-        "inputHash": "06fd08d68a38a22dcfd46a2944da43970620415d93a28a7d016834feed5661a0",
-        "generatedAt": "2026-11-26T11:46:38.366399Z",
-        "error": null
-      },
-      "es": {
-        "status": "machine",
-        "value": "Redacción publicitaria para Facebook Ads: guía de un operador para 2026",
-        "inputHash": "bf54361248d46d3736bfc9f9e695c787c6e280838e5af285a80388f3af9ec8ce",
-        "generatedAt": "2026-11-26T11:46:38.366399Z",
-        "error": null
-      },
-      "ko": {
-        "status": "machine",
-        "value": "페이스북 광고 카피라이팅: 2026년 운영자를 위한 가이드",
-        "inputHash": "9a7c584bd11f5bc77a0ca1566db9c55d1e4b8b9eacd4cdb1ac01106b0c9f3ee6",
-        "generatedAt": "2026-11-26T11:46:38.366399Z",
-        "error": null
-      }
-    },
-    "adsuploader-blog-00edc71a77fe43551912": {
-      "zh-Hans": {
-        "status": "machine",
-        "value": "Facebook房地产广告：规则、格式和基准（2026年）",
-        "inputHash": "ade7880e80a1bc27603ead6fa22a390dfeb5c1cad4fa761d8f251b752075b8f5",
-        "generatedAt": "2026-11-26T11:46:38.362086Z",
-        "error": null
-      },
-      "es": {
-        "status": "machine",
-        "value": "Anuncios inmobiliarios en Facebook: reglas, formatos y métricas de referencia (2026)",
-        "inputHash": "539012982cc3dfedefe1102f95accc93d04a3fd41a8bd318234809dac9dda730",
-        "generatedAt": "2026-11-26T11:46:38.362086Z",
-        "error": null
-      },
-      "ko": {
-        "status": "machine",
-        "value": "페이스북 부동산 광고: 규칙, 형식 및 벤치마크(2026)",
-        "inputHash": "26316aa66fbe4c19af5f5e45f58f1197fbefb30aa5e6d5a7c9cd6fa00c9d5436",
-        "generatedAt": "2026-11-26T11:46:38.362086Z",
-        "error": null
-      }
-    },
-    "social-media-today-meta-ads-f9e2816e53d1636250a2": {
-      "zh-Hans": {
-        "status": "machine",
-        "value": "Meta在印度测试优先展示Reels的Facebook信息流",
-        "inputHash": "613da490d7752a7a1c9c179bb442c1e56213a7ff674d7724fbe11604d6aca975",
-        "generatedAt": "2026-11-26T11:46:38.367216Z",
-        "error": null
-      },
-      "es": {
-        "status": "machine",
-        "value": "Meta prueba en India un feed de Facebook que prioriza Reels",
-        "inputHash": "de7cd0f088de96c75d9360478bda9081b889827d9567c102503572c3f324fec9",
-        "generatedAt": "2026-11-26T11:46:38.367216Z",
-        "error": null
-      },
-      "ko": {
-        "status": "machine",
-        "value": "메타, 인도에서 릴스 우선 페이스북 피드 테스트",
-        "inputHash": "dbe047ee881ef7c8fe551596486ed515e2384a4523ea4dfb92acf28dd6a193ef",
-        "generatedAt": "2026-11-26T11:46:38.367216Z",
-        "error": null
-      }
-    },
     "adsuploader-blog-5e88a3656a3cc3be07bd": {
       "zh-Hans": {
         "status": "machine",
@@ -2298,6 +2160,144 @@
         "value": "세분화 내역을 확인하세요: Meta가 꺼 둔 AI 문구를 사용하고 있을 수 있습니다",
         "inputHash": "226e3f9605c1e8df06707b89a211981a3ca463cf71a0b19c9235d981156418c1",
         "generatedAt": "2026-12-11T08:07:35.894681Z",
+        "error": null
+      }
+    },
+    "jon-loomer-meta-ads-38a76324eec1593b28f3": {
+      "zh-Hans": {
+        "status": "machine",
+        "value": "你应该关闭 Meta 的自动事件功能吗？",
+        "inputHash": "9c10513e2a30f9dcebdb269b2b28cdbee13a64cd88788aebba89aae6588431cf",
+        "generatedAt": "2026-12-15T13:26:38.134322Z",
+        "error": null
+      },
+      "es": {
+        "status": "machine",
+        "value": "¿Deberías desactivar los eventos automáticos de Meta?",
+        "inputHash": "5baaea3a1703c44579c4bdc461eb463cfbe1fcd6ee15ae5a0ac03e35474b3eb2",
+        "generatedAt": "2026-12-15T13:26:38.134322Z",
+        "error": null
+      },
+      "ko": {
+        "status": "machine",
+        "value": "Meta의 자동 이벤트를 꺼야 할까요?",
+        "inputHash": "8229621114d271974d2f9acfc22bed8a21e6868d81fed60ff1de67e1cab6ec73",
+        "generatedAt": "2026-12-15T13:26:38.134322Z",
+        "error": null
+      }
+    },
+    "jon-loomer-meta-ads-58e1a9cbdd99fe2bfcc1": {
+      "zh-Hans": {
+        "status": "machine",
+        "value": "潜在客户质量偏好",
+        "inputHash": "9229e29ebcb750f64e0787f1752743b9443f21b2118703e782daa228fe99d7d4",
+        "generatedAt": "2026-12-15T13:26:42.254440Z",
+        "error": null
+      },
+      "es": {
+        "status": "machine",
+        "value": "Preferencia por la calidad de los clientes potenciales",
+        "inputHash": "6f4eb72a6d0471270f10904f39105e12942cc663a024cd91a1cfe6fa846b6ed6",
+        "generatedAt": "2026-12-15T13:26:42.254440Z",
+        "error": null
+      },
+      "ko": {
+        "status": "machine",
+        "value": "잠재 고객 품질 선호도",
+        "inputHash": "8696de252aba11bd657768c483dbc86a720fe25623e75b9c86615b1ed38b6460",
+        "generatedAt": "2026-12-15T13:26:42.254440Z",
+        "error": null
+      }
+    },
+    "jon-loomer-meta-ads-529ad69e0e0e3b3469c1": {
+      "zh-Hans": {
+        "status": "machine",
+        "value": "降低出价时，版位价值规则会更新",
+        "inputHash": "f2ab2fff68ce1c8d5892ee95d6dc6307ef467f7fa95b9d3f4a54f78a78d592e9",
+        "generatedAt": "2026-12-15T13:26:46.472765Z",
+        "error": null
+      },
+      "es": {
+        "status": "machine",
+        "value": "Las reglas de valor para las ubicaciones se actualizan al reducir las ofertas",
+        "inputHash": "38cbeb61d5c9a4ce9a2cc45e327617ead01e76947e262c9269e84f5bbf8e4bc9",
+        "generatedAt": "2026-12-15T13:26:46.472765Z",
+        "error": null
+      },
+      "ko": {
+        "status": "machine",
+        "value": "입찰가를 낮추면 게재 위치의 가치 규칙이 업데이트됩니다",
+        "inputHash": "aebc3b8ec02d15fb22bdfa5337919a8e309847cd12a6c91c71638f2c9a357f5d",
+        "generatedAt": "2026-12-15T13:26:46.472765Z",
+        "error": null
+      }
+    },
+    "adsuploader-blog-2da36b190cb62092391c": {
+      "zh-Hans": {
+        "status": "machine",
+        "value": "Meta 广告 API 速率限制（2026）：限制、错误，以及批量投放如何避免触及限制",
+        "inputHash": "f878c7151d731d3bb82373ebb206e9282b24421bf826a1f54a58921519aaa614",
+        "generatedAt": "2026-12-15T13:26:50.982989Z",
+        "error": null
+      },
+      "es": {
+        "status": "machine",
+        "value": "Límites de solicitudes de la API de Meta Ads (2026): límites, errores y cómo los lanzamientos masivos respetan esos límites",
+        "inputHash": "0cba24cc590337bf14e3d21c3e221179a8e066d92d55fc165ffd96ef540406ab",
+        "generatedAt": "2026-12-15T13:26:50.982989Z",
+        "error": null
+      },
+      "ko": {
+        "status": "machine",
+        "value": "Meta Ads API 속도 제한(2026년): 제한, 오류 및 대량 캠페인 실행 시 제한을 넘지 않는 방법",
+        "inputHash": "6da9bc557c6f9964338868ba444195cd4f61e8dcf55bb5d9119531294d2f7303",
+        "generatedAt": "2026-12-15T13:26:50.982989Z",
+        "error": null
+      }
+    },
+    "social-media-today-meta-ads-6ac65fd434d2b24bc759": {
+      "zh-Hans": {
+        "status": "machine",
+        "value": "算法信息流助长美国社交媒体用户的后悔情绪",
+        "inputHash": "dc46d3139dca990a0af3e798a6c9c4deb0e891f2e9a21b920631c44a6e1eae02",
+        "generatedAt": "2026-12-15T13:26:56.000958Z",
+        "error": null
+      },
+      "es": {
+        "status": "machine",
+        "value": "Los feeds algorítmicos avivan el arrepentimiento entre los usuarios de redes sociales de EE. UU.",
+        "inputHash": "de7322dc577e1444fa887557a031f5806ce787bb222b5ce17b2886ec200e4cd8",
+        "generatedAt": "2026-12-15T13:26:56.000958Z",
+        "error": null
+      },
+      "ko": {
+        "status": "machine",
+        "value": "알고리즘 피드, 미국 소셜미디어 이용자들의 후회를 부추겨",
+        "inputHash": "1a7a9704536a0d246c318bd166f651223202d2fb6a3bce7cdede3eb4961497ad",
+        "generatedAt": "2026-12-15T13:26:56.000958Z",
+        "error": null
+      }
+    },
+    "adsuploader-blog-1c6b0dc93a48fdba2c4e": {
+      "zh-Hans": {
+        "status": "machine",
+        "value": "使用 AI 审核 Meta 广告：如何使用 Claude 和 ChatGPT 审核你的账户（2026）",
+        "inputHash": "8319e3be3ae85e6953dd7ec96abb13d31c0f998864b63c4e3e02df0a0159f814",
+        "generatedAt": "2026-12-15T13:27:00.346488Z",
+        "error": null
+      },
+      "es": {
+        "status": "machine",
+        "value": "Auditoría de Meta Ads con IA: cómo auditar tu cuenta con Claude y ChatGPT (2026)",
+        "inputHash": "2e27649b8331698e69e94f0bf7a48cb2f6716fb6b105877f374f1a7d70a5dcab",
+        "generatedAt": "2026-12-15T13:27:00.346488Z",
+        "error": null
+      },
+      "ko": {
+        "status": "machine",
+        "value": "AI를 활용한 Meta Ads 계정 감사: Claude와 ChatGPT로 계정을 점검하는 방법 (2026)",
+        "inputHash": "f00971eac196777334110137c79224b7bd17269f88650ab1046665f9ae4caf72",
+        "generatedAt": "2026-12-15T13:27:00.346488Z",
         "error": null
       }
     }
