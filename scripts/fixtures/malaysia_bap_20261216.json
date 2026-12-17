@@ -1,0 +1,27 @@
+{
+  "run": "49758868484",
+  "issue_date": "2026-12-16",
+  "provenance": "Manually annotated topics and claims from the three saved production summaries; not model output from a replay.",
+  "articles": [
+    {
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/16/fahmi-rm2500-yearly-aid-for-form-six-students-rm200-school-assistance-to-roll-out-jan-4/247425",
+      "bap_reported_dates": ["2027-01-04"],
+      "topics": {"bap": "BAP: RM200 per pupil", "form_six": "Form Six: RM2,500 annual allowance from 2027"}
+    },
+    {
+      "url": "https://www.astroawani.com/berita-malaysia/elaun-tahunan-rm2500-pelajar-tingkatan-enam-bermula-2027-bap-rm200-pada-10-januari-fahmi",
+      "bap_reported_dates": ["2027-01-10", "2027-01-11"],
+      "topics": {"bap": "BAP: RM200 per pupil", "form_six": "Form Six: RM2,500 annual allowance from 2027"}
+    },
+    {
+      "url": "https://www.astroawani.com/berita-malaysia/diskaun-tol-50-peratus-bagi-tiga-perayaan-bap-rm200-bermula-10-11-januari-fahmi",
+      "bap_reported_dates": ["2027-01-10", "2027-01-11"],
+      "topics": {"bap": "BAP: RM200 per pupil", "toll": "50% highway toll discount for Christmas, Chinese New Year and Aidilfitri agreed in principle"}
+    }
+  ],
+  "verified_bap": {
+    "authority": "Malaysia Ministry of Education (KPM)",
+    "url": "https://www.moe.gov.my/index.php/kenyataan-media-penyaluran-bantuan-awal-persekolah",
+    "dates": {"A": "2027-01-10", "B": "2027-01-11"}
+  }
+}

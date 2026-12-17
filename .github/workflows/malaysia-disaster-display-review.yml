@@ -23,7 +23,42 @@ permissions:
   actions: read
 
 jobs:
+  bap_probe:
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/codex/malaysia-bap-luna-probe' && inputs.source_run_id == '49758868484'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Retrieve saved input
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh run download 49758868484 --pattern 'malaysia-rss-summary-optional-*' --dir "${RUNNER_TEMP}/source"
+      - name: Run one private Luna probe
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: |
+          set -euo pipefail
+          mapfile -t inputs < <(find "${RUNNER_TEMP}/source" -name selected_items_enriched.json)
+          test "${#inputs[@]}" -eq 1
+          private_result="$(mktemp)"
+          trap 'rm -f "${private_result}"' EXIT
+          status=0
+          python3 -B scripts/probe_malaysia_bap_topics.py "$(dirname "${inputs[0]}")" > "${private_result}" 2>&1 || status=$?
+          openssl cms -encrypt -binary -aes-256-cbc -in "${private_result}" -outform DER -out "${RUNNER_TEMP}/bap-result.der" scripts/fixtures/malaysia_bap_probe_cert.pem
+          exit "${status}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: encrypted-bap-result
+          path: ${{ runner.temp }}/bap-result.der
+          if-no-files-found: error
+          retention-days: 1
   review:
+    if: github.ref != 'refs/heads/codex/malaysia-bap-luna-probe'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
