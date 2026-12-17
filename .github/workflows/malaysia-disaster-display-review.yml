@@ -24,7 +24,7 @@ permissions:
 
 jobs:
   bap_probe:
-    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/codex/malaysia-bap-luna-probe' && inputs.source_run_id == '49947524375'
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/codex/malaysia-bap-luna-probe' && inputs.source_run_id == '49247240200'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -36,7 +36,7 @@ jobs:
       - name: Retrieve saved input
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh run download 49947524375 --pattern 'malaysia-rss-summary-optional-*' --dir "${RUNNER_TEMP}/source"
+        run: gh run download 49247240200 --pattern 'malaysia-rss-summary-optional-*' --dir "${RUNNER_TEMP}/source"
       - name: Run one private Luna probe
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
@@ -47,7 +47,7 @@ jobs:
           private_result="$(mktemp)"
           trap 'rm -f "${private_result}"' EXIT
           status=0
-          python3 -B scripts/probe_model_date_semantics.py > "${private_result}" 2>&1 || status=$?
+          python3 -B scripts/probe_malaysia_bap_topics.py "$(dirname "${inputs[0]}")" --fixture scripts/fixtures/malaysia_topics_20261214.json > "${private_result}" 2>&1 || status=$?
           openssl cms -encrypt -binary -aes-256-cbc -in "${private_result}" -outform DER -out "${RUNNER_TEMP}/bap-result.der" scripts/fixtures/malaysia_bap_probe_cert.pem
           exit "${status}"
       - uses: actions/upload-artifact@v4

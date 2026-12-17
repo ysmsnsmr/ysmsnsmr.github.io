@@ -75,8 +75,9 @@ def main():
                 "from unsubsidized prices. Group details of the same announcement and same "
                 "effective period into one topic; retain differences between fuel types and "
                 "subsidy schemes inside that topic. Keep unrelated developments separate. "
-                "Omit all calendar dates, years, and effective periods "
-                "from claims; they are handled separately from verified official evidence. "
+                "Retain useful dates when sources agree or only one source reports them. "
+                "If sources disagree on a date for the same event and affected population, "
+                "do not choose a date; state that reports differ. "
                 "Return Japanese claims and source IDs."
             )},
             {"role": "user", "content": json.dumps(articles, ensure_ascii=False)},
@@ -90,7 +91,7 @@ def main():
     print(json.dumps({
         "raw_model_topics": topics,
         "official_bap_for_evaluation": verification,
-        "preview": build_preview(articles, topics),
+        "preview": build_preview(articles, topics, allow_unverified_model_dates=True),
     }, ensure_ascii=False, indent=2))
 
 
