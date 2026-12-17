@@ -72,7 +72,10 @@ def main():
                 "the distinct news developments, combine repeated claims, and separate distinct "
                 "developments even when one article reports several. Include every supporting article "
                 "ID for each development. Preserve qualifications and distinguish subsidized "
-                "from unsubsidized prices. Omit all calendar dates, years, and effective periods "
+                "from unsubsidized prices. Group details of the same announcement and same "
+                "effective period into one topic; retain differences between fuel types and "
+                "subsidy schemes inside that topic. Keep unrelated developments separate. "
+                "Omit all calendar dates, years, and effective periods "
                 "from claims; they are handled separately from verified official evidence. "
                 "Return Japanese claims and source IDs."
             )},
