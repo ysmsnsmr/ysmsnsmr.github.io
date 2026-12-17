@@ -1565,121 +1565,6 @@
         "error": null
       }
     },
-    "adsuploader-blog-868fed1cee3c4667b457": {
-      "zh-Hans": {
-        "status": "machine",
-        "value": "Facebook旅游广告：Meta产品与旅游营销策略指南",
-        "inputHash": "52032b36e2d732d34b4fdb2016fbb99b0b14e576efc4c068b1943ee99f83b6db",
-        "generatedAt": "2026-11-26T11:46:28.384062Z",
-        "error": null
-      },
-      "es": {
-        "status": "machine",
-        "value": "Anuncios de viajes en Facebook: el producto de Meta y el manual de estrategias para viajes",
-        "inputHash": "a18deaefd35cdf992e704bf5724a35645a4d663b8f7628081a0d92eab69cac48",
-        "generatedAt": "2026-11-26T11:46:28.384062Z",
-        "error": null
-      },
-      "ko": {
-        "status": "machine",
-        "value": "페이스북 여행 광고: 메타의 제품과 여행 업계 전략 가이드",
-        "inputHash": "a40838828120118240cefa1b41c07c2a826b4384c94cc91f01cf706d6306ffd3",
-        "generatedAt": "2026-11-26T11:46:28.384062Z",
-        "error": null
-      }
-    },
-    "jon-loomer-meta-ads-ced6b82ff8729175718e": {
-      "zh-Hans": {
-        "status": "machine",
-        "value": "Meta新增自动排除客户功能",
-        "inputHash": "b68967d043625db4847fcf0450be8f04c6b23152230ecfe3486f9cecaef9b976",
-        "generatedAt": "2026-11-26T11:46:28.378234Z",
-        "error": null
-      },
-      "es": {
-        "status": "machine",
-        "value": "Meta añade exclusiones automáticas de clientes",
-        "inputHash": "0320ec84bb306ae442ec71d79c392e678aebaf760b4dd6b28db9062042b6e0dc",
-        "generatedAt": "2026-11-26T11:46:28.378234Z",
-        "error": null
-      },
-      "ko": {
-        "status": "machine",
-        "value": "메타, 고객 자동 제외 기능 추가",
-        "inputHash": "1d6a86fa6dd12a6df935ee9c6eeebb0167002f29be208b5540e878d05f55d556",
-        "generatedAt": "2026-11-26T11:46:28.378234Z",
-        "error": null
-      }
-    },
-    "adsuploader-blog-49248bddefcf06ed188c": {
-      "zh-Hans": {
-        "status": "machine",
-        "value": "转化广告案例：14个真实的 Meta 广告及其奏效原因",
-        "inputHash": "9bab10835150d56a3e92b281e28f90bf4e3ea7d93d468d548d33cc7d0014b6e3",
-        "generatedAt": "2026-11-26T11:46:28.382433Z",
-        "error": null
-      },
-      "es": {
-        "status": "machine",
-        "value": "Ejemplos de anuncios de conversión: 14 anuncios reales de Meta y qué los hace funcionar",
-        "inputHash": "e67f744fc8627bd616a2e112134699da66bd477ba159f289d7a4d01ba04ca3aa",
-        "generatedAt": "2026-11-26T11:46:28.382433Z",
-        "error": null
-      },
-      "ko": {
-        "status": "machine",
-        "value": "전환 광고 사례: 실제 메타 광고 14개와 효과적인 이유",
-        "inputHash": "fad3064ffcaf7737c381d5e86d2a4acee72c0b4ef8bc70e68ba24adc9e26b049",
-        "generatedAt": "2026-11-26T11:46:28.382433Z",
-        "error": null
-      }
-    },
-    "social-media-today-meta-ads-7ba2707808fc98d06dff": {
-      "zh-Hans": {
-        "status": "machine",
-        "value": "Meta 提供更新版广告版位控制指南",
-        "inputHash": "30c990cb5ba73ecd928c196611e8b9f51840bcb24891839cc472d57a2ed48dd8",
-        "generatedAt": "2026-11-26T11:46:28.383249Z",
-        "error": null
-      },
-      "es": {
-        "status": "machine",
-        "value": "Meta ofrece orientación actualizada sobre el control de la ubicación de los anuncios",
-        "inputHash": "50d4a8d9f9f3e2daada79307d671c90c5004781a27db72fd46bec531309927c5",
-        "generatedAt": "2026-11-26T11:46:28.383249Z",
-        "error": null
-      },
-      "ko": {
-        "status": "machine",
-        "value": "Meta, 업데이트된 광고 게재 위치 제어 가이드 제공",
-        "inputHash": "2844c4681efb260a928398a4965ad4c7bf9cec180d598923f7283637df956488",
-        "generatedAt": "2026-11-26T11:46:28.383249Z",
-        "error": null
-      }
-    },
-    "jon-loomer-meta-ads-eead0251a70d1bb6b637": {
-      "zh-Hans": {
-        "status": "machine",
-        "value": "你应该使用哪个 CTA 按钮？",
-        "inputHash": "c21df8c96b8eb10c51b818e5dc52097f9c30db3b0a73da0b577efd29adf86740",
-        "generatedAt": "2026-11-26T11:46:31.668943Z",
-        "error": null
-      },
-      "es": {
-        "status": "machine",
-        "value": "¿Qué botón de llamada a la acción deberías usar?",
-        "inputHash": "fe1caf21e3fd3d54e3c1623ee222a912dcf959c9ad9d3bbcd11a2ad537674fdf",
-        "generatedAt": "2026-11-26T11:46:31.668943Z",
-        "error": null
-      },
-      "ko": {
-        "status": "machine",
-        "value": "어떤 CTA 버튼을 사용해야 할까요?",
-        "inputHash": "a5a0480c5be3c5db0aef91a6309ed038e3da29ea384cecc0d0aed19da244a8fc",
-        "generatedAt": "2026-11-26T11:46:31.668943Z",
-        "error": null
-      }
-    },
     "adsuploader-blog-5e88a3656a3cc3be07bd": {
       "zh-Hans": {
         "status": "machine",
@@ -2298,6 +2183,121 @@
         "value": "AI를 활용한 Meta Ads 계정 감사: Claude와 ChatGPT로 계정을 점검하는 방법 (2026)",
         "inputHash": "f00971eac196777334110137c79224b7bd17269f88650ab1046665f9ae4caf72",
         "generatedAt": "2026-12-15T13:27:00.346488Z",
+        "error": null
+      }
+    },
+    "social-media-today-meta-ads-fb6d0b9b751ba3893d77": {
+      "zh-Hans": {
+        "status": "machine",
+        "value": "Meta分享Adobe Analytics提供的假日购物早期数据",
+        "inputHash": "94d837ef28ec4e09310a892f9e2991b3a8ba41b2d5aa04539abaafedfe87d566",
+        "generatedAt": "2026-12-17T20:39:29.388726Z",
+        "error": null
+      },
+      "es": {
+        "status": "machine",
+        "value": "Meta comparte datos preliminares sobre las compras navideñas de Adobe Analytics",
+        "inputHash": "9cb5bc9504ce092b0e0b2ae10bb0da20b5be54bc357ad93bdd12f3248a988de4",
+        "generatedAt": "2026-12-17T20:39:29.388726Z",
+        "error": null
+      },
+      "ko": {
+        "status": "machine",
+        "value": "메타, 어도비 애널리틱스의 초기 연말 쇼핑 데이터 공유",
+        "inputHash": "87bff58db34b4d0e741128912622f3f9d664ec5820508926980577dd80fdfbf5",
+        "generatedAt": "2026-12-17T20:39:29.388726Z",
+        "error": null
+      }
+    },
+    "social-media-today-meta-ads-239ffd6fb716f8cb6217": {
+      "zh-Hans": {
+        "status": "machine",
+        "value": "Meta因广告和人工智能面临更多罚款和诉讼",
+        "inputHash": "425b19c6d17467d41a64b3f858bfe0d0603aa6f5a0d4ad1a514c9685174be9d3",
+        "generatedAt": "2026-12-17T20:39:34.384041Z",
+        "error": null
+      },
+      "es": {
+        "status": "machine",
+        "value": "Meta se enfrenta a más multas y demandas por los anuncios y la IA",
+        "inputHash": "dfe4ddf83504b3242c87fd46c84b448176d8b8110745b0d01b040f49a17b316a",
+        "generatedAt": "2026-12-17T20:39:34.384041Z",
+        "error": null
+      },
+      "ko": {
+        "status": "machine",
+        "value": "메타, 광고와 AI를 둘러싸고 더 많은 벌금과 소송에 직면",
+        "inputHash": "df9ba3df1a275a72fcf2e5309a224042f720f1aee6e8256cf941981b6f278406",
+        "generatedAt": "2026-12-17T20:39:34.384041Z",
+        "error": null
+      }
+    },
+    "social-media-today-meta-ads-11a1cc23a26a1f0d5d62": {
+      "zh-Hans": {
+        "status": "machine",
+        "value": "Meta在美国实施青少年限制措施",
+        "inputHash": "0757fd021f7b8fb87d5bb0bab1b01a4bcbaafd4576679b4d686eb7798f852f67",
+        "generatedAt": "2026-12-17T20:39:38.349283Z",
+        "error": null
+      },
+      "es": {
+        "status": "machine",
+        "value": "Meta implementa restricciones para adolescentes en EE. UU.",
+        "inputHash": "0ac080075451464cbe249f5f1a3b16e5bbc67af7444d10c90d98b48f1c89ad51",
+        "generatedAt": "2026-12-17T20:39:38.349283Z",
+        "error": null
+      },
+      "ko": {
+        "status": "machine",
+        "value": "메타, 미국에서 청소년 대상 제한 조치 시행",
+        "inputHash": "dd1ac6fd1b2838a8a51ba2b228ec6055a4ad6a01476ab0fcdf18c473efb27d67",
+        "generatedAt": "2026-12-17T20:39:38.349283Z",
+        "error": null
+      }
+    },
+    "adsuploader-blog-a908f99e3513e4340448": {
+      "zh-Hans": {
+        "status": "machine",
+        "value": "适用于多个广告账户的 Meta Ads MCP：代理机构指南（2026）",
+        "inputHash": "8358c91118ed8b86329d2f87df0455290c0f1d1ea0d1ef40f6d9b1938a394a48",
+        "generatedAt": "2026-12-17T20:39:42.367183Z",
+        "error": null
+      },
+      "es": {
+        "status": "machine",
+        "value": "MCP de Meta Ads para varias cuentas publicitarias: la guía para agencias (2026)",
+        "inputHash": "a0b19eb0a3f9605897fede876a35458a4bc94b1f7eefbe9cbb07c7c242cc8442",
+        "generatedAt": "2026-12-17T20:39:42.367183Z",
+        "error": null
+      },
+      "ko": {
+        "status": "machine",
+        "value": "여러 광고 계정을 위한 Meta Ads MCP: 대행사 가이드(2026)",
+        "inputHash": "e3cfc0c00e5517f555b2c27958834ea1962797dbfbcbcac0f62a68afe2f75e1a",
+        "generatedAt": "2026-12-17T20:39:42.367183Z",
+        "error": null
+      }
+    },
+    "social-media-today-meta-ads-cf1ca5c9c52908d28d3b": {
+      "zh-Hans": {
+        "status": "machine",
+        "value": "Meta 将更新后的创作者仪表盘带到网页端",
+        "inputHash": "513b52f6b4ced0af7a525f372b3bea56cda35c3741eb495450d9f2f2de51e582",
+        "generatedAt": "2026-12-17T20:39:46.513448Z",
+        "error": null
+      },
+      "es": {
+        "status": "machine",
+        "value": "Meta lleva su panel de control para creadores actualizado a la web",
+        "inputHash": "b4babe3a1b23d2bd249f06c363600e5d73ac1f7d2fa658cc77e6f7cfa19d9375",
+        "generatedAt": "2026-12-17T20:39:46.513448Z",
+        "error": null
+      },
+      "ko": {
+        "status": "machine",
+        "value": "메타, 업데이트된 크리에이터 대시보드를 웹에서도 선보여",
+        "inputHash": "dce8f21c13db1b2221d9c40cbd325158ff17f4b23fdad009a76723f60e0c49c7",
+        "generatedAt": "2026-12-17T20:39:46.513448Z",
         "error": null
       }
     }
