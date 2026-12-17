@@ -4,6 +4,18 @@ This is a presentation layer, not a selector, deduplicator, safety validator or
 live warning feed. All selected articles, summaries, sources and article anchors
 remain available. Publication budgets and Jev routing do not change.
 
+## Related Articles
+
+The display process makes one additional Luna request to suggest groups of
+articles about the same specific event. Each group is rendered as a disclosure
+containing the unchanged articles, article IDs and source links. Related groups
+take precedence over disaster and political groups to avoid duplicate articles.
+Invalid, missing, stale or failed grouping metadata leaves articles in the
+existing layout. Model output is untrusted; structural validation cannot prove
+semantic correctness. Check upcoming artifacts for inappropriate grouping.
+Coverage observation no longer suppresses or reprioritizes selected candidates;
+the existing 50-item editorial budget still applies and may exclude articles.
+
 ## Political And Administrative Statements
 
 The same classification request can also return `political_statement` (policy

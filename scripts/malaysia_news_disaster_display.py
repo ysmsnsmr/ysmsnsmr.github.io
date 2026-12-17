@@ -206,6 +206,9 @@ def main() -> None:
     parser.add_argument("--html-output", type=Path)
     args = parser.parse_args()
     report = classify(args.markdown, api_key=os.environ.get("OPENAI_API_KEY", ""), model=args.model)
+    from malaysia_related_display import classify as classify_related
+    report["related"] = classify_related(args.markdown, os.environ.get("OPENAI_API_KEY", ""),
+                                         args.model or DEFAULT_DISPLAY_MODEL)
     for path in (args.output, args.diagnostics):
         if path:
             path.parent.mkdir(parents=True, exist_ok=True)
@@ -216,6 +219,7 @@ def main() -> None:
         if day.updated_at:
             day.date = day.updated_at.date().isoformat()
         day.display_labels = report["labels"] if report["status"] == "applied" else {}
+        day.related_groups = report["related"]["groups"] if report["related"]["status"] == "applied" else []
         args.html_output.parent.mkdir(parents=True, exist_ok=True)
         args.html_output.write_text(render_daily_page(day, is_home=True), encoding="utf-8")
     print(f'News display labels: {report["status"]}')

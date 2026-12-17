@@ -21,7 +21,6 @@ from typing import Any, Callable
 
 from jev_shadow_transport import JevRequestError, post_jev_request
 from malaysia_event_match_observation import observe as observe_event_coverage
-from malaysia_event_match_observation import _is_haze_status
 from malaysia_jev_selector_shadow import (
     QUESTION_SET_VERSION,
     REQUESTED_MODEL_ID,
@@ -238,11 +237,6 @@ def route_candidates(
     by_choice: dict[str, list[tuple[int, dict[str, Any]]]] = {choice: [] for choice in (*CHOICE_ORDER, "unrelated_noise")}
     for index, item, answer in classified:
         by_choice[answer["choice"]].append((index, item))
-    choice_priority = {
-        rank: CHOICE_ORDER.index(answer["choice"])
-        for rank, _, answer in classified if answer["choice"] in CHOICE_ORDER
-    }
-
     coverage = {"status": "disabled", "productionEffect": False, "coverageDecisions": [], "cohort": []}
     haze_coverage = {"status": "disabled", "productionEffect": False, "suppressedCount": 0}
     if event_enabled:
@@ -255,30 +249,8 @@ def route_candidates(
             coverage = {"status": "request_failed", "productionEffect": False, "coverageDecisions": [], "cohort": []}
     report["eventCoverage"] = coverage
     report["hazeCoverage"] = haze_coverage
-    cohort_ranks = {row["id"]: row["candidateRank"] for row in coverage.get("cohort", [])}
-    covered_by = {
-        cohort_ranks[row["omit"]]: cohort_ranks[row["keep"]]
-        for row in coverage.get("coverageDecisions", [])
-        if coverage.get("status") == "completed"
-        and row["omit"] in cohort_ranks and row["keep"] in cohort_ranks
-    }
-    haze_ranks = {
-        rank for rank, item, answer in classified
-        if answer["choice"] in CHOICE_ORDER and _is_haze_status(item)
-    }
-    # General event matching lacks the area/time detail needed to omit haze updates.
-    covered_by = {
-        omit: keep for omit, keep in covered_by.items()
-        if omit not in haze_ranks and keep not in haze_ranks
-    }
-    covered_by = {
-        omit: keep for omit, keep in covered_by.items()
-        if keep not in covered_by and choice_priority.get(keep, len(CHOICE_ORDER)) <= choice_priority.get(omit, -1)
-    }
-
     selected: list[dict[str, Any]] = []
     selected_fingerprints: set[str] = set()
-    selected_ranks: set[int] = set()
     results_by_fingerprint = {
         result["itemFingerprint"]: result
         for result in report["results"]
@@ -291,14 +263,6 @@ def route_candidates(
         (choice, rank, item)
         for choice in CHOICE_ORDER for rank, item in by_choice[choice]
     ]
-    # Give a later, fully covering report its predecessor's place before applying
-    # the card budget. The predecessor remains eligible if that report is not selected.
-    for omit, keep in sorted(covered_by.items(), key=lambda pair: pair[0]):
-        positions = {rank: index for index, (_, rank, _) in enumerate(ordered_candidates)}
-        if keep in positions and omit in positions and positions[keep] > positions[omit]:
-            representative = ordered_candidates.pop(positions[keep])
-            ordered_candidates.insert(positions[omit], representative)
-
     for choice, rank, item in ordered_candidates:
         fingerprint = _fingerprint(item)
         result = results_by_fingerprint[fingerprint]
@@ -307,19 +271,11 @@ def route_candidates(
         if choice == "unclear" and str(item.get("link") or "") not in baseline_links:
             result["publicationDecision"] = "excluded_unclear"
             continue
-        representative_rank = covered_by.get(rank)
-        if representative_rank in selected_ranks:
-            result["publicationDecision"] = "excluded_covered_event"
-            result["coverageSource"] = "general_event"
-            result["coveredByCandidateRank"] = representative_rank
-            result["coveredByFingerprint"] = report["results"][representative_rank - 1]["itemFingerprint"]
-            continue
         if len(selected) >= policy["target_card_count"]:
             result["publicationDecision"] = "excluded_editorial_budget"
             continue
         selected.append(_selected_item(item, choice))
         selected_fingerprints.add(fingerprint)
-        selected_ranks.add(rank)
         result["publicationDecision"] = "selected"
 
     coverage["productionEffect"] = any(
@@ -331,7 +287,7 @@ def route_candidates(
     routing = {
         "status": "applied",
         "applied": True,
-        "policy": "jev_relevance_then_event_coverage_then_editorial_budget",
+        "policy": "jev_relevance_then_editorial_budget",
         "event_coverage_status": coverage["status"],
         "event_coverage_suppressed_count": coverage["suppressedCount"],
         "haze_coverage_status": haze_coverage["status"],

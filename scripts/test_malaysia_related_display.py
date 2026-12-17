@@ -1,0 +1,49 @@
+import json
+import tempfile
+import unittest
+from pathlib import Path
+from types import SimpleNamespace
+from unittest.mock import Mock
+
+import build_malaysia_news_index as builder
+import malaysia_news_disaster_display as display
+import malaysia_related_display as related
+from test_malaysia_news_disaster_display import markdown, response
+
+
+class RelatedDisplayTest(unittest.TestCase):
+    def test_group_preserves_article_and_source_and_takes_precedence(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "2026-11-16.md"
+            path.write_text(markdown(), encoding="utf-8")
+            articles = builder.ordered_items(builder.parse_markdown(path))
+            keys = [display.article_key(builder.display_full_headline(item), builder.item_summary_body(item), item.source_url) for item in articles]
+            classifications = display.bind_labels(response(), [
+                dict(id=i, headline=builder.display_full_headline(item), summary=builder.item_summary_body(item), url=item.source_url)
+                for i, item in enumerate(articles, 1)])
+            report = {"markdown_sha256": display.document_hash(markdown()), "status": "applied",
+                      "schema_version": 1, "labels": classifications,
+                      "related": {"status": "applied", "groups": [[keys[0], keys[1]]]}}
+            path.with_suffix(".display.json").write_text(json.dumps(report), encoding="utf-8")
+            day = builder.parse_markdown(path)
+            html = builder.render_daily_page(day)
+            self.assertIn('class="related-group"', html)
+            self.assertEqual(html.count('class="daily-item"'), len(articles))
+            for i in range(1, len(articles) + 1):
+                self.assertEqual(html.count(f'id="article-{i}"'), 1)
+                self.assertEqual(html.count(f'href="https://example.test/{i}"'), 1)
+            self.assertNotIn('href="#article-1" class="missing"', html)
+            report["markdown_sha256"] = "stale"
+            path.with_suffix(".display.json").write_text(json.dumps(report), encoding="utf-8")
+            self.assertEqual(builder.parse_markdown(path).related_groups, [])
+
+    def test_classifier_failure_and_invalid_groups_fall_back(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "2026-11-16.md"
+            path.write_text(markdown(), encoding="utf-8")
+            for value in ({"groups": [[1, 1]]}, {"groups": [[1, 999]]}, {"groups": [[1, 2], [2, 3]]}):
+                mock = Mock(return_value=SimpleNamespace(parsed=value))
+                self.assertEqual(related.classify(path, "key", "gpt-6-luna", request=mock)["status"], "failed")
+                mock.assert_called_once()
+            mock = Mock(side_effect=TimeoutError())
+            self.assertEqual(related.classify(path, "key", "gpt-6-luna", request=mock)["groups"], [])
