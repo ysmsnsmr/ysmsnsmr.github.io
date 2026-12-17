@@ -2595,3 +2595,38 @@ must use `supersedes` instead of editing an earlier entry.
 
 - Action: Test and merge; do not trigger publication for verification
 - Revisit when: Recovery is needed frequently or dispatcher availability is insufficient
+
+<!-- idea-gate:20261217-malaysia-related-display -->
+## Keep related articles and fold them for reading
+
+- Record ID: `20261217-malaysia-related-display`
+- Evaluated: 2026-12-17T12:00:00+08:00
+- Project: Malaysia News
+- Rubric: 1.1.0
+- Decision: **BUILD**
+- Score: 85/100
+- Confidence: medium - Semantic grouping is probabilistic and must preserve fallback
+
+### Idea Card
+
+- Purpose: Reduce visually repetitive news without losing articles or attribution
+- First experience: Related articles remain intact behind disclosures
+- Scope and cost: Disable event-based omission; classify relatedness for presentation; no new publication targets
+- Continuation boundary: Owner reviews first production artifacts and can revert changes if grouping is misleading
+
+### Assessment
+
+| Axis | Score |
+|---|---:|
+| `personal_value` | 18/20 |
+| `reason_to_make` | 13/15 |
+| `evidence_and_learning` | 11/15 |
+| `expected_outcome` | 12/15 |
+| `scope_and_fit` | 13/15 |
+| `ownership_and_reversibility` | 18/20 |
+| **Total** | **85/100** |
+
+### Next Step
+
+- Action: Implement selection and display grouping; test and observe
+- Revisit when: Incorrect grouping makes independent reporting difficult to find; Operational cost or failures become excessive

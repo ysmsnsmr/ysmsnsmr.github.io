@@ -6,8 +6,9 @@ deterministic boundaries, then lets Jev apply the final editorial ordering.
 
 ## Candidate Boundary
 
-Before Jev is called, the RSS selector enforces freshness, a valid URL, URL
-deduplication, and canonical-event deduplication. Score thresholds, static
+Before Jev is called, the RSS selector enforces freshness, a valid URL and URL
+deduplication. Canonical-event deduplication applies to the legacy baseline,
+not the Jev candidate pool. Score thresholds, static
 exclusions, final-noise policy, and source or finance diversity are not used at
 this stage. It writes both outputs to the optional artifact:
 
@@ -106,11 +107,10 @@ separate. The input uses RSS titles and up to 350 characters of description;
 it does not fetch article bodies. Sparse descriptions, truncated comparison
 inputs, and uncertainty retain both reports.
 
-The router removes an omittable report only if its representative was actually
-selected. It then fills the freed slot from remaining candidates.
+The router records this comparison for observation only. It does not remove or
+reprioritize reports based on coverage; the editorial budget still applies.
 `event_match_observation.json` records the bounded cohort, directional coverage
-decisions, short reasons, suppression count, and API diagnostics. The Jev report
-marks each excluded item and its representative rank/fingerprint. Article text,
+decisions, short reasons, suppression count, and API diagnostics. Article text,
 URLs, and credentials are not stored in these reports. Request failure, invalid
 contract, or missing key leaves all candidates eligible. The existing
 `event_match_observation_status.txt` name is retained for artifact continuity.

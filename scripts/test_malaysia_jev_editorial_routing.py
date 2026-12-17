@@ -293,10 +293,9 @@ class MalaysiaJevEditorialRoutingTests(unittest.TestCase):
                 event_api_key="groq-key", event_observer=compare,
             )
         self.assertEqual(len(seen), 1)
-        self.assertEqual([row["title"] for row in output["items"]], [reports[0]["title"], reports[2]["title"]])
-        self.assertEqual(report["results"][1]["publicationDecision"], "excluded_covered_event")
-        self.assertEqual(report["results"][1]["coveredByCandidateRank"], 1)
-        self.assertEqual(report["eventCoverage"]["suppressedCount"], 1)
+        self.assertEqual([row["title"] for row in output["items"]], [reports[0]["title"], reports[1]["title"]])
+        self.assertEqual(report["results"][1]["publicationDecision"], "selected")
+        self.assertEqual(report["eventCoverage"]["suppressedCount"], 0)
         self.assertNotIn("jpj-1", json.dumps(report))
 
     def test_later_representative_is_selected_before_budget_and_older_story_is_omitted(self) -> None:
@@ -316,9 +315,8 @@ class MalaysiaJevEditorialRoutingTests(unittest.TestCase):
                 post_json=lambda *_: response("direct_life_impact"), event_enabled=True,
                 event_observer=lambda *args, **kwargs: coverage,
             )
-        self.assertEqual([row["title"] for row in output["items"]], [reports[2]["title"], reports[1]["title"]])
-        self.assertEqual(report["results"][0]["publicationDecision"], "excluded_covered_event")
-        self.assertEqual(report["results"][0]["coveredByCandidateRank"], 3)
+        self.assertEqual([row["title"] for row in output["items"]], [reports[0]["title"], reports[1]["title"]])
+        self.assertEqual(report["results"][0]["publicationDecision"], "selected")
 
     def test_later_representative_can_replace_earlier_story_without_source_cap(self) -> None:
         reports = [
@@ -336,8 +334,8 @@ class MalaysiaJevEditorialRoutingTests(unittest.TestCase):
             post_json=lambda *_: response("direct_life_impact"), event_enabled=True,
             event_observer=lambda *args, **kwargs: coverage,
         )
-        self.assertEqual([row["title"] for row in output["items"]], [reports[0]["title"], reports[2]["title"]])
-        self.assertEqual(report["results"][1]["publicationDecision"], "excluded_covered_event")
+        self.assertEqual([row["title"] for row in output["items"]], [row["title"] for row in reports])
+        self.assertEqual(report["results"][1]["publicationDecision"], "selected")
         self.assertEqual(report["results"][2]["publicationDecision"], "selected")
 
     def test_public_information_representative_does_not_replace_direct_impact(self) -> None:
@@ -397,8 +395,8 @@ class MalaysiaJevEditorialRoutingTests(unittest.TestCase):
                 ],
             },
         )
-        self.assertEqual([row["title"] for row in output["items"]], [reports[0]["title"], reports[1]["title"], reports[3]["title"]])
-        self.assertEqual(report["eventCoverage"]["suppressedCount"], 1)
+        self.assertEqual([row["title"] for row in output["items"]], [row["title"] for row in reports])
+        self.assertEqual(report["eventCoverage"]["suppressedCount"], 0)
         self.assertEqual(report["hazeCoverage"]["status"], "disabled")
 
     def test_distinct_updates_and_failed_comparison_keep_both(self) -> None:
@@ -436,9 +434,9 @@ class MalaysiaJevEditorialRoutingTests(unittest.TestCase):
             post_json=lambda *_: response("direct_life_impact"), event_enabled=True,
             event_observer=lambda *args, **kwargs: coverage,
         )
-        self.assertEqual([row["title"] for row in output["items"]], [third["title"], reports[0]["title"]])
+        self.assertEqual([row["title"] for row in output["items"]], [third["title"], reports[0]["title"], reports[1]["title"]])
         self.assertEqual(report["results"][1]["publicationDecision"], "selected")
-        self.assertEqual(report["results"][2]["publicationDecision"], "excluded_covered_event")
+        self.assertEqual(report["results"][2]["publicationDecision"], "selected")
 
 
 if __name__ == "__main__":

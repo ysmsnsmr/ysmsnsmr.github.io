@@ -8,6 +8,7 @@ from pathlib import Path
 
 from malaysia_news_design_tokens import MALAYSIA_NEWS_FONT_LINK, MALAYSIA_NEWS_TOKENS_CSS
 from malaysia_news_disaster_display import article_key, load_labels
+from malaysia_related_display import load_groups
 from malaysia_news_places import ALIASES, Place, find_places
 from malaysia_news_display_categories import (
     DISPLAY_CATEGORIES,
@@ -75,6 +76,7 @@ class NewsDay:
     source_only_items: list[SourceOnlyItem] = field(default_factory=list)
     updated_at: datetime | None = None
     display_labels: dict[str, dict] = field(default_factory=dict)
+    related_groups: list[list[str]] = field(default_factory=list)
 
 
 def extract_label(text: str, label: str) -> str:
@@ -229,6 +231,7 @@ def parse_markdown(path: Path) -> NewsDay:
         source_only_items=source_only_items,
         updated_at=parse_update_time(text),
         display_labels=load_labels(path.with_suffix(".display.json"), text),
+        related_groups=load_groups(path.with_suffix(".display.json"), text),
     )
 
 
@@ -662,9 +665,26 @@ def display_label(day: NewsDay, item: NewsItem) -> dict:
     return day.display_labels.get(key, {})
 
 
+def related_items(day: NewsDay) -> list[list[tuple[int, NewsItem]]]:
+    indexed = {article_key(display_full_headline(item), item_summary_body(item), item.source_url): (i, item)
+               for i, item in enumerate(ordered_items(day), 1)}
+    groups = []
+    used = set()
+    for keys in day.related_groups:
+        if len(keys) < 2 or any(key not in indexed or key in used for key in keys) or len(set(keys)) != len(keys):
+            return []
+        groups.append(sorted((indexed[key] for key in keys), key=lambda pair: pair[0]))
+        used.update(keys)
+    return sorted(groups, key=lambda group: group[0][0])
+
+
+def related_positions(day: NewsDay) -> set[int]:
+    return {i for group in related_items(day) for i, _ in group}
+
+
 def disaster_items(day: NewsDay) -> list[tuple[int, NewsItem]]:
     candidates = [(i, item) for i, item in enumerate(ordered_items(day), 1)
-                  if display_label(day, item).get("kind") in {"damage", "warning", "disruption"}]
+                  if i not in related_positions(day) and display_label(day, item).get("kind") in {"damage", "warning", "disruption"}]
     impact_order = {"disruption": 0, "warning": 1, "damage": 2}
     return sorted(candidates, key=lambda pair: (
         display_label(day, pair[1]).get("area") != "klang_valley",
@@ -675,7 +695,7 @@ def disaster_items(day: NewsDay) -> list[tuple[int, NewsItem]]:
 def statement_items(day: NewsDay) -> list[tuple[int, NewsItem]]:
     # The existing editorial order, not the speaker's rank, selects representatives.
     return [(i, item) for i, item in enumerate(ordered_items(day), 1)
-            if display_label(day, item).get("kind") == "political_statement"]
+            if i not in related_positions(day) and display_label(day, item).get("kind") == "political_statement"]
 
 
 def render_group_story(day: NewsDay, item: NewsItem, position: int, group: str) -> str:
@@ -709,7 +729,16 @@ def render_disaster_group(day: NewsDay) -> str:
 
 def render_daily_sections(day: NewsDay) -> str:
     sections = []
-    grouped_positions = {i for i, _ in disaster_items(day) + statement_items(day)}
+    groups = related_items(day)
+    grouped_positions = {i for i, _ in disaster_items(day) + statement_items(day)} | related_positions(day)
+    related = ""
+    if groups:
+        blocks = []
+        for group in groups:
+            rows = "".join(render_daily_item(item, i) for i, item in group)
+            blocks.append(f'<details class="related-group"><summary>{esc(display_full_headline(group[0][1]))}'
+                          f' <span>関連記事 {len(group)}件</span></summary>{rows}</details>')
+        related = '<section aria-labelledby="related-heading"><h2 id="related-heading">関連ニュース</h2>' + "".join(blocks) + "</section>"
     indexed = list(enumerate(ordered_items(day), 1))
     for category in CATEGORIES:
         category_items = [(i, item) for i, item in indexed
@@ -736,14 +765,16 @@ def render_daily_sections(day: NewsDay) -> str:
             """
         )
     statements = render_headline_group(day, statement_items(day), "statement", "政治・行政の発言")
-    return render_disaster_group(day) + "\n".join(sections) + statements
+    return related + render_disaster_group(day) + "\n".join(sections) + statements
 
 
 def render_category_navigation(day: NewsDay) -> str:
     grouped = disaster_items(day)
     statements = statement_items(day)
-    grouped_positions = {i for i, _ in grouped + statements}
-    links = [f'<a href="#disaster-heading">災害関連 {len(grouped)}件</a>'] if grouped else []
+    grouped_positions = {i for i, _ in grouped + statements} | related_positions(day)
+    links = [f'<a href="#related-heading">関連ニュース {len(related_positions(day))}件</a>'] if related_positions(day) else []
+    if grouped:
+        links.append(f'<a href="#disaster-heading">災害関連 {len(grouped)}件</a>')
     for i, category in enumerate(CATEGORIES, 1):
         count = sum(item.category == category and position not in grouped_positions
                     for position, item in enumerate(ordered_items(day), 1))
@@ -847,6 +878,10 @@ def render_daily_page(day: NewsDay, *, is_home: bool = False) -> str:
   {'''<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous">''' if location_map else ''}
   <style>
 {MALAYSIA_NEWS_TOKENS_CSS}
+    .related-group {{ margin: 12px 0 20px; border-bottom: 1px solid var(--line); }}
+    .related-group > summary {{ cursor: pointer; min-height: 44px; padding: 12px 0; font-weight: 700; overflow-wrap: anywhere; }}
+    .related-group > summary span {{ color: var(--muted); font-size: .85rem; font-weight: 400; }}
+    .related-group > summary:focus-visible {{ outline: 3px solid var(--focus); outline-offset: 3px; }}
     * {{ box-sizing: border-box; }}
     body {{
       margin: 0;
