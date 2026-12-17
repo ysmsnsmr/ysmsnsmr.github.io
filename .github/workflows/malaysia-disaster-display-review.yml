@@ -47,7 +47,7 @@ jobs:
           private_result="$(mktemp)"
           trap 'rm -f "${private_result}"' EXIT
           status=0
-          python3 -B scripts/probe_malaysia_bap_topics.py "$(dirname "${inputs[0]}")" --fixture scripts/fixtures/malaysia_topics_20261217.json > "${private_result}" 2>&1 || status=$?
+          python3 -B scripts/probe_model_date_semantics.py > "${private_result}" 2>&1 || status=$?
           openssl cms -encrypt -binary -aes-256-cbc -in "${private_result}" -outform DER -out "${RUNNER_TEMP}/bap-result.der" scripts/fixtures/malaysia_bap_probe_cert.pem
           exit "${status}"
       - uses: actions/upload-artifact@v4
