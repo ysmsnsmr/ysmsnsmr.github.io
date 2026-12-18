@@ -26,8 +26,18 @@ class RelatedDisplayTest(unittest.TestCase):
                       "related": {"status": "applied", "groups": [[keys[0], keys[1]]]}}
             path.with_suffix(".display.json").write_text(json.dumps(report), encoding="utf-8")
             day = builder.parse_markdown(path)
+            day.items[-1].category = builder.CATEGORIES[1]
+            day.display_labels[keys[2]]["kind"] = "none"
+            day.display_labels[keys[-2]]["kind"] = "political_statement"
             html = builder.render_daily_page(day)
             self.assertIn('class="related-group"', html)
+            self.assertIn('id="related-heading">同じ出来事の報道</h2>', html)
+            for markup, attribute in ((builder.render_daily_sections(day), "id"),
+                                      (builder.render_category_navigation(day), "href")):
+                prefix = "#" if attribute == "href" else ""
+                positions = [markup.index(f'{attribute}="{prefix}{section}"') for section in
+                             ("disaster-heading", "category-1", "category-2", "related-heading", "statement-heading")]
+                self.assertEqual(positions, sorted(positions))
             self.assertEqual(html.count('class="daily-item"'), len(articles))
             for i in range(1, len(articles) + 1):
                 self.assertEqual(html.count(f'id="article-{i}"'), 1)
