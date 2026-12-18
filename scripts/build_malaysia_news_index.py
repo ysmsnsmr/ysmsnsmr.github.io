@@ -22,6 +22,7 @@ NEWS_DIR = Path("news/malaysia")
 OUTPUT_PATH = NEWS_DIR / "index.html"
 CATEGORIES = DISPLAY_CATEGORIES
 SOURCE_ONLY_HEADER = "【原文のみ】"
+RELATED_HEADING = "同じ出来事の報道"
 LEGACY_PICKUP_HEADLINE_MAX_WIDTH = 15.5
 RECENT_HEADLINE_LIMIT = 3
 APIMS_URL = "https://eqms.doe.gov.my/apims/main"
@@ -738,7 +739,7 @@ def render_daily_sections(day: NewsDay) -> str:
             rows = "".join(render_daily_item(item, i) for i, item in group)
             blocks.append(f'<details class="related-group"><summary>{esc(display_full_headline(group[0][1]))}'
                           f' <span>関連記事 {len(group)}件</span></summary>{rows}</details>')
-        related = '<section aria-labelledby="related-heading"><h2 id="related-heading">関連ニュース</h2>' + "".join(blocks) + "</section>"
+        related = f'<section aria-labelledby="related-heading"><h2 id="related-heading">{RELATED_HEADING}</h2>' + "".join(blocks) + "</section>"
     indexed = list(enumerate(ordered_items(day), 1))
     for category in CATEGORIES:
         category_items = [(i, item) for i, item in indexed
@@ -765,16 +766,14 @@ def render_daily_sections(day: NewsDay) -> str:
             """
         )
     statements = render_headline_group(day, statement_items(day), "statement", "政治・行政の発言")
-    return related + render_disaster_group(day) + "\n".join(sections) + statements
+    return render_disaster_group(day) + "\n".join(sections) + related + statements
 
 
 def render_category_navigation(day: NewsDay) -> str:
     grouped = disaster_items(day)
     statements = statement_items(day)
     grouped_positions = {i for i, _ in grouped + statements} | related_positions(day)
-    links = [f'<a href="#related-heading">関連ニュース {len(related_positions(day))}件</a>'] if related_positions(day) else []
-    if grouped:
-        links.append(f'<a href="#disaster-heading">災害関連 {len(grouped)}件</a>')
+    links = [f'<a href="#disaster-heading">災害関連 {len(grouped)}件</a>'] if grouped else []
     for i, category in enumerate(CATEGORIES, 1):
         count = sum(item.category == category and position not in grouped_positions
                     for position, item in enumerate(ordered_items(day), 1))
@@ -782,6 +781,8 @@ def render_category_navigation(day: NewsDay) -> str:
             count = day.category_counts.get(category, 0)
         if count or not grouped_positions:
             links.append(f'<a href="#category-{i}">{esc(category_label(category))} {count}件</a>')
+    if related_positions(day):
+        links.append(f'<a href="#related-heading">{RELATED_HEADING} {len(related_positions(day))}件</a>')
     if statements:
         links.append(f'<a href="#statement-heading">政治・行政の発言 {len(statements)}件</a>')
     return "".join(links)
