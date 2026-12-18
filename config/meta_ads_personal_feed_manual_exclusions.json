@@ -140,6 +140,22 @@
     {
       "url": "https://www.socialmediatoday.com/news/more-than-40-of-linkedin-posts-flagged-as-ai-generated/876372/",
       "reason": "human-reviewed-out-of-scope"
+    },
+    {
+      "url": "https://www.socialmediatoday.com/news/meta-says-it-has-banned-more-than-15m-teen-accounts-in-australia/876633/",
+      "reason": "human-reviewed-out-of-scope"
+    },
+    {
+      "url": "https://www.socialmediatoday.com/news/meta-faces-more-fines-and-lawsuits-over-ads-and-ai/886125/",
+      "reason": "human-reviewed-out-of-scope"
+    },
+    {
+      "url": "https://www.socialmediatoday.com/news/meta-implements-teen-restrictions-in-the-us/886121/",
+      "reason": "human-reviewed-out-of-scope"
+    },
+    {
+      "url": "https://www.socialmediatoday.com/news/algorithmic-feeds-fuel-regret-among-us-social-media-users/877173/",
+      "reason": "human-reviewed-out-of-scope"
     }
   ]
 }

@@ -310,7 +310,11 @@ class PersonalFeedTest(unittest.TestCase):
     def test_manual_exclusions_are_validated_and_match_the_reviewed_urls(self) -> None:
         manifest = json.loads(personal_feed.DEFAULT_MANUAL_EXCLUSIONS.read_text(encoding="utf-8"))
         urls = personal_feed.validate_manual_exclusions(manifest, self.config)
-        self.assertEqual(len(urls), 35)
+        self.assertEqual(len(urls), 39)
+        self.assertIn("https://www.socialmediatoday.com/news/meta-says-it-has-banned-more-than-15m-teen-accounts-in-australia/876633/", urls)
+        self.assertIn("https://www.socialmediatoday.com/news/meta-faces-more-fines-and-lawsuits-over-ads-and-ai/886125/", urls)
+        self.assertIn("https://www.socialmediatoday.com/news/meta-implements-teen-restrictions-in-the-us/886121/", urls)
+        self.assertIn("https://www.socialmediatoday.com/news/algorithmic-feeds-fuel-regret-among-us-social-media-users/877173/", urls)
         self.assertIn("https://www.socialmediatoday.com/news/more-than-40-of-linkedin-posts-flagged-as-ai-generated/876372/", urls)
         self.assertIn("https://www.socialmediatoday.com/news/meta-hires-bipartisan-political-team/873403/", urls)
         self.assertIn("https://www.socialmediatoday.com/news/meta-hit-with-25b-fine-over-privacy-breaches/833798/", urls)

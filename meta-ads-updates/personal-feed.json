@@ -160,144 +160,6 @@
       }
     },
     {
-      "id": "social-media-today-meta-ads-239ffd6fb716f8cb6217",
-      "sourceId": "social-media-today-meta-ads",
-      "title": "Meta faces more fines and lawsuits over ads and AI",
-      "url": "https://www.socialmediatoday.com/news/meta-faces-more-fines-and-lawsuits-over-ads-and-ai/886125/",
-      "publishedDate": "2026-12-16",
-      "updatedDate": null,
-      "firstObservedAt": "2026-12-17T20:36:50Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
-      "platformIds": [
-        "meta-ads"
-      ],
-      "matchEvidence": [],
-      "presentation": {
-        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
-        "sourceFingerprint": "239ffd6fb716f8cb62178a18776e5a61173b1a0acd66b7acf80d97f5e86144b2",
-        "generatorRevision": "bilingual-v1",
-        "locales": {
-          "en": {
-            "status": "machine",
-            "shortHeadline": "Meta faces fines, lawsuits and investigations over ads and AI",
-            "summary": "Reports say Meta was fined €275 million in France over its ad-verification practices, while Michigan filed a lawsuit over scam ads and Florida subpoenaed the company about its Muse AI agent. The U.K. is investigating Meta over WhatsApp competition rules; Italy previously fined it €805 million over disclosure of access to user photos and videos.",
-            "inputHash": "82cec759f2fa5b3a3c170040079217ee33a660feae67ad4c334536ead922fc7a",
-            "generatedAt": "2026-12-17T20:36:50Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Meta faces fines, lawsuits and investigations over ads and AI",
-                "inputHash": "82cec759f2fa5b3a3c170040079217ee33a660feae67ad4c334536ead922fc7a",
-                "generatedAt": "2026-12-17T20:36:50Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "Reports say Meta was fined €275 million in France over its ad-verification practices, while Michigan filed a lawsuit over scam ads and Florida subpoenaed the company about its Muse AI agent. The U.K. is investigating Meta over WhatsApp competition rules; Italy previously fined it €805 million over disclosure of access to user photos and videos.",
-                "inputHash": "82cec759f2fa5b3a3c170040079217ee33a660feae67ad4c334536ead922fc7a",
-                "generatedAt": "2026-12-17T20:36:50Z",
-                "reviewedAt": null
-              }
-            }
-          },
-          "ja": {
-            "status": "machine",
-            "shortHeadline": "Meta、広告やAIを巡り罰金・訴訟などに直面",
-            "summary": "フランスの規制当局は、デジタル広告市場での優越的地位の乱用を理由にMetaへ2億7,500万ユーロの罰金を科した。米ミシガン州の司法長官は詐欺広告などを巡って提訴し、フロリダ州の司法長官はMuse AIエージェントについて召喚状を発行。英国でもWhatsAppから非Meta製AIエージェントを排除したとの主張を巡る調査が始まった。イタリアでは利用者の写真や動画へのアクセス開示を巡り、8億500万ユーロの罰金が科されている。",
-            "inputHash": "58014f460b23e434675034a378f9654e948f31b757ded699392b2560ccb1e4ee",
-            "generatedAt": "2026-12-17T20:36:50Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Meta、広告やAIを巡り罰金・訴訟などに直面",
-                "inputHash": "58014f460b23e434675034a378f9654e948f31b757ded699392b2560ccb1e4ee",
-                "generatedAt": "2026-12-17T20:36:50Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "フランスの規制当局は、デジタル広告市場での優越的地位の乱用を理由にMetaへ2億7,500万ユーロの罰金を科した。米ミシガン州の司法長官は詐欺広告などを巡って提訴し、フロリダ州の司法長官はMuse AIエージェントについて召喚状を発行。英国でもWhatsAppから非Meta製AIエージェントを排除したとの主張を巡る調査が始まった。イタリアでは利用者の写真や動画へのアクセス開示を巡り、8億500万ユーロの罰金が科されている。",
-                "inputHash": "58014f460b23e434675034a378f9654e948f31b757ded699392b2560ccb1e4ee",
-                "generatedAt": "2026-12-17T20:36:50Z",
-                "reviewedAt": null
-              }
-            }
-          }
-        }
-      }
-    },
-    {
-      "id": "social-media-today-meta-ads-11a1cc23a26a1f0d5d62",
-      "sourceId": "social-media-today-meta-ads",
-      "title": "Meta implements teen restrictions in the U.S.",
-      "url": "https://www.socialmediatoday.com/news/meta-implements-teen-restrictions-in-the-us/886121/",
-      "publishedDate": "2026-12-16",
-      "updatedDate": null,
-      "firstObservedAt": "2026-12-17T20:36:50Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
-      "platformIds": [
-        "meta-ads"
-      ],
-      "matchEvidence": [],
-      "presentation": {
-        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
-        "sourceFingerprint": "11a1cc23a26a1f0d5d629fcd961bdc53f1da7edf211cb984b71dbd09b1ab41fe",
-        "generatorRevision": "bilingual-v1",
-        "locales": {
-          "en": {
-            "status": "machine",
-            "shortHeadline": "Meta rolls out teen protections in the U.S.",
-            "summary": "Meta is introducing teen protections on Instagram and Facebook, including scroll-break reminders and an option for chronological feeds. By February, planned measures include a two-hour daily usage limit, overnight app blocks, silenced notifications and parental alerts when teens try to evade restrictions.",
-            "inputHash": "b84f6599377b78ddbf9984d34bf4bdbeb8db4fc1f98ba0d4969aa803f906092f",
-            "generatedAt": "2026-12-17T20:36:50Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Meta rolls out teen protections in the U.S.",
-                "inputHash": "b84f6599377b78ddbf9984d34bf4bdbeb8db4fc1f98ba0d4969aa803f906092f",
-                "generatedAt": "2026-12-17T20:36:50Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "Meta is introducing teen protections on Instagram and Facebook, including scroll-break reminders and an option for chronological feeds. By February, planned measures include a two-hour daily usage limit, overnight app blocks, silenced notifications and parental alerts when teens try to evade restrictions.",
-                "inputHash": "b84f6599377b78ddbf9984d34bf4bdbeb8db4fc1f98ba0d4969aa803f906092f",
-                "generatedAt": "2026-12-17T20:36:50Z",
-                "reviewedAt": null
-              }
-            }
-          },
-          "ja": {
-            "status": "machine",
-            "shortHeadline": "Meta、米国で10代向け制限を導入",
-            "summary": "Metaは米国で、InstagramとFacebookの10代向け保護策の導入を開始しました。スクロール中の休憩を促す通知を15分ごとに表示し、保護者や10代本人がフィードを時系列順に設定できるようにします。2月までに、両アプリ合計の1日2時間制限や夜間の利用制限なども導入する予定です。",
-            "inputHash": "40ab4c030db17c5b284a228c9e774cef557bfe4cd0efbfed34fad3af355369a6",
-            "generatedAt": "2026-12-17T20:36:50Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Meta、米国で10代向け制限を導入",
-                "inputHash": "40ab4c030db17c5b284a228c9e774cef557bfe4cd0efbfed34fad3af355369a6",
-                "generatedAt": "2026-12-17T20:36:50Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "Metaは米国で、InstagramとFacebookの10代向け保護策の導入を開始しました。スクロール中の休憩を促す通知を15分ごとに表示し、保護者や10代本人がフィードを時系列順に設定できるようにします。2月までに、両アプリ合計の1日2時間制限や夜間の利用制限なども導入する予定です。",
-                "inputHash": "40ab4c030db17c5b284a228c9e774cef557bfe4cd0efbfed34fad3af355369a6",
-                "generatedAt": "2026-12-17T20:36:50Z",
-                "reviewedAt": null
-              }
-            }
-          }
-        }
-      }
-    },
-    {
       "id": "adsuploader-blog-a908f99e3513e4340448",
       "sourceId": "adsuploader-blog",
       "title": "Meta Ads MCP for Multiple Ad Accounts: The Agency Guide (2026)",
@@ -643,75 +505,6 @@
       }
     },
     {
-      "id": "social-media-today-meta-ads-6ac65fd434d2b24bc759",
-      "sourceId": "social-media-today-meta-ads",
-      "title": "Algorithmic feeds fuel regret among US social media users",
-      "url": "https://www.socialmediatoday.com/news/algorithmic-feeds-fuel-regret-among-us-social-media-users/877173/",
-      "publishedDate": "2026-12-13",
-      "updatedDate": null,
-      "firstObservedAt": "2026-12-15T13:23:18Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
-      "platformIds": [
-        "meta-ads"
-      ],
-      "matchEvidence": [],
-      "presentation": {
-        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
-        "sourceFingerprint": "6ac65fd434d2b24bc759ba80ab52cd66e4608fbf98be71174aa61058ddf03ca5",
-        "generatorRevision": "bilingual-v1",
-        "locales": {
-          "en": {
-            "status": "machine",
-            "shortHeadline": "Social media scrolling ranks high for regret among US adults",
-            "summary": "A poll of 1,000 Americans found the highest levels of regret for time spent on Instagram, TikTok and Facebook. YouTube ranked lower, while gambling was the only other activity where more than 20% of respondents reported regret.",
-            "inputHash": "16b453cdece97cac74b8ae760d4389cfb8f8f680af56d9017c4e5efd8c44aa01",
-            "generatedAt": "2026-12-15T13:23:18Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Social media scrolling ranks high for regret among US adults",
-                "inputHash": "16b453cdece97cac74b8ae760d4389cfb8f8f680af56d9017c4e5efd8c44aa01",
-                "generatedAt": "2026-12-15T13:23:18Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "A poll of 1,000 Americans found the highest levels of regret for time spent on Instagram, TikTok and Facebook. YouTube ranked lower, while gambling was the only other activity where more than 20% of respondents reported regret.",
-                "inputHash": "16b453cdece97cac74b8ae760d4389cfb8f8f680af56d9017c4e5efd8c44aa01",
-                "generatedAt": "2026-12-15T13:23:18Z",
-                "reviewedAt": null
-              }
-            }
-          },
-          "ja": {
-            "status": "machine",
-            "shortHeadline": "米国のSNS利用者、Instagramなどに後悔を感じるとの調査",
-            "summary": "米国人1,000人を対象にした調査では、余暇の活動のうち、Instagram、TikTok、Facebookの利用に後悔を感じる人が最も多かったと報告されました。YouTubeはそれらより下位で、後悔を感じる人が20％を超えた他の活動はギャンブルでした。",
-            "inputHash": "6bccb6e5ecc626042cbc02a9b7f0579447e1ace41a34c1fc5a599b51833e846a",
-            "generatedAt": "2026-12-15T13:23:18Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "米国のSNS利用者、Instagramなどに後悔を感じるとの調査",
-                "inputHash": "6bccb6e5ecc626042cbc02a9b7f0579447e1ace41a34c1fc5a599b51833e846a",
-                "generatedAt": "2026-12-15T13:23:18Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "米国人1,000人を対象にした調査では、余暇の活動のうち、Instagram、TikTok、Facebookの利用に後悔を感じる人が最も多かったと報告されました。YouTubeはそれらより下位で、後悔を感じる人が20％を超えた他の活動はギャンブルでした。",
-                "inputHash": "6bccb6e5ecc626042cbc02a9b7f0579447e1ace41a34c1fc5a599b51833e846a",
-                "generatedAt": "2026-12-15T13:23:18Z",
-                "reviewedAt": null
-              }
-            }
-          }
-        }
-      }
-    },
-    {
       "id": "adsuploader-blog-1c6b0dc93a48fdba2c4e",
       "sourceId": "adsuploader-blog",
       "title": "Meta Ads Audit With AI: How to Audit Your Account With Claude and ChatGPT (2026)",
@@ -979,75 +772,6 @@
                 "status": "machine",
                 "value": "Meta広告のThruPlayについて、6秒版と15秒版の違い、カウント方法、長さの選択場所、ほかの動画指標との比較、ベンチマークを取り上げています。",
                 "inputHash": "2c61ad8edae250a79d66af93ae3db8a8f37b566c95e385982d7dc45c594ff4b1",
-                "generatedAt": "2026-12-08T05:07:07Z",
-                "reviewedAt": null
-              }
-            }
-          }
-        }
-      }
-    },
-    {
-      "id": "social-media-today-meta-ads-a6cc9c8b8014dea72252",
-      "sourceId": "social-media-today-meta-ads",
-      "title": "Meta says it has banned more than 1.5M teen accounts in Australia",
-      "url": "https://www.socialmediatoday.com/news/meta-says-it-has-banned-more-than-15m-teen-accounts-in-australia/876633/",
-      "publishedDate": "2026-12-07",
-      "updatedDate": null,
-      "firstObservedAt": "2026-12-08T05:07:07Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
-      "platformIds": [
-        "meta-ads"
-      ],
-      "matchEvidence": [],
-      "presentation": {
-        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
-        "sourceFingerprint": "a6cc9c8b8014dea7225260642f0fcaea9df7bf67d640e03cb861c39b0837f17c",
-        "generatorRevision": "bilingual-v1",
-        "locales": {
-          "en": {
-            "status": "machine",
-            "shortHeadline": "Meta says it removed 1.5M teen accounts in Australia",
-            "summary": "Meta says it has removed more than 1.5 million teen accounts across Facebook and Instagram in Australia. It also says it uses AI to identify possible underage users, makes it easier to report suspected accounts, and works to prevent removed users from creating new accounts.",
-            "inputHash": "3c0e334b95b49490eabe1377883d0e43bf467254461123cf73cf2001afb27f3a",
-            "generatedAt": "2026-12-08T05:07:07Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Meta says it removed 1.5M teen accounts in Australia",
-                "inputHash": "3c0e334b95b49490eabe1377883d0e43bf467254461123cf73cf2001afb27f3a",
-                "generatedAt": "2026-12-08T05:07:07Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "Meta says it has removed more than 1.5 million teen accounts across Facebook and Instagram in Australia. It also says it uses AI to identify possible underage users, makes it easier to report suspected accounts, and works to prevent removed users from creating new accounts.",
-                "inputHash": "3c0e334b95b49490eabe1377883d0e43bf467254461123cf73cf2001afb27f3a",
-                "generatedAt": "2026-12-08T05:07:07Z",
-                "reviewedAt": null
-              }
-            }
-          },
-          "ja": {
-            "status": "machine",
-            "shortHeadline": "Meta、豪州で10代のアカウント150万件超を削除",
-            "summary": "Metaは、豪州のFacebookとInstagramで、16歳未満の利用を禁じる規制への対応として、10代のアカウントを150万件超削除したと発表しました。",
-            "inputHash": "97338d59d5c21dfaf18d88c49444d3e30df4842d83c92e4ea8eaa1998b350861",
-            "generatedAt": "2026-12-08T05:07:07Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Meta、豪州で10代のアカウント150万件超を削除",
-                "inputHash": "97338d59d5c21dfaf18d88c49444d3e30df4842d83c92e4ea8eaa1998b350861",
-                "generatedAt": "2026-12-08T05:07:07Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "Metaは、豪州のFacebookとInstagramで、16歳未満の利用を禁じる規制への対応として、10代のアカウントを150万件超削除したと発表しました。",
-                "inputHash": "97338d59d5c21dfaf18d88c49444d3e30df4842d83c92e4ea8eaa1998b350861",
                 "generatedAt": "2026-12-08T05:07:07Z",
                 "reviewedAt": null
               }
@@ -7054,6 +6778,285 @@
                 "value": "Metaブランド構築サミットにおいて、広告主向けにAds Super Burst、First Impression Ads、拡張されたReels Trending Ads、そしてAggregated View Timeといった新機能が紹介されました。",
                 "inputHash": "4751c47a3b1fa283e99e53569dfb90877d3a2e916766ae521c5c85020ffabb6a",
                 "generatedAt": "2026-10-19T21:07:34Z",
+                "reviewedAt": null
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "adsuploader-blog-868fed1cee3c4667b457",
+      "sourceId": "adsuploader-blog",
+      "title": "Facebook Travel Ads: The Meta Product and the Travel Playbook",
+      "url": "https://adsuploader.com/blog/facebook-travel-ads",
+      "publishedDate": "2026-10-15",
+      "updatedDate": null,
+      "firstObservedAt": "2026-10-15T19:54:50Z",
+      "lastObservedAt": "2026-11-05T22:04:36Z",
+      "platformIds": [
+        "meta-ads"
+      ],
+      "matchEvidence": [],
+      "presentation": {
+        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
+        "sourceFingerprint": "868fed1cee3c4667b457c5554b4ed89f7a11a68d7fd6b8c7f0333743fcd171ff",
+        "generatorRevision": "bilingual-v1",
+        "locales": {
+          "en": {
+            "status": "machine",
+            "shortHeadline": "Facebook Travel Ads: Meta Product and Travel Playbook",
+            "summary": "Facebook travel ads refer to two items: Meta's catalog‑driven Travel Ads product and the broader travel playbook that explains each option.",
+            "inputHash": "2c1f6e52a5960ae159563bd6b8c8ee8399f6fc3dfcd34b678b2584adcb5a1e6b",
+            "generatedAt": "2026-10-15T19:54:50Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "Facebook Travel Ads: Meta Product and Travel Playbook",
+                "inputHash": "2c1f6e52a5960ae159563bd6b8c8ee8399f6fc3dfcd34b678b2584adcb5a1e6b",
+                "generatedAt": "2026-10-15T19:54:50Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "Facebook travel ads refer to two items: Meta's catalog‑driven Travel Ads product and the broader travel playbook that explains each option.",
+                "inputHash": "2c1f6e52a5960ae159563bd6b8c8ee8399f6fc3dfcd34b678b2584adcb5a1e6b",
+                "generatedAt": "2026-10-15T19:54:50Z",
+                "reviewedAt": null
+              }
+            }
+          },
+          "ja": {
+            "status": "machine",
+            "shortHeadline": "Facebook旅行広告：Meta製品と旅行プレイブック",
+            "summary": "Facebookの旅行広告は、Metaが提供するカタログ駆動型のTravel Ads製品と、旅行全般に関するガイドラインであるTravel Playbookの2つに分かれます。本稿ではそれぞれの概要と、利用者がどちらを選択すべきかを解説します。",
+            "inputHash": "ebbc7be4a53a7b34595f06d73fa65a553f707bb0ffe39cb5a65073f0245c520a",
+            "generatedAt": "2026-10-15T19:54:50Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "Facebook旅行広告：Meta製品と旅行プレイブック",
+                "inputHash": "ebbc7be4a53a7b34595f06d73fa65a553f707bb0ffe39cb5a65073f0245c520a",
+                "generatedAt": "2026-10-15T19:54:50Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "Facebookの旅行広告は、Metaが提供するカタログ駆動型のTravel Ads製品と、旅行全般に関するガイドラインであるTravel Playbookの2つに分かれます。本稿ではそれぞれの概要と、利用者がどちらを選択すべきかを解説します。",
+                "inputHash": "ebbc7be4a53a7b34595f06d73fa65a553f707bb0ffe39cb5a65073f0245c520a",
+                "generatedAt": "2026-10-15T19:54:50Z",
+                "reviewedAt": null
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "jon-loomer-meta-ads-ced6b82ff8729175718e",
+      "sourceId": "jon-loomer-meta-ads",
+      "title": "Meta Adds Automatic Customer Exclusions",
+      "url": "https://www.jonloomer.com/meta-automatic-customer-exclusions/",
+      "publishedDate": "2026-10-13",
+      "updatedDate": null,
+      "firstObservedAt": "2026-10-15T19:54:50Z",
+      "lastObservedAt": "2026-12-17T20:36:50Z",
+      "platformIds": [
+        "meta-ads"
+      ],
+      "matchEvidence": [],
+      "presentation": {
+        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
+        "sourceFingerprint": "ced6b82ff8729175718e510ec2e2ba41d1301c596d2fef17b509608098732228",
+        "generatorRevision": "bilingual-v1",
+        "locales": {
+          "en": {
+            "status": "machine",
+            "shortHeadline": "Meta adds automatic customer exclusions to Customer Lifecycle Strategy",
+            "summary": "Meta now automatically excludes existing customers when advertisers select “Acquire new customers” in the Customer Lifecycle Strategy. Exclusions are based on conversion data with a default 730‑day window and can be set to 730, 180, 90, 60 or 30 days. The automatic exclusions cannot be turned off, though custom audiences can still be added.",
+            "inputHash": "6f658ffaffac85df7a9045e47495b017415b95f685c2fad5f3041a6f45b5e6ba",
+            "generatedAt": "2026-10-15T19:54:50Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "Meta adds automatic customer exclusions to Customer Lifecycle Strategy",
+                "inputHash": "6f658ffaffac85df7a9045e47495b017415b95f685c2fad5f3041a6f45b5e6ba",
+                "generatedAt": "2026-10-15T19:54:50Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "Meta now automatically excludes existing customers when advertisers select “Acquire new customers” in the Customer Lifecycle Strategy. Exclusions are based on conversion data with a default 730‑day window and can be set to 730, 180, 90, 60 or 30 days. The automatic exclusions cannot be turned off, though custom audiences can still be added.",
+                "inputHash": "6f658ffaffac85df7a9045e47495b017415b95f685c2fad5f3041a6f45b5e6ba",
+                "generatedAt": "2026-10-15T19:54:50Z",
+                "reviewedAt": null
+              }
+            }
+          },
+          "ja": {
+            "status": "machine",
+            "shortHeadline": "Meta、顧客ライフサイクル戦略で自動顧客除外機能を追加",
+            "summary": "Metaは広告セットの顧客ライフサイクル戦略で「新規顧客獲得」を選択した際、既存顧客を自動的に除外する機能を追加した。除外は購入コンバージョンデータに基づき、デフォルトは730日（2年）で、180日、90日、60日、30日から選択できる。カスタムオーディエンスでの除外も併用可能だが、自動除外はオフにできない。",
+            "inputHash": "69cb326360b48b928eba3702982d66987a62095138cc58b5e3e2791e9d9cad19",
+            "generatedAt": "2026-10-15T19:54:50Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "Meta、顧客ライフサイクル戦略で自動顧客除外機能を追加",
+                "inputHash": "69cb326360b48b928eba3702982d66987a62095138cc58b5e3e2791e9d9cad19",
+                "generatedAt": "2026-10-15T19:54:50Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "Metaは広告セットの顧客ライフサイクル戦略で「新規顧客獲得」を選択した際、既存顧客を自動的に除外する機能を追加した。除外は購入コンバージョンデータに基づき、デフォルトは730日（2年）で、180日、90日、60日、30日から選択できる。カスタムオーディエンスでの除外も併用可能だが、自動除外はオフにできない。",
+                "inputHash": "69cb326360b48b928eba3702982d66987a62095138cc58b5e3e2791e9d9cad19",
+                "generatedAt": "2026-10-15T19:54:50Z",
+                "reviewedAt": null
+              }
+            }
+          }
+        }
+      },
+      "officialReferences": [
+        "https://www.facebook.com/business/help/1740191093676743/"
+      ]
+    },
+    {
+      "id": "adsuploader-blog-49248bddefcf06ed188c",
+      "sourceId": "adsuploader-blog",
+      "title": "Conversion Ads Examples: 14 Real Meta Ads and What Makes Them Work",
+      "url": "https://adsuploader.com/blog/conversion-ads-examples",
+      "publishedDate": "2026-10-13",
+      "updatedDate": null,
+      "firstObservedAt": "2026-10-15T19:54:50Z",
+      "lastObservedAt": "2026-11-05T22:04:36Z",
+      "platformIds": [
+        "meta-ads"
+      ],
+      "matchEvidence": [],
+      "presentation": {
+        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
+        "sourceFingerprint": "49248bddefcf06ed188c29ec46e8e64011679f24d91190388aa1a8acc499878b",
+        "generatorRevision": "bilingual-v1",
+        "locales": {
+          "en": {
+            "status": "machine",
+            "shortHeadline": "Conversion Ads Examples: 14 Real Meta Ads and What Makes Them Work",
+            "summary": "Fourteen real conversion ads pulled live from the Meta Ad Library, grouped by the job each does to earn the sale, plus what actually makes a Meta ad convert.",
+            "inputHash": "a5721a26cef110076bbf2943dfd1ce235e626c07b09ee6428dc212316b985142",
+            "generatedAt": "2026-10-15T19:54:50Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "Conversion Ads Examples: 14 Real Meta Ads and What Makes Them Work",
+                "inputHash": "a5721a26cef110076bbf2943dfd1ce235e626c07b09ee6428dc212316b985142",
+                "generatedAt": "2026-10-15T19:54:50Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "Fourteen real conversion ads pulled live from the Meta Ad Library, grouped by the job each does to earn the sale, plus what actually makes a Meta ad convert.",
+                "inputHash": "a5721a26cef110076bbf2943dfd1ce235e626c07b09ee6428dc212316b985142",
+                "generatedAt": "2026-10-15T19:54:50Z",
+                "reviewedAt": null
+              }
+            }
+          },
+          "ja": {
+            "status": "machine",
+            "shortHeadline": "実例14件のMetaコンバージョン広告と成功要因",
+            "summary": "Meta広告ライブラリから取得した14件の実際のコンバージョン広告を、販売に至る役割別に分類し、各広告がコンバージョンを実現する要因を解説しています。",
+            "inputHash": "4f93297e589724fb1a944a01cb8558955a9b9267f049f4c5673705a36fcf758e",
+            "generatedAt": "2026-10-15T19:54:50Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "実例14件のMetaコンバージョン広告と成功要因",
+                "inputHash": "4f93297e589724fb1a944a01cb8558955a9b9267f049f4c5673705a36fcf758e",
+                "generatedAt": "2026-10-15T19:54:50Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "Meta広告ライブラリから取得した14件の実際のコンバージョン広告を、販売に至る役割別に分類し、各広告がコンバージョンを実現する要因を解説しています。",
+                "inputHash": "4f93297e589724fb1a944a01cb8558955a9b9267f049f4c5673705a36fcf758e",
+                "generatedAt": "2026-10-15T19:54:50Z",
+                "reviewedAt": null
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "social-media-today-meta-ads-7ba2707808fc98d06dff",
+      "sourceId": "social-media-today-meta-ads",
+      "title": "Meta offers updated ad placement control guidance",
+      "url": "https://www.socialmediatoday.com/news/meta-offers-updated-ad-placement-control-guidance/832791/",
+      "publishedDate": "2026-10-12",
+      "updatedDate": null,
+      "firstObservedAt": "2026-10-12T23:02:27Z",
+      "lastObservedAt": "2026-11-02T23:36:33Z",
+      "platformIds": [
+        "meta-ads"
+      ],
+      "matchEvidence": [],
+      "presentation": {
+        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
+        "sourceFingerprint": "7ba2707808fc98d06dff22ebb2df2bf2459c70a89098b80987acf874b3350c4c",
+        "generatorRevision": "bilingual-v1",
+        "locales": {
+          "en": {
+            "status": "machine",
+            "shortHeadline": "Meta provides guidance for maintaining ad placement control",
+            "summary": "Meta announced new guidance on ad placement control as it phases out manual placement options for engagement, leads, app promotion and sales objectives. Advertisers can now customize media per placement, use placement value rules to adjust bids, set account‑level exclusions by objective, and manage placements through Advantage+ partnerships.",
+            "inputHash": "a1ac12bc45c39ebeccb7fc88b5c204a1c3fe25234d2a4a0822a2f7faebe3b8e9",
+            "generatedAt": "2026-10-15T19:54:50Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "Meta provides guidance for maintaining ad placement control",
+                "inputHash": "a1ac12bc45c39ebeccb7fc88b5c204a1c3fe25234d2a4a0822a2f7faebe3b8e9",
+                "generatedAt": "2026-10-15T19:54:50Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "Meta announced new guidance on ad placement control as it phases out manual placement options for engagement, leads, app promotion and sales objectives. Advertisers can now customize media per placement, use placement value rules to adjust bids, set account‑level exclusions by objective, and manage placements through Advantage+ partnerships.",
+                "inputHash": "a1ac12bc45c39ebeccb7fc88b5c204a1c3fe25234d2a4a0822a2f7faebe3b8e9",
+                "generatedAt": "2026-10-15T19:54:50Z",
+                "reviewedAt": null
+              }
+            }
+          },
+          "ja": {
+            "status": "machine",
+            "shortHeadline": "Meta、広告配置制御の新ガイダンスを提供 手動オプション削除へ",
+            "summary": "Metaは自動広告配信システムの更新に伴い、エンゲージメント・リード・アプリプロモーション・販売目的の広告で手動の配置オプションを削除した。認知・トラフィック目的は残るが、将来的にすべての広告で配置制御が失われる可能性がある。代替策として、マルチメディア広告で配置ごとに画像・動画や比率・テキストをカスタマイズできる機能、配置価値ルールによる入札調整、目的別のアカウントレベル除外設定、Advantage+ 配置とパートナーシップでの媒体選択・配置管理を提供した。",
+            "inputHash": "64e37112cfd7114063fb639524ab5aee1bcfdd061e90039a3bc10b6b635b188c",
+            "generatedAt": "2026-10-15T19:54:50Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "Meta、広告配置制御の新ガイダンスを提供 手動オプション削除へ",
+                "inputHash": "64e37112cfd7114063fb639524ab5aee1bcfdd061e90039a3bc10b6b635b188c",
+                "generatedAt": "2026-10-15T19:54:50Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "Metaは自動広告配信システムの更新に伴い、エンゲージメント・リード・アプリプロモーション・販売目的の広告で手動の配置オプションを削除した。認知・トラフィック目的は残るが、将来的にすべての広告で配置制御が失われる可能性がある。代替策として、マルチメディア広告で配置ごとに画像・動画や比率・テキストをカスタマイズできる機能、配置価値ルールによる入札調整、目的別のアカウントレベル除外設定、Advantage+ 配置とパートナーシップでの媒体選択・配置管理を提供した。",
+                "inputHash": "64e37112cfd7114063fb639524ab5aee1bcfdd061e90039a3bc10b6b635b188c",
+                "generatedAt": "2026-10-15T19:54:50Z",
                 "reviewedAt": null
               }
             }
