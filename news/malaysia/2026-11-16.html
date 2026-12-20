@@ -35,7 +35,7 @@
       --target-min: 44px;
       --shadow: 0 12px 28px rgba(27, 36, 32, 0.07);
     }
-    .related-group { margin: 12px 0 20px; border-bottom: 1px solid var(--line); }
+    .related-group { margin: 12px 0 20px; }
     .related-group > summary { cursor: pointer; min-height: 44px; padding: 12px 0; font-weight: 700; overflow-wrap: anywhere; }
     .related-group > summary span { color: var(--muted); font-size: .85rem; font-weight: 400; }
     .related-group > summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
@@ -62,14 +62,12 @@
     .subhead { max-width: 650px; margin-bottom: 0; color: var(--muted); }
     .category-nav { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
     .category-nav a { border: 1px solid var(--line); border-radius: var(--radius-pill); background: var(--panel); padding: 6px 11px; color: var(--accent-strong); font-size: .9rem; font-weight: 700; text-decoration: none; }
-    .daily-category + .daily-category { margin-top: 32px; }
-    .daily-category-head { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; border-bottom: 2px solid var(--accent-soft); padding-bottom: 9px; }
+    section + :is(.daily-category, .disaster-group, .statement-group, .source-only, section[aria-labelledby="related-heading"]) { margin-top: 32px; }
+    :is(.daily-category-head, .disaster-heading, .statement-heading, #related-heading) { border-bottom: 1px solid var(--line); padding-bottom: 9px; }
+    .daily-category-head { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
     .daily-category-head span { color: var(--muted); font-size: .9rem; }
     .daily-item-list { display: grid; gap: 12px; margin-top: 12px; }
     .daily-item { border: 1px solid var(--line); border-radius: var(--radius-card); background: var(--panel); padding: 18px; box-shadow: var(--shadow); }
-    .daily-item-head { display: flex; gap: 8px; align-items: center; margin-bottom: 10px; }
-    .item-number { display: inline-grid; width: 1.6rem; height: 1.6rem; place-items: center; border-radius: 50%; background: var(--accent-soft); color: var(--accent-strong); font-size: .8rem; font-weight: 700; }
-    .item-category { margin: 0; color: var(--accent-strong); font-size: .85rem; font-weight: 700; }
     .daily-summary { margin: 16px 0 0; overflow-wrap: anywhere; }
     .place-link { text-decoration-style: dotted; text-underline-offset: .17em; }
     .term-trigger { display: inline; border: 0; padding: 0; background: none; color: inherit; font: inherit; cursor: pointer; text-decoration: underline; text-decoration-style: dashed; text-decoration-color: #a26236; text-underline-offset: .18em; }
@@ -94,9 +92,8 @@
     .item-asof { margin: 10px 0 0; color: var(--muted); font-size: .8rem; }
     .source-link, .source-note { display: block; margin: 16px 0 0; font-size: .88rem; overflow-wrap: anywhere; }
     .source-note { color: var(--muted); }
-    .source-only { margin-top: 32px; }
-    .source-only-list { width: 100%; max-width: 100%; margin: 12px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
-    .source-only-list li { display: block; width: 100%; min-width: 0; max-width: 100%; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: .88rem; overflow-wrap: anywhere; }
+    .source-only-list { width: 100%; max-width: 100%; margin: 12px 0 0; padding: 0; list-style: none; }
+    .source-only-list li { display: block; width: 100%; min-width: 0; max-width: 100%; padding: 12px 0; font-size: .88rem; overflow-wrap: anywhere; }
     .source-only-title { display: block; width: 100%; min-width: 0; max-width: 100%; color: var(--ink); white-space: normal; overflow-wrap: anywhere; word-break: break-all; }
     .source-only-meta { color: var(--muted); font-size: .82rem; }
     .muted { color: var(--muted); }
@@ -110,11 +107,9 @@
       .map-index { max-height: 170px; padding: 4px 0; }
     }
 
-    :is(.disaster-group, .statement-group) { border-block: 1px solid var(--line); padding: 18px 0; margin-bottom: 28px; }
     :is(.disaster-heading, .statement-heading) { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 8px; }
     :is(.disaster-heading, .statement-heading) h2 { font-size: 1.15rem; }
     :is(.disaster-heading, .statement-heading) > span { color: var(--muted); font-size: .85rem; }
-    :is(.disaster-story, .statement-story) { border-bottom: 1px solid var(--line); }
     :is(.disaster-story, .statement-story) > summary { position: relative; list-style: none; cursor: pointer; padding: 14px 30px 14px 0; min-height: 44px; font-weight: 700; overflow-wrap: anywhere; }
     :is(.disaster-story, .statement-story, .disaster-more, .statement-more) > summary::-webkit-details-marker { display: none; }
     :is(.disaster-story, .statement-story) > summary::after { content: '+'; position: absolute; right: 4px; top: 14px; color: var(--accent); font-size: 1.2rem; }
@@ -122,7 +117,6 @@
     .disaster-region { display: block; color: var(--accent-strong); font-size: .8rem; font-weight: 400; margin-bottom: 3px; }
     :is(.disaster-story, .statement-story) > .daily-item { border: 0; border-radius: 0; box-shadow: none; background: transparent; padding: 0 0 18px; }
     :is(.disaster-story, .statement-story) > .daily-item > h3 { display: none; }
-    :is(.disaster-story, .statement-story) .daily-item-head { display: none; }
     :is(.disaster-more, .statement-more) { margin-top: 8px; }
     :is(.disaster-more, .statement-more) > summary { cursor: pointer; list-style: none; min-height: 44px; padding: 8px 0; font-size: .9rem; color: var(--accent); font-weight: 700; }
     :is(.disaster-more, .statement-more) > summary::before { content: '+ '; }
@@ -142,7 +136,7 @@
       <p class="subhead">2026年11月16日 07:31 MYT 時点のまとめ。期限付きの警報・運行案内は掲載時点の記録です。現在の発表は出典で確認してください。</p>
     </header>
     <nav class="category-nav" aria-label="カテゴリへ移動">
-      <a href="#disaster-heading">災害関連 3件</a><a href="#category-1">暮らしに関わる更新 5件</a><a href="#category-2">社会・経済の動き 22件</a>
+      <a href="#disaster-heading">災害関連 3件</a><a href="#category-1">暮らし 5件</a><a href="#category-2">社会・経済 22件</a>
     </nav>
 
     <section class="location-map" id="news-map" aria-labelledby="map-heading">
@@ -170,10 +164,6 @@
 
     <section class="disaster-group" aria-labelledby="disaster-heading"><div class="disaster-heading"><h2 id="disaster-heading">災害関連</h2><span>3件</span></div><details class="disaster-story"><summary><span class="disaster-region">Klang Valley周辺</span><span>シャーアラムのi-Cityなどで冠水、豪雨で交通に影響</span></summary>
       <article class="daily-item" id="article-6">
-        <div class="daily-item-head">
-          <span class="item-number">6</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>シャーアラムのi-Cityなどで冠水、豪雨で交通に影響</h3>
         <p class="daily-summary">11月15日午後1時ごろから1時間以上にわたり強い雨が続き、シャーアラムのi-Cityとセクション7の道路で冠水が発生し、午後の交通に影響が出ました。Threadsの投稿には、冠水した道路で複数の車両、特にバイクが止まっている様子や、冠水箇所を進む車が映っていました。午後2時46分には、i-City方面からの出口付近で冠水したとの動画も投稿されました。別の投稿者は、セクション7の駐車場も冠水したとして、立ち往生を避けるため同エリアを訪れる予定を取りやめるよう呼びかけました。</p>
 
@@ -181,10 +171,6 @@
       </article>
     </details><details class="disaster-story"><summary><span>セランゴール州の洪水避難者1,399人、ペラ州は191人に減少</span></summary>
       <article class="daily-item" id="article-5">
-        <div class="daily-item-head">
-          <span class="item-number">5</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3><a class="place-link" data-place-key="selangor" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=101.5#map=9/3.1/101.5" title="セランゴール州の概略位置を地図で見る">セランゴール州</a>の洪水避難者1,399人、<a class="place-link" data-place-key="perak" href="https://www.openstreetmap.org/?mlat=4.8&amp;mlon=101.1#map=8/4.8/101.1" title="ペラ州の概略位置を地図で見る">ペラ州</a>は191人に減少</h3>
         <p class="daily-summary">11月15日午後4時時点で、洪水による避難者は<a class="place-link" data-place-key="selangor" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=101.5#map=9/3.1/101.5" title="セランゴール州の概略位置を地図で見る">セランゴール州</a>と<a class="place-link" data-place-key="perak" href="https://www.openstreetmap.org/?mlat=4.8&amp;mlon=101.1#map=8/4.8/101.1" title="ペラ州の概略位置を地図で見る">ペラ州</a>の一時避難所でいずれも減少しました。社会福祉局（JKM）のInfoBencanaポータルによると、<a class="place-link" data-place-key="selangor" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=101.5#map=9/3.1/101.5" title="セランゴール州の概略位置を地図で見る">セランゴール州</a>クアラ・セランゴールでは6カ所の避難所に370世帯1,399人が避難しており、同日朝の398世帯1,493人から減りました。最多はSK Parit Mahangの420人で、SK Dato’ Maharaja Lelaに391人、SRA Bukit <a class="place-link" data-place-key="kuching" href="https://www.openstreetmap.org/?mlat=1.55&amp;mlon=110.35#map=11/1.55/110.35" title="クチンの概略位置を地図で見る">Kuching</a>に287人、Bukit <a class="place-link" data-place-key="kuching" href="https://www.openstreetmap.org/?mlat=1.55&amp;mlon=110.35#map=11/1.55/110.35" title="クチンの概略位置を地図で見る">Kuching</a> Tengahコミュニティホールに119人、KAFA Integrasi Hidayah Bukit Cherakahに114人、SRA Batu 8 Ijokに68人が避難しています。<a class="place-link" data-place-key="perak" href="https://www.openstreetmap.org/?mlat=4.8&amp;mlon=101.1#map=8/4.8/101.1" title="ペラ州の概略位置を地図で見る">ペラ州</a>では58世帯191人となり、同日朝の85世帯293人から減少しました。191人全員がヒリル・ペラのテロック・インタン市議会休憩所ホールに避難しています。州災害管理委員会事務局によると、ムアリムのSK Khir Johari避難所は、カンポン・ベロップの洪水が完全に引いたため閉鎖されました。</p>
 
@@ -192,10 +178,6 @@
       </article>
     </details><details class="disaster-story"><summary><span>スンガイ・クチルの洪水で23世帯に影響</span></summary>
       <article class="daily-item" id="article-1">
-        <div class="daily-item-head">
-          <span class="item-number">1</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>スンガイ・クチルの洪水で23世帯に影響</h3>
         <p class="daily-summary">スンガイ・クチルで洪水が発生し、23世帯が影響を受けています。影響地域にはスンガイ・ドゥリ、カンポン・セトゥ、カンポン・ブサール、カンポン・スンガイ・ブアヤ、スンガイ・クチル、ジャウィが含まれます。</p>
 
@@ -204,16 +186,12 @@
     </details></section>
             <section class="daily-category" aria-labelledby="category-1">
               <div class="daily-category-head">
-                <h2 id="category-1">暮らしに関わる更新</h2>
+                <h2 id="category-1">暮らし</h2>
                 <span>5件</span>
               </div>
               <div class="daily-item-list">
 
       <article class="daily-item" id="article-2">
-        <div class="daily-item-head">
-          <span class="item-number">2</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>シブの道路区間、高さ5メートル超の車両は2027年2月28日まで通行禁止</h3>
         <p class="daily-summary">シブ市議会は、ダタラン・トゥアンク・ブジャンに隣接し、WTK Holdings Berhadの建物裏手にある道路区間で、高さ5メートルを超える車両の進入を禁止しました。規制は2026年11月14日に始まり、2027年2月28日まで続きます。クリスマスの照明や装飾を道路上に設置するための措置で、市議会は公共の安全確保が必要だとしています。運送事業者、トラック運転手、事業者、一般市民には、経路を計画し、現地の指示に従うよう呼びかけています。</p>
 
@@ -222,10 +200,6 @@
 
 
       <article class="daily-item" id="article-3">
-        <div class="daily-item-head">
-          <span class="item-number">3</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>マレーシア気象局、クダッで津波警報サイレン試験</h3>
         <p class="daily-summary">マレーシア気象局（MetMalaysia）は、津波早期警報システム（SAATNM）のサイレン試験を、2026年11月16日午前9時から正午までクダッ地区警察本部で実施する予定です。周辺住民には、試験によるサイレン音に驚かないよう呼びかけています。変更があれば、同局が情報を更新するとしています。</p>
 
@@ -234,10 +208,6 @@
 
 
       <article class="daily-item" id="article-4">
-        <div class="daily-item-head">
-          <span class="item-number">4</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>クアラ・カンサーの水槽が破裂、約520人に影響</h3>
         <p class="daily-summary">クアラ・カンサーのタマン・クアラ・カンサーにある容量455立方メートルの水槽が、2026年11月14日に破裂しました。<a class="place-link" data-place-key="perak" href="https://www.openstreetmap.org/?mlat=4.8&amp;mlon=101.1#map=8/4.8/101.1" title="ペラ州の概略位置を地図で見る">ペラ州</a>インフラ・エネルギー・水道・公共交通委員会のモハマド・ニザル・ジャマルディン委員長によると、築40年以上の水槽の構造状態が原因で、周辺の約520人に水道供給の影響が出ました。負傷者や物的損害は報告されていません。<a class="place-link" data-place-key="perak" href="https://www.openstreetmap.org/?mlat=4.8&amp;mlon=101.1#map=8/4.8/101.1" title="ペラ州の概略位置を地図で見る">ペラ州</a>水道局（LAP）は現場周辺の道路を洗浄・清掃し、タマン・クアラ・カンサーとタマン・ムランティへの本管からの直接給水を実施しました。破損した水槽パネルはすべて撤去済みで、新しい水槽への交換を計画しています。LAPは設置に先立ち、旧水槽の構造を包括的に技術評価するということです。</p>
 
@@ -246,10 +216,6 @@
 
 
       <article class="daily-item" id="article-7">
-        <div class="daily-item-head">
-          <span class="item-number">7</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>詐欺対策でWhatsAppの電話番号認証条件を検討、ファーミ氏</h3>
         <p class="daily-summary">ファーミ氏によると、政府は詐欺を抑えるため、WhatsAppでの電話番号認証に関する条件を検討している。マレーシア通信マルチメディア委員会（MCMC）は、電話回線の停止を警告したり、未払い料金を知らせたりする目的で一般の人に連絡することはない。こうした連絡は通信会社の責任だという。</p>
 
@@ -258,10 +224,6 @@
 
 
       <article class="daily-item" id="article-8">
-        <div class="daily-item-head">
-          <span class="item-number">8</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>アブ・ラウフ州首相、州民に団結呼びかけ 11月16日は祝日</h3>
         <p class="daily-summary">第16回<a class="place-link" data-place-key="melaka" href="https://www.openstreetmap.org/?mlat=2.3&amp;mlon=102.3#map=9/2.3/102.3" title="マラッカ州の概略位置を地図で見る">マラッカ州</a>選挙の翌日の11月15日、アブ・ラウフ・ユソフ州首相は、政治的立場などの違いを超えて州民が一つになるよう呼びかけました。自身は投票した人だけでなく、すべての州民の州首相だと述べ、選挙で選ばれた議員には、託された役目は特権ではなく信頼だと強調。州行政をより効率的で、住民の要望に迅速に応えるものにしたいとも語りました。また、11月16日を特別公休日にすると発表しました。11月15日には第13代州首相として就任宣誓し、2期目に入りました。</p>
 
@@ -274,16 +236,12 @@
 
             <section class="daily-category" aria-labelledby="category-2">
               <div class="daily-category-head">
-                <h2 id="category-2">社会・経済の動き</h2>
+                <h2 id="category-2">社会・経済</h2>
                 <span>22件</span>
               </div>
               <div class="daily-item-list">
 
       <article class="daily-item" id="article-9">
-        <div class="daily-item-head">
-          <span class="item-number">9</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>給与明細のSOCSO控除は何を保障するのか</h3>
         <p class="daily-summary">給与明細に毎月記載されるSOCSO（社会保障機構、Perkeso）の控除は、従業員積立基金（EPF）とは異なり、仕事に関連する事故や職業病、永続的な障害などに備えるものです。対象となる給付や支援は、加入する制度と資格要件によって異なります。SOCSOは、働く能力や収入を得る力に影響する事態に直面した対象労働者に、経済的支援、医療、リハビリテーションを提供することを目的としています。記事は、2027年度予算でギグワーカーや自営業者への社会保障を広げる新たな奨励策が導入されることにも触れ、制度の仕組みや変更点、確認すべき点を解説しています。</p>
 
@@ -292,10 +250,6 @@
 
 
       <article class="daily-item" id="article-10">
-        <div class="daily-item-head">
-          <span class="item-number">10</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>アンワル氏、ADB事務所の受け入れ国協定を最終決定と発表</h3>
         <p class="daily-summary">アンワル氏は、マレーシアがADB事務所に関する受け入れ国協定を最終決定したと述べた。また、リサイクル分野への融資に続き、同開発金融機関に新たな機会を探るよう促した。</p>
 
@@ -304,10 +258,6 @@
 
 
       <article class="daily-item" id="article-11">
-        <div class="daily-item-head">
-          <span class="item-number">11</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>GRS議員、PACに覚書提出へ パン・ボルネオ調査の拡大求める</h3>
         <p class="daily-summary">GRSの国会議員らは、パン・ボルネオ計画に関する調査の拡大を求め、PACに覚書を提出する予定です。調査では、計画の現在の進捗状況や実績だけでなく、過去の政策決定も検証するよう求めています。</p>
 
@@ -316,10 +266,6 @@
 
 
       <article class="daily-item" id="article-12">
-        <div class="daily-item-head">
-          <span class="item-number">12</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>リー・ラム・タイ氏、データセンターの環境認証義務化を政府に要請</h3>
         <p class="daily-summary">リー・ラム・タイ氏は、データセンター向けの環境認証を義務化するよう政府に求めた。マレーシアではAI、クラウドコンピューティング、デジタル技術への需要増を背景にデータセンターが急速に拡大しているが、その発展は環境の持続可能性を犠牲にすべきではないとしている。</p>
 
@@ -328,10 +274,6 @@
 
 
       <article class="daily-item" id="article-13">
-        <div class="daily-item-head">
-          <span class="item-number">13</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3><a class="place-link" data-place-key="selangor" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=101.5#map=9/3.1/101.5" title="セランゴール州の概略位置を地図で見る">セランゴール州</a>の洪水危険地域、10年で8割超減少</h3>
         <p class="daily-summary"><a class="place-link" data-place-key="selangor" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=101.5#map=9/3.1/101.5" title="セランゴール州の概略位置を地図で見る">セランゴール州</a>の洪水ホットスポットは、過去10年間で80％を超えて減少した。現在も特定されている高リスク地域には重点的に対応しており、災害の影響を抑えるため、47件の緩和事業に予算が割り当てられている。</p>
 
@@ -340,10 +282,6 @@
 
 
       <article class="daily-item" id="article-14">
-        <div class="daily-item-head">
-          <span class="item-number">14</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3><a class="place-link" data-place-key="selangor" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=101.5#map=9/3.1/101.5" title="セランゴール州の概略位置を地図で見る">セランゴール州</a>、2027年初めにAI白書を発表へ</h3>
         <p class="daily-summary"><a class="place-link" data-place-key="selangor" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=101.5#map=9/3.1/101.5" title="セランゴール州の概略位置を地図で見る">セランゴール州</a>政府は2027年初めに、人工知能（AI）に関する白書を発表する予定です。州政府によると、白書は包括的な指針として、AIをめぐる考え方を形作り、住民や州行政のAIへの依存度を管理する枠組みとなる見込みです。</p>
 
@@ -352,10 +290,6 @@
 
 
       <article class="daily-item" id="article-15">
-        <div class="daily-item-head">
-          <span class="item-number">15</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>環境局、バトゥ・ムダの高い大気汚染指数を調査</h3>
         <p class="daily-summary">環境局（JAS）は、バトゥ・ムダ測定局とチェラス測定局の大気汚染指数（IPU）に大きな差が出ていることを受け、ドローンによる監視と追加の大気質測定機器を使って調査しています。</p>
 
@@ -364,10 +298,6 @@
 
 
       <article class="daily-item" id="article-16">
-        <div class="daily-item-head">
-          <span class="item-number">16</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>アンワル氏、議会サービス法は制度改革への決意の表れ</h3>
         <p class="daily-summary">アンワル氏は、議会サービス法は制度改革への取り組みを示すものだと述べた。この措置は容易ではなく、伝統的に行政府の下にあった権限を手放す用意のある政治指導者は多くないという。</p>
 
@@ -376,10 +306,6 @@
 
 
       <article class="daily-item" id="article-17">
-        <div class="daily-item-head">
-          <span class="item-number">17</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>州首相、洪水危険地点は10年で328カ所から56カ所に減少</h3>
         <p class="daily-summary"><a class="place-link" data-place-key="selangor" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=101.5#map=9/3.1/101.5" title="セランゴール州の概略位置を地図で見る">セランゴール州</a>の洪水危険地点は、2016/2017年期の328カ所から2026年には56カ所へ82.9％減少した。州首相のアミルディン・シャリ氏は、州政府による洪水対策や排水システムの継続的な改善が背景にあると説明した。残る高リスク地点56カ所には特別な注意を払い、洪水の影響軽減を目指す47件の対策事業に予算を配分しているという。また、モンスーン移行期は始まったばかりで、今後の状況を見ていく必要があると述べた。</p>
 
@@ -388,10 +314,6 @@
 
 
       <article class="daily-item" id="article-18">
-        <div class="daily-item-head">
-          <span class="item-number">18</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>KUSKOP、EC平台に小規模事業者向け手数料の引き下げ要請</h3>
         <p class="daily-summary">起業家・協同組合開発省（KUSKOP）は、マレーシアの電子商取引（EC）プラットフォームに対し、事業者に課すコストや手数料、コミッション率を引き下げる取り組みを求めた。運営コストの上昇に直面する零細・小規模事業者を特に念頭に置いている。</p>
 
@@ -400,10 +322,6 @@
 
 
       <article class="daily-item" id="article-19">
-        <div class="daily-item-head">
-          <span class="item-number">19</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>ザヒド氏、ネグリ・スンビラン州の王室問題は憲法に沿って早期解決と発言</h3>
         <p class="daily-summary">統一マレー国民組織（UMNO）総裁のアハマド・ザヒド・ハミディ氏は11月15日、ネグリ・スンビラン州の王室と州政府を巡る対立について、州憲法に従って早期に解決するとの考えを示した。州の行政運営を円滑に進め、州民のために問題を解決することが重要だと述べ、必要な対応を取るとした。対立は、州の君主を誰とするかを巡る4人のウンダンと第11代ヤン・ディプルトゥアン・ブサールとの争いから始まった。</p>
 
@@ -412,10 +330,6 @@
 
 
       <article class="daily-item" id="article-20">
-        <div class="daily-item-head">
-          <span class="item-number">20</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>PN、<a class="place-link" data-place-key="sarawak" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=113.0#map=7/3.1/113.0" title="サラワク州の概略位置を地図で見る">サラワク州</a>選での対応を近く決定へ BNは不出馬</h3>
         <p class="daily-summary">国民連盟（PN）の情報責任者アンヌアル・ムサ氏によると、PNは次期<a class="place-link" data-place-key="sarawak" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=113.0#map=7/3.1/113.0" title="サラワク州の概略位置を地図で見る">サラワク州</a>選挙に参加するかどうかを近く決める。不出馬も選択肢になり得るという。一方、国民戦線（BN）は第13回<a class="place-link" data-place-key="sarawak" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=113.0#map=7/3.1/113.0" title="サラワク州の概略位置を地図で見る">サラワク州</a>選挙で州議席に立候補しない。BN議長のアフマド・ザヒド・ハミディ氏は、これは統一マレー国民組織（Umno）とサラワク統一ブミプトラ党（PBB）の間にある了解に沿った判断だと説明した。選挙管理委員会は投票日を2026年12月12日、立候補届出日を同年11月28日に設定している。</p>
 
@@ -424,10 +338,6 @@
 
 
       <article class="daily-item" id="article-21">
-        <div class="daily-item-head">
-          <span class="item-number">21</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>GRS議員7人、パン・ボルネオ高速道路の調査範囲拡大を要請へ</h3>
         <p class="daily-summary"><a class="place-link" data-place-key="sabah" href="https://www.openstreetmap.org/?mlat=5.6&amp;mlon=116.5#map=7/5.6/116.5" title="サバ州の概略位置を地図で見る">サバ州</a>のGRS所属議員7人は来週、<a class="place-link" data-place-key="sabah" href="https://www.openstreetmap.org/?mlat=5.6&amp;mlon=116.5#map=7/5.6/116.5" title="サバ州の概略位置を地図で見る">サバ州</a>パン・ボルネオ高速道路計画をめぐる調査の範囲拡大を求める覚書を、公会計委員会（PAC）に提出する予定です。スポークスマンを務めるパパル選出のアルミザン・モハド・アリ議員は、2019年にプロジェクト・デリバリー・パートナー（PDP）方式を終了した判断の根拠と影響も調べるよう求めています。PACは10月19日、会計検査院報告書シリーズ2/2026の公表を受け、同計画の管理、財務統治、工事の実施状況を調査すると決定しました。アルミザン氏は、調査では現在の進捗や実績に加え、工期や請負業者の選定、建設費の上昇に影響したとされる過去の政策決定も扱うべきだと述べ、2019年9月22日のPDP方式終了に関連する要因を検証するよう提案しています。</p>
 
@@ -436,10 +346,6 @@
 
 
       <article class="daily-item" id="article-22">
-        <div class="daily-item-head">
-          <span class="item-number">22</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>上院議員、予算2027承認前の議会解散は時期尚早と警告</h3>
         <p class="daily-summary">上院議員のDatuk Ahmad Ibrahim氏は、予算2027の議会承認が終わる前に下院（Dewan Rakyat）を早期解散するよう求める声は時期尚早だと述べました。解散すれば政府の財政計画が乱れ、開発事業やインフラ計画、その他の公的な約束への資金拠出が遅れる可能性があると警告しています。また、2022年の前例を挙げ、暫定的な支出を余儀なくされる恐れにも言及しました。首相は連邦憲法に基づき国王の裁量を条件として議会解散を求めることができますが、同氏は解散の可否ではなく、時期が適切かどうかを考えるべきだとしています。下院では2026年11月26日に委員会段階の審議を終える予定で、上院（Dewan Negara）は11月30日に審議を始める予定です。</p>
 
@@ -448,10 +354,6 @@
 
 
       <article class="daily-item" id="article-23">
-        <div class="daily-item-head">
-          <span class="item-number">23</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3><a class="place-link" data-place-key="kedah" href="https://www.openstreetmap.org/?mlat=6.1&amp;mlon=100.5#map=8/6.1/100.5" title="ケダ州の概略位置を地図で見る">ケダ州</a>、2027年度予算で営業赤字を10.59％に抑える目標</h3>
         <p class="daily-summary"><a class="place-link" data-place-key="kedah" href="https://www.openstreetmap.org/?mlat=6.1&amp;mlon=100.5#map=8/6.1/100.5" title="ケダ州の概略位置を地図で見る">ケダ州</a>政府は11月15日、総額RM1.34 billionの2027年度予算案を州議会に提出しました。営業赤字はRM90 million、歳入はRM850 million、営業支出はRM940 millionと見込んでいます。ムハンマド・サヌシ・Md・ノル州首相によると、歳入目標は2026年のRM838 millionからRM12 million増え、内訳は土地収入RM551 million、その他収入RM253 million、林業収入RM30 million、地区収入RM16 millionです。営業支出のうちRM81.66 millionは義務的支出、RM858.34 millionは物品・サービス支出に充てる計画です。州開発基金、森林開発基金、水道供給開発基金への配分も含まれ、開発支出は合計RM401.28 millionを見込んでいます。</p>
 
@@ -460,10 +362,6 @@
 
 
       <article class="daily-item" id="article-24">
-        <div class="daily-item-head">
-          <span class="item-number">24</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3><a class="place-link" data-place-key="kedah" href="https://www.openstreetmap.org/?mlat=6.1&amp;mlon=100.5#map=8/6.1/100.5" title="ケダ州の概略位置を地図で見る">ケダ州</a>、州職員らに特別給付RM3,000を発表</h3>
         <p class="daily-summary"><a class="place-link" data-place-key="kedah" href="https://www.openstreetmap.org/?mlat=6.1&amp;mlon=100.5#map=8/6.1/100.5" title="ケダ州の概略位置を地図で見る">ケダ州</a>のムハンマド・サヌシ・Md・ノル州首相は11月15日、州の公務員と州行政のメンバーに、特別給付としてRM3,000を支給すると発表しました。職務への献身に報いるためとしています。</p>
 
@@ -472,10 +370,6 @@
 
 
       <article class="daily-item" id="article-25">
-        <div class="daily-item-head">
-          <span class="item-number">25</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>ザヒド氏、<a class="place-link" data-place-key="sarawak" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=113.0#map=7/3.1/113.0" title="サラワク州の概略位置を地図で見る">サラワク州</a>選挙でBNは候補者を擁立せずと表明</h3>
         <p class="daily-summary">国民戦線（BN）のザヒド会長は、ウンノと<a class="place-link" data-place-key="sarawak" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=113.0#map=7/3.1/113.0" title="サラワク州の概略位置を地図で見る">サラワク州</a>の統一ブミプトラ伝統党（PBB）との取り決めに沿い、第13回<a class="place-link" data-place-key="sarawak" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=113.0#map=7/3.1/113.0" title="サラワク州の概略位置を地図で見る">サラワク州</a>議会選挙でBNはどの議席にも候補者を擁立しないと述べました。選挙管理委員会は投票日を2026年12月12日、候補者指名日を11月28日に設定しています。ザヒド氏はまた、国会を解散するかどうかはアンワル首相の判断だと説明し、ネグリ・スンビラン州の政治危機については、早期解決に向けて取り組むと述べました。</p>
 
@@ -484,10 +378,6 @@
 
 
       <article class="daily-item" id="article-26">
-        <div class="daily-item-head">
-          <span class="item-number">26</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>MetMalaysia、クダッで津波警報サイレンを試験へ</h3>
         <p class="daily-summary">マレーシア気象局（MetMalaysia）は、クダッ地区警察本部でマレーシア津波早期警報システム（SAATNM）のサイレン試験を2026年11月16日に実施すると発表しました。</p>
 
@@ -496,10 +386,6 @@
 
 
       <article class="daily-item" id="article-27">
-        <div class="daily-item-head">
-          <span class="item-number">27</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>【コラム】OCR–VA、マラッカから選挙デジタル化改革の未来へ</h3>
         <p class="daily-summary">OCR–VAをめぐり、マラッカからマレーシアの選挙デジタル化改革の未来へと視点を広げるコラム。真の改革にはシステムの高度化だけでは不十分で、透明性、データの安全性、制度を担う機関の説明責任、国民の信頼が求められるとしている。</p>
 
@@ -508,10 +394,6 @@
 
 
       <article class="daily-item" id="article-28">
-        <div class="daily-item-head">
-          <span class="item-number">28</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>ロケ氏、過半数の支持がある限り議会の早期解散は不要と主張</h3>
         <p class="daily-summary">民主行動党（DAP）のアンソニー・ロケ書記長は、アンワル首相が下院議員の過半数の支持を得ている限り、議会の早期解散を求める圧力に応じる必要はないと述べた。首相率いる政府の任期はあと約1年残っており、改革計画や主要政策の実行に集中すべきだとの考えを示した。ロケ氏は、連邦憲法の改正や新法の制定を含む法改正を政府の優先課題に挙げ、行政運営の強化、財政管理の改善、反汚職政策のより効果的な実施につながると述べた。政治的行き詰まりを解消するために早期解散を求める声への見解として、<a class="place-link" data-place-key="johor" href="https://www.openstreetmap.org/?mlat=2.0&amp;mlon=103.5#map=8/2.0/103.5" title="ジョホール州の概略位置を地図で見る">ジョホール州</a>DAP大会後の記者会見で語った。</p>
 
@@ -520,10 +402,6 @@
 
 
       <article class="daily-item" id="article-29">
-        <div class="daily-item-head">
-          <span class="item-number">29</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>ASEAN首脳会議、トランプ氏訪問控え貿易戦争が焦点に</h3>
         <p class="daily-summary">11カ国で構成するASEANの首脳会議が11月15日、マニラで開幕しました。東南アジアの首脳らは中東危機や地域の懸案に向き合い、各国の指導者の間ではトランプ米大統領の貿易戦争をめぐり共通点を見いだす動きもあります。トランプ氏は会議終盤にあたる11月17日に到着する予定で、インド、日本、オーストラリアの首脳との会合に臨みます。2期目で、同じクアッドの首脳らと一堂に会する初の機会となります。ブラジルのルラ大統領は、米国の関税措置を受けて他の貿易相手を探す方針を記者団に説明し、インドネシアとの貿易は15％、ベトナムとは13％増えたと述べました。</p>
 
@@ -532,10 +410,6 @@
 
 
       <article class="daily-item" id="article-30">
-        <div class="daily-item-head">
-          <span class="item-number">30</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>アンワル首相とカーニー首相、エネルギー・デジタル分野を協議</h3>
         <p class="daily-summary">アンワル首相とカナダのカーニー首相は、ASEAN首脳会議の関連日程に合わせてマニラで会談しました。アンワル氏によると、エネルギー、デジタル経済、技術分野を中心に、貿易・投資協力の拡大について話し合い、二国間関係や地域・国際情勢にも触れました。アンワル氏は、マレーシアの経済発展について説明し、両国の外交関係樹立70周年を控えて新たな協力分野の可能性を探ったと述べています。両国は相互の利益と繁栄に向け、友好と協力を強化していくとしています。</p>
 

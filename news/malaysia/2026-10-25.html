@@ -35,7 +35,7 @@
       --target-min: 44px;
       --shadow: 0 12px 28px rgba(27, 36, 32, 0.07);
     }
-    .related-group { margin: 12px 0 20px; border-bottom: 1px solid var(--line); }
+    .related-group { margin: 12px 0 20px; }
     .related-group > summary { cursor: pointer; min-height: 44px; padding: 12px 0; font-weight: 700; overflow-wrap: anywhere; }
     .related-group > summary span { color: var(--muted); font-size: .85rem; font-weight: 400; }
     .related-group > summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
@@ -62,14 +62,12 @@
     .subhead { max-width: 650px; margin-bottom: 0; color: var(--muted); }
     .category-nav { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
     .category-nav a { border: 1px solid var(--line); border-radius: var(--radius-pill); background: var(--panel); padding: 6px 11px; color: var(--accent-strong); font-size: .9rem; font-weight: 700; text-decoration: none; }
-    .daily-category + .daily-category { margin-top: 32px; }
-    .daily-category-head { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; border-bottom: 2px solid var(--accent-soft); padding-bottom: 9px; }
+    section + :is(.daily-category, .disaster-group, .statement-group, .source-only, section[aria-labelledby="related-heading"]) { margin-top: 32px; }
+    :is(.daily-category-head, .disaster-heading, .statement-heading, #related-heading) { border-bottom: 1px solid var(--line); padding-bottom: 9px; }
+    .daily-category-head { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
     .daily-category-head span { color: var(--muted); font-size: .9rem; }
     .daily-item-list { display: grid; gap: 12px; margin-top: 12px; }
     .daily-item { border: 1px solid var(--line); border-radius: var(--radius-card); background: var(--panel); padding: 18px; box-shadow: var(--shadow); }
-    .daily-item-head { display: flex; gap: 8px; align-items: center; margin-bottom: 10px; }
-    .item-number { display: inline-grid; width: 1.6rem; height: 1.6rem; place-items: center; border-radius: 50%; background: var(--accent-soft); color: var(--accent-strong); font-size: .8rem; font-weight: 700; }
-    .item-category { margin: 0; color: var(--accent-strong); font-size: .85rem; font-weight: 700; }
     .daily-summary { margin: 16px 0 0; overflow-wrap: anywhere; }
     .place-link { text-decoration-style: dotted; text-underline-offset: .17em; }
     .term-trigger { display: inline; border: 0; padding: 0; background: none; color: inherit; font: inherit; cursor: pointer; text-decoration: underline; text-decoration-style: dashed; text-decoration-color: #a26236; text-underline-offset: .18em; }
@@ -94,9 +92,8 @@
     .item-asof { margin: 10px 0 0; color: var(--muted); font-size: .8rem; }
     .source-link, .source-note { display: block; margin: 16px 0 0; font-size: .88rem; overflow-wrap: anywhere; }
     .source-note { color: var(--muted); }
-    .source-only { margin-top: 32px; }
-    .source-only-list { width: 100%; max-width: 100%; margin: 12px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
-    .source-only-list li { display: block; width: 100%; min-width: 0; max-width: 100%; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: .88rem; overflow-wrap: anywhere; }
+    .source-only-list { width: 100%; max-width: 100%; margin: 12px 0 0; padding: 0; list-style: none; }
+    .source-only-list li { display: block; width: 100%; min-width: 0; max-width: 100%; padding: 12px 0; font-size: .88rem; overflow-wrap: anywhere; }
     .source-only-title { display: block; width: 100%; min-width: 0; max-width: 100%; color: var(--ink); white-space: normal; overflow-wrap: anywhere; word-break: break-all; }
     .source-only-meta { color: var(--muted); font-size: .82rem; }
     .muted { color: var(--muted); }
@@ -123,7 +120,7 @@
       <p class="subhead">2026年10月25日 05:55 MYT 時点のまとめ。期限付きの警報・運行案内は掲載時点の記録です。現在の発表は出典で確認してください。</p>
     </header>
     <nav class="category-nav" aria-label="カテゴリへ移動">
-      <a href="#category-1">暮らしに関わる更新 7件</a><a href="#category-2">社会・経済の動き 13件</a>
+      <a href="#category-1">暮らし 7件</a><a href="#category-2">社会・経済 13件</a>
     </nav>
 
     <section class="location-map" id="news-map" aria-labelledby="map-heading">
@@ -155,16 +152,12 @@
 
             <section class="daily-category" aria-labelledby="category-1">
               <div class="daily-category-head">
-                <h2 id="category-1">暮らしに関わる更新</h2>
+                <h2 id="category-1">暮らし</h2>
                 <span>7件</span>
               </div>
               <div class="daily-item-list">
 
       <article class="daily-item" id="article-1">
-        <div class="daily-item-head">
-          <span class="item-number">1</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>RTSリンクの安全訓練、10月27日実施 目撃時は冷静に</h3>
         <p class="daily-summary">マレーシア首相府国家安全保障会議（MKN）によると、マレーシア・シンガポール間のRTSリンク共同訓練が、2026年10月27日午前9時から午後5時まで、<a class="place-link" data-place-key="johor-bahru" href="https://www.openstreetmap.org/?mlat=1.49&amp;mlon=103.76#map=11/1.49/103.76" title="ジョホールバルの概略位置を地図で見る">ジョホールバル</a>のブキ・チャガー駅とワディ・ハナ車両基地で実施される。マレーシアとシンガポールの安全保障機関や緊急サービスの準備態勢、対応能力、連携を検証する訓練で、RTSリンクの全面運行開始に先立ち、両国が共同策定した越境事案対応の標準作業手順（SOP）も試すという。MKNは、訓練中に警備要員や装備、活動を見かけても冷静にするよう呼びかけ、実際の脅威はなく、すべて訓練のためのシミュレーションだと説明している。</p>
 
@@ -173,10 +166,6 @@
 
 
       <article class="daily-item" id="article-2">
-        <div class="daily-item-head">
-          <span class="item-number">2</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>アンワル首相、補助金負担増でも<button type="button" class="term-trigger" popovertarget="term-2-ron95" title="オクタン価95のガソリンです。" aria-label="RON95の説明">RON95<span aria-hidden="true" class="term-icon">?</span></button><span popover id="term-2-ron95" class="term-popover"><strong>RON95</strong> オクタン価95のガソリンです。</span>をRM1.99で維持と表明</h3>
         <p class="daily-summary">アンワル首相は10月24日、政府の燃料補助金負担が年間RM42 billionからRM45 billionに増えても、Budi95の下でRON95の価格を1リットルRM1.99に維持すると述べました。発言はSentuhan Kasih Madaniのプログラムで行われ、Bernamaが報じています。</p>
 
@@ -185,10 +174,6 @@
 
 
       <article class="daily-item" id="article-3">
-        <div class="daily-item-head">
-          <span class="item-number">3</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3><a class="place-link" data-place-key="sarawak" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=113.0#map=7/3.1/113.0" title="サラワク州の概略位置を地図で見る">サラワク州</a>5地点で煙害、<a class="place-link" data-place-key="klang-valley" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=101.55#map=9/3.1/101.55" title="クランバレーの概略位置を地図で見る">クランバレー</a>は大気質がやや改善</h3>
         <p class="daily-summary">環境局（DOE）によると、10月24日午後4時時点で、全国68観測所のうち23カ所が大気汚染指数（API）101～200の「不健康」水準を記録し、午前の21カ所から増えました。<a class="place-link" data-place-key="sarawak" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=113.0#map=7/3.1/113.0" title="サラワク州の概略位置を地図で見る">サラワク州</a>では煙害が5地点に広がる一方、<a class="place-link" data-place-key="klang-valley" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=101.55#map=9/3.1/101.55" title="クランバレーの概略位置を地図で見る">クランバレー</a>の大気質はやや改善しました。39カ所は中程度、6カ所は良好で、非常に不健康または危険な水準に達した観測所はありませんでした。全国で最も高い数値は、ネグリ・スンビラン州スレンバンの172でした。</p>
 
@@ -197,10 +182,6 @@
 
 
       <article class="daily-item" id="article-4">
-        <div class="daily-item-head">
-          <span class="item-number">4</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>ヘイズ再び悪化、セレンバンとラーキンでAPI最高169</h3>
         <p class="daily-summary">マレーシア環境局（DOE）によると、2026年10月24日午前10時時点で、複数州の大気質が悪化し、68カ所の観測所のうち21カ所で大気汚染指数（API）が「不健康」の水準に達しました。セレンバン（<a class="place-link" data-place-key="negeri-sembilan" href="https://www.openstreetmap.org/?mlat=2.8&amp;mlon=102.2#map=9/2.8/102.2" title="ヌグリ・スンビラン州の概略位置を地図で見る">ヌグリ・スンビラン州</a>）と<a class="place-link" data-place-key="johor" href="https://www.openstreetmap.org/?mlat=2.0&amp;mlon=103.5#map=8/2.0/103.5" title="ジョホール州の概略位置を地図で見る">ジョホール州</a>ラーキンがともに169で最高値を記録し、ニライが167、バンダラヤ・ムラカが164でした。非常に不健康、または危険な水準に達した地点はありませんでした。</p>
 
@@ -209,10 +190,6 @@
 
 
       <article class="daily-item" id="article-5">
-        <div class="daily-item-head">
-          <span class="item-number">5</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>TuJu、ナビ機能の復旧・改善を11月6日までに完了目指す</h3>
         <p class="daily-summary">TuJuの運営側は、同アプリのナビ機能について、技術チームが復旧・改善作業を進めており、遅くとも11月6日までの完了を目指していると発表しました。作業の進捗はTuJuの公式チャンネルで伝えるとし、アプリのほかの機能は当面、通常どおり利用できるとしています。運営側は、ここ数日間にナビ機能の不具合を経験した利用者に謝罪し、ナビ機能を安定して円滑に利用できる状態に戻すことを優先すると説明しました。</p>
 
@@ -221,10 +198,6 @@
 
 
       <article class="daily-item" id="article-6">
-        <div class="daily-item-head">
-          <span class="item-number">6</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>ヘイズ、子どもや高齢者、妊婦、持病のある人は注意</h3>
         <p class="daily-summary">ヘイズへの曝露は一般の人にも健康リスクがあり、子ども、高齢者、妊婦は影響を受けやすいと専門家は指摘しています。一方、マラヤ大学医学部の公衆衛生専門医バラ・ムラリ・スンダラム氏は、リスクが高いとされる人々の中で、特定のグループが必ず他より影響を受けやすいわけではないと説明しました。ぜんそくのある幼い子ども、心臓や肺の疾患がある高齢者、基礎疾患のある妊婦などは、特に影響を受けやすい可能性があります。リスクは年齢や基礎疾患のほか、曝露の期間と強さによって異なり、慢性肺疾患やその他の持病がある人もヘイズへの曝露に注意が必要です。</p>
 
@@ -233,10 +206,6 @@
 
 
       <article class="daily-item" id="article-7">
-        <div class="daily-item-head">
-          <span class="item-number">7</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>専門家、煙害は肺だけでなく皮膚や目にも影響と警告</h3>
         <p class="daily-summary">専門家らは、煙害は呼吸器や心血管系だけでなく、皮膚や目にも影響する可能性があると警告しています。医療専門家のノラフィザ・モハド・ヤシン氏によると、PM2.5粒子は皮膚の自然なバリア機能を乱し、敏感さや乾燥、刺激を引き起こすほか、湿疹、乾癬、ニキビなどの症状を悪化させることがあります。マレーシアでは2026年9月1日、<a class="place-link" data-place-key="sarawak" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=113.0#map=7/3.1/113.0" title="サラワク州の概略位置を地図で見る">サラワク州</a>の6地域で大気汚染指数（API）が519に達しました。APIが300を超えると危険レベルとされ、10月には<a class="place-link" data-place-key="selangor" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=101.5#map=9/3.1/101.5" title="セランゴール州の概略位置を地図で見る">セランゴール州</a>、<a class="place-link" data-place-key="kuala-lumpur" href="https://www.openstreetmap.org/?mlat=3.14&amp;mlon=101.69#map=11/3.14/101.69" title="クアラルンプールの概略位置を地図で見る">クアラルンプール</a>、<a class="place-link" data-place-key="negeri-sembilan" href="https://www.openstreetmap.org/?mlat=2.8&amp;mlon=102.2#map=9/2.8/102.2" title="ヌグリ・スンビラン州の概略位置を地図で見る">ヌグリ・スンビラン州</a>、<a class="place-link" data-place-key="johor" href="https://www.openstreetmap.org/?mlat=2.0&amp;mlon=103.5#map=8/2.0/103.5" title="ジョホール州の概略位置を地図で見る">ジョホール州</a>など半島部の一部で、主に101～210の不健康な水準でした。</p>
 
@@ -249,16 +218,12 @@
 
             <section class="daily-category" aria-labelledby="category-2">
               <div class="daily-category-head">
-                <h2 id="category-2">社会・経済の動き</h2>
+                <h2 id="category-2">社会・経済</h2>
                 <span>13件</span>
               </div>
               <div class="daily-item-list">
 
       <article class="daily-item" id="article-8">
-        <div class="daily-item-head">
-          <span class="item-number">8</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>クリエイティブコンテンツ基金、11月16日から申請受け付け</h3>
         <p class="daily-summary">総額RM15 jutaのクリエイティブコンテンツ基金の申請が、2026年11月16日から始まる。基金は、新たな才能に機会を開き、国際協力を広げるほか、ベテランアーティストが創作を続ける場を提供することを目的としている。</p>
 
@@ -267,10 +232,6 @@
 
 
       <article class="daily-item" id="article-9">
-        <div class="daily-item-head">
-          <span class="item-number">9</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3><a class="place-link" data-place-key="sabah" href="https://www.openstreetmap.org/?mlat=5.6&amp;mlon=116.5#map=7/5.6/116.5" title="サバ州の概略位置を地図で見る">サバ州</a>、SDC行動計画2.0に沿い農食品分野の職業訓練を強化</h3>
         <p class="daily-summary"><a class="place-link" data-place-key="sabah" href="https://www.openstreetmap.org/?mlat=5.6&amp;mlon=116.5#map=7/5.6/116.5" title="サバ州の概略位置を地図で見る">サバ州</a>は、SDC行動計画2.0に沿って、農食品分野の技術・職業教育訓練（TVET）を強化する。この戦略的な取り組みは、生産性の向上や地域社会の参加拡大、資源の責任ある管理を通じて、競争力があり、包摂的で持続可能な経済を築くうえで重要とされている。</p>
 
@@ -279,10 +240,6 @@
 
 
       <article class="daily-item" id="article-10">
-        <div class="daily-item-head">
-          <span class="item-number">10</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>ザンブリー氏、PULARAを文化遺産保護の場として強化求める</h3>
         <p class="daily-summary">ザンブリー氏は、国際詩・民謡祭（PULARA）を芸術・文化遺産を守る場として、今後も強化すべきだと述べた。国民としてのアイデンティティを強めるとともに、文化の多様性の中で互いを理解する社会づくりにつながるとしている。</p>
 
@@ -291,10 +248,6 @@
 
 
       <article class="daily-item" id="article-11">
-        <div class="daily-item-head">
-          <span class="item-number">11</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>アンワル首相、Waze利用による政府職員の動向把握リスクを指摘</h3>
         <p class="daily-summary">アンワル首相は、ナビゲーションアプリ「Waze」を利用すると、政府職員の移動状況が把握されるリスクがあると指摘しました。特に、国家安全保障を担当する職員について懸念を示しました。</p>
 
@@ -303,10 +256,6 @@
 
 
       <article class="daily-item" id="article-12">
-        <div class="daily-item-head">
-          <span class="item-number">12</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3><a class="place-link" data-place-key="sarawak" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=113.0#map=7/3.1/113.0" title="サラワク州の概略位置を地図で見る">サラワク州</a>首相、水資源は先端産業育成の強みに</h3>
         <p class="daily-summary"><a class="place-link" data-place-key="sarawak" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=113.0#map=7/3.1/113.0" title="サラワク州の概略位置を地図で見る">サラワク州</a>のアバン・ジョハリ首相は、豊富な河川水資源が、同州で半導体、人工知能（AI）、先端製造業を育成するうえで強みになると述べました。これらの産業は、クリーンエネルギーに加え、冷却システムに使う水を必要とするとしています。</p>
 
@@ -315,10 +264,6 @@
 
 
       <article class="daily-item" id="article-13">
-        <div class="daily-item-head">
-          <span class="item-number">13</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>全国で約500のKRTが活動停止、<a class="place-link" data-place-key="selangor" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=101.5#map=9/3.1/101.5" title="セランゴール州の概略位置を地図で見る">セランゴール州</a>が最多</h3>
         <p class="daily-summary">マレーシア全土で、地域組織「KRT」約500カ所が活動していない。州別では<a class="place-link" data-place-key="selangor" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=101.5#map=9/3.1/101.5" title="セランゴール州の概略位置を地図で見る">セランゴール州</a>が最も多く、<a class="place-link" data-place-key="johor" href="https://www.openstreetmap.org/?mlat=2.0&amp;mlon=103.5#map=8/2.0/103.5" title="ジョホール州の概略位置を地図で見る">ジョホール州</a>が続いている。</p>
 
@@ -327,10 +272,6 @@
 
 
       <article class="daily-item" id="article-14">
-        <div class="daily-item-head">
-          <span class="item-number">14</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>ペナン島の2会場、東南アジア競技大会2027の6競技会場に</h3>
         <p class="daily-summary">ペナン島内の2会場が、<a class="place-link" data-place-key="penang" href="https://www.openstreetmap.org/?mlat=5.4&amp;mlon=100.3#map=9/5.4/100.3" title="ペナン州の概略位置を地図で見る">ペナン州</a>で開催される2027年東南アジア競技大会の6競技の会場として特定された。州の準備状況は85％に達している。</p>
 
@@ -339,10 +280,6 @@
 
 
       <article class="daily-item" id="article-15">
-        <div class="daily-item-head">
-          <span class="item-number">15</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>アンワル首相、世界的投資家が<a class="place-link" data-place-key="sarawak" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=113.0#map=7/3.1/113.0" title="サラワク州の概略位置を地図で見る">サラワク州</a>・半島部でAIなどにUS$50 bilion投資意向</h3>
         <p class="daily-summary">10月24日、アンワル首相は、ある世界的投資家が<a class="place-link" data-place-key="sarawak" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=113.0#map=7/3.1/113.0" title="サラワク州の概略位置を地図で見る">サラワク州</a>とマレー半島で、人工知能（AI）、新技術、データセンター分野にUS$50 bilionの投資を実施する意向だと明らかにしました。</p>
 
@@ -351,10 +288,6 @@
 
 
       <article class="daily-item" id="article-16">
-        <div class="daily-item-head">
-          <span class="item-number">16</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>マレーシア原子力庁、マチャンの村整備にRM500,000を拠出</h3>
         <p class="daily-summary">マレーシア原子力庁は、Kampung Angkat MADANI 2026の取り組みを通じ、マチャンのKampung Pemanok（Batu 31）で公共施設の改善や地域の美化に向けた複数の事業を実施するため、RM500,000を割り当てました。</p>
 
@@ -363,10 +296,6 @@
 
 
       <article class="daily-item" id="article-17">
-        <div class="daily-item-head">
-          <span class="item-number">17</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>ラフィジ氏関連の投資疑惑、捜査状況の公表求める</h3>
         <p class="daily-summary">RM1.1 bilion（$350 juta）の投資を巡る不正疑惑について、マレーシア汚職防止委員会（SPRM）と司法長官事務所に、捜査結果と法的措置に進む可能性を含む最新状況を公表するよう求めている。疑惑には、ラフィジ・ラムリ元経済相が関わったとされる。</p>
 
@@ -375,10 +304,6 @@
 
 
       <article class="daily-item" id="article-18">
-        <div class="daily-item-head">
-          <span class="item-number">18</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>テオ通信副大臣、TuJu提供企業に性能改善を要請</h3>
         <p class="daily-summary">通信副大臣のテオ・ニー・チン氏は、利用者の信頼を得るため、TuJuアプリの提供企業はアプリの性能を早急に改善する必要があると述べました。</p>
 
@@ -387,10 +312,6 @@
 
 
       <article class="daily-item" id="article-19">
-        <div class="daily-item-head">
-          <span class="item-number">19</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>ザヒド氏、2050年までに専門分野に通じたハーフィズ12万5000人の育成は可能と表明</h3>
         <p class="daily-summary">アフマド・ザヒド氏は、政府は2050年までに専門分野に通じたハーフィズ（クルアーン暗誦者）12万5000人を育成できるとの見方を示した。技術系高等教育機関へのアクセス拡大、技術・職業教育訓練（TVET）の強化、クルアーンの知識と専門分野・ハイテク分野の統合を通じて目標の達成を目指すとしている。</p>
 
@@ -399,10 +320,6 @@
 
 
       <article class="daily-item" id="article-20">
-        <div class="daily-item-head">
-          <span class="item-number">20</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3><a class="place-link" data-place-key="kuching" href="https://www.openstreetmap.org/?mlat=1.55&amp;mlon=110.35#map=11/1.55/110.35" title="クチンの概略位置を地図で見る">クチン</a>の学校襲撃受け、偽情報やネットいじめを論考</h3>
         <p class="daily-summary">この記事は、偽情報の拡散、サイバーいじめ、犯罪捜査への妨害を取り上げるコラムです。<a class="place-link" data-place-key="kuching" href="https://www.openstreetmap.org/?mlat=1.55&amp;mlon=110.35#map=11/1.55/110.35" title="クチンの概略位置を地図で見る">クチン</a>の学校で最近起きた襲撃事件を受け、若者の暴力、学校の安全、オンラインのサブカルチャーの影響をめぐって社会の懸念が高まっています。</p>
 

@@ -35,7 +35,7 @@
       --target-min: 44px;
       --shadow: 0 12px 28px rgba(27, 36, 32, 0.07);
     }
-    .related-group { margin: 12px 0 20px; border-bottom: 1px solid var(--line); }
+    .related-group { margin: 12px 0 20px; }
     .related-group > summary { cursor: pointer; min-height: 44px; padding: 12px 0; font-weight: 700; overflow-wrap: anywhere; }
     .related-group > summary span { color: var(--muted); font-size: .85rem; font-weight: 400; }
     .related-group > summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
@@ -62,14 +62,12 @@
     .subhead { max-width: 650px; margin-bottom: 0; color: var(--muted); }
     .category-nav { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
     .category-nav a { border: 1px solid var(--line); border-radius: var(--radius-pill); background: var(--panel); padding: 6px 11px; color: var(--accent-strong); font-size: .9rem; font-weight: 700; text-decoration: none; }
-    .daily-category + .daily-category { margin-top: 32px; }
-    .daily-category-head { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; border-bottom: 2px solid var(--accent-soft); padding-bottom: 9px; }
+    section + :is(.daily-category, .disaster-group, .statement-group, .source-only, section[aria-labelledby="related-heading"]) { margin-top: 32px; }
+    :is(.daily-category-head, .disaster-heading, .statement-heading, #related-heading) { border-bottom: 1px solid var(--line); padding-bottom: 9px; }
+    .daily-category-head { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
     .daily-category-head span { color: var(--muted); font-size: .9rem; }
     .daily-item-list { display: grid; gap: 12px; margin-top: 12px; }
     .daily-item { border: 1px solid var(--line); border-radius: var(--radius-card); background: var(--panel); padding: 18px; box-shadow: var(--shadow); }
-    .daily-item-head { display: flex; gap: 8px; align-items: center; margin-bottom: 10px; }
-    .item-number { display: inline-grid; width: 1.6rem; height: 1.6rem; place-items: center; border-radius: 50%; background: var(--accent-soft); color: var(--accent-strong); font-size: .8rem; font-weight: 700; }
-    .item-category { margin: 0; color: var(--accent-strong); font-size: .85rem; font-weight: 700; }
     .daily-summary { margin: 16px 0 0; overflow-wrap: anywhere; }
     .place-link { text-decoration-style: dotted; text-underline-offset: .17em; }
     .term-trigger { display: inline; border: 0; padding: 0; background: none; color: inherit; font: inherit; cursor: pointer; text-decoration: underline; text-decoration-style: dashed; text-decoration-color: #a26236; text-underline-offset: .18em; }
@@ -94,9 +92,8 @@
     .item-asof { margin: 10px 0 0; color: var(--muted); font-size: .8rem; }
     .source-link, .source-note { display: block; margin: 16px 0 0; font-size: .88rem; overflow-wrap: anywhere; }
     .source-note { color: var(--muted); }
-    .source-only { margin-top: 32px; }
-    .source-only-list { width: 100%; max-width: 100%; margin: 12px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
-    .source-only-list li { display: block; width: 100%; min-width: 0; max-width: 100%; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: .88rem; overflow-wrap: anywhere; }
+    .source-only-list { width: 100%; max-width: 100%; margin: 12px 0 0; padding: 0; list-style: none; }
+    .source-only-list li { display: block; width: 100%; min-width: 0; max-width: 100%; padding: 12px 0; font-size: .88rem; overflow-wrap: anywhere; }
     .source-only-title { display: block; width: 100%; min-width: 0; max-width: 100%; color: var(--ink); white-space: normal; overflow-wrap: anywhere; word-break: break-all; }
     .source-only-meta { color: var(--muted); font-size: .82rem; }
     .muted { color: var(--muted); }
@@ -123,7 +120,7 @@
       <p class="subhead">2026年10月24日 06:39 MYT 時点のまとめ。期限付きの警報・運行案内は掲載時点の記録です。現在の発表は出典で確認してください。</p>
     </header>
     <nav class="category-nav" aria-label="カテゴリへ移動">
-      <a href="#category-1">暮らしに関わる更新 12件</a><a href="#category-2">社会・経済の動き 8件</a>
+      <a href="#category-1">暮らし 12件</a><a href="#category-2">社会・経済 8件</a>
     </nav>
 
     <section class="location-map" id="news-map" aria-labelledby="map-heading">
@@ -147,16 +144,12 @@
 
             <section class="daily-category" aria-labelledby="category-1">
               <div class="daily-category-head">
-                <h2 id="category-1">暮らしに関わる更新</h2>
+                <h2 id="category-1">暮らし</h2>
                 <span>12件</span>
               </div>
               <div class="daily-item-list">
 
       <article class="daily-item" id="article-1">
-        <div class="daily-item-head">
-          <span class="item-number">1</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>ゴンバックのECRL・LRT歩道橋、2027年3月に完成見込み</h3>
         <p class="daily-summary">MRLによると、ゴンバックのECRL・LRT歩道橋は2027年3月に完成する見込み。ECRLゴンバック統合ターミナル（TBG）駅では、公共交通との連携や歩行者のアクセス施設が、鉄道プロジェクトの初期計画段階から考慮されていた。</p>
 
@@ -165,10 +158,6 @@
 
 
       <article class="daily-item" id="article-2">
-        <div class="daily-item-head">
-          <span class="item-number">2</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3><a class="place-link" data-place-key="sabah" href="https://www.openstreetmap.org/?mlat=5.6&amp;mlon=116.5#map=7/5.6/116.5" title="サバ州の概略位置を地図で見る">サバ州</a>副首相、セパンガー港湾道路などでトレーラー駐車禁止の徹底求める</h3>
         <p class="daily-summary"><a class="place-link" data-place-key="sabah" href="https://www.openstreetmap.org/?mlat=5.6&amp;mlon=116.5#map=7/5.6/116.5" title="サバ州の概略位置を地図で見る">サバ州</a>第3副首相のエウォン・ベネディック氏は、最近起きた死亡事故を受け、Jalan Pelabuhan Sepanggar沿いと<a class="place-link" data-place-key="kota-kinabalu" href="https://www.openstreetmap.org/?mlat=5.98&amp;mlon=116.07#map=11/5.98/116.07" title="コタキナバルの概略位置を地図で見る">コタキナバル</a>工業団地（KKIP）周辺の道路脇で、コンテナを積んだトレーラーを駐車することの禁止を徹底するよう求めた。</p>
 
@@ -177,10 +166,6 @@
 
 
       <article class="daily-item" id="article-3">
-        <div class="daily-item-head">
-          <span class="item-number">3</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>TuJu、ナビ機能を11月6日までに復旧目指す</h3>
         <p class="daily-summary">TuJuは、遅くとも11月6日までにナビゲーション機能を復旧させることを目指している。また、利用者に不便をかけたことを謝罪し、サービスに寄せられた意見や指摘に感謝した。</p>
 
@@ -189,10 +174,6 @@
 
 
       <article class="daily-item" id="article-4">
-        <div class="daily-item-head">
-          <span class="item-number">4</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>Jerebuで18地域のIPUが不健康水準、Nilaiが国内最高</h3>
         <p class="daily-summary">Astro Awaniによると、2026年10月23日午後7時時点で、18地域のIPUが不健康水準にとどまっています。<a class="place-link" data-place-key="negeri-sembilan" href="https://www.openstreetmap.org/?mlat=2.8&amp;mlon=102.2#map=9/2.8/102.2" title="ヌグリ・スンビラン州の概略位置を地図で見る">Negeri Sembilan</a>州のNilaiは国内で最も高く、IPUは午後6時から158を記録しています。</p>
 
@@ -201,10 +182,6 @@
 
 
       <article class="daily-item" id="article-5">
-        <div class="daily-item-head">
-          <span class="item-number">5</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3><a class="place-link" data-place-key="penang" href="https://www.openstreetmap.org/?mlat=5.4&amp;mlon=100.3#map=9/5.4/100.3" title="ペナン州の概略位置を地図で見る">ペナン州</a>、民間宿泊施設規則を改正 客室上限を10室に引き上げ、手数料も引き下げ</h3>
         <p class="daily-summary"><a class="place-link" data-place-key="penang" href="https://www.openstreetmap.org/?mlat=5.4&amp;mlon=100.3#map=9/5.4/100.3" title="ペナン州の概略位置を地図で見る">ペナン州</a>政府は、2026年の民間宿泊施設に関する細則を改正した。最大客室数は従来の5室から10室に引き上げられ、手数料率も引き下げられる。改正は2027年1月1日に施行される。</p>
 
@@ -213,10 +190,6 @@
 
 
       <article class="daily-item" id="article-6">
-        <div class="daily-item-head">
-          <span class="item-number">6</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>Jerebuで18観測所のIPUが不健康水準、Larkinの上昇幅が最大</h3>
         <p class="daily-summary">2026年10月23日18時時点で、Jerebuの影響により18観測所でIPUが不健康水準を記録し、Larkinで最も大きな上昇幅となりました。<a class="place-link" data-place-key="johor" href="https://www.openstreetmap.org/?mlat=2.0&amp;mlon=103.5#map=8/2.0/103.5" title="ジョホール州の概略位置を地図で見る">ジョホール州</a><a class="place-link" data-place-key="pasir-gudang" href="https://www.openstreetmap.org/?mlat=1.46&amp;mlon=103.9#map=11/1.46/103.9" title="パシル・グダンの概略位置を地図で見る">Pasir Gudang</a>も新たに不健康水準となり、IPUは同日17時の98から7ポイント上昇して105を記録しました。</p>
 
@@ -225,10 +198,6 @@
 
 
       <article class="daily-item" id="article-7">
-        <div class="daily-item-head">
-          <span class="item-number">7</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>MetMalaysia、北東モンスーンは10月27日開始と予測 大雨・洪水や極端な暑さへの備え呼びかけ</h3>
         <p class="daily-summary">MetMalaysiaのモハド・ヒシャム・モハド・アニプ気象局長官によると、2026/2027年の北東モンスーンは2026年10月27日に始まり、2027年3月まで続く見込み。初期の2026年11月から2027年1月にかけて、国内では継続的な大雨が3～5回予想され、低地や河川付近で洪水につながる可能性がある。また、北東からの強い風が続けば、南シナ海で海が荒れ、海面が上昇する恐れもあるという。2027年1～3月の終盤は、半島マレーシア北部と<a class="place-link" data-place-key="sabah" href="https://www.openstreetmap.org/?mlat=5.6&amp;mlon=116.5#map=7/5.6/116.5" title="サバ州の概略位置を地図で見る">サバ州</a>を中心に降雨が減り、暑く乾燥した天候になる見込みで、進行中のスーパーエルニーニョ現象により、さらに極端な熱波が起きる可能性もある。同局長官は、モンスーン期間を通じて備えを続け、MetMalaysiaが発表する気象情報や注意情報、予報、警報を確認するよう呼びかけた。</p>
 
@@ -237,10 +206,6 @@
 
 
       <article class="daily-item" id="article-8">
-        <div class="daily-item-head">
-          <span class="item-number">8</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>PTPTN、月収RM2,501～3,000の卒業生は月額返済RM50に</h3>
         <p class="daily-summary">月収がRM2,501～RM3,000の卒業生は、Budget 2027で発表された返済柔軟化策により、PTPTNのローンを月額最低RM50で返済できる。高等教育副大臣のAdam Adli Abdul Halim氏は、この取り組みで40万人超が恩恵を受ける見込みだと述べた。また、月収がRM2,500未満の卒業生は、所定の所得基準に達するまで返済を始める必要はないという。</p>
 
@@ -249,10 +214,6 @@
 
 
       <article class="daily-item" id="article-9">
-        <div class="daily-item-head">
-          <span class="item-number">9</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>ファーミ通信相、Waze以外のナビアプリ利用は自由と説明</h3>
         <p class="daily-summary">ファーミ・ファジル通信相は10月23日、Wazeを除くナビゲーションアプリなら、国内外で開発されたものを自由に利用できると述べた。政府は特定の代替アプリを一つだけ推奨する方針ではないという。Wazeの利用を避けるよう求める背景には、国家安全保障会議（MKN）に伝えられたセキュリティ上の懸念がある。懸念は国家サイバーセキュリティ庁（Nacsa）からの情報に基づき、国家サイバーセキュリティ委員会（JKSN）でも議論されたと説明した。</p>
 
@@ -261,10 +222,6 @@
 
 
       <article class="daily-item" id="article-10">
-        <div class="daily-item-head">
-          <span class="item-number">10</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>予算2027、PTPTN借り手が返済猶予や割引を歓迎</h3>
         <p class="daily-summary">PTPTNの借り手は、予算2027で発表された返済支援策を歓迎している。月収がRM2,500未満の借り手は返済を猶予され、月収がRM2,500からRM3,000の借り手は月最低RM50の返済で済む。また、滞納がなく定期的に返済している借り手には10％の割引が適用される。借り手からは、返済猶予や月々の支払額の軽減が、特に新卒者の経済的負担を和らげるとの声が上がっている。</p>
 
@@ -273,10 +230,6 @@
 
 
       <article class="daily-item" id="article-11">
-        <div class="daily-item-head">
-          <span class="item-number">11</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>ECRLゴンバック駅、12月にLRT駅への仮設通路 連絡橋は2027年3月までに完成予定</h3>
         <p class="daily-summary">マレーシア鉄道リンク（MRL）によると、ECRLゴンバック駅の運行開始に合わせ、2026年12月からゴンバックLRT駅までの仮設通路を設ける。既存の連絡エリアやPrasaranaの施設を通るルートで、荷物を持つ乗客を含め、安全性や移動のしやすさに配慮するという。両駅を結び、ゴンバック統合ターミナル（TBG）まで延びる屋根付き歩道橋は、2027年3月までの完成を予定している。MRLは、荷物を持つ乗客などに向けた追加の選択肢として、駅間シャトルサービスの提案についてPrasaranaと協議中だと述べた。</p>
 
@@ -285,10 +238,6 @@
 
 
       <article class="daily-item" id="article-12">
-        <div class="daily-item-head">
-          <span class="item-number">12</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>予算2027の支援策、対象者と受け取り方を紹介</h3>
         <p class="daily-summary">予算2027で示された生活支援策を紹介する記事です。承認済みのSTR受給者には、Sumbangan Asas Rahmah（SARA）として月最大RM150、年間最大RM1,800が支給され、資金はMyKadに直接チャージされます。参加店舗やスーパー、FAMAで利用できます。STRの対象外となる成人のマレーシア国民には、SARA MadaniとしてRM100を2回、計RM200が支給されるとしています。</p>
 
@@ -301,16 +250,12 @@
 
             <section class="daily-category" aria-labelledby="category-2">
               <div class="daily-category-head">
-                <h2 id="category-2">社会・経済の動き</h2>
+                <h2 id="category-2">社会・経済</h2>
                 <span>8件</span>
               </div>
               <div class="daily-item-list">
 
       <article class="daily-item" id="article-13">
-        <div class="daily-item-head">
-          <span class="item-number">13</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>Nga氏、都市開発では技術の進歩と国家遺産の両立が必要と強調</h3>
         <p class="daily-summary">Nga Kor Ming氏は、未来の都市を築くことは、国家の遺産や歴史を脇に置くことを意味しないと述べた。都市開発では技術の進歩と国家遺産のバランスが必要との考えを示した。</p>
 
@@ -319,10 +264,6 @@
 
 
       <article class="daily-item" id="article-14">
-        <div class="daily-item-head">
-          <span class="item-number">14</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>数万社の中小企業を国際市場へ、マレーシアの成否左右とアンワル首相</h3>
         <p class="daily-summary">マレーシアの成功は、数万社に上る中小企業を主要な産業プレーヤーへと成長させ、国際市場に進出させる力にかかっていると、アンワル首相が述べた。</p>
 
@@ -331,10 +272,6 @@
 
 
       <article class="daily-item" id="article-15">
-        <div class="daily-item-head">
-          <span class="item-number">15</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>アンワル首相、議会に旧態依然の論争を離れ国の未来に注力するよう求める</h3>
         <p class="daily-summary">アンワル首相は、議会が旧態依然の論争を離れ、国の未来に注力すべきだと述べた。マレーシアが将来の課題に備えるうえで役立たない、繰り返される議論ではなく、技術とイノベーションに国の関心を向けるべきだとしている。</p>
 
@@ -343,10 +280,6 @@
 
 
       <article class="daily-item" id="article-16">
-        <div class="daily-item-head">
-          <span class="item-number">16</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>アンワル首相、産業界に新技術・研究開発の強化を呼びかけ</h3>
         <p class="daily-summary">アンワル首相は、急速に変化する世界経済に対応するため、国内産業界により活力と創造性を持つよう呼びかけた。特に、新技術の習得、研究開発（R&amp;D）、イノベーションの推進を求めた。</p>
 
@@ -355,10 +288,6 @@
 
 
       <article class="daily-item" id="article-17">
-        <div class="daily-item-head">
-          <span class="item-number">17</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>アンワル首相、経済強靱化へ主要政策の見直しを内閣に要請</h3>
         <p class="daily-summary">アンワル首相は、経済と国内産業の強靱性を高めるため、主要政策を見直す重要性を強調し、内閣に検討を求めた。電気・電子（E&amp;E）部門は、引き続き堅調な成長を示している。</p>
 
@@ -367,10 +296,6 @@
 
 
       <article class="daily-item" id="article-18">
-        <div class="daily-item-head">
-          <span class="item-number">18</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>ジョハリ氏、国内産業に独自技術の強化を呼びかけ</h3>
         <p class="daily-summary">ジョハリ氏は、国内産業に独自技術を強化するよう呼びかけた。政府は、より多くの地元企業が独自技術を開発し、研究開発（R&amp;D）能力を高め、強固なブランドを築き、輸出市場での地位を確立することを望んでいる。</p>
 
@@ -379,10 +304,6 @@
 
 
       <article class="daily-item" id="article-19">
-        <div class="daily-item-head">
-          <span class="item-number">19</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>最低賃金RM2,000、賃金圧縮でベテランの意欲低下も</h3>
         <p class="daily-summary">最低賃金をRM2,000に引き上げる取り組みを巡り、賃金圧縮によってベテラン従業員の意欲が低下する可能性がある。最低賃金の引き上げでは、長年会社に貢献してきた既存従業員の福利厚生も無視できないとしている。</p>
 
@@ -391,10 +312,6 @@
 
 
       <article class="daily-item" id="article-20">
-        <div class="daily-item-head">
-          <span class="item-number">20</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>KUSKOPの「Halal Sukses」事業に<a class="place-link" data-place-key="sabah" href="https://www.openstreetmap.org/?mlat=5.6&amp;mlon=116.5#map=7/5.6/116.5" title="サバ州の概略位置を地図で見る">サバ州</a>で226人参加</h3>
         <p class="daily-summary">マレーシア起業家・協同組合開発省（KUSKOP）の「Halal Sukses」プログラムに226人が参加した。プログラムは、2026年10月23日に<a class="place-link" data-place-key="kota-kinabalu" href="https://www.openstreetmap.org/?mlat=5.98&amp;mlon=116.07#map=11/5.98/116.07" title="コタキナバルの概略位置を地図で見る">コタキナバル</a>で開催された「Karnival Hebatkan Perniagaan Malaysia（KHPM）」<a class="place-link" data-place-key="sabah" href="https://www.openstreetmap.org/?mlat=5.6&amp;mlon=116.5#map=7/5.6/116.5" title="サバ州の概略位置を地図で見る">サバ州</a>版に合わせて実施された。</p>
 

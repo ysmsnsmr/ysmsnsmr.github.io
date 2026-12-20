@@ -35,7 +35,7 @@
       --target-min: 44px;
       --shadow: 0 12px 28px rgba(27, 36, 32, 0.07);
     }
-    .related-group { margin: 12px 0 20px; border-bottom: 1px solid var(--line); }
+    .related-group { margin: 12px 0 20px; }
     .related-group > summary { cursor: pointer; min-height: 44px; padding: 12px 0; font-weight: 700; overflow-wrap: anywhere; }
     .related-group > summary span { color: var(--muted); font-size: .85rem; font-weight: 400; }
     .related-group > summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
@@ -62,14 +62,12 @@
     .subhead { max-width: 650px; margin-bottom: 0; color: var(--muted); }
     .category-nav { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
     .category-nav a { border: 1px solid var(--line); border-radius: var(--radius-pill); background: var(--panel); padding: 6px 11px; color: var(--accent-strong); font-size: .9rem; font-weight: 700; text-decoration: none; }
-    .daily-category + .daily-category { margin-top: 32px; }
-    .daily-category-head { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; border-bottom: 2px solid var(--accent-soft); padding-bottom: 9px; }
+    section + :is(.daily-category, .disaster-group, .statement-group, .source-only, section[aria-labelledby="related-heading"]) { margin-top: 32px; }
+    :is(.daily-category-head, .disaster-heading, .statement-heading, #related-heading) { border-bottom: 1px solid var(--line); padding-bottom: 9px; }
+    .daily-category-head { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
     .daily-category-head span { color: var(--muted); font-size: .9rem; }
     .daily-item-list { display: grid; gap: 12px; margin-top: 12px; }
     .daily-item { border: 1px solid var(--line); border-radius: var(--radius-card); background: var(--panel); padding: 18px; box-shadow: var(--shadow); }
-    .daily-item-head { display: flex; gap: 8px; align-items: center; margin-bottom: 10px; }
-    .item-number { display: inline-grid; width: 1.6rem; height: 1.6rem; place-items: center; border-radius: 50%; background: var(--accent-soft); color: var(--accent-strong); font-size: .8rem; font-weight: 700; }
-    .item-category { margin: 0; color: var(--accent-strong); font-size: .85rem; font-weight: 700; }
     .daily-summary { margin: 16px 0 0; overflow-wrap: anywhere; }
     .place-link { text-decoration-style: dotted; text-underline-offset: .17em; }
     .term-trigger { display: inline; border: 0; padding: 0; background: none; color: inherit; font: inherit; cursor: pointer; text-decoration: underline; text-decoration-style: dashed; text-decoration-color: #a26236; text-underline-offset: .18em; }
@@ -94,9 +92,8 @@
     .item-asof { margin: 10px 0 0; color: var(--muted); font-size: .8rem; }
     .source-link, .source-note { display: block; margin: 16px 0 0; font-size: .88rem; overflow-wrap: anywhere; }
     .source-note { color: var(--muted); }
-    .source-only { margin-top: 32px; }
-    .source-only-list { width: 100%; max-width: 100%; margin: 12px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
-    .source-only-list li { display: block; width: 100%; min-width: 0; max-width: 100%; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: .88rem; overflow-wrap: anywhere; }
+    .source-only-list { width: 100%; max-width: 100%; margin: 12px 0 0; padding: 0; list-style: none; }
+    .source-only-list li { display: block; width: 100%; min-width: 0; max-width: 100%; padding: 12px 0; font-size: .88rem; overflow-wrap: anywhere; }
     .source-only-title { display: block; width: 100%; min-width: 0; max-width: 100%; color: var(--ink); white-space: normal; overflow-wrap: anywhere; word-break: break-all; }
     .source-only-meta { color: var(--muted); font-size: .82rem; }
     .muted { color: var(--muted); }
@@ -110,11 +107,9 @@
       .map-index { max-height: 170px; padding: 4px 0; }
     }
 
-    :is(.disaster-group, .statement-group) { border-block: 1px solid var(--line); padding: 18px 0; margin-bottom: 28px; }
     :is(.disaster-heading, .statement-heading) { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 8px; }
     :is(.disaster-heading, .statement-heading) h2 { font-size: 1.15rem; }
     :is(.disaster-heading, .statement-heading) > span { color: var(--muted); font-size: .85rem; }
-    :is(.disaster-story, .statement-story) { border-bottom: 1px solid var(--line); }
     :is(.disaster-story, .statement-story) > summary { position: relative; list-style: none; cursor: pointer; padding: 14px 30px 14px 0; min-height: 44px; font-weight: 700; overflow-wrap: anywhere; }
     :is(.disaster-story, .statement-story, .disaster-more, .statement-more) > summary::-webkit-details-marker { display: none; }
     :is(.disaster-story, .statement-story) > summary::after { content: '+'; position: absolute; right: 4px; top: 14px; color: var(--accent); font-size: 1.2rem; }
@@ -122,7 +117,6 @@
     .disaster-region { display: block; color: var(--accent-strong); font-size: .8rem; font-weight: 400; margin-bottom: 3px; }
     :is(.disaster-story, .statement-story) > .daily-item { border: 0; border-radius: 0; box-shadow: none; background: transparent; padding: 0 0 18px; }
     :is(.disaster-story, .statement-story) > .daily-item > h3 { display: none; }
-    :is(.disaster-story, .statement-story) .daily-item-head { display: none; }
     :is(.disaster-more, .statement-more) { margin-top: 8px; }
     :is(.disaster-more, .statement-more) > summary { cursor: pointer; list-style: none; min-height: 44px; padding: 8px 0; font-size: .9rem; color: var(--accent); font-weight: 700; }
     :is(.disaster-more, .statement-more) > summary::before { content: '+ '; }
@@ -142,7 +136,7 @@
       <p class="subhead">2026年11月22日 07:56 MYT 時点のまとめ。期限付きの警報・運行案内は掲載時点の記録です。現在の発表は出典で確認してください。</p>
     </header>
     <nav class="category-nav" aria-label="カテゴリへ移動">
-      <a href="#disaster-heading">災害関連 1件</a><a href="#category-1">暮らしに関わる更新 1件</a><a href="#category-2">社会・経済の動き 5件</a><a href="#statement-heading">政治・行政の発言 7件</a>
+      <a href="#disaster-heading">災害関連 1件</a><a href="#category-1">暮らし 1件</a><a href="#category-2">社会・経済 5件</a><a href="#statement-heading">政治・行政の発言 7件</a>
     </nav>
 
     <section class="location-map" id="news-map" aria-labelledby="map-heading">
@@ -161,10 +155,6 @@
 
     <section class="disaster-group" aria-labelledby="disaster-heading"><div class="disaster-heading"><h2 id="disaster-heading">災害関連</h2><span>1件</span></div><details class="disaster-story"><summary><span>イポーで女性が急流に流され行方不明、捜索救助続く</span></summary>
       <article class="daily-item" id="article-2">
-        <div class="daily-item-head">
-          <span class="item-number">2</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3><a class="place-link" data-place-key="ipoh" href="https://www.openstreetmap.org/?mlat=4.6&amp;mlon=101.09#map=11/4.6/101.09" title="イポーの概略位置を地図で見る">イポー</a>で女性が急流に流され行方不明、捜索救助続く</h3>
         <p class="daily-summary"><a class="place-link" data-place-key="ipoh" href="https://www.openstreetmap.org/?mlat=4.6&amp;mlon=101.09#map=11/4.6/101.09" title="イポーの概略位置を地図で見る">イポー</a>で女性が急な増水による水流に流され、溺れた恐れがあると報じられた。行方不明の女性を捜す救助活動が行われているが、報道時点でも水流はなお速いという。</p>
 
@@ -173,16 +163,12 @@
     </details></section>
             <section class="daily-category" aria-labelledby="category-1">
               <div class="daily-category-head">
-                <h2 id="category-1">暮らしに関わる更新</h2>
+                <h2 id="category-1">暮らし</h2>
                 <span>1件</span>
               </div>
               <div class="daily-item-list">
 
       <article class="daily-item" id="article-1">
-        <div class="daily-item-head">
-          <span class="item-number">1</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>ネグリ・スンビラン州当局、住宅地にクロヒョウ監視用カメラを設置</h3>
         <p class="daily-summary">ネグリ・スンビラン州の野生生物当局は、住宅地でクロヒョウを確認するため、カメラトラップを設置しました。当局は、野生動物に遭遇した場合は注意し、刺激したり、自分で対処しようとしたりしないよう住民に呼びかけています。</p>
 
@@ -195,16 +181,12 @@
 
             <section class="daily-category" aria-labelledby="category-2">
               <div class="daily-category-head">
-                <h2 id="category-2">社会・経済の動き</h2>
+                <h2 id="category-2">社会・経済</h2>
                 <span>5件</span>
               </div>
               <div class="daily-item-list">
 
       <article class="daily-item" id="article-7">
-        <div class="daily-item-head">
-          <span class="item-number">7</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3><a class="place-link" data-place-key="selangor" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=101.5#map=9/3.1/101.5" title="セランゴール州の概略位置を地図で見る">セランゴール州</a>、州民の子どもの授業料50％支援を継続</h3>
         <p class="daily-summary"><a class="place-link" data-place-key="selangor" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=101.5#map=9/3.1/101.5" title="セランゴール州の概略位置を地図で見る">セランゴール州</a>のアミルディン・シャリ州首相は、州民の子どもを対象とする授業料50％支援を継続すると述べた。州政府はこの取り組みに2026年に約RM17 jutaを充て、2027年にも同額を用意するという。</p>
 
@@ -213,10 +195,6 @@
 
 
       <article class="daily-item" id="article-9">
-        <div class="daily-item-head">
-          <span class="item-number">9</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>Armizan氏、モンスーン期の必需品の供給・価格監視を強化</h3>
         <p class="daily-summary">KPDNはモンスーン期に必需品の供給状況と価格の監視を強化しています。Datuk Armizan Mohd Ali氏によると、備えは災害発生後だけでなく継続的に実施され、洪水による供給の混乱が懸念される高リスク地域の特定も含まれます。</p>
 
@@ -225,10 +203,6 @@
 
 
       <article class="daily-item" id="article-10">
-        <div class="daily-item-head">
-          <span class="item-number">10</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>SPRM<a class="place-link" data-place-key="johor" href="https://www.openstreetmap.org/?mlat=2.0&amp;mlon=103.5#map=8/2.0/103.5" title="ジョホール州の概略位置を地図で見る">ジョホール州</a>、今年は公的部門の逮捕が最多</h3>
         <p class="daily-summary">SPRM<a class="place-link" data-place-key="johor" href="https://www.openstreetmap.org/?mlat=2.0&amp;mlon=103.5#map=8/2.0/103.5" title="ジョホール州の概略位置を地図で見る">ジョホール州</a>で今年、逮捕が最も多かったカテゴリーは公的部門だった。ここには公務員、政府関連会社（GLC）の職員、法定機関の職員が含まれる。</p>
 
@@ -237,10 +211,6 @@
 
 
       <article class="daily-item" id="article-11">
-        <div class="daily-item-head">
-          <span class="item-number">11</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>KPWKM、Sistem ANAKで子どもの登録情報を10,452件確認</h3>
         <p class="daily-summary">KPWKMによると、子どもの安全確保を目的に開発された「Sistem ANAK」を通じ、子どもの登録情報が10,452件確認された。同システムには、一般利用者のアクティブユーザーが4,067人、子ども開発局（JPKK）のアクティブユーザーが1,169人記録されている。</p>
 
@@ -249,10 +219,6 @@
 
 
       <article class="daily-item" id="article-12">
-        <div class="daily-item-head">
-          <span class="item-number">12</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>首都の露天商1万1072人が事業の恩恵、ハンナ氏</h3>
         <p class="daily-summary">ハンナ氏によると、首都の露天商1万1072人が「Program Lestari Niaga」の恩恵を受けた。この取り組みは既存の屋台の改修にとどまらず、路上の小規模商人も含め、より清潔で安全かつ秩序ある商業環境をつくることを目指している。</p>
 
@@ -263,10 +229,6 @@
             </section>
             <section class="statement-group" aria-labelledby="statement-heading"><div class="statement-heading"><h2 id="statement-heading">政治・行政の発言</h2><span>7件</span></div><details class="statement-story"><summary><span>ザヒド氏、MARAにUiTMビジネスクラブとの戦略連携を要請</span></summary>
       <article class="daily-item" id="article-3">
-        <div class="daily-item-head">
-          <span class="item-number">3</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>ザヒド氏、MARAにUiTMビジネスクラブとの戦略連携を要請</h3>
         <p class="daily-summary">アフマド・ザヒド氏は、MARAに対し、UiTMビジネスクラブとの戦略的な連携を求めた。メンター・メンティー制度を通じた協力は、ビジネスネットワークを実際の機会につなげ、卒業生の事業をさらに成長させるために重要だとしている。</p>
 
@@ -274,10 +236,6 @@
       </article>
     </details><details class="statement-story"><summary><span>教育省、寮監補助員やカウンセリング教員の増員を検討</span></summary>
       <article class="daily-item" id="article-4">
-        <div class="daily-item-head">
-          <span class="item-number">4</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>教育省、寮監補助員やカウンセリング教員の増員を検討</h3>
         <p class="daily-summary">教育省（KPM）は、寮監補助員と指導・カウンセリング担当教員を増員する必要性を検討しています。ファドリナ氏は、保護者が子どもに全寮制学校（SBP）へ進学してほしいと願う際には、子ども自身の能力や精神面での準備状況も考慮すべきだと述べました。</p>
 
@@ -285,10 +243,6 @@
       </article>
     </details><details class="statement-story"><summary><span>アダム・アドリ氏、必要に応じた支援が小規模事業者や学生の負担軽減に効果</span></summary>
       <article class="daily-item" id="article-5">
-        <div class="daily-item-head">
-          <span class="item-number">5</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>アダム・アドリ氏、必要に応じた支援が小規模事業者や学生の負担軽減に効果</h3>
         <p class="daily-summary">アダム・アドリ氏は、必要に応じた支援が小規模事業者や学生に効果をもたらし、負担を軽減すると述べた。こうした支援は金銭的な給付に限らず、適切な機器も含むことから、負担する費用の軽減につながっているとみられる。</p>
 
@@ -296,10 +250,6 @@
       </article>
     </details><details class="statement-more"><summary>関連ニュースをさらに読む 4件</summary><details class="statement-story"><summary><span>習近平氏、中国はマレーシアとの一層緊密な協力に前向き</span></summary>
       <article class="daily-item" id="article-6">
-        <div class="daily-item-head">
-          <span class="item-number">6</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>習近平氏、中国はマレーシアとの一層緊密な協力に前向き</h3>
         <p class="daily-summary">習近平氏は、中国とマレーシアがハイレベルの戦略的な意思疎通を維持し、互いの国家主権、安全保障、発展上の利益を守るために相互に支援すべきだと述べました。中国はマレーシアとの協力をさらに緊密にする用意があるとしています。</p>
 
@@ -307,10 +257,6 @@
       </article>
     </details><details class="statement-story"><summary><span>パハン州スルタン、学業優秀でも道徳を損なわないよう卒業生に訴え</span></summary>
       <article class="daily-item" id="article-8">
-        <div class="daily-item-head">
-          <span class="item-number">8</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3><a class="place-link" data-place-key="pahang" href="https://www.openstreetmap.org/?mlat=3.8&amp;mlon=103.2#map=8/3.8/103.2" title="パハン州の概略位置を地図で見る">パハン州</a>スルタン、学業優秀でも道徳を損なわないよう卒業生に訴え</h3>
         <p class="daily-summary"><a class="place-link" data-place-key="pahang" href="https://www.openstreetmap.org/?mlat=3.8&amp;mlon=103.2#map=8/3.8/103.2" title="パハン州の概略位置を地図で見る">パハン州</a>のスルタンは、卒業生に対し、学業で優秀な一方で道徳を損なうことのないよう呼びかけた。知識は国づくりや社会の団結に生かすべきであり、団結を損ない、敵意をあおるために使うべきではないと述べた。</p>
 
@@ -318,10 +264,6 @@
       </article>
     </details><details class="statement-story"><summary><span>パハン州スルタン、自由を得ても思い上がらないよう呼びかけ</span></summary>
       <article class="daily-item" id="article-13">
-        <div class="daily-item-head">
-          <span class="item-number">13</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3><a class="place-link" data-place-key="pahang" href="https://www.openstreetmap.org/?mlat=3.8&amp;mlon=103.2#map=8/3.8/103.2" title="パハン州の概略位置を地図で見る">パハン州</a>スルタン、自由を得ても思い上がらないよう呼びかけ</h3>
         <p class="daily-summary"><a class="place-link" data-place-key="pahang" href="https://www.openstreetmap.org/?mlat=3.8&amp;mlon=103.2#map=8/3.8/103.2" title="パハン州の概略位置を地図で見る">パハン州</a>スルタンは、自由を与えられた後に思い上がることのないよう呼びかけた。2026年11月21日の世代は、先人たちの闘争、知恵、協調によって築かれた国の平和、独立、安定を大切にすべきだと述べた。</p>
 
@@ -329,10 +271,6 @@
       </article>
     </details><details class="statement-story"><summary><span>ファーミ氏、テレビ業界関係者の貢献に謝意</span></summary>
       <article class="daily-item" id="article-14">
-        <div class="daily-item-head">
-          <span class="item-number">14</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>ファーミ氏、テレビ業界関係者の貢献に謝意</h3>
         <p class="daily-summary">ファーミ氏は、テレビ業界関係者の貢献を評価した。また、テレビは国内の多民族社会で団結の精神を育む重要なメディアでもあると述べた。</p>
 

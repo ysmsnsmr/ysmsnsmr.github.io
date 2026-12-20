@@ -35,7 +35,7 @@
       --target-min: 44px;
       --shadow: 0 12px 28px rgba(27, 36, 32, 0.07);
     }
-    .related-group { margin: 12px 0 20px; border-bottom: 1px solid var(--line); }
+    .related-group { margin: 12px 0 20px; }
     .related-group > summary { cursor: pointer; min-height: 44px; padding: 12px 0; font-weight: 700; overflow-wrap: anywhere; }
     .related-group > summary span { color: var(--muted); font-size: .85rem; font-weight: 400; }
     .related-group > summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
@@ -62,14 +62,12 @@
     .subhead { max-width: 650px; margin-bottom: 0; color: var(--muted); }
     .category-nav { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
     .category-nav a { border: 1px solid var(--line); border-radius: var(--radius-pill); background: var(--panel); padding: 6px 11px; color: var(--accent-strong); font-size: .9rem; font-weight: 700; text-decoration: none; }
-    .daily-category + .daily-category { margin-top: 32px; }
-    .daily-category-head { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; border-bottom: 2px solid var(--accent-soft); padding-bottom: 9px; }
+    section + :is(.daily-category, .disaster-group, .statement-group, .source-only, section[aria-labelledby="related-heading"]) { margin-top: 32px; }
+    :is(.daily-category-head, .disaster-heading, .statement-heading, #related-heading) { border-bottom: 1px solid var(--line); padding-bottom: 9px; }
+    .daily-category-head { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
     .daily-category-head span { color: var(--muted); font-size: .9rem; }
     .daily-item-list { display: grid; gap: 12px; margin-top: 12px; }
     .daily-item { border: 1px solid var(--line); border-radius: var(--radius-card); background: var(--panel); padding: 18px; box-shadow: var(--shadow); }
-    .daily-item-head { display: flex; gap: 8px; align-items: center; margin-bottom: 10px; }
-    .item-number { display: inline-grid; width: 1.6rem; height: 1.6rem; place-items: center; border-radius: 50%; background: var(--accent-soft); color: var(--accent-strong); font-size: .8rem; font-weight: 700; }
-    .item-category { margin: 0; color: var(--accent-strong); font-size: .85rem; font-weight: 700; }
     .daily-summary { margin: 16px 0 0; overflow-wrap: anywhere; }
     .place-link { text-decoration-style: dotted; text-underline-offset: .17em; }
     .term-trigger { display: inline; border: 0; padding: 0; background: none; color: inherit; font: inherit; cursor: pointer; text-decoration: underline; text-decoration-style: dashed; text-decoration-color: #a26236; text-underline-offset: .18em; }
@@ -94,9 +92,8 @@
     .item-asof { margin: 10px 0 0; color: var(--muted); font-size: .8rem; }
     .source-link, .source-note { display: block; margin: 16px 0 0; font-size: .88rem; overflow-wrap: anywhere; }
     .source-note { color: var(--muted); }
-    .source-only { margin-top: 32px; }
-    .source-only-list { width: 100%; max-width: 100%; margin: 12px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
-    .source-only-list li { display: block; width: 100%; min-width: 0; max-width: 100%; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: .88rem; overflow-wrap: anywhere; }
+    .source-only-list { width: 100%; max-width: 100%; margin: 12px 0 0; padding: 0; list-style: none; }
+    .source-only-list li { display: block; width: 100%; min-width: 0; max-width: 100%; padding: 12px 0; font-size: .88rem; overflow-wrap: anywhere; }
     .source-only-title { display: block; width: 100%; min-width: 0; max-width: 100%; color: var(--ink); white-space: normal; overflow-wrap: anywhere; word-break: break-all; }
     .source-only-meta { color: var(--muted); font-size: .82rem; }
     .muted { color: var(--muted); }
@@ -123,7 +120,7 @@
       <p class="subhead">2026年10月7日 07:17 MYT 時点のまとめ。期限付きの警報・運行案内は掲載時点の記録です。現在の発表は出典で確認してください。</p>
     </header>
     <nav class="category-nav" aria-label="カテゴリへ移動">
-      <a href="#category-1">暮らしに関わる更新 13件</a><a href="#category-2">社会・経済の動き 6件</a>
+      <a href="#category-1">暮らし 13件</a><a href="#category-2">社会・経済 6件</a>
     </nav>
 
     <section class="location-map" id="news-map" aria-labelledby="map-heading">
@@ -142,16 +139,12 @@
 
             <section class="daily-category" aria-labelledby="category-1">
               <div class="daily-category-head">
-                <h2 id="category-1">暮らしに関わる更新</h2>
+                <h2 id="category-1">暮らし</h2>
                 <span>13件</span>
               </div>
               <div class="daily-item-list">
 
       <article class="daily-item" id="article-1">
-        <div class="daily-item-head">
-          <span class="item-number">1</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>ジャレブで33地区が6時時点で不健康IPU、バトゥ・パハットが最高195</h3>
         <p class="daily-summary">マレーシア全土でジャレブが続き、今朝6時までに33地区で不健康なIPUが記録され、バトゥ・パハットが最高値195を示しました。 バトゥ・パハットが記録したIPU195は、今回の測定で最も高い数値です。</p>
 
@@ -160,10 +153,6 @@
 
 
       <article class="daily-item" id="article-2">
-        <div class="daily-item-head">
-          <span class="item-number">2</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>バトゥ・パハットの学校・幼稚園・保育園がスモッグで閉鎖</h3>
         <p class="daily-summary">バトゥ・パハットの学校、幼稚園、保育園がスモッグの影響で閉鎖されました。再開の判断は、空気質の変化と当局の公式指示に従って行われます。 再開に関する決定は、空気質の状況と当局の指示に左右されます。</p>
 
@@ -172,10 +161,6 @@
 
 
       <article class="daily-item" id="article-3">
-        <div class="daily-item-head">
-          <span class="item-number">3</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>JKM、北東モンスーンに備え約1万箇所の仮設移転センターを即時稼働可能に</h3>
         <p class="daily-summary">社会福祉局（JKM）は、北東モンスーン（MTL）に備えて、全国でほぼ1万箇所の仮設移転センター（PPS）を必要に応じて即時に稼働できるよう準備していると発表した。 全国で約1万の仮設移転センターが必要時に活用できる体制を整えている。</p>
 
@@ -184,10 +169,6 @@
 
 
       <article class="daily-item" id="article-4">
-        <div class="daily-item-head">
-          <span class="item-number">4</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>Perkeso、給付請求処理期間を平均5.3日から2.7日に短縮</h3>
         <p class="daily-summary">副人事相のカイルル・フィルダウス相が、雇用災害・自営業・主婦向け社会保障制度の給付請求処理期間を、2024年平均5.3日から2025年は平均2.7日に短縮したと発表しました。 2025年から3制度すべてで処理期間が平均2.7日となった 苦情の初期対応は2024年の3日から2025年は1日に短縮された</p>
 
@@ -196,10 +177,6 @@
 
 
       <article class="daily-item" id="article-5">
-        <div class="daily-item-head">
-          <span class="item-number">5</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>JPJ eBidでDFT・QEAナンバープレートが入札開始</h3>
         <p class="daily-summary">JPJは、オンラインオークションプラットフォーム「JPJ eBid」で次のナンバープレートシリーズ「DFT」と「QEA」の入札を開始すると発表しました。DFTは現在<a class="place-link" data-place-key="kelantan" href="https://www.openstreetmap.org/?mlat=5.4&amp;mlon=102.0#map=8/5.4/102.0" title="ケランタン州の概略位置を地図で見る">ケランタン州</a>で使用されている最新の走行番号シリーズです。 DFTは<a class="place-link" data-place-key="kelantan" href="https://www.openstreetmap.org/?mlat=5.4&amp;mlon=102.0#map=8/5.4/102.0" title="ケランタン州の概略位置を地図で見る">ケランタン州</a>の最新走行番号シリーズです。 入札はJPJ eBidのオンラインシステムを通じて行われます。</p>
 
@@ -208,10 +185,6 @@
 
 
       <article class="daily-item" id="article-6">
-        <div class="daily-item-head">
-          <span class="item-number">6</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>モンスーン移行が10月9日開始、雷雨や土砂災害に注意を呼びかけ</h3>
         <p class="daily-summary">マレーシア気象局は、10月9日から10月下旬までモンスーン移行期が始まり、弱い風が多方向から吹くことで雷雨や強風が発生しやすくなると警告しました。この期間は午後から夕方にかけて激しい雨や落雷が起こりやすく、急な増水や土砂災害、倒木のリスクがあるとしています。 急な増水や倒木などの被害が予想されるため、気象情報の確認と警戒が推奨されます。</p>
 
@@ -220,10 +193,6 @@
 
 
       <article class="daily-item" id="article-7">
-        <div class="daily-item-head">
-          <span class="item-number">7</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3><a class="place-link" data-place-key="labuan" href="https://www.openstreetmap.org/?mlat=5.28&amp;mlon=115.24#map=11/5.28/115.24" title="ラブアンの概略位置を地図で見る">ラブアン</a>で水供給停止が3日目に、飲食店営業停止へ</h3>
         <p class="daily-summary"><a class="place-link" data-place-key="labuan" href="https://www.openstreetmap.org/?mlat=5.28&amp;mlon=115.24#map=11/5.28/115.24" title="ラブアンの概略位置を地図で見る">ラブアン</a>の20以上の村や住宅地区で、3日連続の水供給停止が続き、数千世帯が影響を受けています。特に飲食店は清潔な水が確保できず、調理や洗い物ができないため営業を一時停止せざるを得ない状況です。 水供給停止は10月4日から続き、現在も復旧時期は不明です。</p>
 
@@ -232,10 +201,6 @@
 
 
       <article class="daily-item" id="article-8">
-        <div class="daily-item-head">
-          <span class="item-number">8</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3><a class="place-link" data-place-key="putrajaya" href="https://www.openstreetmap.org/?mlat=2.93&amp;mlon=101.68#map=11/2.93/101.68" title="プトラジャヤの概略位置を地図で見る">プトラジャヤ</a>で自律走行電気バスが今週開始、乗車料金は1リンギット</h3>
         <p class="daily-summary"><a class="place-link" data-place-key="putrajaya" href="https://www.openstreetmap.org/?mlat=2.93&amp;mlon=101.68#map=11/2.93/101.68" title="プトラジャヤの概略位置を地図で見る">プトラジャヤ</a>のNadiputra公共バスに、Handal IndahとeMooVitが共同で運営する自律走行電気バスが10月7日からRoute P113で運行を開始します。6つの停留所を結び、乗車料金は1リンギットです。サービスは18か月の契約で、総額RM779,770が投入されていますが、恒久的な運行かは現時点で未確定です。 Route P113はMRT<a class="place-link" data-place-key="putrajaya" href="https://www.openstreetmap.org/?mlat=2.93&amp;mlon=101.68#map=11/2.93/101.68" title="プトラジャヤの概略位置を地図で見る">プトラジャヤ</a>センターとダタラン・ゲミランを結びます。 運賃は1リンギットで、バスは6つの停留所を経由します。</p>
 
@@ -244,10 +209,6 @@
 
 
       <article class="daily-item" id="article-9">
-        <div class="daily-item-head">
-          <span class="item-number">9</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>2027年4月からマレーシア全土で約9,500棟が消防安全管理者を任命 必須に</h3>
         <p class="daily-summary">消防署長のノル・ヒシャム氏によると、2027年4月1日から消防法に指定された9,451棟の建物所有者は、消防安全管理者（FSM）と消防安全担当官（FSO）を任命し、消防安全組織を設置する必要がある。 既存の消防証明書の有効期限や検査スケジュールに応じ、所有者には6〜18か月の準備期間が与えられると説明された。</p>
 
@@ -256,10 +217,6 @@
 
 
       <article class="daily-item" id="article-10">
-        <div class="daily-item-head">
-          <span class="item-number">10</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>Jaya Grocer、Instagramハッキングで偽の周年プロモ投稿に注意喚起</h3>
         <p class="daily-summary">Jaya Grocerは、同社のInstagramアカウントがハッキングされ、金の延べ棒やiPhoneなどの賞品を謳う偽の「Anniversary Promo」投稿がTelegramのリンクへ誘導していることを警告した。公式Facebookページで「当社はこれらのプロモーションを実施していない」と明言し、リンククリックや支払い、Telegramへの連絡を控えるよう呼びかけている。既に応答した利用者は速やかに銀行へ連絡し、警察に届け出るよう案内している。 偽投稿は金の延べ棒やiPhoneなどの賞品を謳い、Telegramアカウントへ誘導している点</p>
 
@@ -268,10 +225,6 @@
 
 
       <article class="daily-item" id="article-11">
-        <div class="daily-item-head">
-          <span class="item-number">11</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>MetMalaysiaが6州で午後4時まで雷雨・大雨・強風警報を発令</h3>
         <p class="daily-summary">マレーシア気象局は本日、ペリス、ケダ、ペナン、ペラック、サラワク、サバの6州で、午後4時まで雷雨・大雨・強風の警報を出しました。対象地域はケダのランカウィやクバン・パス、ペナン全域、サラワクのムラやミリ、サバのタナンやコタ・キナバルなどです。 警報は午後4時まで有効です。 対象地域では短時間の激しい雨や突風が予想されています。</p>
 
@@ -280,10 +233,6 @@
 
 
       <article class="daily-item" id="article-12">
-        <div class="daily-item-head">
-          <span class="item-number">12</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>東海岸鉄道リンク（ECRL）の運賃、今月発表へ 11月からチケット販売開始</h3>
         <p class="daily-summary">マレーシア鉄道リンク（MRL）は、今月中に東海岸鉄道リンク（ECRL）の運賃を発表し、11月からチケット販売を開始する予定だと発表した。MRLのダルウィスCEOは、運賃は航空運賃より低く、バス運賃よりやや高い「動的で手頃な」価格になると述べ、交通省が運賃を決定すると見込んでいる。また、商業運転は2026年12月中旬を目指し、第一フェーズ（クアラバル‑ゴンバック区間）は9月時点で98.16％完成している。 第一フェーズはクアラバルからゴンバックまで98.16％完成している ECRL検査列車が519kmを3時間19分で走行、最高時速160km/hを記録</p>
 
@@ -292,10 +241,6 @@
 
 
       <article class="daily-item" id="article-13">
-        <div class="daily-item-head">
-          <span class="item-number">13</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>KLIA発 高リスク行きは全員身体検査と荷物100％チェック</h3>
         <p class="daily-summary"><a class="place-link" data-place-key="kuala-lumpur" href="https://www.openstreetmap.org/?mlat=3.14&amp;mlon=101.69#map=11/3.14/101.69" title="クアラルンプールの概略位置を地図で見る">クアラルンプール</a>国際空港（KLIA）から高リスクと判断された国へ出発する乗客は、サイフディン国防大臣が本日発表したとおり、全員対象の頭部から足元までの身体検査と荷物の100％検査が実施されます。この措置は、同大臣が議会で述べた17項目のリスクベース検査強化策の一環です。 対象となる主な行き先はインドネシアなど、密輸事件が頻発する国です。</p>
 
@@ -308,16 +253,12 @@
 
             <section class="daily-category" aria-labelledby="category-2">
               <div class="daily-category-head">
-                <h2 id="category-2">社会・経済の動き</h2>
+                <h2 id="category-2">社会・経済</h2>
                 <span>6件</span>
               </div>
               <div class="daily-item-list">
 
       <article class="daily-item" id="article-14">
-        <div class="daily-item-head">
-          <span class="item-number">14</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>予算逼迫のスハカム、政府からの公的資金強化を求める</h3>
         <p class="daily-summary">マレーシア人権委員会（スハカム）の委員長データック・スリ・モハマド・ヒシャムディン氏は、長年にわたり予算が逼迫していることが活動拡大や調査・公共エンゲージメントの実施を妨げていると指摘し、政府からの公的資金の増額を求めた。法令では政府に毎年の適正資金提供が義務付けられているが、同時に外国資金の受領は禁じられ、個人や団体からの無条件寄付のみが認められている。 同法は政府に毎年の適正資金提供を義務付けている</p>
 
@@ -326,10 +267,6 @@
 
 
       <article class="daily-item" id="article-15">
-        <div class="daily-item-head">
-          <span class="item-number">15</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>KPN、国家調和委員会の設置計画を中止 機能重複と新組織コスト回避のため</h3>
         <p class="daily-summary">KPNは、国家調和委員会（Suruhanjaya Keharmonian Negara）の設置を進めないことを発表した。新たな機関の設置に伴う機能の重複やコスト増を防ぐためという。 設置を中止することで、機能重複と新組織の設立費用を回避できると説明された。</p>
 
@@ -338,10 +275,6 @@
 
 
       <article class="daily-item" id="article-16">
-        <div class="daily-item-head">
-          <span class="item-number">16</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>マレーシア、海外在住国民の帰国と専門貢献を歓迎―政府が支援策を拡充</h3>
         <p class="daily-summary">マレーシア政府は、海外にいるマレーシア人の帰国と専門知識の提供を歓迎し、TalentCorpが運営する「専門家帰国プログラム（REP）」や、400,000件以上の求人情報を掲載するMYFutureJobsポータルなど、帰国を円滑にする各種イニシアティブを用意していると発表した。 REPは専門家のマレーシア復帰を支援し、MYFutureJobsは多様な職業機会を提供する。</p>
 
@@ -350,10 +283,6 @@
 
 
       <article class="daily-item" id="article-17">
-        <div class="daily-item-head">
-          <span class="item-number">17</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>農業・商品委員会、油ヤシ産業の技術導入を加速するよう呼びかけ</h3>
         <p class="daily-summary">農業・商品委員会（KPK）は、油ヤシ産業の事業者に対し、生産性や運用効率、付加価値製品の生産拡大を図るため、技術導入を早めるよう要請した。 KPKは技術活用が生産性向上と高付加価値製品の創出に重要と指摘した。</p>
 
@@ -362,10 +291,6 @@
 
 
       <article class="daily-item" id="article-18">
-        <div class="daily-item-head">
-          <span class="item-number">18</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>金融犯罪：AIは人間の判断を補強、代替せず - 専門家</h3>
         <p class="daily-summary">専門家は、金融犯罪対策においてAIは人間の判断を補強する役割であり、代替するものではないと指摘した。産業がAIを効果的に活用できるのは、専門的なスキル不足が制約になると述べている。 産業界のAI活用は、特化したスキルの不足が障壁となっている。</p>
 
@@ -374,10 +299,6 @@
 
 
       <article class="daily-item" id="article-19">
-        <div class="daily-item-head">
-          <span class="item-number">19</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>AIを理由にSTEMを避けるべきでなく、新たな機会を創出 – チャン氏</h3>
         <p class="daily-summary">チャン氏は、マレーシアの若者が人工知能（AI）が仕事を奪うことを懸念してSTEM（科学・技術・工学・数学）分野から離れるべきではないと指摘し、むしろAIを新たなキャリア機会や熟練労働力の価値向上の触媒と捉えるべきだと述べました。 AIは既存の職を奪うのではなく、STEM分野での新たな雇用創出やスキル向上を促すとされています。</p>
 

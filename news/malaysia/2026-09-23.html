@@ -35,7 +35,7 @@
       --target-min: 44px;
       --shadow: 0 12px 28px rgba(27, 36, 32, 0.07);
     }
-    .related-group { margin: 12px 0 20px; border-bottom: 1px solid var(--line); }
+    .related-group { margin: 12px 0 20px; }
     .related-group > summary { cursor: pointer; min-height: 44px; padding: 12px 0; font-weight: 700; overflow-wrap: anywhere; }
     .related-group > summary span { color: var(--muted); font-size: .85rem; font-weight: 400; }
     .related-group > summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
@@ -62,14 +62,12 @@
     .subhead { max-width: 650px; margin-bottom: 0; color: var(--muted); }
     .category-nav { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
     .category-nav a { border: 1px solid var(--line); border-radius: var(--radius-pill); background: var(--panel); padding: 6px 11px; color: var(--accent-strong); font-size: .9rem; font-weight: 700; text-decoration: none; }
-    .daily-category + .daily-category { margin-top: 32px; }
-    .daily-category-head { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; border-bottom: 2px solid var(--accent-soft); padding-bottom: 9px; }
+    section + :is(.daily-category, .disaster-group, .statement-group, .source-only, section[aria-labelledby="related-heading"]) { margin-top: 32px; }
+    :is(.daily-category-head, .disaster-heading, .statement-heading, #related-heading) { border-bottom: 1px solid var(--line); padding-bottom: 9px; }
+    .daily-category-head { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
     .daily-category-head span { color: var(--muted); font-size: .9rem; }
     .daily-item-list { display: grid; gap: 12px; margin-top: 12px; }
     .daily-item { border: 1px solid var(--line); border-radius: var(--radius-card); background: var(--panel); padding: 18px; box-shadow: var(--shadow); }
-    .daily-item-head { display: flex; gap: 8px; align-items: center; margin-bottom: 10px; }
-    .item-number { display: inline-grid; width: 1.6rem; height: 1.6rem; place-items: center; border-radius: 50%; background: var(--accent-soft); color: var(--accent-strong); font-size: .8rem; font-weight: 700; }
-    .item-category { margin: 0; color: var(--accent-strong); font-size: .85rem; font-weight: 700; }
     .daily-summary { margin: 16px 0 0; overflow-wrap: anywhere; }
     .place-link { text-decoration-style: dotted; text-underline-offset: .17em; }
     .term-trigger { display: inline; border: 0; padding: 0; background: none; color: inherit; font: inherit; cursor: pointer; text-decoration: underline; text-decoration-style: dashed; text-decoration-color: #a26236; text-underline-offset: .18em; }
@@ -94,9 +92,8 @@
     .item-asof { margin: 10px 0 0; color: var(--muted); font-size: .8rem; }
     .source-link, .source-note { display: block; margin: 16px 0 0; font-size: .88rem; overflow-wrap: anywhere; }
     .source-note { color: var(--muted); }
-    .source-only { margin-top: 32px; }
-    .source-only-list { width: 100%; max-width: 100%; margin: 12px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
-    .source-only-list li { display: block; width: 100%; min-width: 0; max-width: 100%; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: .88rem; overflow-wrap: anywhere; }
+    .source-only-list { width: 100%; max-width: 100%; margin: 12px 0 0; padding: 0; list-style: none; }
+    .source-only-list li { display: block; width: 100%; min-width: 0; max-width: 100%; padding: 12px 0; font-size: .88rem; overflow-wrap: anywhere; }
     .source-only-title { display: block; width: 100%; min-width: 0; max-width: 100%; color: var(--ink); white-space: normal; overflow-wrap: anywhere; word-break: break-all; }
     .source-only-meta { color: var(--muted); font-size: .82rem; }
     .muted { color: var(--muted); }
@@ -123,7 +120,7 @@
       <p class="subhead">更新時刻は記録されていません。期限付きの警報・運行案内は掲載時点の記録です。現在の発表は出典で確認してください。</p>
     </header>
     <nav class="category-nav" aria-label="カテゴリへ移動">
-      <a href="#category-1">暮らしに関わる更新 9件</a><a href="#category-2">社会・経済の動き 5件</a>
+      <a href="#category-1">暮らし 9件</a><a href="#category-2">社会・経済 5件</a>
     </nav>
 
     <section class="location-map" id="news-map" aria-labelledby="map-heading">
@@ -149,16 +146,12 @@
 
             <section class="daily-category" aria-labelledby="category-1">
               <div class="daily-category-head">
-                <h2 id="category-1">暮らしに関わる更新</h2>
+                <h2 id="category-1">暮らし</h2>
                 <span>9件</span>
               </div>
               <div class="daily-item-list">
 
       <article class="daily-item" id="article-1">
-        <div class="daily-item-head">
-          <span class="item-number">1</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>サラワクのカノウィットとルボク・アンツで非常に不健康なAPIが記録</h3>
         <p class="daily-summary">カノウィットとルボク・アンツで今朝、非常に不健康な大気汚染指数（API）が観測され、カノウィットは244でサラワク最高、ルボク・アンツは205を示しました。自然資源環境委員会（NREB）のデータによると、これら2地点が州内で唯一『非常に不健康』カテゴリーに該当し、他の地域は『不健康』かそれ以下の水準です。 スリアマンは『不健康』最高値の181を記録し、<a class="place-link" data-place-key="kuching" href="https://www.openstreetmap.org/?mlat=1.55&amp;mlon=110.35#map=11/1.55/110.35" title="クチンの概略位置を地図で見る">クチン</a>は174、シブは173と続きました。</p>
 
@@ -167,10 +160,6 @@
 
 
       <article class="daily-item" id="article-2">
-        <div class="daily-item-head">
-          <span class="item-number">2</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3><a class="place-link" data-place-key="kuala-lumpur" href="https://www.openstreetmap.org/?mlat=3.14&amp;mlon=101.69#map=11/3.14/101.69" title="クアラルンプールの概略位置を地図で見る">クアラルンプール</a>・チェラスのアパートで土砂崩れ、住民は避難指示 地下水漏れが原因か</h3>
         <p class="daily-summary"><a class="place-link" data-place-key="kuala-lumpur" href="https://www.openstreetmap.org/?mlat=3.14&amp;mlon=101.69#map=11/3.14/101.69" title="クアラルンプールの概略位置を地図で見る">クアラルンプール</a>・チェラスのバンダール・ダマイ・パーダナ地区にあるアパートで土砂崩れが発生し、住民に避難が指示された。原因は地下水漏れが疑われている。 地下水漏れが原因とみられる</p>
 
@@ -179,10 +168,6 @@
 
 
       <article class="daily-item" id="article-3">
-        <div class="daily-item-head">
-          <span class="item-number">3</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>Jerebuで13地区が7時時点で不健康なIPUを記録</h3>
         <p class="daily-summary">Jerebuでは今朝7時までに13地区でIPUが不健康レベルと測定されました。最高値はSri Amanが182で、続いて<a class="place-link" data-place-key="serian" href="https://www.openstreetmap.org/?mlat=1.17&amp;mlon=110.57#map=11/1.17/110.57" title="セリアンの概略位置を地図で見る">Serian</a>が177、Sibuが174、<a class="place-link" data-place-key="kuching" href="https://www.openstreetmap.org/?mlat=1.55&amp;mlon=110.35#map=11/1.55/110.35" title="クチンの概略位置を地図で見る">Kuching</a>が173、Sarikeiが169でした。 Sri Amanが182と最高のIPU値を記録し、他の主要地区も170前後の数値となっています。</p>
 
@@ -191,10 +176,6 @@
 
 
       <article class="daily-item" id="article-4">
-        <div class="daily-item-head">
-          <span class="item-number">4</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>PR1MAとANSARAが住宅所有機会拡大の協力を開始</h3>
         <p class="daily-summary">PR1MAとANSARA Malaysiaが提携し、住宅所有の機会を広げる取り組みを開始しました。提携により、先行する200名のANSARA会員またはその家族に、追加で5,000リンギットの割引が提供されます。 先行200名のANSARA会員と家族が対象の5,000リンギット割引が主な特典です。</p>
 
@@ -203,10 +184,6 @@
 
 
       <article class="daily-item" id="article-5">
-        <div class="daily-item-head">
-          <span class="item-number">5</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>チェラスで土砂崩れ後、住民に退去指示</h3>
         <p class="daily-summary">チェラスのバンダル・ダマイ・パーダナにあるアパート住民が、近隣で発生した土砂崩れを受け、今夜退去するよう指示されました。土砂崩れは地下水漏れが原因とみられています。 住民はバンダル・ダマイ・パーダナのブロックに住んでおり、土砂崩れは住宅近くで起きました。</p>
 
@@ -215,10 +192,6 @@
 
 
       <article class="daily-item" id="article-6">
-        <div class="daily-item-head">
-          <span class="item-number">6</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>バトゥ・パハット沖でマグニチュード4.4の地震、4州と首都圏で揺れを感知</h3>
         <p class="daily-summary">午後4時55分頃、<a class="place-link" data-place-key="johor" href="https://www.openstreetmap.org/?mlat=2.0&amp;mlon=103.5#map=8/2.0/103.5" title="ジョホール州の概略位置を地図で見る">ジョホール州</a>バトゥ・パハット沖でマグニチュード4.4の地震が発生し、同日午後にマラヤ半島の4州と<a class="place-link" data-place-key="putrajaya" href="https://www.openstreetmap.org/?mlat=2.93&amp;mlon=101.68#map=11/2.93/101.68" title="プトラジャヤの概略位置を地図で見る">プトラジャヤ</a>、<a class="place-link" data-place-key="kuala-lumpur" href="https://www.openstreetmap.org/?mlat=3.14&amp;mlon=101.69#map=11/3.14/101.69" title="クアラルンプールの概略位置を地図で見る">クアラルンプール</a>でも揺れが感じられました。 地震は弱いものの、広範囲で揺れが伝わり、首都圏の住民にも影響を与えました。</p>
 
@@ -227,10 +200,6 @@
 
 
       <article class="daily-item" id="article-7">
-        <div class="daily-item-head">
-          <span class="item-number">7</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>クアラカンサールで2026年LTdL開催に伴い複数道路を9月29日一時閉鎖</h3>
         <p class="daily-summary">9月29日、クアラカンサール地区の複数道路が、2026年レ・ツアー・デ・ランカウィ（LTdL）レースのゴールに向けた通行確保のため、段階的に一時的に閉鎖されます。 閉鎖はレース当日の交通整理を目的として、暫定的かつ段階的に実施されます。</p>
 
@@ -239,10 +208,6 @@
 
 
       <article class="daily-item" id="article-8">
-        <div class="daily-item-head">
-          <span class="item-number">8</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>モントキアラに40mの新道路、ソラリス‑セガムット間の近道が開通</h3>
         <p class="daily-summary"><a class="place-link" data-place-key="kuala-lumpur" href="https://www.openstreetmap.org/?mlat=3.14&amp;mlon=101.69#map=11/3.14/101.69" title="クアラルンプールの概略位置を地図で見る">クアラルンプール</a>のモントキアラで、全長約40メートルの新道路が開通し、ソラリス地区とセガムット地区を直接結ぶ近道ができました。 新道路は全長約40メートルで、モントキアラ内に位置しています。</p>
 
@@ -251,10 +216,6 @@
 
 
       <article class="daily-item" id="article-9">
-        <div class="daily-item-head">
-          <span class="item-number">9</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>バトゥ・パハット沖でマグニチュード4.4の地震、陸上でも揺れを感知</h3>
         <p class="daily-summary">2026年9月22日午後4時55分、バトゥ・パハット沖でマグニチュード4.4の地震が検知され、同地域の陸上でも揺れが感じられました。 地震は同日の午後4時55分に発生し、沿岸部で観測されました。</p>
 
@@ -267,16 +228,12 @@
 
             <section class="daily-category" aria-labelledby="category-2">
               <div class="daily-category-head">
-                <h2 id="category-2">社会・経済の動き</h2>
+                <h2 id="category-2">社会・経済</h2>
                 <span>5件</span>
               </div>
               <div class="daily-item-list">
 
       <article class="daily-item" id="article-10">
-        <div class="daily-item-head">
-          <span class="item-number">10</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3><a class="place-link" data-place-key="sabah" href="https://www.openstreetmap.org/?mlat=5.6&amp;mlon=116.5#map=7/5.6/116.5" title="サバ州の概略位置を地図で見る">サバ州</a>病院元院長、性的嫌がらせ訴えで謝罪と1万リンギット支払い命令</h3>
         <p class="daily-summary"><a class="place-link" data-place-key="sabah" href="https://www.openstreetmap.org/?mlat=5.6&amp;mlon=116.5#map=7/5.6/116.5" title="サバ州の概略位置を地図で見る">サバ州</a>の病院元院長が、性的嫌がらせの訴えに対し、反性的嫌がらせ審判会から謝罪と10,000リンギットの支払いを命じられました。 審判会は性的嫌がらせ防止を目的とした機関です</p>
 
@@ -285,10 +242,6 @@
 
 
       <article class="daily-item" id="article-11">
-        <div class="daily-item-head">
-          <span class="item-number">11</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>ハジジ首相、<a class="place-link" data-place-key="sabah" href="https://www.openstreetmap.org/?mlat=5.6&amp;mlon=116.5#map=7/5.6/116.5" title="サバ州の概略位置を地図で見る">サバ州</a>がマレーシア・中国関係で重要な橋渡しに期待</h3>
         <p class="daily-summary"><a class="place-link" data-place-key="sabah" href="https://www.openstreetmap.org/?mlat=5.6&amp;mlon=116.5#map=7/5.6/116.5" title="サバ州の概略位置を地図で見る">サバ州</a>首相ハジジ氏は、<a class="place-link" data-place-key="sabah" href="https://www.openstreetmap.org/?mlat=5.6&amp;mlon=116.5#map=7/5.6/116.5" title="サバ州の概略位置を地図で見る">サバ州</a>が戦略的な位置にあることから、マレーシアと中国の関係強化において重要な橋渡し役を果たす可能性があると述べた。 <a class="place-link" data-place-key="sabah" href="https://www.openstreetmap.org/?mlat=5.6&amp;mlon=116.5#map=7/5.6/116.5" title="サバ州の概略位置を地図で見る">サバ州</a>は地理的に中国との貿易・投資の拠点となり得ると指摘された。</p>
 
@@ -297,10 +250,6 @@
 
 
       <article class="daily-item" id="article-12">
-        <div class="daily-item-head">
-          <span class="item-number">12</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>原題・出典情報</h3>
         <p class="daily-summary">Anwar to meet 21 Chinese business leaders in Shanghai and Hangzhou as Malaysia courts fresh investment SHANGHAI, Sept 23 — Prime Minister Datuk Seri Anwar Ibrahim is scheduled to hold a roundtable business engagement...</p>
 
@@ -309,10 +258,6 @@
 
 
       <article class="daily-item" id="article-13">
-        <div class="daily-item-head">
-          <span class="item-number">13</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>原題・出典情報</h3>
         <p class="daily-summary"><a class="place-link" data-place-key="negeri-sembilan" href="https://www.openstreetmap.org/?mlat=2.8&amp;mlon=102.2#map=9/2.8/102.2" title="ヌグリ・スンビラン州の概略位置を地図で見る">Negeri Sembilan</a> exco overstepped its powers by suspending two top officials, says AGC KUALA LUMPUR, Sept 23 — The Attorney General’s Chambers (AGC) has stated that the <a class="place-link" data-place-key="negeri-sembilan" href="https://www.openstreetmap.org/?mlat=2.8&amp;mlon=102.2#map=9/2.8/102.2" title="ヌグリ・スンビラン州の概略位置を地図で見る">Negeri Sembilan</a> State Exec...</p>
 
@@ -321,10 +266,6 @@
 
 
       <article class="daily-item" id="article-14">
-        <div class="daily-item-head">
-          <span class="item-number">14</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>原題・出典情報</h3>
         <p class="daily-summary">Najib’s house arrest explained: 10 questions about pardons, prison powers and what happens next KUALA LUMPUR, Sept 23 — Malaysia does not have a specific house-arrest law. Yet the Prisons Department already has...</p>
 

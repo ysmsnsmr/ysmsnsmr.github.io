@@ -35,7 +35,7 @@
       --target-min: 44px;
       --shadow: 0 12px 28px rgba(27, 36, 32, 0.07);
     }
-    .related-group { margin: 12px 0 20px; border-bottom: 1px solid var(--line); }
+    .related-group { margin: 12px 0 20px; }
     .related-group > summary { cursor: pointer; min-height: 44px; padding: 12px 0; font-weight: 700; overflow-wrap: anywhere; }
     .related-group > summary span { color: var(--muted); font-size: .85rem; font-weight: 400; }
     .related-group > summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
@@ -62,14 +62,12 @@
     .subhead { max-width: 650px; margin-bottom: 0; color: var(--muted); }
     .category-nav { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
     .category-nav a { border: 1px solid var(--line); border-radius: var(--radius-pill); background: var(--panel); padding: 6px 11px; color: var(--accent-strong); font-size: .9rem; font-weight: 700; text-decoration: none; }
-    .daily-category + .daily-category { margin-top: 32px; }
-    .daily-category-head { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; border-bottom: 2px solid var(--accent-soft); padding-bottom: 9px; }
+    section + :is(.daily-category, .disaster-group, .statement-group, .source-only, section[aria-labelledby="related-heading"]) { margin-top: 32px; }
+    :is(.daily-category-head, .disaster-heading, .statement-heading, #related-heading) { border-bottom: 1px solid var(--line); padding-bottom: 9px; }
+    .daily-category-head { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
     .daily-category-head span { color: var(--muted); font-size: .9rem; }
     .daily-item-list { display: grid; gap: 12px; margin-top: 12px; }
     .daily-item { border: 1px solid var(--line); border-radius: var(--radius-card); background: var(--panel); padding: 18px; box-shadow: var(--shadow); }
-    .daily-item-head { display: flex; gap: 8px; align-items: center; margin-bottom: 10px; }
-    .item-number { display: inline-grid; width: 1.6rem; height: 1.6rem; place-items: center; border-radius: 50%; background: var(--accent-soft); color: var(--accent-strong); font-size: .8rem; font-weight: 700; }
-    .item-category { margin: 0; color: var(--accent-strong); font-size: .85rem; font-weight: 700; }
     .daily-summary { margin: 16px 0 0; overflow-wrap: anywhere; }
     .place-link { text-decoration-style: dotted; text-underline-offset: .17em; }
     .term-trigger { display: inline; border: 0; padding: 0; background: none; color: inherit; font: inherit; cursor: pointer; text-decoration: underline; text-decoration-style: dashed; text-decoration-color: #a26236; text-underline-offset: .18em; }
@@ -94,9 +92,8 @@
     .item-asof { margin: 10px 0 0; color: var(--muted); font-size: .8rem; }
     .source-link, .source-note { display: block; margin: 16px 0 0; font-size: .88rem; overflow-wrap: anywhere; }
     .source-note { color: var(--muted); }
-    .source-only { margin-top: 32px; }
-    .source-only-list { width: 100%; max-width: 100%; margin: 12px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
-    .source-only-list li { display: block; width: 100%; min-width: 0; max-width: 100%; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: .88rem; overflow-wrap: anywhere; }
+    .source-only-list { width: 100%; max-width: 100%; margin: 12px 0 0; padding: 0; list-style: none; }
+    .source-only-list li { display: block; width: 100%; min-width: 0; max-width: 100%; padding: 12px 0; font-size: .88rem; overflow-wrap: anywhere; }
     .source-only-title { display: block; width: 100%; min-width: 0; max-width: 100%; color: var(--ink); white-space: normal; overflow-wrap: anywhere; word-break: break-all; }
     .source-only-meta { color: var(--muted); font-size: .82rem; }
     .muted { color: var(--muted); }
@@ -123,7 +120,7 @@
       <p class="subhead">2026年10月20日 07:06 MYT 時点のまとめ。期限付きの警報・運行案内は掲載時点の記録です。現在の発表は出典で確認してください。</p>
     </header>
     <nav class="category-nav" aria-label="カテゴリへ移動">
-      <a href="#category-1">暮らしに関わる更新 9件</a><a href="#category-2">社会・経済の動き 7件</a>
+      <a href="#category-1">暮らし 9件</a><a href="#category-2">社会・経済 7件</a>
     </nav>
 
     <section class="location-map" id="news-map" aria-labelledby="map-heading">
@@ -151,16 +148,12 @@
 
             <section class="daily-category" aria-labelledby="category-1">
               <div class="daily-category-head">
-                <h2 id="category-1">暮らしに関わる更新</h2>
+                <h2 id="category-1">暮らし</h2>
                 <span>9件</span>
               </div>
               <div class="daily-item-list">
 
       <article class="daily-item" id="article-1">
-        <div class="daily-item-head">
-          <span class="item-number">1</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>Firefly、22日付けでスバン‑シンガポール間フライトを全復旧</h3>
         <p class="daily-summary">Fireflyは22日にスバン（スバン・バヤン）とシンガポール間のフライトを全て復旧した。乗客には連絡が取られ、マレーシア航空の代替便が提供される予定である。</p>
 
@@ -169,10 +162,6 @@
 
 
       <article class="daily-item" id="article-2">
-        <div class="daily-item-head">
-          <span class="item-number">2</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>政府、Jerebu対策のPTJK改善案を再検討 アンワル首相が発表</h3>
         <p class="daily-summary">マレーシア政府は、Jerebuによる大気質低下への影響を緩和するため、既存の対策計画を見直すことを決定したと、アンワル首相が発表した。具体的には、学校の閉鎖基準や、空気質が悪化した際の生徒の学習継続方法に関するガイドラインの改訂を含む、PTJK（Jerebu対策プログラム）の改善案を精査するという内容である。</p>
 
@@ -181,10 +170,6 @@
 
 
       <article class="daily-item" id="article-3">
-        <div class="daily-item-head">
-          <span class="item-number">3</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>Jerebu：Batu Mudaが最高IPU、午後7時時点で全国25地域が不健康</h3>
         <p class="daily-summary">マレーシア大気汚染指数管理システム（APIMS）のデータによると、Batu Mudaが最も高いIPUを記録しました。また、同日午後7時時点で全国25の地域が「不健康」カテゴリーに分類されており、前回の計測時の26地域から1地域減少しています。</p>
 
@@ -193,10 +178,6 @@
 
 
       <article class="daily-item" id="article-4">
-        <div class="daily-item-head">
-          <span class="item-number">4</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>Jerebu: 26地区が午後6時にIPU不健康と記録、Seri Manjungが再び不健康カテゴリに</h3>
         <p class="daily-summary">マレーシアの大気汚染管理システム（<button type="button" class="term-trigger" popovertarget="term-4-apims" title="マレーシアの大気汚染指数を公開するシステムです。" aria-label="APIMSの説明">APIMS<span aria-hidden="true" class="term-icon">?</span></button><span popover id="term-4-apims" class="term-popover"><strong>APIMS</strong> マレーシアの大気汚染指数を公開するシステムです。</span>）によると、2026年10月19日午後6時に26の地域がIPU不健康と記録され、Seri Manjungが再び不健康カテゴリに戻った。さらに、<a class="place-link" data-place-key="selangor" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=101.5#map=9/3.1/101.5" title="セランゴール州の概略位置を地図で見る">Selangor</a>州のJohan Setiaは全国最高の166という数値を維持し、続いて<a class="place-link" data-place-key="kuala-lumpur" href="https://www.openstreetmap.org/?mlat=3.14&amp;mlon=101.69#map=11/3.14/101.69" title="クアラルンプールの概略位置を地図で見る">Kuala Lumpur</a>のBatu Mudaが165を示した。</p>
 
@@ -205,10 +186,6 @@
 
 
       <article class="daily-item" id="article-5">
-        <div class="daily-item-head">
-          <span class="item-number">5</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>Rapid KL、2026年マレーシアGP期間中にセパングへ85台のシャトルバスを運行</h3>
         <p class="daily-summary">Rapid KLは、2026年ペトロナス・グランプリ（10月30日～11月1日）の期間中、セパング・インターナショナル・サーキットへの特別シャトルバスサービスとして、合計85台のバスを運行することを発表した。Rapid Bus Sdn Bhdの最高経営責任者Syahrul Azmir Ahmad Zaki氏は、モータースポーツファンの移動ニーズに応えるための取り組みであると説明し、チケットは10月22日からパサール・セニのカスタマーサービスカウンターとPasar Seni Bus Hubで販売されると述べた。バスはパサール・セニ、KLCCバス停、KLIAターミナル2バスハブの3か所から出発し、出発時刻は午前7時から午後1時までである。運賃は、パサール・セニまたはKLCCバス停からの片道がRM20、往復がRM35、KLIAターミナル2からの片道がRM12となっている。</p>
 
@@ -217,10 +194,6 @@
 
 
       <article class="daily-item" id="article-6">
-        <div class="daily-item-head">
-          <span class="item-number">6</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>マレーシア27地域で大気汚染指数が不健康レベル、スランゴール州ジョハン・セティアが最高169</h3>
         <p class="daily-summary">2026年10月19日午後4時時点で、マレーシア全土の27地域が大気汚染指数（API）で不健康レベルを記録しました。スランゴール州ジョハン・セティアが169で最高値となり、同州のペタリン・ジャヤ（158）、クラン（156）、バンティン（154）と<a class="place-link" data-place-key="shah-alam" href="https://www.openstreetmap.org/?mlat=3.07&amp;mlon=101.52#map=11/3.07/101.52" title="シャー・アラムの概略位置を地図で見る">シャー・アラム</a>（153）も不健康領域に入りました。その他、<a class="place-link" data-place-key="melaka" href="https://www.openstreetmap.org/?mlat=2.3&amp;mlon=102.3#map=9/2.3/102.3" title="マラッカ州の概略位置を地図で見る">マラッカ州</a>のアロール・ガジャ（165）、ブキット・ランバイ（164）、バンダラヤ・マラッカ（161）や、ネゲリ・スンビラン州のニライ（164）、セルンバン（164）、ポート・ディックソン（120）でも同様の数値が観測されています。<a class="place-link" data-place-key="kuala-lumpur" href="https://www.openstreetmap.org/?mlat=3.14&amp;mlon=101.69#map=11/3.14/101.69" title="クアラルンプールの概略位置を地図で見る">クアラルンプール</a>ではバトゥ・ムダが164、チェラスが152、<a class="place-link" data-place-key="putrajaya" href="https://www.openstreetmap.org/?mlat=2.93&amp;mlon=101.68#map=11/2.93/101.68" title="プトラジャヤの概略位置を地図で見る">プトラジャヤ</a>が154と報告され、<a class="place-link" data-place-key="johor" href="https://www.openstreetmap.org/?mlat=2.0&amp;mlon=103.5#map=8/2.0/103.5" title="ジョホール州の概略位置を地図で見る">ジョホール州</a>でもタンカク（161）や<a class="place-link" data-place-key="pasir-gudang" href="https://www.openstreetmap.org/?mlat=1.46&amp;mlon=103.9#map=11/1.46/103.9" title="パシル・グダンの概略位置を地図で見る">パシル・グダン</a>（157）など6地域が不健康レベルでした。さらに、<a class="place-link" data-place-key="pahang" href="https://www.openstreetmap.org/?mlat=3.8&amp;mlon=103.2#map=8/3.8/103.2" title="パハン州の概略位置を地図で見る">パハン州</a>ロムピン（155）とインデラ・マコタ・クアンタン（152）、<a class="place-link" data-place-key="sarawak" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=113.0#map=7/3.1/113.0" title="サラワク州の概略位置を地図で見る">サラワク州</a>IPD<a class="place-link" data-place-key="serian" href="https://www.openstreetmap.org/?mlat=1.17&amp;mlon=110.57#map=11/1.17/110.57" title="セリアンの概略位置を地図で見る">セリアン</a>（139）とスリ・アマン（113）、ペラック州タセック・イポ（136）・ペゴ・イポ（125）・セリ・マンジュン（114）でも同様の結果が出ています。</p>
 
@@ -229,10 +202,6 @@
 
 
       <article class="daily-item" id="article-7">
-        <div class="daily-item-head">
-          <span class="item-number">7</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>バターワース‑クルム高速道路で10時30分から2時間の通行規制（10月21日）</h3>
         <p class="daily-summary">バターワース‑クルム高速道路（BKE）のKM16.7～KM17.7区間で、10月21日午前10時30分から正午12時30分までの2時間、緊急シミュレーション演習のため通行規制が行われます。西行き（バターワース／クバン・セマング方面）車両は、東行きのペナンティ休憩所（R&amp;R）を経由して迂回するよう指示されています。演習はPLUS Malaysia Berhadが主導し、マレーシア高速道路局（LLM）、警察（PDRM）、消防・救助隊（JBPM）、保健省（KKM）、環境省（DOE）、民間防衛隊（APM）などが参加し、緊急時の対応体制や事故処理手順の評価を目的としています。最新の交通情報はPLUSアプリ、PUTRIバーチャルアシスタント、PLUS公式SNS（@plustrafik）で確認できます。</p>
 
@@ -241,10 +210,6 @@
 
 
       <article class="daily-item" id="article-8">
-        <div class="daily-item-head">
-          <span class="item-number">8</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>ECRL、ゴンバク‑クアンタン路線は片道60リンギット、クアラバルは125リンギットから</h3>
         <p class="daily-summary">マレーシア鉄道リンク（MRL）は、東海岸鉄道（ECRL）の運賃を発表し、ゴンバク‑クアンタン（Kota Sultan Ahmad Shah）区間のエコノミートランジットは片道60リンギットから、ゴンバク‑クアラバル（<a class="place-link" data-place-key="kota-bharu" href="https://www.openstreetmap.org/?mlat=6.13&amp;mlon=102.24#map=11/6.13/102.24" title="コタバルの概略位置を地図で見る">Kota Bharu</a>）523km区間は片道125リンギットから設定するとした。エクスプレスはそれぞれ68リンギット、147リンギットとなる。さらに、378kmのゴンバク‑クアラテレンガヌ区間はトランジット95リンギット、エクスプレス110リンギット、209kmのゴンバク‑クアンタン区間はトランジット60リンギット、エクスプレス68リンギットである。これらの運賃は、同方向の往復でも同額となり、トランジットは全駅停車、エクスプレスはゴンバク、クアンタン、クアラテレンガヌ、クアラバルの4駅のみが停車する。MRLのダトゥク・スリ・ダルウィス・アブドゥル・ラザクCEOは、10月16日に内閣が「手頃で国民に優しい動的運賃メカニズム」を承認したと述べ、2026年12月中旬の商業運転開始に先立ち、柔軟に運賃を適用できるようになると説明した。</p>
 
@@ -253,10 +218,6 @@
 
 
       <article class="daily-item" id="article-9">
-        <div class="daily-item-head">
-          <span class="item-number">9</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>KTMB、信号ケーブル盗難でKomuter路線に30分超の遅延</h3>
         <p class="daily-summary">KTMBは2026年10月19日6時20分に、パダン・ジャワ–<a class="place-link" data-place-key="shah-alam" href="https://www.openstreetmap.org/?mlat=3.07&amp;mlon=101.52#map=11/3.07/101.52" title="シャー・アラムの概略位置を地図で見る">シャー・アラム</a>–バトゥ・ティガ区間のKomuter路線で信号ケーブルが盗まれたことが原因で、30分以上の遅延が発生したと確認した。約60メートルの4芯・16mm信号ケーブルが切断されており、現在修理・再接続作業が進められている。KTMBは同社の警備部隊が鉄道インフラの保護と列車運行の円滑化のため、巡回と監視を強化するとともに、線路付近で不審な活動を見かけた市民は24時間対応の情報センター（電話03 2263 1194）へ連絡するよう呼びかけている。</p>
 
@@ -269,16 +230,12 @@
 
             <section class="daily-category" aria-labelledby="category-2">
               <div class="daily-category-head">
-                <h2 id="category-2">社会・経済の動き</h2>
+                <h2 id="category-2">社会・経済</h2>
                 <span>7件</span>
               </div>
               <div class="daily-item-list">
 
       <article class="daily-item" id="article-10">
-        <div class="daily-item-head">
-          <span class="item-number">10</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>視覚障害者の雇用公平化を求める動きが加速</h3>
         <p class="daily-summary">マレーシア盲人協会（MAB）の最高経営責任者であるデータック・ジョージ・トーマス氏は、雇用主の間に残る視覚障害者の能力に対する誤解が、資格や才能に基づく就業機会を阻んでいると指摘した。6月30日に開催された「視覚障害者雇用に関する啓発・支援プログラム」には41社の雇用主が参加したが、そのうち半数以上が、視覚障害者がパソコンやスマートフォンを自立して使用できることを知らなかったという。MABは同プログラムを社会保障機構（Perkeso）と共同で実施し、視覚障害者の実際の能力を雇用主に理解させることを目的としている。</p>
 
@@ -287,10 +244,6 @@
 
 
       <article class="daily-item" id="article-11">
-        <div class="daily-item-head">
-          <span class="item-number">11</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>KFCマレーシア、脆弱層へ2万枚のマスクを寄付</h3>
         <p class="daily-summary">KFCマレーシアは、Jerebuに伴う影響を受けやすい脆弱層に対し、20,000枚のマスクを寄付する取り組みを実施しました。このイニシアティブは、同社が継続的に社会的インパクトを創出しようとする努力の一環であることが示されています。</p>
 
@@ -299,10 +252,6 @@
 
 
       <article class="daily-item" id="article-12">
-        <div class="daily-item-head">
-          <span class="item-number">12</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>アナワル政権、マレーシアを先進国レベルへ牽引する見通し</h3>
         <p class="daily-summary">第16回総選挙（PRU16）が現在から約1年後に開催されることを受け、アナワル・イブラヒム首相政権は、マレーシア経済を「先進国」レベルに押し上げると見込まれていると、ある分析者が指摘している。分析者は、これにより国民に対し再び同政権が国を率いるにふさわしいことを示すことができると述べている。</p>
 
@@ -311,10 +260,6 @@
 
 
       <article class="daily-item" id="article-13">
-        <div class="daily-item-head">
-          <span class="item-number">13</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>2026年9月までにSTR・SARAで約110億リンギットが支給</h3>
         <p class="daily-summary">マレーシア財務省によると、2026年9月までに対象者に対して支給されたSumbangan Tunai Rahmah（STR）とSumbangan Asas Rahmah（SARA）の総額は、ほぼRM11 bilion（約110億リンギット）に達しています。</p>
 
@@ -323,10 +268,6 @@
 
 
       <article class="daily-item" id="article-14">
-        <div class="daily-item-head">
-          <span class="item-number">14</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>金曜礼拝後、イスラム教徒にアル＝アクサとマレーシアの安全を祈るよう呼び掛け</h3>
         <p class="daily-summary">連邦直轄領のムスリムに対し、金曜礼拝（ジュムア）後にスラート・ハジャット（願いの祈り）を行い、パレスチナのアル＝アクサ・モスクが侵入から守られること、そしてマレーシアがジェレブ（jerebu）による災害に見舞われないことを祈るよう呼び掛けられました。</p>
 
@@ -335,10 +276,6 @@
 
 
       <article class="daily-item" id="article-15">
-        <div class="daily-item-head">
-          <span class="item-number">15</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>診療待ち時間が短縮、86.7％の患者が1時間未満で診察</h3>
         <p class="daily-summary">CCMSの導入により患者の待ち時間が大幅に短縮され、86.7％の患者が診療開始から60分未満で医師に診てもらえたとDzulkefly氏が報告しました。この結果はKKMの医療サービスの効率向上につながっています。</p>
 
@@ -347,10 +284,6 @@
 
 
       <article class="daily-item" id="article-16">
-        <div class="daily-item-head">
-          <span class="item-number">16</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>繰り返すJerebu、ASEANの決断はどこにあるのか</h3>
         <p class="daily-summary">分析者は、ASEANが締結している複数の協定やイニシアティブだけでは、国境を越えるJerebu（Jerebu）問題に効果的に対処できていないと指摘している。</p>
 

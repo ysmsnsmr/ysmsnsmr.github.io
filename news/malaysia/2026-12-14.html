@@ -35,7 +35,7 @@
       --target-min: 44px;
       --shadow: 0 12px 28px rgba(27, 36, 32, 0.07);
     }
-    .related-group { margin: 12px 0 20px; border-bottom: 1px solid var(--line); }
+    .related-group { margin: 12px 0 20px; }
     .related-group > summary { cursor: pointer; min-height: 44px; padding: 12px 0; font-weight: 700; overflow-wrap: anywhere; }
     .related-group > summary span { color: var(--muted); font-size: .85rem; font-weight: 400; }
     .related-group > summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
@@ -62,14 +62,12 @@
     .subhead { max-width: 650px; margin-bottom: 0; color: var(--muted); }
     .category-nav { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
     .category-nav a { border: 1px solid var(--line); border-radius: var(--radius-pill); background: var(--panel); padding: 6px 11px; color: var(--accent-strong); font-size: .9rem; font-weight: 700; text-decoration: none; }
-    .daily-category + .daily-category { margin-top: 32px; }
-    .daily-category-head { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; border-bottom: 2px solid var(--accent-soft); padding-bottom: 9px; }
+    section + :is(.daily-category, .disaster-group, .statement-group, .source-only, section[aria-labelledby="related-heading"]) { margin-top: 32px; }
+    :is(.daily-category-head, .disaster-heading, .statement-heading, #related-heading) { border-bottom: 1px solid var(--line); padding-bottom: 9px; }
+    .daily-category-head { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
     .daily-category-head span { color: var(--muted); font-size: .9rem; }
     .daily-item-list { display: grid; gap: 12px; margin-top: 12px; }
     .daily-item { border: 1px solid var(--line); border-radius: var(--radius-card); background: var(--panel); padding: 18px; box-shadow: var(--shadow); }
-    .daily-item-head { display: flex; gap: 8px; align-items: center; margin-bottom: 10px; }
-    .item-number { display: inline-grid; width: 1.6rem; height: 1.6rem; place-items: center; border-radius: 50%; background: var(--accent-soft); color: var(--accent-strong); font-size: .8rem; font-weight: 700; }
-    .item-category { margin: 0; color: var(--accent-strong); font-size: .85rem; font-weight: 700; }
     .daily-summary { margin: 16px 0 0; overflow-wrap: anywhere; }
     .place-link { text-decoration-style: dotted; text-underline-offset: .17em; }
     .term-trigger { display: inline; border: 0; padding: 0; background: none; color: inherit; font: inherit; cursor: pointer; text-decoration: underline; text-decoration-style: dashed; text-decoration-color: #a26236; text-underline-offset: .18em; }
@@ -94,9 +92,8 @@
     .item-asof { margin: 10px 0 0; color: var(--muted); font-size: .8rem; }
     .source-link, .source-note { display: block; margin: 16px 0 0; font-size: .88rem; overflow-wrap: anywhere; }
     .source-note { color: var(--muted); }
-    .source-only { margin-top: 32px; }
-    .source-only-list { width: 100%; max-width: 100%; margin: 12px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
-    .source-only-list li { display: block; width: 100%; min-width: 0; max-width: 100%; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: .88rem; overflow-wrap: anywhere; }
+    .source-only-list { width: 100%; max-width: 100%; margin: 12px 0 0; padding: 0; list-style: none; }
+    .source-only-list li { display: block; width: 100%; min-width: 0; max-width: 100%; padding: 12px 0; font-size: .88rem; overflow-wrap: anywhere; }
     .source-only-title { display: block; width: 100%; min-width: 0; max-width: 100%; color: var(--ink); white-space: normal; overflow-wrap: anywhere; word-break: break-all; }
     .source-only-meta { color: var(--muted); font-size: .82rem; }
     .muted { color: var(--muted); }
@@ -110,11 +107,9 @@
       .map-index { max-height: 170px; padding: 4px 0; }
     }
 
-    :is(.disaster-group, .statement-group) { border-block: 1px solid var(--line); padding: 18px 0; margin-bottom: 28px; }
     :is(.disaster-heading, .statement-heading) { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 8px; }
     :is(.disaster-heading, .statement-heading) h2 { font-size: 1.15rem; }
     :is(.disaster-heading, .statement-heading) > span { color: var(--muted); font-size: .85rem; }
-    :is(.disaster-story, .statement-story) { border-bottom: 1px solid var(--line); }
     :is(.disaster-story, .statement-story) > summary { position: relative; list-style: none; cursor: pointer; padding: 14px 30px 14px 0; min-height: 44px; font-weight: 700; overflow-wrap: anywhere; }
     :is(.disaster-story, .statement-story, .disaster-more, .statement-more) > summary::-webkit-details-marker { display: none; }
     :is(.disaster-story, .statement-story) > summary::after { content: '+'; position: absolute; right: 4px; top: 14px; color: var(--accent); font-size: 1.2rem; }
@@ -122,7 +117,6 @@
     .disaster-region { display: block; color: var(--accent-strong); font-size: .8rem; font-weight: 400; margin-bottom: 3px; }
     :is(.disaster-story, .statement-story) > .daily-item { border: 0; border-radius: 0; box-shadow: none; background: transparent; padding: 0 0 18px; }
     :is(.disaster-story, .statement-story) > .daily-item > h3 { display: none; }
-    :is(.disaster-story, .statement-story) .daily-item-head { display: none; }
     :is(.disaster-more, .statement-more) { margin-top: 8px; }
     :is(.disaster-more, .statement-more) > summary { cursor: pointer; list-style: none; min-height: 44px; padding: 8px 0; font-size: .9rem; color: var(--accent); font-weight: 700; }
     :is(.disaster-more, .statement-more) > summary::before { content: '+ '; }
@@ -142,7 +136,7 @@
       <p class="subhead">2026年12月14日 16:46 MYT 時点のまとめ。期限付きの警報・運行案内は掲載時点の記録です。現在の発表は出典で確認してください。</p>
     </header>
     <nav class="category-nav" aria-label="カテゴリへ移動">
-      <a href="#disaster-heading">災害関連 1件</a><a href="#category-1">暮らしに関わる更新 4件</a><a href="#category-2">社会・経済の動き 22件</a><a href="#statement-heading">政治・行政の発言 13件</a>
+      <a href="#disaster-heading">災害関連 1件</a><a href="#category-1">暮らし 4件</a><a href="#category-2">社会・経済 22件</a><a href="#statement-heading">政治・行政の発言 13件</a>
     </nav>
 
     <section class="location-map" id="news-map" aria-labelledby="map-heading">
@@ -170,10 +164,6 @@
 
     <section class="disaster-group" aria-labelledby="disaster-heading"><div class="disaster-heading"><h2 id="disaster-heading">災害関連</h2><span>1件</span></div><details class="disaster-story"><summary><span>ペラ州の洪水避難者35人に、新たな一時避難所も開設</span></summary>
       <article class="daily-item" id="article-3">
-        <div class="daily-item-head">
-          <span class="item-number">3</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3><a class="place-link" data-place-key="perak" href="https://www.openstreetmap.org/?mlat=4.8&amp;mlon=101.1#map=8/4.8/101.1" title="ペラ州の概略位置を地図で見る">ペラ州</a>の洪水避難者35人に、新たな一時避難所も開設</h3>
         <p class="daily-summary"><a class="place-link" data-place-key="perak" href="https://www.openstreetmap.org/?mlat=4.8&amp;mlon=101.1#map=8/4.8/101.1" title="ペラ州の概略位置を地図で見る">ペラ州</a>災害管理委員会（JPBN）事務局によると、12月14日朝の洪水避難者は13世帯35人となり、12月13日夕方の7世帯18人から増えました。新たに開設されたペラ・テンガのスコラ・ケバンサーン・パシル・パンジャン・ウルの一時避難所には、カンポン・ガジャのカンポン・テロク・ムマリから6世帯17人が避難しています。同地区では川が氾濫し、浸水しました。キンタのタンジュン・トゥアラン多目的ホールの避難者は、カンポン・アイル・パパンとカンポン・タンジュン・ティンの住民7世帯18人で、12月5日から避難を続けています。<a class="place-link" data-place-key="perak" href="https://www.openstreetmap.org/?mlat=4.8&amp;mlon=101.1#map=8/4.8/101.1" title="ペラ州の概略位置を地図で見る">ペラ州</a>公共事業局（JKR）は、洪水で水深が0.6メートルに達したため、連邦道FT3150のジャラン・シンパン・プライ―ラハット線の区間4が、発表時点で軽車両通行止めになっていると発表しました。この区間は12月8日から閉鎖されています。迂回路として、ジャラン・スルタン・アズラン・シャーとタマン・ボタニ／パノラマ・ラパンガン・プルダナを経由し、ジャラン・パシル・プテー、ステーション18方面へ向かうルートが案内されています。</p>
 
@@ -182,16 +172,12 @@
     </details></section>
             <section class="daily-category" aria-labelledby="category-1">
               <div class="daily-category-head">
-                <h2 id="category-1">暮らしに関わる更新</h2>
+                <h2 id="category-1">暮らし</h2>
                 <span>4件</span>
               </div>
               <div class="daily-item-list">
 
       <article class="daily-item" id="article-1">
-        <div class="daily-item-head">
-          <span class="item-number">1</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>KLのランニング大会、距離別にルートと開催時間を規定</h3>
         <p class="daily-summary">連邦直轄領相のハンナ・ヨー氏によると、<a class="place-link" data-place-key="kuala-lumpur" href="https://www.openstreetmap.org/?mlat=3.14&amp;mlon=101.69#map=11/3.14/101.69" title="クアラルンプールの概略位置を地図で見る">クアラルンプール</a>市役所（DBKL）は市内のランニング大会について、3km、5km、7km、10kmの距離別にルートと時間の規則を定めました。交通や住民の日常生活への影響を抑え、より秩序立って安全に大会を運営することが目的で、開催を制限するものではないとしています。3km、5km、7kmの大会は既存ルートを使い、KLカーフリー・モーニング（KLCFM）に組み込む必要があります。スタートは午前7時で、午前9時までに終了する規定です。10km大会には、既存のKLCFMの7kmルートから延長する3kmの追加ルートが設けられ、条件を満たしてDBKLの承認を得た場合に利用できます。スタート地点はダタランDBKLまたはダタラン・ムルデカで、開始時刻は午前5時です。</p>
 
@@ -200,10 +186,6 @@
 
 
       <article class="daily-item" id="article-2">
-        <div class="daily-item-head">
-          <span class="item-number">2</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3><a class="place-link" data-place-key="negeri-sembilan" href="https://www.openstreetmap.org/?mlat=2.8&amp;mlon=102.2#map=9/2.8/102.2" title="ヌグリ・スンビラン州の概略位置を地図で見る">ヌグリ・スンビラン州</a>の森林公園、1月17日まで閉鎖</h3>
         <p class="daily-summary"><a class="place-link" data-place-key="negeri-sembilan" href="https://www.openstreetmap.org/?mlat=2.8&amp;mlon=102.2#map=9/2.8/102.2" title="ヌグリ・スンビラン州の概略位置を地図で見る">ヌグリ・スンビラン州</a>内のすべての森林エコパークと州立森林公園は、モンスーン期の維持管理作業のため、2026年12月15日から2027年1月17日までレクリエーション目的での利用が全面禁止となる。州の起業・農業・食料安全保障・生活費・気候変動委員会のリズアン・アハマド委員長は、モンスーン期の天候を踏まえてリスクを減らし、来訪者の安全を確保するためだと説明した。閉鎖期間中は公園を訪れず、安全のため当局の指示に従うよう呼びかけている。</p>
 
@@ -212,10 +194,6 @@
 
 
       <article class="daily-item" id="article-4">
-        <div class="daily-item-head">
-          <span class="item-number">4</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>未納反則金のあるシンガポール登録車、1月4日から出国不可に</h3>
         <p class="daily-summary">マレーシア道路交通局（JPJ）によると、反則金（saman）が未納のシンガポール登録車両は、1月4日からマレーシアを出国できなくなります。規制の第1段階は、スルタン・イスカンダル・ビル（BSI）とスルタン・アブ・バカール・コンプレックス（KSAB）で実施される予定です。</p>
 
@@ -224,10 +202,6 @@
 
 
       <article class="daily-item" id="article-5">
-        <div class="daily-item-head">
-          <span class="item-number">5</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>ワニ情報でムルシンの海岸をドローン監視、<a class="place-link" data-place-key="johor" href="https://www.openstreetmap.org/?mlat=2.0&amp;mlon=103.5#map=8/2.0/103.5" title="ジョホール州の概略位置を地図で見る">ジョホール州</a>が水上活動を控えるよう呼びかけ</h3>
         <p class="daily-summary"><a class="place-link" data-place-key="johor" href="https://www.openstreetmap.org/?mlat=2.0&amp;mlon=103.5#map=8/2.0/103.5" title="ジョホール州の概略位置を地図で見る">ジョホール州</a>のリン・ティアン・スン保健・環境委員会委員長によると、野生生物・国立公園局（Perhilitan）はワニがいるとの通報を受け、2026年12月13日にムルシンの海岸へ職員を派遣し、ドローンも使って海岸と水域を監視しました。掲載時点でワニは確認されていません。リン氏は安全のため、当面その海岸で水上活動をしないよう呼びかけました。Perhilitanは総合的な評価を終えた後に、追加措置を検討するとしています。</p>
 
@@ -240,16 +214,12 @@
 
             <section class="daily-category" aria-labelledby="category-2">
               <div class="daily-category-head">
-                <h2 id="category-2">社会・経済の動き</h2>
+                <h2 id="category-2">社会・経済</h2>
                 <span>22件</span>
               </div>
               <div class="daily-item-list">
 
       <article class="daily-item" id="article-6">
-        <div class="daily-item-head">
-          <span class="item-number">6</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3><a class="place-link" data-place-key="selangor" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=101.5#map=9/3.1/101.5" title="セランゴール州の概略位置を地図で見る">セランゴール州</a>の犯罪指数、全地区で低下し23％減</h3>
         <p class="daily-summary"><a class="place-link" data-place-key="selangor" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=101.5#map=9/3.1/101.5" title="セランゴール州の概略位置を地図で見る">セランゴール州</a>警察のシャゼリ・カハル州警察長官によると、2026年1月1日から12月14日までの犯罪指数は、前年の同じ期間と比べて23％低下しました。財産犯罪は24％、暴力犯罪は22％減少し、全ての警察地区で犯罪指数が下がったとしています。また、今年の刑事事件の起訴率は71％に達し、全地区で70％を超えたと説明しました。犯罪件数の総数については明らかにしませんでした。</p>
 
@@ -258,10 +228,6 @@
 
 
       <article class="daily-item" id="article-7">
-        <div class="daily-item-head">
-          <span class="item-number">7</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>スリ・スマンタン金投資で新たに4件の届け出</h3>
         <p class="daily-summary"><a class="place-link" data-place-key="selangor" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=101.5#map=9/3.1/101.5" title="セランゴール州の概略位置を地図で見る">セランゴール州</a>警察は、Kedai Emas Sri Semantan Sdn Bhdが運営する投資スキームについて、新たに4件の届け出を受けたと明らかにしました。届け出はカジャンで2件、南クランとアンパンで各1件です。<a class="place-link" data-place-key="selangor" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=101.5#map=9/3.1/101.5" title="セランゴール州の概略位置を地図で見る">セランゴール州</a>警察本部長のシャゼリ・カハル氏によると、捜査書類は1件のみ作成され、ほかの3件は同じ捜査ファイルにまとめられました。事件はブキット・アマンの商業犯罪捜査局が担当しています。警察は2026年12月12日、この投資スキームについて1月から同月11日までに31件の届け出があり、損失額はこれまでにRM755,369に上ると発表していました。警察は、同社に関係する複数の人物を捜査への協力のため呼び出す方針で、海外にいる人物も対象に含むとしています。</p>
 
@@ -270,10 +236,6 @@
 
 
       <article class="daily-item" id="article-8">
-        <div class="daily-item-head">
-          <span class="item-number">8</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>LRT3シャーアラム線、初の持続可能なスマート鉄道システムに認定</h3>
         <p class="daily-summary">LRT3シャーアラム線のスマート・トレイン・システムが、マレーシアの鉄道網で初めて導入された持続可能なスマートシステムとして、Malaysia Book of Recordsの認定を受けた。認定証の贈呈式は先週、KLのメナラ・プラサラナで開かれた。</p>
 
@@ -282,10 +244,6 @@
 
 
       <article class="daily-item" id="article-10">
-        <div class="daily-item-head">
-          <span class="item-number">10</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3><a class="place-link" data-place-key="penang" href="https://www.openstreetmap.org/?mlat=5.4&amp;mlon=100.3#map=9/5.4/100.3" title="ペナン州の概略位置を地図で見る">ペナン州</a>、死者が出たパヤ・テルボン地滑り現場の工事は2027年4月末完了見込み</h3>
         <p class="daily-summary"><a class="place-link" data-place-key="penang" href="https://www.openstreetmap.org/?mlat=5.4&amp;mlon=100.3#map=9/5.4/100.3" title="ペナン州の概略位置を地図で見る">ペナン州</a>の地方自治・都市農村計画委員会のン・ムイ・ライ委員長によると、タマン・セリ・ランバイの地滑り現場で進む斜面安定化工事は、2027年4月30日までに完了する見込みです。工事は12月4日に始まり、開発業者が担当。斜面の切土、吹き付けコンクリート、水抜き管や水平排水管の設置、土留め用の地盤補強などを行っており、区域ごとに段階を分けて施工するため5カ月かかるとしています。仮設調整池と仮設排水路の維持管理、侵食・土砂・地表水流出の抑制策は、現場での作業が完了したとのことです。ン委員長は、周辺地域への支障を防ぐため、開発業者に定期的な適切な維持管理も求めたと述べました。</p>
 
@@ -294,10 +252,6 @@
 
 
       <article class="daily-item" id="article-11">
-        <div class="daily-item-head">
-          <span class="item-number">11</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>KLIAの移民密輸容疑で国境警備官と航空会社職員を起訴</h3>
         <p class="daily-summary">国境警備・保護庁（AKPS）の職員と航空会社職員の男性2人が、移民2人をマレーシアに密輸したとして、クランのセッションズ・コートで別々に罪に問われました。AKPS職員は公務員として、11月16日午後11時30分、KLIA第2ターミナルの国際到着ホールにある入国審査カウンターから、38歳のベトナム人女性を密輸した疑いが持たれています。事件は高等裁判所の管轄に当たるため、同職員の罪状認否は記録されませんでした。航空会社職員は、別の人物（現在も逃走中）と共謀し、31歳のバングラデシュ人男性をコントロール・ポスト1から密輸したとして起訴されました。</p>
 
@@ -306,10 +260,6 @@
 
 
       <article class="daily-item" id="article-16">
-        <div class="daily-item-head">
-          <span class="item-number">16</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3><a class="place-link" data-place-key="perak" href="https://www.openstreetmap.org/?mlat=4.8&amp;mlon=101.1#map=8/4.8/101.1" title="ペラ州の概略位置を地図で見る">ペラ州</a>の僧院、アンワル首相の介入を受け恒久保護を求める</h3>
         <p class="daily-summary"><a class="place-link" data-place-key="perak" href="https://www.openstreetmap.org/?mlat=4.8&amp;mlon=101.1#map=8/4.8/101.1" title="ペラ州の概略位置を地図で見る">ペラ州</a>Gunung KanthanにあるSakyamuni Caves Monasteryの管理者は、アンワル首相の介入が、僧院と石灰岩の丘を守る恒久的な解決につながることを期待している。僧院長のChiong Sai Tin氏は、既存の礼拝施設を保護するという首相の姿勢が、僧侶や仏教徒、一般の人々に希望をもたらしたと述べ、具体的で迅速かつ長期的な行動に結びつくよう求めた。12月7日、アンワル首相はTambun選出議員として、地域社会にとっての遺産や歴史、意義を守る必要性を強調し、僧院の保存を求めていた。</p>
 
@@ -318,10 +268,6 @@
 
 
       <article class="daily-item" id="article-18">
-        <div class="daily-item-head">
-          <span class="item-number">18</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>閣僚復帰のローク氏、学生にRM100,000を寄付</h3>
         <p class="daily-summary">ローク氏は学生にRM100,000を寄付した。スルタン・イブラヒム国王から閣僚として復帰するよう助言を受けた後、誠意を示すための措置だと述べた。</p>
 
@@ -330,10 +276,6 @@
 
 
       <article class="daily-item" id="article-20">
-        <div class="daily-item-head">
-          <span class="item-number">20</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>クランタン州向け連邦開発事業509件、RM3.24 bilion承認</h3>
         <p class="daily-summary">クランタン州向けの連邦開発事業509件、総額RM3.24 bilionが承認された。同州の開発優先課題には洪水問題への対応と清潔な水の供給強化があり、長期策としてレビル・ダム計画の策定が挙げられている。</p>
 
@@ -342,10 +284,6 @@
 
 
       <article class="daily-item" id="article-25">
-        <div class="daily-item-head">
-          <span class="item-number">25</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>ローク運輸相、残り任期の給与・手当をTAR UMT学生融資基金へ</h3>
         <p class="daily-summary">アンソニー・ローク運輸相は2026年12月14日、任期の残り期間に受け取る月給RM33,400と大臣手当を、TAR UMT（トゥンク・アブドゥル・ラーマン経営技術大学）の学生融資基金に寄付すると表明しました。同基金は、学生一人ひとりの必要性や状況に応じて経済的支援を行うものです。ローク氏は、教育を国づくりにとって最も重要な投資だと述べました。寄付の初回分としてRM100,000の小切手がローク氏から大学理事会のタン・スリ・チャン・コン・チョイ議長に渡されました。</p>
 
@@ -354,10 +292,6 @@
 
 
       <article class="daily-item" id="article-26">
-        <div class="daily-item-head">
-          <span class="item-number">26</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>ズルキフリ氏、上院議員に2期目の宣誓就任</h3>
         <p class="daily-summary">ズルキフリ氏が、マレーシア国会上院（Dewan Negara）の議員として2期目の宣誓就任をした。国王（Yang di-Pertuan Agong）による再任は、2026年12月12日から2029年12月11日まで有効。</p>
 
@@ -366,10 +300,6 @@
 
 
       <article class="daily-item" id="article-28">
-        <div class="daily-item-head">
-          <span class="item-number">28</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3><a class="place-link" data-place-key="perak" href="https://www.openstreetmap.org/?mlat=4.8&amp;mlon=101.1#map=8/4.8/101.1" title="ペラ州の概略位置を地図で見る">ペラ州</a>の卒業生2人、支援を受け農業分野で生計築く</h3>
         <p class="daily-summary"><a class="place-link" data-place-key="perak" href="https://www.openstreetmap.org/?mlat=4.8&amp;mlon=101.1#map=8/4.8/101.1" title="ペラ州の概略位置を地図で見る">ペラ州</a>の若手起業家2人が、ペラ・セジャテラ2030の取り組みによる支援を受け、農業分野で生計を築いている。記事は、農食品分野が、適切な資金支援や設備があれば発展させられる収入源になり得ることを紹介している。</p>
 
@@ -378,10 +308,6 @@
 
 
       <article class="daily-item" id="article-29">
-        <div class="daily-item-head">
-          <span class="item-number">29</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3><a class="place-link" data-place-key="sabah" href="https://www.openstreetmap.org/?mlat=5.6&amp;mlon=116.5#map=7/5.6/116.5" title="サバ州の概略位置を地図で見る">サバ州</a>の海洋法訴訟参加、連邦制度に影響もと識者</h3>
         <p class="daily-summary"><a class="place-link" data-place-key="sabah" href="https://www.openstreetmap.org/?mlat=5.6&amp;mlon=116.5#map=7/5.6/116.5" title="サバ州の概略位置を地図で見る">サバ州</a>が連邦海洋法をめぐる訴訟への参加を決めたことや、<a class="place-link" data-place-key="sarawak" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=113.0#map=7/3.1/113.0" title="サラワク州の概略位置を地図で見る">サラワク州</a>が別途進める石油をめぐる争いについて、政治アナリストのアズミ・ハッサン氏（アカデミ・ヌサンタラ）は、マレーシアの連邦制度における経済権限のバランスを問う問題だと述べた。<a class="place-link" data-place-key="sabah" href="https://www.openstreetmap.org/?mlat=5.6&amp;mlon=116.5#map=7/5.6/116.5" title="サバ州の概略位置を地図で見る">サバ州</a>の石油収入に影響する可能性があるため、同州が訴訟に加わったことは驚きではないとする一方、連邦政府と州政府の権限を定めた憲法上の区分に影響すれば、懸念すべき前例になり得ると警告した。アズミ氏は、国連海洋法条約（UNCLOS）は各国が最大12海里の領海を設定する権利を認めていると指摘し、国際的な海洋権は主権国家に属するもので、構成州にも同じ権限があると自動的に解釈すべきではないとの見解を示した。マレーシア国内で海洋権限をどう分けるかは、憲法上の枠組みと係争中の裁判手続きに委ねられている。</p>
 
@@ -390,10 +316,6 @@
 
 
       <article class="daily-item" id="article-30">
-        <div class="daily-item-head">
-          <span class="item-number">30</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>ジョホールJPJ、違法レースの取り締まりで263件の通知</h3>
         <p class="daily-summary"><a class="place-link" data-place-key="johor" href="https://www.openstreetmap.org/?mlat=2.0&amp;mlon=103.5#map=8/2.0/103.5" title="ジョホール州の概略位置を地図で見る">ジョホール州</a>JPJは、イスカンダル・プテリのLebuh Medini Utama沿いで違法レースの疑いがある活動を取り締まり、263件の通知を発行しました。一般からの苦情を受けて、取り締まりは2026年12月13日午前1時ごろに実施されました。</p>
 
@@ -402,10 +324,6 @@
 
 
       <article class="daily-item" id="article-31">
-        <div class="daily-item-head">
-          <span class="item-number">31</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>スンガイ・バカップ病院、空調設置にRM200,000超を確保</h3>
         <p class="daily-summary">ファドリナ教育相は、スンガイ・バカップ病院の8カ所・部門にエアコンを設置するため、RM200,000超を確保したと明らかにしました。対象には救急・外傷科の待合エリア、クリニック・セジャテラ、血液透析ユニットなどが含まれ、患者や病院職員がより快適に過ごせる環境を整える目的だとしています。</p>
 
@@ -414,10 +332,6 @@
 
 
       <article class="daily-item" id="article-32">
-        <div class="daily-item-head">
-          <span class="item-number">32</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>マレーシア自動車業界、今年のTIVは80万台と予測</h3>
         <p class="daily-summary">マレーシア自動車協会（MAA）は、今年の総産業台数（TIV）が80万台に達するとの見通しを示した。新型車や電気自動車（EV）への需要が続いており、スマート車両を重視する新世代の購入者に合わせたモデルも投入されている。価格を抑えた支払い方法や、中国企業を含む海外自動車関連企業の投資関心も、マレーシアを地域の製造拠点にする動きを後押ししているという。</p>
 
@@ -426,10 +340,6 @@
 
 
       <article class="daily-item" id="article-33">
-        <div class="daily-item-head">
-          <span class="item-number">33</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>SKDS軽油補助、福祉・慈善団体や宗教施設に拡大へ</h3>
         <p class="daily-summary">アンワル首相は、軽油補助管理制度（SKDS）の対象を福祉団体や慈善団体にも広げると述べたと、スター紙が報じました。対象にはモスクや非イスラム教の礼拝施設などの宗教施設も含まれる見込みです。</p>
 
@@ -438,10 +348,6 @@
 
 
       <article class="daily-item" id="article-34">
-        <div class="daily-item-head">
-          <span class="item-number">34</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>12月14日の上院議題、デング熱対策や水道事業など</h3>
         <p class="daily-summary">Dewan Negara（上院）の12月14日の議題には、デング熱対策、水道インフラ事業の進捗、通信網のピーク時の品質が含まれています。議事日程によると、午前10時に新任上院議員の宣誓を行い、その後、質疑に入る予定です。ティアガラジャ・ラジャゴパル上院議員は、デング熱の症例増加を抑え、同疾患による死亡を減らすために、保健相が講じている短期・長期の対策を質問する予定です。バハルディン・アフマド上院議員は、特に無収水率が最も高い4州における給水システムの効率改善に向け、2050年までに計画されている水道インフラ事業の進捗をエネルギー移行・水変革相に尋ねます。ロバート・ラウ・フイ・ユー上院議員は、通信省がマレーシア通信・マルチメディア委員会（MCMC）に対し、パケット損失や通話切断を含むピーク時の通信網の品質を測定するため、サービス品質の必須基準を改定するよう求める計画があるか質問する予定です。また、MCMCが詳細な数値を公表するかどうかも尋ねる予定です。</p>
 
@@ -450,10 +356,6 @@
 
 
       <article class="daily-item" id="article-35">
-        <div class="daily-item-head">
-          <span class="item-number">35</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>リンギット、主要通貨に対し上昇 米ドルの底堅さが上値抑える</h3>
         <p class="daily-summary">リンギットは12月14日、主要通貨の大半に対して上昇して始まった一方、米ドルに対しては小幅に下落した。2027年の米連邦準備制度理事会（FRB）の金融政策の方向性を巡る不透明感から、市場心理は慎重だった。バンク・ムアマラット・マレーシアのチーフエコノミスト、モハメド・アフザニザム・アブドゥル・ラシッド氏は、FRBが2027年に追加利上げするとの見方が米ドル需要を支えると述べた。インフレ見通しへの懸念を背景に、FRB当局者はタカ派姿勢を維持しているという。同氏によると、ミネアポリス連銀のニール・カシュカリ総裁は最近のインタビューで、インフレ率は高すぎ、FRBには2％の目標に向けて引き下げる責任があるとの認識を示した。</p>
 
@@ -462,10 +364,6 @@
 
 
       <article class="daily-item" id="article-36">
-        <div class="daily-item-head">
-          <span class="item-number">36</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>BNM、QR決済拡大でも現金の維持が必要と説明</h3>
         <p class="daily-summary">マレーシア中銀（BNM）の通貨局長、Mohamad Zaini Ab Jabbar氏は、地方の住民や高齢者など現金に頼る人々がいるため、現金は引き続き必要だと説明した。現金流通額は増加を続けている一方、GDPに対する現金流通額の割合は近年低下しており、同氏は小売取引で電子決済の利用が活発になっていることを示すと述べた。BNMの2025年年次報告書によると、現金流通額の年間増加率は2024年の5.5％から前年は4.1％に鈍化したが、総額は同期間にRM170.7 billionからRM177.7 billionに増えた。</p>
 
@@ -474,10 +372,6 @@
 
 
       <article class="daily-item" id="article-38">
-        <div class="daily-item-head">
-          <span class="item-number">38</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>保健相、新型コロナ変異株PJ.2.1のリスク低いと説明</h3>
         <p class="daily-summary">マレーシア保健省は、疫学週44時点で新型コロナウイルスの亜系統PJ.2.1（Perijove）の感染例を1件確認した。2026年12月13日、ズルケフリー保健相は、この亜系統は国内で主流ではなく、現在広がっている他の変異株と比べ検出率も低いと説明した。世界保健機関（WHO）はリスクを低いと評価しており、他の変異株より重症または危険な症状を引き起こすことを示す証拠はないという。保健相は、入国制限や入国地点での追加検査は必要ないと述べる一方、警戒を続け、マスクを着用し、症状がある場合は医療機関を受診するよう呼びかけた。特に高リスクの人に注意を促している。</p>
 
@@ -486,10 +380,6 @@
 
 
       <article class="daily-item" id="article-39">
-        <div class="daily-item-head">
-          <span class="item-number">39</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>内相、空軍資産を使った麻薬密売捜査でSosma適用の理由説明</h3>
         <p class="daily-summary">サイフディン・ナスティオン・イスマイル内相は、マレーシア空軍の資産を使った麻薬密売組織の捜査で、警察が2012年治安犯罪（特別措置）法（Sosma）を適用した理由を説明した。容疑者が多く、捜査が複雑なうえ、組織の流通網が国外の市場にも及んでいることが主な理由だという。内相によると、国境を越えた調整には時間がかかり、通常の手続きで認められる最長14日の勾留期間では、捜査を終えるのが難しい。Sosmaでは勾留期間を最長28日まで延ばせるとしている。</p>
 
@@ -498,10 +388,6 @@
 
 
       <article class="daily-item" id="article-40">
-        <div class="daily-item-head">
-          <span class="item-number">40</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>ラハダトゥで逮捕の外国人7人、警察が勾留延長を申請へ</h3>
         <p class="daily-summary">マレーシア警察は、<a class="place-link" data-place-key="sabah" href="https://www.openstreetmap.org/?mlat=5.6&amp;mlon=116.5#map=7/5.6/116.5" title="サバ州の概略位置を地図で見る">サバ州</a>ラハダトゥで逮捕したフィリピン人男性7人について、捜査を続けるため勾留延長を申請する方針です。サイフディン・ナスティオン・イスマイル内相によると、4日間の勾留命令は2026年12月13日に期限を迎えました。警察は武器法第8条(a)に基づく捜査に加え、正規の渡航書類を持たずに入国した理由や、移民法違反、不法侵入、密輸などに関与した可能性も調べるとしています。</p>
 
@@ -512,10 +398,6 @@
             </section>
             <section class="statement-group" aria-labelledby="statement-heading"><div class="statement-heading"><h2 id="statement-heading">政治・行政の発言</h2><span>13件</span></div><details class="statement-story"><summary><span>経済副大臣、技術を開発する力の育成を訴え</span></summary>
       <article class="daily-item" id="article-9">
-        <div class="daily-item-head">
-          <span class="item-number">9</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>経済副大臣、技術を開発する力の育成を訴え</h3>
         <p class="daily-summary">経済副大臣のダトゥク・セリ・モハド・シャハル・アブドゥラ氏は、マレーシアは技術の利用者にとどまらず、自ら開発する能力を築く必要があると述べた。この構想には、将来の産業で重要な役割を担える地元企業をより多く育てる狙いもあるという。</p>
 
@@ -523,10 +405,6 @@
       </article>
     </details><details class="statement-story"><summary><span>政府、地政学的緊張下でも2027年までエネルギー供給安定を保証</span></summary>
       <article class="daily-item" id="article-12">
-        <div class="daily-item-head">
-          <span class="item-number">12</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>政府、地政学的緊張下でも2027年までエネルギー供給安定を保証</h3>
         <p class="daily-summary">アクマル・ナスルラ経済相は、地政学的な不確実性や世界的な関税圧力によって経済活動、とりわけ零細・中小企業の事業が妨げられないよう、エネルギー供給は2027年まで安定すると政府が保証したと述べた。また、エネルギー価格、特に石油価格の上昇による影響を和らげるため、ガソリンとディーゼルの対象を絞った補助金を導入したとしている。</p>
 
@@ -534,10 +412,6 @@
       </article>
     </details><details class="statement-story"><summary><span>資産が増減しても指導者は申告を、アンワル氏</span></summary>
       <article class="daily-item" id="article-13">
-        <div class="daily-item-head">
-          <span class="item-number">13</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>資産が増減しても指導者は申告を、アンワル氏</h3>
         <p class="daily-summary">アンワル氏は、資産が増えた場合も減った場合も、指導者は申告すべきだと述べた。国の最高指導者という地位を理由に精査の対象外となるべきではないとし、政治的地位を個人的な利益を得る場にできるとの見方を否定した。</p>
 
@@ -545,10 +419,6 @@
       </article>
     </details><details class="statement-more"><summary>関連ニュースをさらに読む 10件</summary><details class="statement-story"><summary><span>アザリナ氏、障害者の権利保護へ法制度・機関の強化必要と指摘</span></summary>
       <article class="daily-item" id="article-14">
-        <div class="daily-item-head">
-          <span class="item-number">14</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>アザリナ氏、障害者の権利保護へ法制度・機関の強化必要と指摘</h3>
         <p class="daily-summary">アザリナ氏は、障害者法（2008年）の制定と、マレーシアによる障害者権利条約（CRPD）の2010年批准は重要な成果だと述べた。一方で、実効性のある保護を確保するには、法律を整備するだけでは不十分であり、効果的な実施が欠かせないとの認識を示した。</p>
 
@@ -556,10 +426,6 @@
       </article>
     </details><details class="statement-story"><summary><span>エネルギー供給、2027年まで安定確保へ 中小零細企業を支援</span></summary>
       <article class="daily-item" id="article-15">
-        <div class="daily-item-head">
-          <span class="item-number">15</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>エネルギー供給、2027年まで安定確保へ 中小零細企業を支援</h3>
         <p class="daily-summary">エネルギー供給は2027年まで安定的に確保され、中小零細企業の事業運営を支える。アクマル・ナスルラ経済相は、エネルギー価格、特に石油価格の上昇によるショックを抑え、企業の運営コスト増を避けるため、政府がガソリンとディーゼルの補助金を対象を絞って支給するなどの対策を実施していると述べた。</p>
 
@@ -567,10 +433,6 @@
       </article>
     </details><details class="statement-story"><summary><span>政府、マレーシア企業の自社ブランド・特許・製品開発を促進へ</span></summary>
       <article class="daily-item" id="article-17">
-        <div class="daily-item-head">
-          <span class="item-number">17</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>政府、マレーシア企業の自社ブランド・特許・製品開発を促進へ</h3>
         <p class="daily-summary">政府は「Made by Malaysia」構想を通じ、マレーシア企業が知的財産を開発・保有し、自社ブランドを築くとともに、研究開発力を高めることを促す方針です。シム・ツェ・ティン投資貿易産業副大臣は、国内産業を組み立てや製造にとどまらせず、マレーシア企業が所有する製品や技術、ブランドの開発へと移行させる狙いがあると説明しました。構想は付加価値の高い活動を増やし、経済の多様化を目指します。同副大臣によると、「Made by Malaysia」は、海外の投入物を使い、マレーシアで最終組み立てを行うことが中心となる「Made in Malaysia」よりも高い目標を掲げています。</p>
 
@@ -578,10 +440,6 @@
       </article>
     </details><details class="statement-story"><summary><span>アザリナ氏、障害者の権利保護へ法制度などの強化訴え</span></summary>
       <article class="daily-item" id="article-19">
-        <div class="daily-item-head">
-          <span class="item-number">19</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>アザリナ氏、障害者の権利保護へ法制度などの強化訴え</h3>
         <p class="daily-summary">アザリナ首相府（法務・制度改革担当）相は、障害者が平等な権利を享受し、司法にアクセスできるよう、マレーシアは法制度、関連機関、法執行の仕組みを強化する必要があると述べました。2008年の障害者法制定と2010年の障害者権利条約（CRPD）批准は重要な節目だとする一方、法律を制定するだけでは十分な保護を確保できず、効果的な実施が必要だと説明しました。アザリナ氏は、CRPD採択20周年に合わせて2026年12月14日に開かれた「人権デー・フォーラム2026」で基調講演を行いました。</p>
 
@@ -589,10 +447,6 @@
       </article>
     </details><details class="statement-story"><summary><span>KKM、診療所の完全デジタル化を2028年までに目指す</span></summary>
       <article class="daily-item" id="article-21">
-        <div class="daily-item-head">
-          <span class="item-number">21</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>KKM、診療所の完全デジタル化を2028年までに目指す</h3>
         <p class="daily-summary">KKMは、診療所の完全デジタル化を2028年までに、病院は2030年までに目指している。いずれも当初の目標より5年早い設定だという。</p>
 
@@ -600,10 +454,6 @@
       </article>
     </details><details class="statement-story"><summary><span>政府、地元企業の知的財産・自社ブランド保有を目指す</span></summary>
       <article class="daily-item" id="article-22">
-        <div class="daily-item-head">
-          <span class="item-number">22</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>政府、地元企業の知的財産・自社ブランド保有を目指す</h3>
         <p class="daily-summary">シム氏によると、政府はマレーシアの地元企業が知的財産や自社ブランドを持つことを目指している。この構想には、国内産業を組み立てや製造にとどめず、製品や技術、マレーシア企業独自のブランドを開発する側へと移行させる狙いがある。</p>
 
@@ -611,10 +461,6 @@
       </article>
     </details><details class="statement-story"><summary><span>保健省、診療所・歯科診療所の全面デジタル化を2028年までに目指す</span></summary>
       <article class="daily-item" id="article-23">
-        <div class="daily-item-head">
-          <span class="item-number">23</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>保健省、診療所・歯科診療所の全面デジタル化を2028年までに目指す</h3>
         <p class="daily-summary">保健省は、すべての一次医療診療所と歯科診療所の全面デジタル化を2028年までに、病院については2030年までに実現することを目指す。保健白書が示した計画より5年前倒しとなる。ズルケフリ・アフマド保健相によると、政府の医療施設を電子カルテでつなぐMalaysia Electronic Health Record（MyEHR）と、公立・民間の医療機関の間で患者が安全に記録を共有できるMalaysia Digital Health Certification Network（MDHCN）の整備を進める。患者が異なる施設を受診するたびに病歴を伝えたり、同じ検査を受けたりする状況など、医療制度の分断に対処する狙いだ。</p>
 
@@ -622,10 +468,6 @@
       </article>
     </details><details class="statement-story"><summary><span>アンワル首相、正義と誠実さの議論を大学や都市部に拡大へ</span></summary>
       <article class="daily-item" id="article-24">
-        <div class="daily-item-head">
-          <span class="item-number">24</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>アンワル首相、正義と誠実さの議論を大学や都市部に拡大へ</h3>
         <p class="daily-summary">アンワル首相は、正義と誠実さを巡る議論を大学や都市部にも広げたい考えを示した。こうした議論への若者の参加が重要なのは、若者には思考の開放性と高い理想主義があるためだという。</p>
 
@@ -633,10 +475,6 @@
       </article>
     </details><details class="statement-story"><summary><span>アンワル首相、汚職の常態化と正義軽視なら社会は「病んでいる」と警告</span></summary>
       <article class="daily-item" id="article-27">
-        <div class="daily-item-head">
-          <span class="item-number">27</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>アンワル首相、汚職の常態化と正義軽視なら社会は「病んでいる」と警告</h3>
         <p class="daily-summary">アンワル首相は2026年12月14日、汚職が常態化し、正義が軽視されるなら、マレーシア社会は「病んでいる」と警告した。正義は善悪を判断するだけでなく、適正な手続きも尊重し、守ることが必要だと述べた。<a class="place-link" data-place-key="kuala-lumpur" href="https://www.openstreetmap.org/?mlat=3.14&amp;mlon=101.69#map=11/3.14/101.69" title="クアラルンプールの概略位置を地図で見る">クアラルンプール</a>で開かれたKL Justice Summit 2026の開会式で、国家的な受賞者や学者、若者に、意識を変えるために力を尽くすよう呼びかけた。</p>
 
@@ -644,10 +482,6 @@
       </article>
     </details><details class="statement-story"><summary><span>学生の賃金提案を検討へ、透明化には雇用主の理解が必要と経済相</span></summary>
       <article class="daily-item" id="article-37">
-        <div class="daily-item-head">
-          <span class="item-number">37</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>学生の賃金提案を検討へ、透明化には雇用主の理解が必要と経済相</h3>
         <p class="daily-summary">アクマル・ナスルラ経済相は、各大学の学生代表が示した賃金に関する提案を政府が検討し、2027年に向けた検討事項の一つにすると述べました。一方、賃金の透明化をまず法律や取り締まりで進めるのではなく、雇用主やほかの関係者の理解を得る必要があると指摘。協力がなければ、法律を作っても施行に問題が生じる可能性があると説明しました。卒業生や就職を控えた人たちの意見も、政策決定者だけでなく当事者の視点から考慮すべきだとしています。</p>
 

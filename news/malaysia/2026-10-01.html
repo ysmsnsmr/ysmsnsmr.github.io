@@ -35,7 +35,7 @@
       --target-min: 44px;
       --shadow: 0 12px 28px rgba(27, 36, 32, 0.07);
     }
-    .related-group { margin: 12px 0 20px; border-bottom: 1px solid var(--line); }
+    .related-group { margin: 12px 0 20px; }
     .related-group > summary { cursor: pointer; min-height: 44px; padding: 12px 0; font-weight: 700; overflow-wrap: anywhere; }
     .related-group > summary span { color: var(--muted); font-size: .85rem; font-weight: 400; }
     .related-group > summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
@@ -62,14 +62,12 @@
     .subhead { max-width: 650px; margin-bottom: 0; color: var(--muted); }
     .category-nav { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
     .category-nav a { border: 1px solid var(--line); border-radius: var(--radius-pill); background: var(--panel); padding: 6px 11px; color: var(--accent-strong); font-size: .9rem; font-weight: 700; text-decoration: none; }
-    .daily-category + .daily-category { margin-top: 32px; }
-    .daily-category-head { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; border-bottom: 2px solid var(--accent-soft); padding-bottom: 9px; }
+    section + :is(.daily-category, .disaster-group, .statement-group, .source-only, section[aria-labelledby="related-heading"]) { margin-top: 32px; }
+    :is(.daily-category-head, .disaster-heading, .statement-heading, #related-heading) { border-bottom: 1px solid var(--line); padding-bottom: 9px; }
+    .daily-category-head { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
     .daily-category-head span { color: var(--muted); font-size: .9rem; }
     .daily-item-list { display: grid; gap: 12px; margin-top: 12px; }
     .daily-item { border: 1px solid var(--line); border-radius: var(--radius-card); background: var(--panel); padding: 18px; box-shadow: var(--shadow); }
-    .daily-item-head { display: flex; gap: 8px; align-items: center; margin-bottom: 10px; }
-    .item-number { display: inline-grid; width: 1.6rem; height: 1.6rem; place-items: center; border-radius: 50%; background: var(--accent-soft); color: var(--accent-strong); font-size: .8rem; font-weight: 700; }
-    .item-category { margin: 0; color: var(--accent-strong); font-size: .85rem; font-weight: 700; }
     .daily-summary { margin: 16px 0 0; overflow-wrap: anywhere; }
     .place-link { text-decoration-style: dotted; text-underline-offset: .17em; }
     .term-trigger { display: inline; border: 0; padding: 0; background: none; color: inherit; font: inherit; cursor: pointer; text-decoration: underline; text-decoration-style: dashed; text-decoration-color: #a26236; text-underline-offset: .18em; }
@@ -94,9 +92,8 @@
     .item-asof { margin: 10px 0 0; color: var(--muted); font-size: .8rem; }
     .source-link, .source-note { display: block; margin: 16px 0 0; font-size: .88rem; overflow-wrap: anywhere; }
     .source-note { color: var(--muted); }
-    .source-only { margin-top: 32px; }
-    .source-only-list { width: 100%; max-width: 100%; margin: 12px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
-    .source-only-list li { display: block; width: 100%; min-width: 0; max-width: 100%; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: .88rem; overflow-wrap: anywhere; }
+    .source-only-list { width: 100%; max-width: 100%; margin: 12px 0 0; padding: 0; list-style: none; }
+    .source-only-list li { display: block; width: 100%; min-width: 0; max-width: 100%; padding: 12px 0; font-size: .88rem; overflow-wrap: anywhere; }
     .source-only-title { display: block; width: 100%; min-width: 0; max-width: 100%; color: var(--ink); white-space: normal; overflow-wrap: anywhere; word-break: break-all; }
     .source-only-meta { color: var(--muted); font-size: .82rem; }
     .muted { color: var(--muted); }
@@ -123,7 +120,7 @@
       <p class="subhead">2026年10月1日 23:39 MYT 時点のまとめ。期限付きの警報・運行案内は掲載時点の記録です。現在の発表は出典で確認してください。</p>
     </header>
     <nav class="category-nav" aria-label="カテゴリへ移動">
-      <a href="#category-1">暮らしに関わる更新 15件</a><a href="#category-2">社会・経済の動き 0件</a>
+      <a href="#category-1">暮らし 15件</a><a href="#category-2">社会・経済 0件</a>
     </nav>
 
     <section class="location-map" id="news-map" aria-labelledby="map-heading">
@@ -148,16 +145,12 @@
 
             <section class="daily-category" aria-labelledby="category-1">
               <div class="daily-category-head">
-                <h2 id="category-1">暮らしに関わる更新</h2>
+                <h2 id="category-1">暮らし</h2>
                 <span>15件</span>
               </div>
               <div class="daily-item-list">
 
       <article class="daily-item" id="article-1">
-        <div class="daily-item-head">
-          <span class="item-number">1</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>KLIAがF1来場者に駐車場不足で公共交通利用を呼びかけ</h3>
         <p class="daily-summary">KLIAは、10月2日から4日に開催されるF1 GP Gulf Air Bahrain 2026に向け、駐車場が限られるため、来場者に公共交通機関の利用を推奨しています。</p>
 
@@ -166,10 +159,6 @@
 
 
       <article class="daily-item" id="article-2">
-        <div class="daily-item-head">
-          <span class="item-number">2</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>警察、SICへの車両を対象に5か所で交通チェックを実施</h3>
         <p class="daily-summary">警察は、SIC（サイバー情報センター）へ向かう全ての車両に対し、チケット・車両パス・アクセスステッカーの確認を行う5か所の交通チェックポイントを設定した。これらのチェックを通過しないと、訪問者はSICエリアに入れない。 チェックは、チケット、車両パス、アクセスステッカーの有無を確認する形で実施される。</p>
 
@@ -178,10 +167,6 @@
 
 
       <article class="daily-item" id="article-3">
-        <div class="daily-item-head">
-          <span class="item-number">3</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>Johan Setiaが最高濃度、6時時点で未改善は4地区</h3>
         <p class="daily-summary">環境省（JAS）のデータによると、Johan Setiaの大気汚染指数（IPU）は依然として最も高く、午後6時時点で健康基準を下回っている地域は4つだけです。また、<a class="place-link" data-place-key="putrajaya" href="https://www.openstreetmap.org/?mlat=2.93&amp;mlon=101.68#map=11/2.93/101.68" title="プトラジャヤの概略位置を地図で見る">Putrajaya</a>とKlangはそれぞれIPUが16ポイント低下し、午後5時から最大の改善が見られました。 JASのデータでは、<a class="place-link" data-place-key="putrajaya" href="https://www.openstreetmap.org/?mlat=2.93&amp;mlon=101.68#map=11/2.93/101.68" title="プトラジャヤの概略位置を地図で見る">Putrajaya</a>とKlangがIPUを16ポイント下げ、午後5時から最大の改善を記録しています。</p>
 
@@ -190,10 +175,6 @@
 
 
       <article class="daily-item" id="article-4">
-        <div class="daily-item-head">
-          <span class="item-number">4</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>月額SARA支援金が本日受給者のMyKadへ振込開始―財務省</h3>
         <p class="daily-summary">財務省は、月額のSumbangan Asas Rahmah（SARA）支援金が本日から受給者それぞれのMyKadに自動的に振り込まれると発表しました。 SARA支援金は受給者のMyKad口座へ直接クレジットされます。</p>
 
@@ -202,10 +183,6 @@
 
 
       <article class="daily-item" id="article-5">
-        <div class="daily-item-head">
-          <span class="item-number">5</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>テスラ、マレーシアで充電網拡大 2026年末までに新拠点6箇所追加</h3>
         <p class="daily-summary">Tesla Malaysiaは、現在スーパーチャージャーが21箇所、デスティネーションチャージャーが78箇所あり、合計で92台のスーパーチャージャーと78台のデスティネーションチャージャーが稼働していると発表しました。また、2026年末までにさらに6拠点を新たに設置する計画です。 同時にModel Y Lの加速アップグレードも発表されています。</p>
 
@@ -214,10 +191,6 @@
 
 
       <article class="daily-item" id="article-6">
-        <div class="daily-item-head">
-          <span class="item-number">6</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>ポリスがF1バーレーンGP期間中、SICへの車両アクセスを5か所で検査</h3>
         <p class="daily-summary">ポリス・スランゴールは、2026年F1バーレーングランプリ開催中に、SICへ入る全車両に対し、チケット・車両パス・アクセスステッカーの確認を含む検査を5か所で実施すると発表しました。 検査はF1バーレーンGP期間中に限定され、対象はSICへの全ての車両です。</p>
 
@@ -226,10 +199,6 @@
 
 
       <article class="daily-item" id="article-7">
-        <div class="daily-item-head">
-          <span class="item-number">7</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>財務省、月額SARA支援金が本日から受取人のMyKadへ振込開始</h3>
         <p class="daily-summary">財務省は本日、月額SARA（Sumbangan Asas Rahmah）支援金が受取人のMyKadカードに自動的に入金されると発表しました。STR受給世帯には月額RM100、シニアと単身者にはそれぞれRM50が支給され、STRとeKasihの両方を受け取る世帯は月額RM200、シニアはRM150、単身者はRM100が振り込まれます。また、SARAで購入できる商品は15カテゴリ、140,000点以上で、全国の14,700以上のスーパーマーケットや食料品店で利用可能です。 SARAは米、卵、パン、食用油、一般用医薬品、冷凍食品、缶詰、学用品などの必需品購入に利用できる</p>
 
@@ -238,10 +207,6 @@
 
 
       <article class="daily-item" id="article-8">
-        <div class="daily-item-head">
-          <span class="item-number">8</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>マレーシア気象局、KL他10州で本日7時まで雷雨・大雨・強風警報</h3>
         <p class="daily-summary">マレーシア気象局は、<a class="place-link" data-place-key="kuala-lumpur" href="https://www.openstreetmap.org/?mlat=3.14&amp;mlon=101.69#map=11/3.14/101.69" title="クアラルンプールの概略位置を地図で見る">クアラルンプール</a>、<a class="place-link" data-place-key="putrajaya" href="https://www.openstreetmap.org/?mlat=2.93&amp;mlon=101.68#map=11/2.93/101.68" title="プトラジャヤの概略位置を地図で見る">プトラジャヤ</a>、<a class="place-link" data-place-key="labuan" href="https://www.openstreetmap.org/?mlat=5.28&amp;mlon=115.24#map=11/5.28/115.24" title="ラブアンの概略位置を地図で見る">ラブアン</a>を含む10州で、本日19時まで雷雨・大雨・強風の警報を発表しました。<a class="place-link" data-place-key="kedah" href="https://www.openstreetmap.org/?mlat=6.1&amp;mlon=100.5#map=8/6.1/100.5" title="ケダ州の概略位置を地図で見る">ケダ州</a>や<a class="place-link" data-place-key="perak" href="https://www.openstreetmap.org/?mlat=4.8&amp;mlon=101.1#map=8/4.8/101.1" title="ペラ州の概略位置を地図で見る">ペラ州</a>、<a class="place-link" data-place-key="sarawak" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=113.0#map=7/3.1/113.0" title="サラワク州の概略位置を地図で見る">サラワク州</a>など広範囲にわたり、激しい雨や突風が予想されています。 警報は本日19時まで有効です。 対象地域はKL・<a class="place-link" data-place-key="putrajaya" href="https://www.openstreetmap.org/?mlat=2.93&amp;mlon=101.68#map=11/2.93/101.68" title="プトラジャヤの概略位置を地図で見る">プトラジャヤ</a>・<a class="place-link" data-place-key="labuan" href="https://www.openstreetmap.org/?mlat=5.28&amp;mlon=115.24#map=11/5.28/115.24" title="ラブアンの概略位置を地図で見る">ラブアン</a>に加え、ケダ、ペラ、サラワクなど多数の州です。</p>
 
@@ -250,10 +215,6 @@
 
 
       <article class="daily-item" id="article-9">
-        <div class="daily-item-head">
-          <span class="item-number">9</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>保健省、GB Daily Glow スキンクリームに水銀検出で販売中止警告</h3>
         <p class="daily-summary">保健省は、GB Daily Glow スキンクリームに水銀が含まれていることを確認し、同製品の販売許可を取り消したと発表しました。水銀は腎臓や神経系に害を及ぼし、子どもや胎児の脳発達を阻害する恐れがあるため、化粧品への使用が禁止されています。省は消費者に対し、同製品の使用を直ちに中止し、異常を感じた場合は医療機関に相談するよう呼び掛けています。また、NPRAの公式サイトで販売中止リストを確認するよう案内しています。 水銀は体内に吸収され腎臓や神経系にダメージを与えるほか、子どもや胎児の脳発達を阻害する恐れがあります。 使用中の方は直ちに使用をやめ、異常があれば医療専門家に相談し、NPRAサイトで製品の通知状況を確認してください。</p>
 
@@ -262,10 +223,6 @@
 
 
       <article class="daily-item" id="article-10">
-        <div class="daily-item-head">
-          <span class="item-number">10</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>スランゴール州の民間企業は10月25日の特別祝日を遵守すべき</h3>
         <p class="daily-summary">スランゴール州の労働局は、10月25日（シルバー・ジュビリー）を特別祝日として選択した民間企業は必ず遵守し、日曜が休みの場合は10月26日（月）に代替有給祝日を付与するよう指示しています。代替日は従業員の合意があれば別の日に変更可能です。 代替祝日は州政府が9月11日に全州向けに10月26日と発表しました</p>
 
@@ -274,10 +231,6 @@
 
 
       <article class="daily-item" id="article-11">
-        <div class="daily-item-head">
-          <span class="item-number">11</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3><a class="place-link" data-place-key="george-town" href="https://www.openstreetmap.org/?mlat=5.41&amp;mlon=100.34#map=11/5.41/100.34" title="ジョージタウンの概略位置を地図で見る">ジョージタウン</a>のジャラン・スルタン・アズラン・シャでMRTコープが夜間車線閉鎖、11月30日まで</h3>
         <p class="daily-summary">MRT Corpは、ミュティアラ・ライン工事のため、ジャラン・スルタン・アズラン・シャの一部車線を本日から2026年11月30日まで、毎晩22時から翌5時まで閉鎖すると発表しました。閉鎖区間はスンガイ・ニボンバス停からバトゥ・ウバン道路運輸局までで、左側車線と右側車線の一部が影響を受けますが、他の車線は通常通り利用可能です。通行者は注意喚起に従い、現場の標識や誘導員の指示に従ってください。 閉鎖時間帯は夜間22時～翌5時で、工事は樹木伐採と移設作業が中心です。</p>
 
@@ -286,10 +239,6 @@
 
 
       <article class="daily-item" id="article-12">
-        <div class="daily-item-head">
-          <span class="item-number">12</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>インドネシアの煙霧に対しマレーシアが取れる法的手段は？</h3>
         <p class="daily-summary">インドネシアの森林火災による煙霧が1か月以上にわたりマレーシアとシンガポールを覆い、学校閉鎖や呼吸器症状の急増を招いている。専門家は、国際司法裁判所（ICJ）への提訴やASEANの枠組みでの法的措置が検討できるが、ICJは両国の同意が必要であり、インドネシアは長距離大気汚染に関する1979年条約の締約国でないため、管轄権の確保が難しいと指摘している。 インドネシアは1979年の長距離大気汚染条約に加盟していない</p>
 
@@ -298,10 +247,6 @@
 
 
       <article class="daily-item" id="article-13">
-        <div class="daily-item-head">
-          <span class="item-number">13</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>原題・出典情報</h3>
         <p class="daily-summary">Eight areas remain in unhealthy API range at noon, Johan Setia highest at 157 KUALA LUMPUR, Oct 1 — Eight areas recorded unhealthy air quality as of noon today, with Johan Setia in <a class="place-link" data-place-key="selangor" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=101.5#map=9/3.1/101.5" title="セランゴール州の概略位置を地図で見る">Selangor</a> co...</p>
 
@@ -310,10 +255,6 @@
 
 
       <article class="daily-item" id="article-14">
-        <div class="daily-item-head">
-          <span class="item-number">14</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>原題・出典情報</h3>
         <p class="daily-summary">Watching the F1 in Sepang this weekend? KLIA urges visitors to ditch cars, use public transport PUTRAJAYA, Oct 1 — <a class="place-link" data-place-key="kuala-lumpur" href="https://www.openstreetmap.org/?mlat=3.14&amp;mlon=101.69#map=11/3.14/101.69" title="クアラルンプールの概略位置を地図で見る">Kuala Lumpur</a> International Airport (KLIA) is advising visitors attending the Formula 1 (F1) Gul...</p>
 
@@ -322,10 +263,6 @@
 
 
       <article class="daily-item" id="article-15">
-        <div class="daily-item-head">
-          <span class="item-number">15</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>原題・出典情報</h3>
         <p class="daily-summary">Lorry carrying 120 chemical drums spills load on SKVE after locking barrier fails, Hazmat team deployed SHAH ALAM, Oct 1 — The failure of a locking barrier on a lorry carrying a chemical mixture containing 50 per cent...</p>
 
@@ -338,7 +275,7 @@
 
             <section class="daily-category" aria-labelledby="category-2">
               <div class="daily-category-head">
-                <h2 id="category-2">社会・経済の動き</h2>
+                <h2 id="category-2">社会・経済</h2>
                 <span>0件</span>
               </div>
               <div class="daily-item-list">

@@ -35,7 +35,7 @@
       --target-min: 44px;
       --shadow: 0 12px 28px rgba(27, 36, 32, 0.07);
     }
-    .related-group { margin: 12px 0 20px; border-bottom: 1px solid var(--line); }
+    .related-group { margin: 12px 0 20px; }
     .related-group > summary { cursor: pointer; min-height: 44px; padding: 12px 0; font-weight: 700; overflow-wrap: anywhere; }
     .related-group > summary span { color: var(--muted); font-size: .85rem; font-weight: 400; }
     .related-group > summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
@@ -62,14 +62,12 @@
     .subhead { max-width: 650px; margin-bottom: 0; color: var(--muted); }
     .category-nav { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
     .category-nav a { border: 1px solid var(--line); border-radius: var(--radius-pill); background: var(--panel); padding: 6px 11px; color: var(--accent-strong); font-size: .9rem; font-weight: 700; text-decoration: none; }
-    .daily-category + .daily-category { margin-top: 32px; }
-    .daily-category-head { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; border-bottom: 2px solid var(--accent-soft); padding-bottom: 9px; }
+    section + :is(.daily-category, .disaster-group, .statement-group, .source-only, section[aria-labelledby="related-heading"]) { margin-top: 32px; }
+    :is(.daily-category-head, .disaster-heading, .statement-heading, #related-heading) { border-bottom: 1px solid var(--line); padding-bottom: 9px; }
+    .daily-category-head { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
     .daily-category-head span { color: var(--muted); font-size: .9rem; }
     .daily-item-list { display: grid; gap: 12px; margin-top: 12px; }
     .daily-item { border: 1px solid var(--line); border-radius: var(--radius-card); background: var(--panel); padding: 18px; box-shadow: var(--shadow); }
-    .daily-item-head { display: flex; gap: 8px; align-items: center; margin-bottom: 10px; }
-    .item-number { display: inline-grid; width: 1.6rem; height: 1.6rem; place-items: center; border-radius: 50%; background: var(--accent-soft); color: var(--accent-strong); font-size: .8rem; font-weight: 700; }
-    .item-category { margin: 0; color: var(--accent-strong); font-size: .85rem; font-weight: 700; }
     .daily-summary { margin: 16px 0 0; overflow-wrap: anywhere; }
     .place-link { text-decoration-style: dotted; text-underline-offset: .17em; }
     .term-trigger { display: inline; border: 0; padding: 0; background: none; color: inherit; font: inherit; cursor: pointer; text-decoration: underline; text-decoration-style: dashed; text-decoration-color: #a26236; text-underline-offset: .18em; }
@@ -94,9 +92,8 @@
     .item-asof { margin: 10px 0 0; color: var(--muted); font-size: .8rem; }
     .source-link, .source-note { display: block; margin: 16px 0 0; font-size: .88rem; overflow-wrap: anywhere; }
     .source-note { color: var(--muted); }
-    .source-only { margin-top: 32px; }
-    .source-only-list { width: 100%; max-width: 100%; margin: 12px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
-    .source-only-list li { display: block; width: 100%; min-width: 0; max-width: 100%; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: .88rem; overflow-wrap: anywhere; }
+    .source-only-list { width: 100%; max-width: 100%; margin: 12px 0 0; padding: 0; list-style: none; }
+    .source-only-list li { display: block; width: 100%; min-width: 0; max-width: 100%; padding: 12px 0; font-size: .88rem; overflow-wrap: anywhere; }
     .source-only-title { display: block; width: 100%; min-width: 0; max-width: 100%; color: var(--ink); white-space: normal; overflow-wrap: anywhere; word-break: break-all; }
     .source-only-meta { color: var(--muted); font-size: .82rem; }
     .muted { color: var(--muted); }
@@ -123,7 +120,7 @@
       <p class="subhead">2026年10月6日 08:58 MYT 時点のまとめ。期限付きの警報・運行案内は掲載時点の記録です。現在の発表は出典で確認してください。</p>
     </header>
     <nav class="category-nav" aria-label="カテゴリへ移動">
-      <a href="#category-1">暮らしに関わる更新 6件</a><a href="#category-2">社会・経済の動き 13件</a>
+      <a href="#category-1">暮らし 6件</a><a href="#category-2">社会・経済 13件</a>
     </nav>
 
     <section class="location-map" id="news-map" aria-labelledby="map-heading">
@@ -150,16 +147,12 @@
 
             <section class="daily-category" aria-labelledby="category-1">
               <div class="daily-category-head">
-                <h2 id="category-1">暮らしに関わる更新</h2>
+                <h2 id="category-1">暮らし</h2>
                 <span>6件</span>
               </div>
               <div class="daily-item-list">
 
       <article class="daily-item" id="article-1">
-        <div class="daily-item-head">
-          <span class="item-number">1</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3><a class="place-link" data-place-key="johor" href="https://www.openstreetmap.org/?mlat=2.0&amp;mlon=103.5#map=8/2.0/103.5" title="ジョホール州の概略位置を地図で見る">ジョホール州</a>で最も影響、17地区が不健康なIPUを記録</h3>
         <p class="daily-summary"><a class="place-link" data-place-key="johor" href="https://www.openstreetmap.org/?mlat=2.0&amp;mlon=103.5#map=8/2.0/103.5" title="ジョホール州の概略位置を地図で見る">ジョホール州</a>の17地区で大気汚染指数（IPU）が不健康レベルと測定され、バトゥ・パハットが183で最高値を示し、クルアン（169）、ラルキン（167）、セガマット（165）、<a class="place-link" data-place-key="pasir-gudang" href="https://www.openstreetmap.org/?mlat=1.46&amp;mlon=103.9#map=11/1.46/103.9" title="パシル・グダンの概略位置を地図で見る">パシル・グダン</a>（164）、タンカック（161）に続きました。 バトゥ・パハットがIPU183で最高、続く地区はクルアン169、ラルキン167、セガマット165、<a class="place-link" data-place-key="pasir-gudang" href="https://www.openstreetmap.org/?mlat=1.46&amp;mlon=103.9#map=11/1.46/103.9" title="パシル・グダンの概略位置を地図で見る">パシル・グダン</a>164、タンカック161です。</p>
 
@@ -168,10 +161,6 @@
 
 
       <article class="daily-item" id="article-2">
-        <div class="daily-item-head">
-          <span class="item-number">2</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>JBPMクランタン、資産と隊員を整備しスーパーエルニーニョに備える</h3>
         <p class="daily-summary">マレーシア消防救助局（JBPM）クランタン部は、来月から2027年初頭に予想されるスーパーエルニーニョに備え、資産の整備と隊員の準備を強化しています。 スーパーエルニーニョは来月から2027年初頭にかけて予想される</p>
 
@@ -180,10 +169,6 @@
 
 
       <article class="daily-item" id="article-3">
-        <div class="daily-item-head">
-          <span class="item-number">3</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>ACE 2026でJPJモバイルカウンターが開催、免許・道路税・違反金の手続きが可能に</h3>
         <p class="daily-summary">ACE 2026の来場者は10月31日（土）にSetia City Convention Centreで設置されるJPJモバイルカウンターを利用し、運転免許の更新や道路税の支払い、違反金の支払いができる。 手続きは展示会開催日の土曜に限られる 対象はACE 2026の来場者全員</p>
 
@@ -192,10 +177,6 @@
 
 
       <article class="daily-item" id="article-4">
-        <div class="daily-item-head">
-          <span class="item-number">4</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>ペナン、<a class="place-link" data-place-key="kedah" href="https://www.openstreetmap.org/?mlat=6.1&amp;mlon=100.5#map=8/6.1/100.5" title="ケダ州の概略位置を地図で見る">ケダ州</a>で犬に噛まれ死亡の人間狂犬病で警戒継続</h3>
         <p class="daily-summary"><a class="place-link" data-place-key="penang" href="https://www.openstreetmap.org/?mlat=5.4&amp;mlon=100.3#map=9/5.4/100.3" title="ペナン州の概略位置を地図で見る">ペナン州</a>保健局は、1975年以降人間の狂犬病感染例がなく、現在も万が一に備えて警戒態勢を維持しています。州青年・スポーツ・保健委員会委員長のゴイ・ジーセン氏は、州内で動物の狂犬病感染例も確認されていないとし、獣医サービスと連携して状況を監視すると述べました。また、同氏は動物に噛まれた場合は保健省の指針に従い、速やかに医療機関で検査・治療を受けるよう呼び掛けました。<a class="place-link" data-place-key="kedah" href="https://www.openstreetmap.org/?mlat=6.1&amp;mlon=100.5#map=8/6.1/100.5" title="ケダ州の概略位置を地図で見る">ケダ州</a>クバン・パスで31歳男性が野良犬に噛まれ感染し、2026年9月27日に死亡したことが、同州で1998年以来初の人間狂犬病死亡例となります。 ペナンでは1975年以降人間の狂犬病感染例は報告されていません。 <a class="place-link" data-place-key="kedah" href="https://www.openstreetmap.org/?mlat=6.1&amp;mlon=100.5#map=8/6.1/100.5" title="ケダ州の概略位置を地図で見る">ケダ州</a>で31歳男性が狂犬病で死亡し、1998年以来初のケースとなりました。</p>
 
@@ -204,10 +185,6 @@
 
 
       <article class="daily-item" id="article-5">
-        <div class="daily-item-head">
-          <span class="item-number">5</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>Puspakom、カジャング新検査センターが稼働し1日800台対応可能に</h3>
         <p class="daily-summary">Puspakom Sdn Bhdは10月5日、バンダル・テクノロジー・カジャングに新しい車検センターの運転を開始した。この施設はプライベート車両の検査を本日から受け付け、軽商用車の定期検査は10月28日から、初回・再検査は11月23日から順次導入される予定で、最大で1日800台の車両を検査できる規模となっている。 センターはプライベート車と商用車用にそれぞれ5レーン、エアコン付き待合室を備える。 段階的な開業は運用準備と利用者の検査体験向上を目的としている。</p>
 
@@ -216,10 +193,6 @@
 
 
       <article class="daily-item" id="article-6">
-        <div class="daily-item-head">
-          <span class="item-number">6</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>チェラス・<a class="place-link" data-place-key="putrajaya" href="https://www.openstreetmap.org/?mlat=2.93&amp;mlon=101.68#map=11/2.93/101.68" title="プトラジャヤの概略位置を地図で見る">プトラジャヤ</a>ら7地域で大気汚染指数が不健康レベルに</h3>
         <p class="daily-summary">2026年10月5日午前10時時点で、マレーシア全土の7地域が大気汚染指数（API）101～200の不健康レベルとなった。<a class="place-link" data-place-key="johor" href="https://www.openstreetmap.org/?mlat=2.0&amp;mlon=103.5#map=8/2.0/103.5" title="ジョホール州の概略位置を地図で見る">ジョホール州</a>のラキンと<a class="place-link" data-place-key="pasir-gudang" href="https://www.openstreetmap.org/?mlat=1.46&amp;mlon=103.9#map=11/1.46/103.9" title="パシル・グダンの概略位置を地図で見る">パシル・グダン</a>がそれぞれ154、バトゥ・パハットが153で最高値を記録し、スランゴール州のジョハン・セティア（153）、<a class="place-link" data-place-key="kuala-lumpur" href="https://www.openstreetmap.org/?mlat=3.14&amp;mlon=101.69#map=11/3.14/101.69" title="クアラルンプールの概略位置を地図で見る">クアラルンプール</a>のチェラス（152）、<a class="place-link" data-place-key="putrajaya" href="https://www.openstreetmap.org/?mlat=2.93&amp;mlon=101.68#map=11/2.93/101.68" title="プトラジャヤの概略位置を地図で見る">プトラジャヤ</a>（152）、ネゲリ・スンビランのニライ（124）も不健康区間に入った。 他の60地域は中程度、ランカウイは良好な空気品質と報告された</p>
 
@@ -232,16 +205,12 @@
 
             <section class="daily-category" aria-labelledby="category-2">
               <div class="daily-category-head">
-                <h2 id="category-2">社会・経済の動き</h2>
+                <h2 id="category-2">社会・経済</h2>
                 <span>13件</span>
               </div>
               <div class="daily-item-list">
 
       <article class="daily-item" id="article-7">
-        <div class="daily-item-head">
-          <span class="item-number">7</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3><a class="place-link" data-place-key="kedah" href="https://www.openstreetmap.org/?mlat=6.1&amp;mlon=100.5#map=8/6.1/100.5" title="ケダ州の概略位置を地図で見る">ケダ州</a>KPDN、<button type="button" class="term-trigger" popovertarget="term-7-ron95" title="オクタン価95のガソリンです。" aria-label="RON95の説明">RON95<span aria-hidden="true" class="term-icon">?</span></button><span popover id="term-7-ron95" class="term-popover"><strong>RON95</strong> オクタン価95のガソリンです。</span>に水混入の疑いで燃料サンプル採取</h3>
         <p class="daily-summary"><a class="place-link" data-place-key="kedah" href="https://www.openstreetmap.org/?mlat=6.1&amp;mlon=100.5#map=8/6.1/100.5" title="ケダ州の概略位置を地図で見る">ケダ州</a>の国内取引・生活費局（KPDN）は、最近のSNSでの水混入噂を受け、アルオール・セタール、クバン・パス、スンガイ・ペタニ、クリムの計11駅からRON95ガソリンのサンプルを採取し分析へ送ると発表した。局長ムハンマド・ニザム・ジャマルディン氏は、初期検査ではタンク内に水の兆候は見つからなかったが、最終結果は化学部門での分析待ちであると説明した。 採取はPetronとCaltexのステーションで実施し、供給受領書や販売記録も併せて確認した</p>
 
@@ -250,10 +219,6 @@
 
 
       <article class="daily-item" id="article-8">
-        <div class="daily-item-head">
-          <span class="item-number">8</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>ペリカタン連盟、ロス停止命令への司法審査申請を10月13日高等裁判所で審理</h3>
         <p class="daily-summary">ペリカタン・ナショナル（PN）は、ロス（Registrar of Societies）の活動停止命令に対し、司法審査の許可を求める申請を行い、<a class="place-link" data-place-key="kuala-lumpur" href="https://www.openstreetmap.org/?mlat=3.14&amp;mlon=101.69#map=11/3.14/101.69" title="クアラルンプールの概略位置を地図で見る">クアラルンプール</a>高等裁判所で10月13日午前9時に審理されることが決まりました。申請者はPNと複数の政党の事務総長らで、ロス局長と内務大臣が被告として出廷します。 審理はデータック・アジザン・ムド・アルシャド判事が担当します</p>
 
@@ -262,10 +227,6 @@
 
 
       <article class="daily-item" id="article-9">
-        <div class="daily-item-head">
-          <span class="item-number">9</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>Zetrix AI、RM314億未払いでJPJサービス停止後に和解案を提出</h3>
         <p class="daily-summary">Zetrix AI Berhadは、政府がRM314億の未払金により道路交通局（JPJ）の徴収サービスを停止したことを受け、同未払金の解消策として和解提案を政府に提出したと発表した。会社は「未払金の解決が最優先」とし、サービス復旧は関係当局の承認次第とした。交通大臣アンソニー・ロークは、同社とMy E.G.が5月19日から9月30日までに徴収した政府収入を未払いとしていると指摘した。 交通大臣は、未払い金回収のために35回の督促を行ってきたと述べた。</p>
 
@@ -274,10 +235,6 @@
 
 
       <article class="daily-item" id="article-10">
-        <div class="daily-item-head">
-          <span class="item-number">10</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>2027年予算で農産業に4億2500万リンギット、生活に与える影響は</h3>
         <p class="daily-summary">マレーシア政府は2027年度予算で、農産業・商品省にRM425.65百万を配分することを提案しました。この予算はパーム油、ゴム、ココア、胡椒、木材、ケナフ、サゴ、タバコなどのプランテーション関連商品と、加工・製造段階を含むサプライチェーン全体を対象としています。消費者や企業が日常的に使用する調理用油やタイヤ、ゴム手袋などの製品にまで影響が及ぶ見込みです。 対象はパーム油、ゴム、ココアなどのプランテーション関連商品</p>
 
@@ -286,10 +243,6 @@
 
 
       <article class="daily-item" id="article-11">
-        <div class="daily-item-head">
-          <span class="item-number">11</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>2030年までに世界で教師が5,000万人不足―UNESCOが警告</h3>
         <p class="daily-summary">UNESCOは、2030年までに世界で約5,000万人の教師が不足すると指摘し、基礎・中等教育で4,400万人、幼稚園教育で600万人の追加が必要としています。 不足人数は基礎・中等教育で4,400万人、幼稚園で600万人と細分化されています。</p>
 
@@ -298,10 +251,6 @@
 
 
       <article class="daily-item" id="article-12">
-        <div class="daily-item-head">
-          <span class="item-number">12</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>ハンス・アイザック、芸術家向け無料法律相談サービスを開始</h3>
         <p class="daily-summary">俳優のハンス・アイザック氏は、芸術活動者が契約や倒産、法的問題に直面するケースが多いことを受け、無料の法律相談サービスを提供すると発表した。 多くの芸術家が契約や倒産、法的トラブルに悩んでいると指摘された。</p>
 
@@ -310,10 +259,6 @@
 
 
       <article class="daily-item" id="article-13">
-        <div class="daily-item-head">
-          <span class="item-number">13</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>難民問題：ファミ氏「すべての対応は定期的かつ責任あるもの」</h3>
         <p class="daily-summary">ファミ氏は難民問題について、すべての措置は定期的に実施され、責任を持って行われると述べ、議論ではミャンマー難民の帰国送還も取り上げられたと語った。 議論の中でミャンマー難民の帰国送還が取り上げられた。</p>
 
@@ -322,10 +267,6 @@
 
 
       <article class="daily-item" id="article-14">
-        <div class="daily-item-head">
-          <span class="item-number">14</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>サイバー脅威対策に協力とシステム耐性強化が重要に</h3>
         <p class="daily-summary">新たなサイバー攻撃は日常生活で依存する重要なシステムやサービスを麻痺させる恐れがあるため、協力体制の強化とシステムの耐性向上が重点課題となっている。 サイバー攻撃は社会基盤に深刻な影響を及ぼす可能性があると指摘されている。</p>
 
@@ -334,10 +275,6 @@
 
 
       <article class="daily-item" id="article-15">
-        <div class="daily-item-head">
-          <span class="item-number">15</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>KPWKM、離婚増加受け家庭カウンセリングを強化</h3>
         <p class="daily-summary">KPWKMは、国内で離婚件数が増加していることを受け、夫婦間の対立を和らげるための家庭カウンセリングと仲裁サービスをさらに強化すると発表した。昨年は6万件以上の離婚が記録された。 カウンセリングと仲裁サービスは、離婚増加に伴う夫婦の衝突解消を支援するために継続的に拡充される。</p>
 
@@ -346,10 +283,6 @@
 
 
       <article class="daily-item" id="article-16">
-        <div class="daily-item-head">
-          <span class="item-number">16</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>300人の科学者が300校を訪問、STEMへの関心を育む</h3>
         <p class="daily-summary">本日から開始されたSTI 100³ 2026プログラムの一環として、300人の科学者が全国の300校を巡り、科学・技術・イノベーションの文化拡大と学生のSTEM分野への関心喚起を目指す。 300人の科学者が300校を訪問し、STEM分野への興味を高める取り組みが全国で実施される。</p>
 
@@ -358,10 +291,6 @@
 
 
       <article class="daily-item" id="article-17">
-        <div class="daily-item-head">
-          <span class="item-number">17</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>スライマーンビルが映画撮影に適地か―アザリナ大臣が提案</h3>
         <p class="daily-summary">首相府法令改革局のアザリナ・オスマン・サイド大臣は、現在アジア国際重量測定センター（AIAC）が入居するスライマーンビルを映画産業関係者が撮影ロケ地として活用できる可能性があると述べた。 同ビルはAIACを拠点としており、撮影に適した空間があるとされる。</p>
 
@@ -370,10 +299,6 @@
 
 
       <article class="daily-item" id="article-18">
-        <div class="daily-item-head">
-          <span class="item-number">18</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3><a class="place-link" data-place-key="sarawak" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=113.0#map=7/3.1/113.0" title="サラワク州の概略位置を地図で見る">サラワク州</a>、<a class="place-link" data-place-key="kuching" href="https://www.openstreetmap.org/?mlat=1.55&amp;mlon=110.35#map=11/1.55/110.35" title="クチンの概略位置を地図で見る">クチン</a>にAIデータキャンパス建設へ – アバン・ジョハリ首相</h3>
         <p class="daily-summary"><a class="place-link" data-place-key="sarawak" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=113.0#map=7/3.1/113.0" title="サラワク州の概略位置を地図で見る">サラワク州</a>は、サマラハン州タンジュン・エンバンにAIデータキャンパスを建設する計画で、州首相タン・スリ・アバン・ジョハリ・トゥン・オペングが次世代AIエコシステムの推進策と説明した。 このキャンパスは州のAIエコシステムの次フェーズを牽引する拠点となる予定です。</p>
 
@@ -382,10 +307,6 @@
 
 
       <article class="daily-item" id="article-19">
-        <div class="daily-item-head">
-          <span class="item-number">19</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>Zetrix AI、政府への3億1400万リンギット未払い金返済を提案</h3>
         <p class="daily-summary">Zetrix AIは、政府に対する3億1400万リンギットの未払い金を返済する案を提示し、同社はこの責任の早期解消と影響を受けたサービスの復旧を最優先とし、関係当局の承認を待つと述べた。 同社は未払い金返済とサービス復旧を最優先とし、関係承認を待つと述べた。</p>
 

@@ -35,7 +35,7 @@
       --target-min: 44px;
       --shadow: 0 12px 28px rgba(27, 36, 32, 0.07);
     }
-    .related-group { margin: 12px 0 20px; border-bottom: 1px solid var(--line); }
+    .related-group { margin: 12px 0 20px; }
     .related-group > summary { cursor: pointer; min-height: 44px; padding: 12px 0; font-weight: 700; overflow-wrap: anywhere; }
     .related-group > summary span { color: var(--muted); font-size: .85rem; font-weight: 400; }
     .related-group > summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
@@ -62,14 +62,12 @@
     .subhead { max-width: 650px; margin-bottom: 0; color: var(--muted); }
     .category-nav { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
     .category-nav a { border: 1px solid var(--line); border-radius: var(--radius-pill); background: var(--panel); padding: 6px 11px; color: var(--accent-strong); font-size: .9rem; font-weight: 700; text-decoration: none; }
-    .daily-category + .daily-category { margin-top: 32px; }
-    .daily-category-head { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; border-bottom: 2px solid var(--accent-soft); padding-bottom: 9px; }
+    section + :is(.daily-category, .disaster-group, .statement-group, .source-only, section[aria-labelledby="related-heading"]) { margin-top: 32px; }
+    :is(.daily-category-head, .disaster-heading, .statement-heading, #related-heading) { border-bottom: 1px solid var(--line); padding-bottom: 9px; }
+    .daily-category-head { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
     .daily-category-head span { color: var(--muted); font-size: .9rem; }
     .daily-item-list { display: grid; gap: 12px; margin-top: 12px; }
     .daily-item { border: 1px solid var(--line); border-radius: var(--radius-card); background: var(--panel); padding: 18px; box-shadow: var(--shadow); }
-    .daily-item-head { display: flex; gap: 8px; align-items: center; margin-bottom: 10px; }
-    .item-number { display: inline-grid; width: 1.6rem; height: 1.6rem; place-items: center; border-radius: 50%; background: var(--accent-soft); color: var(--accent-strong); font-size: .8rem; font-weight: 700; }
-    .item-category { margin: 0; color: var(--accent-strong); font-size: .85rem; font-weight: 700; }
     .daily-summary { margin: 16px 0 0; overflow-wrap: anywhere; }
     .place-link { text-decoration-style: dotted; text-underline-offset: .17em; }
     .term-trigger { display: inline; border: 0; padding: 0; background: none; color: inherit; font: inherit; cursor: pointer; text-decoration: underline; text-decoration-style: dashed; text-decoration-color: #a26236; text-underline-offset: .18em; }
@@ -94,9 +92,8 @@
     .item-asof { margin: 10px 0 0; color: var(--muted); font-size: .8rem; }
     .source-link, .source-note { display: block; margin: 16px 0 0; font-size: .88rem; overflow-wrap: anywhere; }
     .source-note { color: var(--muted); }
-    .source-only { margin-top: 32px; }
-    .source-only-list { width: 100%; max-width: 100%; margin: 12px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
-    .source-only-list li { display: block; width: 100%; min-width: 0; max-width: 100%; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: .88rem; overflow-wrap: anywhere; }
+    .source-only-list { width: 100%; max-width: 100%; margin: 12px 0 0; padding: 0; list-style: none; }
+    .source-only-list li { display: block; width: 100%; min-width: 0; max-width: 100%; padding: 12px 0; font-size: .88rem; overflow-wrap: anywhere; }
     .source-only-title { display: block; width: 100%; min-width: 0; max-width: 100%; color: var(--ink); white-space: normal; overflow-wrap: anywhere; word-break: break-all; }
     .source-only-meta { color: var(--muted); font-size: .82rem; }
     .muted { color: var(--muted); }
@@ -123,7 +120,7 @@
       <p class="subhead">2026年10月31日 07:16 MYT 時点のまとめ。期限付きの警報・運行案内は掲載時点の記録です。現在の発表は出典で確認してください。</p>
     </header>
     <nav class="category-nav" aria-label="カテゴリへ移動">
-      <a href="#category-1">暮らしに関わる更新 14件</a><a href="#category-2">社会・経済の動き 8件</a>
+      <a href="#category-1">暮らし 14件</a><a href="#category-2">社会・経済 8件</a>
     </nav>
 
     <section class="location-map" id="news-map" aria-labelledby="map-heading">
@@ -147,16 +144,12 @@
 
             <section class="daily-category" aria-labelledby="category-1">
               <div class="daily-category-head">
-                <h2 id="category-1">暮らしに関わる更新</h2>
+                <h2 id="category-1">暮らし</h2>
                 <span>14件</span>
               </div>
               <div class="daily-item-list">
 
       <article class="daily-item" id="article-1">
-        <div class="daily-item-head">
-          <span class="item-number">1</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>LGM、2026年10月のゴム生産奨励金を発動せず</h3>
         <p class="daily-summary">LGMは、2026年10月にゴムくずとラテックスを対象とするゴム生産奨励金（IPG）を発動しないと発表した。全国のゴム価格が、定められた基準値を上回っているためという。</p>
 
@@ -165,10 +158,6 @@
 
 
       <article class="daily-item" id="article-2">
-        <div class="daily-item-head">
-          <span class="item-number">2</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3><a class="place-link" data-place-key="pahang" href="https://www.openstreetmap.org/?mlat=3.8&amp;mlon=103.2#map=8/3.8/103.2" title="パハン州の概略位置を地図で見る">パハン州</a>、RPSK参加者の生活手当を月額RM1,100に引き上げへ</h3>
         <p class="daily-summary"><a class="place-link" data-place-key="pahang" href="https://www.openstreetmap.org/?mlat=3.8&amp;mlon=103.2#map=8/3.8/103.2" title="パハン州の概略位置を地図で見る">パハン州</a>政府は、安全再定住計画（RPSK）の参加者に支給する生活手当を、1人当たり月額RM1,000からRM1,100に引き上げることに合意しました。</p>
 
@@ -177,10 +166,6 @@
 
 
       <article class="daily-item" id="article-3">
-        <div class="daily-item-head">
-          <span class="item-number">3</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>シャーアラム高裁、マンション管理組合の一律ペット禁止を認めず</h3>
         <p class="daily-summary">シャーアラム高裁は10月30日、共同管理団体（JMB）が規約で民間住宅内のペット飼育を一律に禁止することはできないと判断しました。元ハードル選手ノラシーラ・モハド・ハリドさんを代理する弁護士らによると、裁判所は同氏がシャング・ヴィラ・コンドミニアムのJMBを相手取った申し立てを一部認め、ハウスルール9.0を根拠に住戸で飼う3匹の猫を禁止できないとしました。弁護士らは、住戸にペットがいるだけでは規約違反にならず、執行措置には2015年の区分所有管理（維持・管理）規則の細則14に基づくことと、証拠が必要だと説明しています。問題とされる迷惑行為や危険、その他の禁止行為と個々の動物との関連を示す事実上の根拠が必要だとしています。</p>
 
@@ -189,10 +174,6 @@
 
 
       <article class="daily-item" id="article-4">
-        <div class="daily-item-head">
-          <span class="item-number">4</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3><a class="place-link" data-place-key="penang" href="https://www.openstreetmap.org/?mlat=5.4&amp;mlon=100.3#map=9/5.4/100.3" title="ペナン州の概略位置を地図で見る">ペナン州</a>、公務員に給与1カ月分の給付 配車向けにRM600</h3>
         <p class="daily-summary"><a class="place-link" data-place-key="penang" href="https://www.openstreetmap.org/?mlat=5.4&amp;mlon=100.3#map=9/5.4/100.3" title="ペナン州の概略位置を地図で見る">ペナン州</a>政府は、州内の公務員に給与1カ月分の特別金融支援（BKK）を支給すると発表しました。支給は2026年12月の予定です。また、e-hailing（配車サービス）向けの特別奨励金RM600も発表しました。</p>
 
@@ -201,10 +182,6 @@
 
 
       <article class="daily-item" id="article-5">
-        <div class="daily-item-head">
-          <span class="item-number">5</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>セパンのMotoGP開催で今週末KLIA周辺は混雑予想、MASはKLIAエクスプレス利用を呼びかけ</h3>
         <p class="daily-summary">セパン・インターナショナル・サーキットで今週末、Petronas Grand Prix of Malaysia 2026（MotoGP）が開催されるため、KLIAへ向かう道路の混雑が予想されています。MASは、今週末にKLIAを利用する人にKLIAエクスプレスの利用を呼びかけています。</p>
 
@@ -213,10 +190,6 @@
 
 
       <article class="daily-item" id="article-6">
-        <div class="daily-item-head">
-          <span class="item-number">6</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>高等教育省、ディーパバリに合わせ授業のオンライン化などを認可</h3>
         <p class="daily-summary">高等教育省（KPT）は、ディーパバリ（2026年11月8日）に合わせ、公立高等教育機関が2026年11月5日から13日まで、授業をオンラインまたはハイブリッド形式で実施することを認めました。</p>
 
@@ -225,10 +198,6 @@
 
 
       <article class="daily-item" id="article-7">
-        <div class="daily-item-head">
-          <span class="item-number">7</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3><a class="place-link" data-place-key="kuching" href="https://www.openstreetmap.org/?mlat=1.55&amp;mlon=110.35#map=11/1.55/110.35" title="クチンの概略位置を地図で見る">クチン</a>の空港通り水道管修理完了、段階的に供給再開</h3>
         <p class="daily-summary">サラワク・ウォーターによると、<a class="place-link" data-place-key="kuching" href="https://www.openstreetmap.org/?mlat=1.55&amp;mlon=110.35#map=11/1.55/110.35" title="クチンの概略位置を地図で見る">クチン</a>のジャラン・ラパンガン・テルバンにある直径750ミリの水道本管の緊急修理は、10月30日午前2時に完了しました。水道管は<a class="place-link" data-place-key="kuching" href="https://www.openstreetmap.org/?mlat=1.55&amp;mlon=110.35#map=11/1.55/110.35" title="クチンの概略位置を地図で見る">クチン</a>都市交通システム（KUTS）事業に関連する第三者の作業で損傷したといい、バルブの再開と管網の加圧を経て、給水の復旧が段階的に進められているとしています。断水はダトゥク・ムダ貯水池の給水区域、ジャラン・ラパンガン・テルバン、ジャラン・トゥン・ジュガ、ジャラン・バトゥ・リンタンと周辺地域に影響しました。</p>
 
@@ -237,10 +206,6 @@
 
 
       <article class="daily-item" id="article-8">
-        <div class="daily-item-head">
-          <span class="item-number">8</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3><a class="place-link" data-place-key="penang" href="https://www.openstreetmap.org/?mlat=5.4&amp;mlon=100.3#map=9/5.4/100.3" title="ペナン州の概略位置を地図で見る">ペナン州</a>予算案、配車運転手にRM600、新婚夫婦にRM500</h3>
         <p class="daily-summary"><a class="place-link" data-place-key="penang" href="https://www.openstreetmap.org/?mlat=5.4&amp;mlon=100.3#map=9/5.4/100.3" title="ペナン州の概略位置を地図で見る">ペナン州</a>のChow Kon Yeow州首相は10月30日、州議会で2027年度予算案を提出し、2027年に対象となる配車サービス運転手へ一度限りRM600の特別給付を行うと述べました。給付の予算枠はRM9 millionです。タクシー運転手とスクールバス事業者向けにも、2027年にRM1.2 millionを配分する計画です。 新婚夫婦向けには、i-Sejahteraを拡充した「Mempelai Emas」プログラムを設け、要件を満たす<a class="place-link" data-place-key="penang" href="https://www.openstreetmap.org/?mlat=5.4&amp;mlon=100.3#map=9/5.4/100.3" title="ペナン州の概略位置を地図で見る">ペナン州</a>の夫婦に一度限りRM500を給付するとしています。また、i-Sejahteraの第1期・第2期を通じた給付額は9月30日時点でRM57.8 millionに達し、高齢者、障害者、ひとり親、主婦など計299,504人が対象となったと述べました。</p>
 
@@ -249,10 +214,6 @@
 
 
       <article class="daily-item" id="article-9">
-        <div class="daily-item-head">
-          <span class="item-number">9</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>Nadma、北東モンスーン前のパニック買い自粛を呼びかけ</h3>
         <p class="daily-summary">国家災害管理庁（Nadma）のムール・イスマイル・ムール・アキム事務局長は、2026／2027年の北東モンスーンを前に、パニック買いや食料の過剰な買いだめを避け、必要に応じた備えをするよう呼びかけました。SNSなどで広がる未確認情報がパニック買いを招き、物資の供給に支障をきたすおそれがあるとしています。また、洪水に備えて重要書類や持ち物を高い場所に置くことや、高齢者、障害のある人、妊婦がいる家庭は避難計画を立てることも勧めました。</p>
 
@@ -261,10 +222,6 @@
 
 
       <article class="daily-item" id="article-10">
-        <div class="daily-item-head">
-          <span class="item-number">10</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>Tesla Malaysia、2026年末までに充電拠点を6カ所追加へ</h3>
         <p class="daily-summary">Tesla Malaysiaは2026年末までに、Superchargerの充電拠点をさらに6カ所追加する計画です。追加の設置場所も計画されています。同社は今月初め、全国で21カ所のSupercharger拠点が稼働し、充電器は計92基に上ると説明しました。</p>
 
@@ -273,10 +230,6 @@
 
 
       <article class="daily-item" id="article-11">
-        <div class="daily-item-head">
-          <span class="item-number">11</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>プスパコム・カジャン支店、軽商用車の検査を開始</h3>
         <p class="daily-summary">プスパコムは、旗艦施設であるカジャン支店で軽商用車の検査を開始しました。新施設の運営は第2段階に入り、軽商用車の通常検査と再検査を行います。検査能力は10レーンで1日あたり800台です。</p>
 
@@ -285,10 +238,6 @@
 
 
       <article class="daily-item" id="article-12">
-        <div class="daily-item-head">
-          <span class="item-number">12</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>マレーシア、北東モンスーンに備え救助要員10万1901人を待機</h3>
         <p class="daily-summary">国家災害管理庁（Nadma）の運営調整部門の主任補佐官によると、北東モンスーンに備え、救助機関の職員・要員計10万1901人と、展開可能な資機材4万点超が待機態勢に入った。洪水危険地点3,045カ所も特定した。モンスーンは2027年3月まで続く見込み。要員の内訳は人民義勇隊（Rela）4万7100人、警察2万1477人、消防1万5145人、民間防衛隊1万2927人、軍5252人。待機資機材には四輪駆動車2024台、その他の車両1177台、救急車174台、ボート2425隻、航空機28機、ドローン27機、救命胴衣3万5301着が含まれる。</p>
 
@@ -297,10 +246,6 @@
 
 
       <article class="daily-item" id="article-13">
-        <div class="daily-item-head">
-          <span class="item-number">13</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>バラムの洪水多発道路、住民3,000人超のため早急な改修求める</h3>
         <p class="daily-summary">バラム地域で、洪水が起きやすい未舗装道路の早急な補修・改修を住民が求めています。この道路はLong Banyok、Long Ekang、Bawang Sibong（Lugan Sibong）、Sebubuhなどを結び、8つの村やロングハウス集落に暮らす3,000人以上が利用しています。Long Ekangの住民でSAVE Rivers会長のピーター・カラン氏によると、州政府に正式な苦情を提出し、256人が道路改善を求めるオンライン署名に加わりました。道路は学校や診療所、市場などへの移動に使われていますが、劣化が進み、車やバイクの運転者、歩行者にとって危険が増していると同氏は述べています。</p>
 
@@ -309,10 +254,6 @@
 
 
       <article class="daily-item" id="article-14">
-        <div class="daily-item-head">
-          <span class="item-number">14</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>スバン・ジャヤ、2027年にETS拠点へ 1日最大14便増</h3>
         <p class="daily-summary">スバン・ジャヤは2027年、KTMの長距離列車ETSの拠点となる予定です。<a class="place-link" data-place-key="kuala-lumpur" href="https://www.openstreetmap.org/?mlat=3.14&amp;mlon=101.69#map=11/3.14/101.69" title="クアラルンプールの概略位置を地図で見る">クアラルンプール</a>旧駅とともに拠点となり、1日最大14便の追加運行が予定されています。</p>
 
@@ -325,16 +266,12 @@
 
             <section class="daily-category" aria-labelledby="category-2">
               <div class="daily-category-head">
-                <h2 id="category-2">社会・経済の動き</h2>
+                <h2 id="category-2">社会・経済</h2>
                 <span>8件</span>
               </div>
               <div class="daily-item-list">
 
       <article class="daily-item" id="article-15">
-        <div class="daily-item-head">
-          <span class="item-number">15</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3><a class="place-link" data-place-key="melaka" href="https://www.openstreetmap.org/?mlat=2.3&amp;mlon=102.3#map=9/2.3/102.3" title="マラッカ州の概略位置を地図で見る">マラッカ州</a>選、候補者指名センター28カ所が午前9時から開設</h3>
         <p class="daily-summary"><a class="place-link" data-place-key="melaka" href="https://www.openstreetmap.org/?mlat=2.3&amp;mlon=102.3#map=9/2.3/102.3" title="マラッカ州の概略位置を地図で見る">マラッカ州</a>選挙で、候補者指名センター28カ所が午前9時から開設される。候補者指名をもって14日間の選挙運動期間が始まり、州民は11月14日に投票する。</p>
 
@@ -343,10 +280,6 @@
 
 
       <article class="daily-item" id="article-16">
-        <div class="daily-item-head">
-          <span class="item-number">16</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>警察内のシュハイリー氏の新任務、国王裁可後に決定</h3>
         <p class="daily-summary">国家警察長官によると、マレーシア王立警察（PDRM）でのダトゥク・セリ・モハド・シュハイリー・モハド・ザイン氏の新たな任務は、国王の裁可を得た後に決定される。裁可は、同氏が国境管理・保護庁（AKPS）長官としての配置を早期に終えるために必要だという。</p>
 
@@ -355,10 +288,6 @@
 
 
       <article class="daily-item" id="article-17">
-        <div class="daily-item-head">
-          <span class="item-number">17</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3><a class="place-link" data-place-key="selangor" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=101.5#map=9/3.1/101.5" title="セランゴール州の概略位置を地図で見る">セランゴール州</a>移民局、PRM 2.0で外国人83,787人を送還</h3>
         <p class="daily-summary">マレーシア移民局<a class="place-link" data-place-key="selangor" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=101.5#map=9/3.1/101.5" title="セランゴール州の概略位置を地図で見る">セランゴール州</a>支局（JIM <a class="place-link" data-place-key="selangor" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=101.5#map=9/3.1/101.5" title="セランゴール州の概略位置を地図で見る">Selangor</a>）は、移民送還プログラム「PRM 2.0」を通じ、17か月間で外国人83,787人の帰国を手配したと発表しました。対象期間は2025年5月から2026年9月30日までです。</p>
 
@@ -367,10 +296,6 @@
 
 
       <article class="daily-item" id="article-18">
-        <div class="daily-item-head">
-          <span class="item-number">18</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>Muara Arts、東南アジア美術でMedan Pasarを再び活性化</h3>
         <p class="daily-summary">Muara Artsが、東南アジア美術を通じてMedan Pasarを再び活気づける。展示では絵画、彫刻、テキスタイル、インスタレーション、映像、紙作品を紹介し、一般の人々が東南アジア美術に親しみやすい入り口を提供する。</p>
 
@@ -379,10 +304,6 @@
 
 
       <article class="daily-item" id="article-19">
-        <div class="daily-item-head">
-          <span class="item-number">19</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>IJN、MRTラジャ・ウダ駅の「Raja Uda-IJN」ブランディング開始</h3>
         <p class="daily-summary">IJNは2026年10月29日、MRTラジャ・ウダ駅の「Raja Uda-IJN」ブランディングを正式に開始しました。専門的な心臓ケアサービスへのアクセス向上と、公共交通と医療サービスの連携強化に向けた重要な節目としています。</p>
 
@@ -391,10 +312,6 @@
 
 
       <article class="daily-item" id="article-20">
-        <div class="daily-item-head">
-          <span class="item-number">20</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>MOM、2027年SEAゲームズの実施種目を473種目に確定</h3>
         <p class="daily-summary">2027年にマレーシアで開催されるSEAゲームズでは、43競技で計473種目が実施されることが確定したと、MOMが発表しました。</p>
 
@@ -403,10 +320,6 @@
 
 
       <article class="daily-item" id="article-21">
-        <div class="daily-item-head">
-          <span class="item-number">21</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3><a class="place-link" data-place-key="melaka" href="https://www.openstreetmap.org/?mlat=2.3&amp;mlon=102.3#map=9/2.3/102.3" title="マラッカ州の概略位置を地図で見る">マラッカ州</a>消防救助局、北東モンスーンに備え態勢強化</h3>
         <p class="daily-summary">マレーシア消防救助局（JBPM）<a class="place-link" data-place-key="melaka" href="https://www.openstreetmap.org/?mlat=2.3&amp;mlon=102.3#map=9/2.3/102.3" title="マラッカ州の概略位置を地図で見る">マラッカ州</a>は、2026年の北東モンスーン（MTL）に備え、州内11カ所の消防救助署で職員・隊員474人を動員し、対応態勢を強化しています。</p>
 
@@ -415,10 +328,6 @@
 
 
       <article class="daily-item" id="article-22">
-        <div class="daily-item-head">
-          <span class="item-number">22</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>モハメド・カレド氏、<a class="place-link" data-place-key="sabah" href="https://www.openstreetmap.org/?mlat=5.6&amp;mlon=116.5#map=7/5.6/116.5" title="サバ州の概略位置を地図で見る">サバ州</a>の防衛強化はフィリピンへの対抗措置ではない</h3>
         <p class="daily-summary">マレーシアは地域の地政学的な動きを受け、国家の安全を守るため<a class="place-link" data-place-key="sabah" href="https://www.openstreetmap.org/?mlat=5.6&amp;mlon=116.5#map=7/5.6/116.5" title="サバ州の概略位置を地図で見る">サバ州</a>の軍事能力を引き続き強化する方針です。モハメド・カレド氏は、この措置はバラバク島でのフィリピンの軍備強化への対応ではないと述べました。</p>
 

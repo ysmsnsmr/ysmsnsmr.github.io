@@ -35,7 +35,7 @@
       --target-min: 44px;
       --shadow: 0 12px 28px rgba(27, 36, 32, 0.07);
     }
-    .related-group { margin: 12px 0 20px; border-bottom: 1px solid var(--line); }
+    .related-group { margin: 12px 0 20px; }
     .related-group > summary { cursor: pointer; min-height: 44px; padding: 12px 0; font-weight: 700; overflow-wrap: anywhere; }
     .related-group > summary span { color: var(--muted); font-size: .85rem; font-weight: 400; }
     .related-group > summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
@@ -62,14 +62,12 @@
     .subhead { max-width: 650px; margin-bottom: 0; color: var(--muted); }
     .category-nav { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
     .category-nav a { border: 1px solid var(--line); border-radius: var(--radius-pill); background: var(--panel); padding: 6px 11px; color: var(--accent-strong); font-size: .9rem; font-weight: 700; text-decoration: none; }
-    .daily-category + .daily-category { margin-top: 32px; }
-    .daily-category-head { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; border-bottom: 2px solid var(--accent-soft); padding-bottom: 9px; }
+    section + :is(.daily-category, .disaster-group, .statement-group, .source-only, section[aria-labelledby="related-heading"]) { margin-top: 32px; }
+    :is(.daily-category-head, .disaster-heading, .statement-heading, #related-heading) { border-bottom: 1px solid var(--line); padding-bottom: 9px; }
+    .daily-category-head { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
     .daily-category-head span { color: var(--muted); font-size: .9rem; }
     .daily-item-list { display: grid; gap: 12px; margin-top: 12px; }
     .daily-item { border: 1px solid var(--line); border-radius: var(--radius-card); background: var(--panel); padding: 18px; box-shadow: var(--shadow); }
-    .daily-item-head { display: flex; gap: 8px; align-items: center; margin-bottom: 10px; }
-    .item-number { display: inline-grid; width: 1.6rem; height: 1.6rem; place-items: center; border-radius: 50%; background: var(--accent-soft); color: var(--accent-strong); font-size: .8rem; font-weight: 700; }
-    .item-category { margin: 0; color: var(--accent-strong); font-size: .85rem; font-weight: 700; }
     .daily-summary { margin: 16px 0 0; overflow-wrap: anywhere; }
     .place-link { text-decoration-style: dotted; text-underline-offset: .17em; }
     .term-trigger { display: inline; border: 0; padding: 0; background: none; color: inherit; font: inherit; cursor: pointer; text-decoration: underline; text-decoration-style: dashed; text-decoration-color: #a26236; text-underline-offset: .18em; }
@@ -94,9 +92,8 @@
     .item-asof { margin: 10px 0 0; color: var(--muted); font-size: .8rem; }
     .source-link, .source-note { display: block; margin: 16px 0 0; font-size: .88rem; overflow-wrap: anywhere; }
     .source-note { color: var(--muted); }
-    .source-only { margin-top: 32px; }
-    .source-only-list { width: 100%; max-width: 100%; margin: 12px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
-    .source-only-list li { display: block; width: 100%; min-width: 0; max-width: 100%; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: .88rem; overflow-wrap: anywhere; }
+    .source-only-list { width: 100%; max-width: 100%; margin: 12px 0 0; padding: 0; list-style: none; }
+    .source-only-list li { display: block; width: 100%; min-width: 0; max-width: 100%; padding: 12px 0; font-size: .88rem; overflow-wrap: anywhere; }
     .source-only-title { display: block; width: 100%; min-width: 0; max-width: 100%; color: var(--ink); white-space: normal; overflow-wrap: anywhere; word-break: break-all; }
     .source-only-meta { color: var(--muted); font-size: .82rem; }
     .muted { color: var(--muted); }
@@ -110,11 +107,9 @@
       .map-index { max-height: 170px; padding: 4px 0; }
     }
 
-    :is(.disaster-group, .statement-group) { border-block: 1px solid var(--line); padding: 18px 0; margin-bottom: 28px; }
     :is(.disaster-heading, .statement-heading) { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 8px; }
     :is(.disaster-heading, .statement-heading) h2 { font-size: 1.15rem; }
     :is(.disaster-heading, .statement-heading) > span { color: var(--muted); font-size: .85rem; }
-    :is(.disaster-story, .statement-story) { border-bottom: 1px solid var(--line); }
     :is(.disaster-story, .statement-story) > summary { position: relative; list-style: none; cursor: pointer; padding: 14px 30px 14px 0; min-height: 44px; font-weight: 700; overflow-wrap: anywhere; }
     :is(.disaster-story, .statement-story, .disaster-more, .statement-more) > summary::-webkit-details-marker { display: none; }
     :is(.disaster-story, .statement-story) > summary::after { content: '+'; position: absolute; right: 4px; top: 14px; color: var(--accent); font-size: 1.2rem; }
@@ -122,7 +117,6 @@
     .disaster-region { display: block; color: var(--accent-strong); font-size: .8rem; font-weight: 400; margin-bottom: 3px; }
     :is(.disaster-story, .statement-story) > .daily-item { border: 0; border-radius: 0; box-shadow: none; background: transparent; padding: 0 0 18px; }
     :is(.disaster-story, .statement-story) > .daily-item > h3 { display: none; }
-    :is(.disaster-story, .statement-story) .daily-item-head { display: none; }
     :is(.disaster-more, .statement-more) { margin-top: 8px; }
     :is(.disaster-more, .statement-more) > summary { cursor: pointer; list-style: none; min-height: 44px; padding: 8px 0; font-size: .9rem; color: var(--accent); font-weight: 700; }
     :is(.disaster-more, .statement-more) > summary::before { content: '+ '; }
@@ -142,7 +136,7 @@
       <p class="subhead">2026年11月18日 09:53 MYT 時点のまとめ。期限付きの警報・運行案内は掲載時点の記録です。現在の発表は出典で確認してください。</p>
     </header>
     <nav class="category-nav" aria-label="カテゴリへ移動">
-      <a href="#disaster-heading">災害関連 1件</a><a href="#category-1">暮らしに関わる更新 1件</a><a href="#category-2">社会・経済の動き 28件</a>
+      <a href="#disaster-heading">災害関連 1件</a><a href="#category-1">暮らし 1件</a><a href="#category-2">社会・経済 28件</a>
     </nav>
 
     <section class="location-map" id="news-map" aria-labelledby="map-heading">
@@ -165,10 +159,6 @@
 
     <section class="disaster-group" aria-labelledby="disaster-heading"><div class="disaster-heading"><h2 id="disaster-heading">災害関連</h2><span>1件</span></div><details class="disaster-story"><summary><span class="disaster-region">Klang Valley周辺</span><span>シャーアラムとクランで鉄砲水、NKVEのブキットラジャIC閉鎖</span></summary>
       <article class="daily-item" id="article-1">
-        <div class="daily-item-head">
-          <span class="item-number">1</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>シャーアラムとクランで鉄砲水、NKVEのブキットラジャIC閉鎖</h3>
         <p class="daily-summary">11月17日（火）の大雨により、シャーアラムとクランの複数地域や主要道路で鉄砲水が発生し、交通に影響が出ました。新<a class="place-link" data-place-key="klang-valley" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=101.55#map=9/3.1/101.55" title="クランバレーの概略位置を地図で見る">クランバレー</a>高速道路（NKVE）のブキットラジャ・インターチェンジも閉鎖されました。</p>
 
@@ -177,16 +167,12 @@
     </details></section>
             <section class="daily-category" aria-labelledby="category-1">
               <div class="daily-category-head">
-                <h2 id="category-1">暮らしに関わる更新</h2>
+                <h2 id="category-1">暮らし</h2>
                 <span>1件</span>
               </div>
               <div class="daily-item-list">
 
       <article class="daily-item" id="article-2">
-        <div class="daily-item-head">
-          <span class="item-number">2</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>期限切れの道路税でJPJが2023年以降に3万5555台を押収</h3>
         <p class="daily-summary">ベルナマ通信によると、運輸省は、道路税が期限切れの車両を運転したとして、JPJ（道路交通局）が2023年以降に3万5555台を押収し、P22 summons（召喚通知）を160万8238件発行したと明らかにしました。</p>
 
@@ -199,16 +185,12 @@
 
             <section class="daily-category" aria-labelledby="category-2">
               <div class="daily-category-head">
-                <h2 id="category-2">社会・経済の動き</h2>
+                <h2 id="category-2">社会・経済</h2>
                 <span>28件</span>
               </div>
               <div class="daily-item-list">
 
       <article class="daily-item" id="article-3">
-        <div class="daily-item-head">
-          <span class="item-number">3</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>交通事故はマレーシア5番目の死因、15～40歳では最多とDOSM</h3>
         <p class="daily-summary">交通事故はマレーシアで5番目に多い死因で、15～40歳では死因の最多だとDOSMが伝えています。保健相のDatuk Seri Dr Dzulkefly Ahmad氏は2026年11月17日、保健省の2027年度予算配分をめぐる下院審議で、自動車事故が国内で5番目に多い死因だと述べました。</p>
 
@@ -217,10 +199,6 @@
 
 
       <article class="daily-item" id="article-4">
-        <div class="daily-item-head">
-          <span class="item-number">4</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>アンワル首相、APEC CEOサミットで演説へ</h3>
         <p class="daily-summary">アンワル首相は、APEC CEOサミットで「開放性を再考する：アジア太平洋で共通の繁栄を築く」と題した演説を行う予定です。同サミットには2,000人を超える参加者が見込まれています。</p>
 
@@ -229,10 +207,6 @@
 
 
       <article class="daily-item" id="article-5">
-        <div class="daily-item-head">
-          <span class="item-number">5</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>論説：ATMはなぜ「サイバー部隊」の創設を急ぐべきか</h3>
         <p class="daily-summary">コラムは、現代のサイバー戦争の脅威に対応するため、ATMが「Angkatan Siber（サイバー部隊）」の創設を急ぐべきだと主張しています。創設によってデジタル防衛を強化し、国家主権を守る必要があるとしています。</p>
 
@@ -241,10 +215,6 @@
 
 
       <article class="daily-item" id="article-6">
-        <div class="daily-item-head">
-          <span class="item-number">6</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>下院、データセンターの経済効果や州議席増などが焦点となる見通し</h3>
         <p class="daily-summary">2026年11月18日のマレーシア下院では、データセンター産業がもたらす経済的な還元、<a class="place-link" data-place-key="sabah" href="https://www.openstreetmap.org/?mlat=5.6&amp;mlon=116.5#map=7/5.6/116.5" title="サバ州の概略位置を地図で見る">サバ州</a>と<a class="place-link" data-place-key="sarawak" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=113.0#map=7/3.1/113.0" title="サラワク州の概略位置を地図で見る">サラワク州</a>の連邦下院議席の増加、2027年度予算が主な焦点になると見込まれています。</p>
 
@@ -253,10 +223,6 @@
 
 
       <article class="daily-item" id="article-7">
-        <div class="daily-item-head">
-          <span class="item-number">7</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>MOTAC、観光スーパーアプリ案の検討に前向き</h3>
         <p class="daily-summary">マレーシア観光・芸術・文化省（MOTAC）は、観光関連のデジタルサービスを一元化する全国的なプラットフォームの構想を検討する方針です。観光スーパーアプリの開発案が集約され、MOTACが内容を検討します。</p>
 
@@ -265,10 +231,6 @@
 
 
       <article class="daily-item" id="article-8">
-        <div class="daily-item-head">
-          <span class="item-number">8</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>政府、データセンター向け電力供給の規制を強化</h3>
         <p class="daily-summary">政府はデータセンター分野の電力供給に対する規制を強化する。対応策には、超高圧（UHV）料金制度の導入、Connected Load Charge（CLC）の引き上げ、データセンターに再生可能エネルギーを少なくとも30％使用するよう求めることが含まれる。</p>
 
@@ -277,10 +239,6 @@
 
 
       <article class="daily-item" id="article-9">
-        <div class="daily-item-head">
-          <span class="item-number">9</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>ECRL、住民の移動促進とクランタン州経済の活性化に期待</h3>
         <p class="daily-summary">ECRLは人々の移動を促し、クランタン州経済を後押しすると期待されている。新たな経済機会を開き、貿易・投資活動を活発化させるとともに、州の発展を支える可能性があるという。</p>
 
@@ -289,10 +247,6 @@
 
 
       <article class="daily-item" id="article-10">
-        <div class="daily-item-head">
-          <span class="item-number">10</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>マレーシアとインドネシア、国境での農産物取引円滑化に注力</h3>
         <p class="daily-summary">マレーシアとインドネシアは、歴史や言語、文化を共有する隣国であるだけでなく、国民への食料供給を常に確保する共通の責任を担っている。両国は国境での農産物取引を円滑にすることに重点を置いている。</p>
 
@@ -301,10 +255,6 @@
 
 
       <article class="daily-item" id="article-11">
-        <div class="daily-item-head">
-          <span class="item-number">11</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>SPM受験生には知識の習得と同じく心の備えも重要とファドリナ氏</h3>
         <p class="daily-summary">ファドリナ氏は、SPM受験生には知識を身につけることと同じくらい、心の備えも重要だと述べた。試験に向けてどれほど十分に準備していても、親や教師の祈りが最も貴重な支えになるとしている。</p>
 
@@ -313,10 +263,6 @@
 
 
       <article class="daily-item" id="article-12">
-        <div class="daily-item-head">
-          <span class="item-number">12</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>MOSTI、チェラスリハビリ病院に人型ロボットやSTEMキット</h3>
         <p class="daily-summary">科学技術革新省（MOSTI）は11月18日、MOSTI Careのプログラムを通じて、チェラスリハビリ病院に人型ロボットのNexoraとRobot Kancil、STEMキットを持ち込んだ。子どもや若者の患者が、科学・技術・工学・数学（STEM）の世界をインタラクティブに体験できる機会を設ける。</p>
 
@@ -325,10 +271,6 @@
 
 
       <article class="daily-item" id="article-13">
-        <div class="daily-item-head">
-          <span class="item-number">13</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3><a class="place-link" data-place-key="negeri-sembilan" href="https://www.openstreetmap.org/?mlat=2.8&amp;mlon=102.2#map=9/2.8/102.2" title="ヌグリ・スンビラン州の概略位置を地図で見る">ヌグリ・スンビラン州</a>の連邦道71カ所に街灯設置</h3>
         <p class="daily-summary"><a class="place-link" data-place-key="negeri-sembilan" href="https://www.openstreetmap.org/?mlat=2.8&amp;mlon=102.2#map=9/2.8/102.2" title="ヌグリ・スンビラン州の概略位置を地図で見る">ヌグリ・スンビラン州</a>の連邦道路では、2024年から2026年にかけて選定された71カ所に街灯が設置されました。設置費用はRM7.1 millionで、アレクサンダー・ナンタ・リンギ公共事業相が議会で明らかにしました。</p>
 
@@ -337,10 +279,6 @@
 
 
       <article class="daily-item" id="article-14">
-        <div class="daily-item-head">
-          <span class="item-number">14</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>ケランタンのナシ・クラブ、団体商標登録でブランドを保護</h3>
         <p class="daily-summary">ケランタンの伝統料理ナシ・クラブが、マレーシア知的財産公社（MyIPO）の団体商標登録を通じて、法的に保護されたブランドアイデンティティを得ました。これにより、地元の事業者が料理の商業的価値を高める機会が広がるとされています。</p>
 
@@ -349,10 +287,6 @@
 
 
       <article class="daily-item" id="article-15">
-        <div class="daily-item-head">
-          <span class="item-number">15</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>政府、I Lite U 2.0改修にRM2 jutaを計上＝Nga氏</h3>
         <p class="daily-summary">Nga氏によると、政府は「都市の持続可能性に向けた照明イノベーション・プロジェクト2.0（I Lite U 2.0）」の改修にRM2 jutaを計上した。対象はジャラン・ブキッ・ビンタン沿いの回廊で、2027年1月2日に開催される「マレーシアの栄光70周年」を祝う新年パレードに合わせて実施される。</p>
 
@@ -361,10 +295,6 @@
 
 
       <article class="daily-item" id="article-16">
-        <div class="daily-item-head">
-          <span class="item-number">16</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3><a class="place-link" data-place-key="selangor" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=101.5#map=9/3.1/101.5" title="セランゴール州の概略位置を地図で見る">セランゴール州</a>、鶏の屠畜施設の基準強化策を策定中</h3>
         <p class="daily-summary"><a class="place-link" data-place-key="selangor" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=101.5#map=9/3.1/101.5" title="セランゴール州の概略位置を地図で見る">セランゴール州</a>政府は、商業用の鶏屠畜場に対する執行の強化と運営の調整を進めるため、より厳格な政策を策定しています。案には、許可を受けたすべての施設に、少なくとも1人のハラール認定屠畜者を置くことを義務付ける内容が含まれています。</p>
 
@@ -373,10 +303,6 @@
 
 
       <article class="daily-item" id="article-17">
-        <div class="daily-item-head">
-          <span class="item-number">17</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>政府、<a class="place-link" data-place-key="sabah" href="https://www.openstreetmap.org/?mlat=5.6&amp;mlon=116.5#map=7/5.6/116.5" title="サバ州の概略位置を地図で見る">サバ州</a>パン・ボルネオ高速道路のPAC調査範囲拡大案を支持</h3>
         <p class="daily-summary">政府は、<a class="place-link" data-place-key="sabah" href="https://www.openstreetmap.org/?mlat=5.6&amp;mlon=116.5#map=7/5.6/116.5" title="サバ州の概略位置を地図で見る">サバ州</a>パン・ボルネオ高速道路事業の実施に関する会計委員会（PAC）の調査範囲を広げる案を支持している。首相府（サバ・サラワク担当）のMustapha Sakmud大臣が明らかにした。</p>
 
@@ -385,10 +311,6 @@
 
 
       <article class="daily-item" id="article-18">
-        <div class="daily-item-head">
-          <span class="item-number">18</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>マレーシア、D-8気候ロードマップで積極的な役割を希望</h3>
         <p class="daily-summary">マレーシアは、2027年から2030年を対象とするD-8気候・環境ロードマップの策定案を歓迎した。気候変動の課題により効果的に取り組むため、加盟国間の協力を強化する可能性があるとみており、COP31で積極的な役割を担う意向を示している。</p>
 
@@ -397,10 +319,6 @@
 
 
       <article class="daily-item" id="article-19">
-        <div class="daily-item-head">
-          <span class="item-number">19</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>リンギット、米ドルに対して横ばい 他の主要通貨・域内通貨には下落</h3>
         <p class="daily-summary">リンギットは11月17日、米連邦準備制度理事会（FRB）がより積極的に金融引き締めを進めるとの観測を背景に、米ドルに対して横ばいとなる一方、他の主要通貨や域内通貨に対して下落した。バンク・ムアマラット・マレーシアのチーフエコノミスト、モハマド・アフザニザム・アブドゥル・ラシド氏は、豪準備銀行（RBA）の最新の金融政策会合の議事要旨では、11月4日の25ベーシスポイントの利上げを受け、理事会メンバーの見解が分かれていたと説明した。利上げに賛成した9人のうち6人は金融引き締めが不十分とし、金利据え置きに賛成した3人は失業率上昇のなかで景気が減速する可能性を懸念していたという。同氏は、FRBが来月に50ベーシスポイント利上げするとの予想が、短期的に米ドルを強く支えるとの見方を示した。</p>
 
@@ -409,10 +327,6 @@
 
 
       <article class="daily-item" id="article-20">
-        <div class="daily-item-head">
-          <span class="item-number">20</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>米株安を受けマレーシア株下落、KLCIは12.88ポイント安</h3>
         <p class="daily-summary">マレーシア証券取引所（Bursa Malaysia）は2026年11月17日、売り圧力が強まり、下落して取引を終えました。特にテクノロジー株やデータセンター関連株が売られ、FBM KLCIは12.88ポイント（0.81％）安の1,575.15となりました。市場全体でも値下がり銘柄が959銘柄と、値上がりの211銘柄を上回りました。 Rakuten Tradeの株式調査担当副社長、Thong Pak Leng氏は、Nvidiaを巡る不透明感が強まったことを背景に、前夜の米国市場で売りが広がったと説明しました。米国による先端AI半導体の輸出規制強化も、下落要因として挙げています。同氏は、FBM KLCIが売られ過ぎの水準に近づき、株価評価も魅力を増しているとして、銘柄を選んだ押し目買いを引き続き推奨しました。</p>
 
@@ -421,10 +335,6 @@
 
 
       <article class="daily-item" id="article-21">
-        <div class="daily-item-head">
-          <span class="item-number">21</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>Proton、2026年の輸出台数が1万台超 月間生産は24年ぶり高水準</h3>
         <p class="daily-summary">Protonの2026年の輸出台数は、Geelyブランド車を含めて1万台を超えました。2025年の年間輸出台数は6,000台でした。また、月間生産台数は23,006台となり、24年ぶりの高水準を記録しました。インドネシア向けのGeely Coolrayは、Protonのタンジュン・マリム工場で生産されています。</p>
 
@@ -433,10 +343,6 @@
 
 
       <article class="daily-item" id="article-22">
-        <div class="daily-item-head">
-          <span class="item-number">22</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>Zetrix AI、RM2.06 millionの配当紛争で清算手続き阻止を求め提訴</h3>
         <p class="daily-summary">Zetrix AIは、争いのあるRM2.06 millionの配当支払いをめぐり、清算手続きに進むのを阻止しようと裁判所に申し立てた。同社は、政府に対する延滞金や罰金を含むRM314 millionの支払いについて、解決に向けた手続きを進めている。</p>
 
@@ -445,10 +351,6 @@
 
 
       <article class="daily-item" id="article-23">
-        <div class="daily-item-head">
-          <span class="item-number">23</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>TM Tech、半島・サバ・サラワク結ぶ海底ケーブル計画の承認取得</h3>
         <p class="daily-summary">Telekom Malaysia（TM）の完全子会社TM Technology Services（TM Tech）は、RM2.7 billionの海底ケーブル計画「Sambungan Kabel Dasar Laut Madani（SALAM）」の承認を得て、ユニバーサルサービス提供事業者に指定されました。TMのブルサ・マレーシアへの届け出によると、マレーシア通信・マルチメディア委員会（MCMC）が、半島マレーシア、<a class="place-link" data-place-key="sarawak" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=113.0#map=7/3.1/113.0" title="サラワク州の概略位置を地図で見る">サラワク州</a>、<a class="place-link" data-place-key="sabah" href="https://www.openstreetmap.org/?mlat=5.6&amp;mlon=116.5#map=7/5.6/116.5" title="サバ州の概略位置を地図で見る">サバ州</a>を結ぶ海底ケーブルシステムのネットワーク設備・サービスの設置と展開を承認しました。正式受諾後、TM Techは4区間のケーブルシステムについて計画、設計、建設、調達、設置、統合、試験、稼働開始を担う予定です。工事には海上作業、陸上ケーブルの敷設、伝送システム、電力供給設備、ネットワーク管理システムなどが含まれます。計画では、適用条件の履行と正式受諾を前提に、2026年12月15日に着手し、2030年第1四半期までに段階的に完了する予定です。</p>
 
@@ -457,10 +359,6 @@
 
 
       <article class="daily-item" id="article-24">
-        <div class="daily-item-head">
-          <span class="item-number">24</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>農村道路53事業、RM4.3 billion相当が保留に</h3>
         <p class="daily-summary">農村道路の53事業（総額RM4.3 billion）が、財務省の指示により保留となった。アフマド・マスラン副公共事業相が11月16日、下院で明らかにした。これらの事業はJKRが担当している。</p>
 
@@ -469,10 +367,6 @@
 
 
       <article class="daily-item" id="article-25">
-        <div class="daily-item-head">
-          <span class="item-number">25</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>米国、マレーシアなどへのAI半導体輸出規制を強化</h3>
         <p class="daily-summary">米国は、AI半導体の輸出管理を強化すると発表しました。新たな規則では、マレーシア、シンガポール、タイ、インドネシア、ブラジルへの先端半導体の出荷に許可が必要になります。また、世界各地のデータセンターが、先端半導体による大規模な計算能力を中国、マカオ、米国の武器禁輸対象国に本社を置く企業へ提供する場合も、米国の許可が必要です。米商務省は、対象となる国々について、半導体が転用されるリスクが通常より高いとしています。今回の措置は、東南アジアなどのデータセンターが米国製ハードウェアで稼働させたAI計算能力を中国企業に貸し出せる抜け穴への対応です。記事は、Nvidia共同創業者ジェンスン・フアン氏をめぐるスキャンダルがこの抜け穴を浮き彫りにしたと伝えています。</p>
 
@@ -481,10 +375,6 @@
 
 
       <article class="daily-item" id="article-26">
-        <div class="daily-item-head">
-          <span class="item-number">26</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>Feytech、中国企業2社とChery向け部品の合弁設立を検討</h3>
         <p class="daily-summary">Feytech Holdingsは、中国のZhejiang Libang Hexin Intelligent Brake SystemおよびWuhu Sterling Steering Systemと覚書（MoU）を締結しました。Chery Group向けのステアリング・ブレーキ部品をマレーシアで現地生産する合弁会社の設立を検討します。</p>
 
@@ -493,10 +383,6 @@
 
 
       <article class="daily-item" id="article-27">
-        <div class="daily-item-head">
-          <span class="item-number">27</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>Zontes 552G/H、2027年第2四半期にマレーシア投入へ</h3>
         <p class="daily-summary">Zontesのマキシスクーター「552G」と「552H」が、2027年第2四半期にマレーシアへ投入される。現地販売代理店のEurotech Group（ETG）が明らかにした。価格はRM40,000を下回る見込み。2モデルはミラノで開催されたEICMA 2026で展示された。</p>
 
@@ -505,10 +391,6 @@
 
 
       <article class="daily-item" id="article-28">
-        <div class="daily-item-head">
-          <span class="item-number">28</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>ナンタ氏、<a class="place-link" data-place-key="sabah" href="https://www.openstreetmap.org/?mlat=5.6&amp;mlon=116.5#map=7/5.6/116.5" title="サバ州の概略位置を地図で見る">サバ州</a>パン・ボルネオ高速道路の契約を恣意的に解除できず</h3>
         <p class="daily-summary">遅延が長期化している<a class="place-link" data-place-key="sabah" href="https://www.openstreetmap.org/?mlat=5.6&amp;mlon=116.5#map=7/5.6/116.5" title="サバ州の概略位置を地図で見る">サバ州</a>パン・ボルネオ高速道路事業について、ナンタ氏は、政府が請負業者との契約を定められた手続きや法的要件に従わずに恣意的に解除することはできないと述べた。手続きを踏まずに解除すれば、法的措置を受ける可能性があるという。</p>
 
@@ -517,10 +399,6 @@
 
 
       <article class="daily-item" id="article-29">
-        <div class="daily-item-head">
-          <span class="item-number">29</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>MCE、中国Wuhu AtechとChery向け電子機器の現地化へ合弁を検討</h3>
         <p class="daily-summary">MCE Holdingsは、中国のWuhu Atech Automotiveと補足覚書（MoU）を締結しました。Cheryグループ向け自動車電子機器の現地化を支援するため、マレーシアで合弁会社を設立する可能性を探ります。</p>
 
@@ -529,10 +407,6 @@
 
 
       <article class="daily-item" id="article-30">
-        <div class="daily-item-head">
-          <span class="item-number">30</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>MAHB、AirAsiaと未払い債務RM500 millionの返済計画を協議</h3>
         <p class="daily-summary">マレーシア空港運営会社MAHBは、AirAsia Groupが抱える未払い債務RM500 millionを回収するため、段階的な返済計画について同社と協議しています。MAHBのマネジングディレクター、Datuk Mohd Izani Ghani氏は2026年10月の委員会審議で、ここ数カ月の二者間協議は順調に進んでいると議員に説明しました。債務の回収を優先する一方、同氏はAirAsiaがマレーシア国民に不可欠な交通網を提供している点も考慮していると述べました。これらの発言は、連邦会計や公的支出を監視する超党派の公会計委員会（PAC）の報告書で明らかになりました。</p>
 
