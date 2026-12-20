@@ -568,10 +568,6 @@ def render_daily_item(item: NewsItem, position: int) -> str:
     seen_terms: set[str] = set()
     return f"""
       <article class="daily-item" id="article-{position}">
-        <div class="daily-item-head">
-          <span class="item-number">{position}</span>
-          <p class="item-category">{esc(category_label(item.category))}</p>
-        </div>
         <h3>{render_place_links(headline, places, terms, seen_terms, position)}</h3>
         <p class="daily-summary">{render_place_links(summary, places, terms, seen_terms, position)}</p>
 
@@ -861,7 +857,6 @@ def render_daily_page(day: NewsDay, *, is_home: bool = False) -> str:
     .disaster-region { display: block; color: var(--accent-strong); font-size: .8rem; font-weight: 400; margin-bottom: 3px; }
     :is(.disaster-story, .statement-story) > .daily-item { border: 0; border-radius: 0; box-shadow: none; background: transparent; padding: 0 0 18px; }
     :is(.disaster-story, .statement-story) > .daily-item > h3 { display: none; }
-    :is(.disaster-story, .statement-story) .daily-item-head { display: none; }
     :is(.disaster-more, .statement-more) { margin-top: 8px; }
     :is(.disaster-more, .statement-more) > summary { cursor: pointer; list-style: none; min-height: 44px; padding: 8px 0; font-size: .9rem; color: var(--accent); font-weight: 700; }
     :is(.disaster-more, .statement-more) > summary::before { content: '+ '; }
@@ -907,13 +902,11 @@ def render_daily_page(day: NewsDay, *, is_home: bool = False) -> str:
     .category-nav {{ display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }}
     .category-nav a {{ border: 1px solid var(--line); border-radius: var(--radius-pill); background: var(--panel); padding: 6px 11px; color: var(--accent-strong); font-size: .9rem; font-weight: 700; text-decoration: none; }}
     .daily-category + .daily-category {{ margin-top: 32px; }}
+    .daily-category + section[aria-labelledby="related-heading"] {{ margin-top: 32px; }}
     .daily-category-head {{ display: flex; justify-content: space-between; gap: 12px; align-items: baseline; border-bottom: 2px solid var(--accent-soft); padding-bottom: 9px; }}
     .daily-category-head span {{ color: var(--muted); font-size: .9rem; }}
     .daily-item-list {{ display: grid; gap: 12px; margin-top: 12px; }}
     .daily-item {{ border: 1px solid var(--line); border-radius: var(--radius-card); background: var(--panel); padding: 18px; box-shadow: var(--shadow); }}
-    .daily-item-head {{ display: flex; gap: 8px; align-items: center; margin-bottom: 10px; }}
-    .item-number {{ display: inline-grid; width: 1.6rem; height: 1.6rem; place-items: center; border-radius: 50%; background: var(--accent-soft); color: var(--accent-strong); font-size: .8rem; font-weight: 700; }}
-    .item-category {{ margin: 0; color: var(--accent-strong); font-size: .85rem; font-weight: 700; }}
     .daily-summary {{ margin: 16px 0 0; overflow-wrap: anywhere; }}
     .place-link {{ text-decoration-style: dotted; text-underline-offset: .17em; }}
     .term-trigger {{ display: inline; border: 0; padding: 0; background: none; color: inherit; font: inherit; cursor: pointer; text-decoration: underline; text-decoration-style: dashed; text-decoration-color: #a26236; text-underline-offset: .18em; }}
