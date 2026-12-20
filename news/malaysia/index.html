@@ -35,7 +35,7 @@
       --target-min: 44px;
       --shadow: 0 12px 28px rgba(27, 36, 32, 0.07);
     }
-    .related-group { margin: 12px 0 20px; border-bottom: 1px solid var(--line); }
+    .related-group { margin: 12px 0 20px; }
     .related-group > summary { cursor: pointer; min-height: 44px; padding: 12px 0; font-weight: 700; overflow-wrap: anywhere; }
     .related-group > summary span { color: var(--muted); font-size: .85rem; font-weight: 400; }
     .related-group > summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
@@ -69,9 +69,9 @@
     .subhead { max-width: 650px; margin-bottom: 0; color: var(--muted); }
     .category-nav { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
     .category-nav a { border: 1px solid var(--line); border-radius: var(--radius-pill); background: var(--panel); padding: 6px 11px; color: var(--accent-strong); font-size: .9rem; font-weight: 700; text-decoration: none; }
-    .daily-category + .daily-category { margin-top: 32px; }
-    .daily-category + section[aria-labelledby="related-heading"] { margin-top: 32px; }
-    .daily-category-head { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; border-bottom: 2px solid var(--accent-soft); padding-bottom: 9px; }
+    section + :is(.daily-category, .disaster-group, .statement-group, .source-only, section[aria-labelledby="related-heading"]) { margin-top: 32px; }
+    :is(.daily-category-head, .disaster-heading, .statement-heading, #related-heading) { border-bottom: 1px solid var(--line); padding-bottom: 9px; }
+    .daily-category-head { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
     .daily-category-head span { color: var(--muted); font-size: .9rem; }
     .daily-item-list { display: grid; gap: 12px; margin-top: 12px; }
     .daily-item { border: 1px solid var(--line); border-radius: var(--radius-card); background: var(--panel); padding: 18px; box-shadow: var(--shadow); }
@@ -99,9 +99,8 @@
     .item-asof { margin: 10px 0 0; color: var(--muted); font-size: .8rem; }
     .source-link, .source-note { display: block; margin: 16px 0 0; font-size: .88rem; overflow-wrap: anywhere; }
     .source-note { color: var(--muted); }
-    .source-only { margin-top: 32px; }
-    .source-only-list { width: 100%; max-width: 100%; margin: 12px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
-    .source-only-list li { display: block; width: 100%; min-width: 0; max-width: 100%; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: .88rem; overflow-wrap: anywhere; }
+    .source-only-list { width: 100%; max-width: 100%; margin: 12px 0 0; padding: 0; list-style: none; }
+    .source-only-list li { display: block; width: 100%; min-width: 0; max-width: 100%; padding: 12px 0; font-size: .88rem; overflow-wrap: anywhere; }
     .source-only-title { display: block; width: 100%; min-width: 0; max-width: 100%; color: var(--ink); white-space: normal; overflow-wrap: anywhere; word-break: break-all; }
     .source-only-meta { color: var(--muted); font-size: .82rem; }
     .muted { color: var(--muted); }
@@ -128,11 +127,9 @@
       .page-header h1 { font-size: 1.35rem; }
     }
 
-    :is(.disaster-group, .statement-group) { border-block: 1px solid var(--line); padding: 18px 0; margin-bottom: 28px; }
     :is(.disaster-heading, .statement-heading) { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 8px; }
     :is(.disaster-heading, .statement-heading) h2 { font-size: 1.15rem; }
     :is(.disaster-heading, .statement-heading) > span { color: var(--muted); font-size: .85rem; }
-    :is(.disaster-story, .statement-story) { border-bottom: 1px solid var(--line); }
     :is(.disaster-story, .statement-story) > summary { position: relative; list-style: none; cursor: pointer; padding: 14px 30px 14px 0; min-height: 44px; font-weight: 700; overflow-wrap: anywhere; }
     :is(.disaster-story, .statement-story, .disaster-more, .statement-more) > summary::-webkit-details-marker { display: none; }
     :is(.disaster-story, .statement-story) > summary::after { content: '+'; position: absolute; right: 4px; top: 14px; color: var(--accent); font-size: 1.2rem; }
@@ -169,7 +166,7 @@
       </div>
     </section>
     <nav class="category-nav" aria-label="カテゴリへ移動">
-      <a href="#disaster-heading">災害関連 1件</a><a href="#category-1">暮らしに関わる更新 4件</a><a href="#category-2">社会・経済の動き 23件</a><a href="#related-heading">同じ出来事の報道 10件</a><a href="#statement-heading">政治・行政の発言 8件</a>
+      <a href="#disaster-heading">災害関連 1件</a><a href="#category-1">暮らし 4件</a><a href="#category-2">社会・経済 23件</a><a href="#related-heading">同じ出来事の報道 10件</a><a href="#statement-heading">政治・行政の発言 8件</a>
     </nav>
 
     <section class="location-map" id="news-map" aria-labelledby="map-heading">
@@ -200,7 +197,7 @@
     </details></section>
             <section class="daily-category" aria-labelledby="category-1">
               <div class="daily-category-head">
-                <h2 id="category-1">暮らしに関わる更新</h2>
+                <h2 id="category-1">暮らし</h2>
                 <span>4件</span>
               </div>
               <div class="daily-item-list">
@@ -242,7 +239,7 @@
 
             <section class="daily-category" aria-labelledby="category-2">
               <div class="daily-category-head">
-                <h2 id="category-2">社会・経済の動き</h2>
+                <h2 id="category-2">社会・経済</h2>
                 <span>23件</span>
               </div>
               <div class="daily-item-list">
