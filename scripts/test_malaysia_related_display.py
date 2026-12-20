@@ -30,6 +30,10 @@ class RelatedDisplayTest(unittest.TestCase):
             day.display_labels[keys[2]]["kind"] = "none"
             day.display_labels[keys[-2]]["kind"] = "political_statement"
             html = builder.render_daily_page(day)
+            self.assertNotIn('class="daily-item-head"', html)
+            self.assertNotIn('class="item-number"', html)
+            self.assertNotIn('class="item-category"', html)
+            self.assertIn('.daily-category + section[aria-labelledby="related-heading"] { margin-top: 32px; }', html)
             self.assertIn('class="related-group"', html)
             self.assertIn('id="related-heading">同じ出来事の報道</h2>', html)
             for markup, attribute in ((builder.render_daily_sections(day), "id"),
