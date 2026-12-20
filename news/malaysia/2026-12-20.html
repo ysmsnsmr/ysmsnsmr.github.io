@@ -63,13 +63,11 @@
     .category-nav { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
     .category-nav a { border: 1px solid var(--line); border-radius: var(--radius-pill); background: var(--panel); padding: 6px 11px; color: var(--accent-strong); font-size: .9rem; font-weight: 700; text-decoration: none; }
     .daily-category + .daily-category { margin-top: 32px; }
+    .daily-category + section[aria-labelledby="related-heading"] { margin-top: 32px; }
     .daily-category-head { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; border-bottom: 2px solid var(--accent-soft); padding-bottom: 9px; }
     .daily-category-head span { color: var(--muted); font-size: .9rem; }
     .daily-item-list { display: grid; gap: 12px; margin-top: 12px; }
     .daily-item { border: 1px solid var(--line); border-radius: var(--radius-card); background: var(--panel); padding: 18px; box-shadow: var(--shadow); }
-    .daily-item-head { display: flex; gap: 8px; align-items: center; margin-bottom: 10px; }
-    .item-number { display: inline-grid; width: 1.6rem; height: 1.6rem; place-items: center; border-radius: 50%; background: var(--accent-soft); color: var(--accent-strong); font-size: .8rem; font-weight: 700; }
-    .item-category { margin: 0; color: var(--accent-strong); font-size: .85rem; font-weight: 700; }
     .daily-summary { margin: 16px 0 0; overflow-wrap: anywhere; }
     .place-link { text-decoration-style: dotted; text-underline-offset: .17em; }
     .term-trigger { display: inline; border: 0; padding: 0; background: none; color: inherit; font: inherit; cursor: pointer; text-decoration: underline; text-decoration-style: dashed; text-decoration-color: #a26236; text-underline-offset: .18em; }
@@ -122,7 +120,6 @@
     .disaster-region { display: block; color: var(--accent-strong); font-size: .8rem; font-weight: 400; margin-bottom: 3px; }
     :is(.disaster-story, .statement-story) > .daily-item { border: 0; border-radius: 0; box-shadow: none; background: transparent; padding: 0 0 18px; }
     :is(.disaster-story, .statement-story) > .daily-item > h3 { display: none; }
-    :is(.disaster-story, .statement-story) .daily-item-head { display: none; }
     :is(.disaster-more, .statement-more) { margin-top: 8px; }
     :is(.disaster-more, .statement-more) > summary { cursor: pointer; list-style: none; min-height: 44px; padding: 8px 0; font-size: .9rem; color: var(--accent); font-weight: 700; }
     :is(.disaster-more, .statement-more) > summary::before { content: '+ '; }
@@ -165,10 +162,6 @@
 
     <section class="disaster-group" aria-labelledby="disaster-heading"><div class="disaster-heading"><h2 id="disaster-heading">災害関連</h2><span>1件</span></div><details class="disaster-story"><summary><span>セベラン・プライ・スラタンで避難所開設、12人を受け入れ</span></summary>
       <article class="daily-item" id="article-1">
-        <div class="daily-item-head">
-          <span class="item-number">1</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>セベラン・プライ・スラタンで避難所開設、12人を受け入れ</h3>
         <p class="daily-summary"><a class="place-link" data-place-key="penang" href="https://www.openstreetmap.org/?mlat=5.4&amp;mlon=100.3#map=9/5.4/100.3" title="ペナン州の概略位置を地図で見る">ペナン州</a>スンガイ・クチルに洪水被災者のための一時避難所（PPS）が開設され、12人を受け入れています。また、スンガイ・バカップでは鉄砲水により5軒の住宅が影響を受けました。</p>
 
@@ -183,10 +176,6 @@
               <div class="daily-item-list">
 
       <article class="daily-item" id="article-4">
-        <div class="daily-item-head">
-          <span class="item-number">4</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>Maybankのデジタル決済など一時障害、サービス復旧</h3>
         <p class="daily-summary">Maybankのデジタルバンキングや決済サービスで一時的な障害があり、利用者からMAEアプリへのアクセス、QR・デビットカード決済、送金、ATMでの現金引き出しができないとの報告が出ました。12月19日午後3時前から、食事代を支払えなかったり、ガソリン代を払うために現金を借りたりした利用者がSNSで不満を訴えました。Maybankは銀行システムに一時的な障害があったと認め、サービスは通常運用に戻ったと説明。影響を受けた利用者には取引の再試行を促し、不便を謝罪しました。</p>
 
@@ -195,10 +184,6 @@
 
 
       <article class="daily-item" id="article-5">
-        <div class="daily-item-head">
-          <span class="item-number">5</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>全マレーシア人にRM100のSARA、ラマダン中旬に支給へ</h3>
         <p class="daily-summary">ファーミ通信相は、全マレーシア人にRM100のSumbangan Asas Rahmah（SARA）をラマダン月の中旬に支給すると説明しました。今回、利用できる店舗が拡大し、連邦農業マーケティング庁（FAMA）の農産物市場でも利用できるようになるとしています。</p>
 
@@ -207,10 +192,6 @@
 
 
       <article class="daily-item" id="article-6">
-        <div class="daily-item-head">
-          <span class="item-number">6</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>16歳未満のSNS利用禁止は2027年開始、休暇中の画面時間削減を促す</h3>
         <p class="daily-summary">ファーミ・ファジル通信相は、16歳未満の子どもがSNSアカウントを開設できなくなる措置が2027年1月1日に始まると説明し、休暇中は子どもの画面利用時間を減らすよう保護者に呼びかけた。また、詐欺の手口が巧妙化しているとして警戒を促した。警察、裁判所、通信省、マレーシア通信マルチメディア委員会（MCMC）の職員を名乗る電話に注意するよう述べ、裁判所や通信省が電話で脅したり、電話回線を停止すると告げたりすることはないと説明した。</p>
 
@@ -219,10 +200,6 @@
 
 
       <article class="daily-item" id="article-7">
-        <div class="daily-item-head">
-          <span class="item-number">7</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>マレーシアの銀行、DuitNowなどに一時RM10,000上限</h3>
         <p class="daily-summary">マレーシアの銀行・決済業界は、サイバー脅威の高まりを受け、DuitNow Transfer、DuitNow QR、共有ATMネットワーク経由の即時振込について、1取引あたりRM10,000の一時上限を設けました。2026年12月19日から適用され、終了時期は未定です。Payments Network Malaysiaなど4団体は、顧客保護のための予防措置だと説明しています。RM10,000を超える支払い・振込の継続指示がある顧客は影響を受ける可能性があり、銀行に相談するよう呼びかけています。銀行・決済サービスは引き続き利用できるとのことです。措置は、国家安全保障会議がサイバーセキュリティ脅威レベルを「中程度」から「警戒」に引き上げると発表したことを受けたものです。</p>
 
@@ -241,10 +218,6 @@
               <div class="daily-item-list">
 
       <article class="daily-item" id="article-8">
-        <div class="daily-item-head">
-          <span class="item-number">8</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>マレーシア、AI・半導体以外にも経済成長の柱を</h3>
         <p class="daily-summary">マレーシアは、AIや半導体産業への依存を抑え、外部からのショックに対する経済の耐性を高めるため、食料・エネルギー・水の安定確保を強化し、経済成長の源を多様化する必要がある。</p>
 
@@ -253,10 +226,6 @@
 
 
       <article class="daily-item" id="article-10">
-        <div class="daily-item-head">
-          <span class="item-number">10</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3><a class="place-link" data-place-key="johor" href="https://www.openstreetmap.org/?mlat=2.0&amp;mlon=103.5#map=8/2.0/103.5" title="ジョホール州の概略位置を地図で見る">ジョホール州</a>の摂政を加工したAI動画、警察が拡散関与者を捜索</h3>
         <p class="daily-summary">警察は、<a class="place-link" data-place-key="johor" href="https://www.openstreetmap.org/?mlat=2.0&amp;mlon=103.5#map=8/2.0/103.5" title="ジョホール州の概略位置を地図で見る">ジョホール州</a>の摂政イスマイル皇太子の画像を加工した、人工知能（AI）技術で作られたとみられる動画の拡散に関わった人物を捜索している。</p>
 
@@ -265,10 +234,6 @@
 
 
       <article class="daily-item" id="article-11">
-        <div class="daily-item-head">
-          <span class="item-number">11</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3><a class="place-link" data-place-key="negeri-sembilan" href="https://www.openstreetmap.org/?mlat=2.8&amp;mlon=102.2#map=9/2.8/102.2" title="ヌグリ・スンビラン州の概略位置を地図で見る">ヌグリ・スンビラン州</a>議会、RM700 jutaの2027年度予算を承認</h3>
         <p class="daily-summary"><a class="place-link" data-place-key="negeri-sembilan" href="https://www.openstreetmap.org/?mlat=2.8&amp;mlon=102.2#map=9/2.8/102.2" title="ヌグリ・スンビラン州の概略位置を地図で見る">ヌグリ・スンビラン州</a>議会は12月19日、総額RM700 jutaの2027年度州予算を承認した。予算は収支均衡型で、開発支出としてRM169 jutaを含む。</p>
 
@@ -277,10 +242,6 @@
 
 
       <article class="daily-item" id="article-12">
-        <div class="daily-item-head">
-          <span class="item-number">12</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>世界アラビア語デー、UPMとUKMが習得を後押し</h3>
         <p class="daily-summary">世界アラビア語デーにあたり、UPMとUKMがアラビア語の習得を促す取り組みを進めている。こうした取り組みは、高等教育機関がアラビア語をコミュニケーションの手段だけでなく、知識を伝える言語、文化的アイデンティティー、イスラム文明の遺産として活用するよう促す努力を反映している。</p>
 
@@ -289,10 +250,6 @@
 
 
       <article class="daily-item" id="article-13">
-        <div class="daily-item-head">
-          <span class="item-number">13</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>マレーシア汚職防止委、ネパール駐在外交官の不正疑惑を調査</h3>
         <p class="daily-summary">マレーシア汚職防止委員会（SPRM）は、ネパールのカトマンズにあるマレーシア大使館に勤務する外交官1人をめぐる不正行為の疑惑について、調査を開始した。</p>
 
@@ -301,10 +258,6 @@
 
 
       <article class="daily-item" id="article-14">
-        <div class="daily-item-head">
-          <span class="item-number">14</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>クレバン川河口に電動ゲート設置案、洪水リスク軽減へ</h3>
         <p class="daily-summary">スンガイ・クレバンの潮汐制御ゲート付近の河口に、電動フラップゲートを設置する案が出ている。ケレバン州議会議員のDatuk Lim Ban Hong氏によると、設置は2027年上半期に実施される見通しで、概算費用はRM100,000。州灌漑排水局が整備を担う予定で、提案は州行政評議会レベルに持ち込まれているという。ゲートは、大雨や高潮の際に水が村や低地へ流入するのを抑え、特に高潮時の鉄砲水リスクを軽減することを目的とする。鉄砲水が頻発する地域にはKampung Pulau Gadong、Kampung Tengah、Kampung Manggisがあり、影響を受ける住民は約2,700人と推定されている。</p>
 
@@ -313,10 +266,6 @@
 
 
       <article class="daily-item" id="article-18">
-        <div class="daily-item-head">
-          <span class="item-number">18</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>レンバ・パンタイの子ども400人に就学バウチャー</h3>
         <p class="daily-summary">レンバ・パンタイ選挙区の子ども400人が、「Back To School 2027」支援金贈呈プログラムを通じて、1人当たりRM100の就学バウチャーを受け取りました。</p>
 
@@ -325,10 +274,6 @@
 
 
       <article class="daily-item" id="article-19">
-        <div class="daily-item-head">
-          <span class="item-number">19</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>AIでハラール認証審査を迅速化、現地監査は引き続き必須</h3>
         <p class="daily-summary">JAKIM局長によると、ハラール認証の審査にAIを活用しても、JAKIM職員による現地監査に代わるものではありません。ハラール基準への適合を確認するため、現地監査は引き続き必須とされています。</p>
 
@@ -337,10 +282,6 @@
 
 
       <article class="daily-item" id="article-20">
-        <div class="daily-item-head">
-          <span class="item-number">20</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>クリスマス週のFBM KLCI、1,500～1,520で推移予想</h3>
         <p class="daily-summary">Bursa Malaysiaの取引は、クリスマス休暇を控えた12月21日からの週に低調となる見通しです。一方、年末のドレッシング買いが指数の一部主力銘柄を支える可能性もあります。Rakuten Tradeの株式調査担当副社長、Thong Pak Leng氏は、慎重な市場心理を踏まえ、FBM KLCIは来週1,500～1,520の範囲で推移すると予想しました。投資家は、米国のGDPと個人消費支出（PCE）インフレ指標にも注目し、米連邦準備制度理事会（FRB）の金利見通しを探るとしています。前週のBursa Malaysiaは外部環境の逆風を受けて不安定な値動きとなりました。FBM KLCIの構成銘柄が12月21日付で30銘柄から50銘柄に拡大することを受け、機関投資家のポートフォリオ調整が進み、市場の変動性も高まりました。FBM KLCIは前週比15.36ポイント下落し、金曜日に場中高値の1,516.48で引けました。前週の金曜日の終値は1,531.84でした。</p>
 
@@ -349,10 +290,6 @@
 
 
       <article class="daily-item" id="article-21">
-        <div class="daily-item-head">
-          <span class="item-number">21</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>アンワル首相、アミル・ハムザ氏をランカウイ開発庁の共同議長に留任</h3>
         <p class="daily-summary">アンワル首相は12月19日、財務相第2の職を退いたアミル・ハムザ・アジザン氏に、ランカウイ開発庁（LADA）の共同議長を続けるよう求めたと明らかにした。幅広い経済分野での経験を生かし、ランカウイを主要な観光地として発展させる取り組みに協力してもらう考えだという。政府は、国内外からの観光客を呼び込むことを目指している。</p>
 
@@ -361,10 +298,6 @@
 
 
       <article class="daily-item" id="article-23">
-        <div class="daily-item-head">
-          <span class="item-number">23</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3><a class="place-link" data-place-key="sarawak" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=113.0#map=7/3.1/113.0" title="サラワク州の概略位置を地図で見る">サラワク州</a>、学校は3校増も在籍者数は1.8％減</h3>
         <p class="daily-summary">マレーシア統計局（DoSM）の<a class="place-link" data-place-key="sarawak" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=113.0#map=7/3.1/113.0" title="サラワク州の概略位置を地図で見る">サラワク州</a>統計年鑑によると、2025年の学校数は前年から3校増えて1,504校となりました。一方、児童・生徒の在籍者数は2024年の464,755人から1.8％減少し、455,956人でした。増えたのは中等学校2校と小学校1校です。</p>
 
@@ -373,10 +306,6 @@
 
 
       <article class="daily-item" id="article-24">
-        <div class="daily-item-head">
-          <span class="item-number">24</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>AIで個人画像や過激なコンテンツを生成する行為は通信法違反とテオ氏</h3>
         <p class="daily-summary">通信副大臣のテオ・ニー・チン氏は、AIを賢明に利用し、法律に違反する過激で人を傷つける、またはわいせつなコンテンツを作らないよう国民に呼びかけた。個人の画像を生成したり、AIで過激なコンテンツを作成したりする行為は、通信法に基づく違法行為だと述べた。</p>
 
@@ -385,10 +314,6 @@
 
 
       <article class="daily-item" id="article-26">
-        <div class="daily-item-head">
-          <span class="item-number">26</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>Sri Semantan金店を巡り、男性3人をさらに6日間勾留</h3>
         <p class="daily-summary">30代から50代の男性3人が、さらに6日間勾留された。ブキット・アマンのマネーロンダリング犯罪捜査チーム（AMLA）責任者のDatuk Fazlisyam Abd Majid氏によると、3人は金投資スキームを運営する会社と事業上の関係があるという。</p>
 
@@ -397,10 +322,6 @@
 
 
       <article class="daily-item" id="article-27">
-        <div class="daily-item-head">
-          <span class="item-number">27</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>キナバル山サヤッサヤの工事を一時停止、<a class="place-link" data-place-key="sabah" href="https://www.openstreetmap.org/?mlat=5.6&amp;mlon=116.5#map=7/5.6/116.5" title="サバ州の概略位置を地図で見る">サバ州</a>首相が計画を再検討</h3>
         <p class="daily-summary">キナバル山のサヤッサヤ地区で計画されている高地トレーニングセンター（HATC）と宿泊施設「Gurkha Hut」「Glamping Sayat-Sayat」の建設をめぐり、地元から反対の声が上がっています。<a class="place-link" data-place-key="sabah" href="https://www.openstreetmap.org/?mlat=5.6&amp;mlon=116.5#map=7/5.6/116.5" title="サバ州の概略位置を地図で見る">サバ州</a>首相の政治秘書ダトゥク・マズラン・ジョハリ・マナン氏によると、抗議書簡を受けた後、<a class="place-link" data-place-key="sabah" href="https://www.openstreetmap.org/?mlat=5.6&amp;mlon=116.5#map=7/5.6/116.5" title="サバ州の概略位置を地図で見る">サバ州</a>観光局から、対象区域の工事は当面停止されたと報告を受けました。ハジジ・ヌール州首相は計画の再検討を指示し、州観光・文化・環境省に調査を命じたということです。関係者から意見を聞く協議の場も改めて設ける予定です。</p>
 
@@ -409,10 +330,6 @@
 
 
       <article class="daily-item" id="article-32">
-        <div class="daily-item-head">
-          <span class="item-number">32</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3><a class="place-link" data-place-key="penang" href="https://www.openstreetmap.org/?mlat=5.4&amp;mlon=100.3#map=9/5.4/100.3" title="ペナン州の概略位置を地図で見る">ペナン州</a>の学校整備32件、予定より早く完了</h3>
         <p class="daily-summary"><a class="place-link" data-place-key="penang" href="https://www.openstreetmap.org/?mlat=5.4&amp;mlon=100.3#map=9/5.4/100.3" title="ペナン州の概略位置を地図で見る">ペナン州</a>で進められていた学校インフラ整備32件（RM38 million）が予定より早く完了し、教育省は2027年の新学期に向けた準備を前倒しで進められるようになりました。教育相のDatuk Seri Fadhlina Sidek氏によると、整備にはオープンホールや教室などが含まれ、生徒や教員にとってより学びやすい環境を整えることが目的です。教育省と公共事業局（JKR）の連携により、必要な施設を予定より早く整備できたと同氏は説明しました。</p>
 
@@ -421,10 +338,6 @@
 
 
       <article class="daily-item" id="article-34">
-        <div class="daily-item-head">
-          <span class="item-number">34</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>アンワル首相、ランカウイ観光学院にRM14.13mの施設を開設</h3>
         <p class="daily-summary">アンワル首相は2026年12月19日、ランカウイ観光学院（LTA）を訪れ、学生寮やカフェテリア、礼拝所などの新施設を正式に開設しました。財務省の予算によるRM14.13 millionの事業は、観光・ホスピタリティ分野を中心に、技術・職業教育訓練（TVET）の施設を充実させる目的で実施されました。ランカウイ開発庁が調整し、公共事業局が施工を担った事業は2024年10月10日に完了し、2025年7月1日に運用を開始。学生寮2棟の収容人数は計160人で、カフェテリアは50人、礼拝所は100人を収容できます。寮の利用により、学生は宿泊費と交通費を月あたりRM995節約できる見込みです。</p>
 
@@ -433,10 +346,6 @@
 
 
       <article class="daily-item" id="article-35">
-        <div class="daily-item-head">
-          <span class="item-number">35</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>政府、2027年末までにゴム価格RM5 per kgを目標 リズダは2万トン超購入</h3>
         <p class="daily-summary">アフマド・ザヒド・ハミディ副首相兼農村・地域開発相によると、政府は2027年末までにゴム価格をRM5 per kgとする目標を掲げている。リズダ・プランテーションは「リズダ・アンカー・バイヤー・プログラム」を通じ、2026年12月14日時点でゴムを2万メートルトン超購入した。ザヒド氏は、州をまたぐゴム買い付け免許の承認が引き続き円滑に進むことに期待を示し、小規模農家が販売経路の恩恵を受けられるようにしたいと述べた。また、2023年ゴム小規模農家国勢調査のデータに基づき、成熟しているものの未採取のゴム農園20万5,000ヘクタール超の生産性を回復するための措置を提案した。RISDAとマレーシアゴム委員会にデータを共有して再生可能な農園を特定することや、採取労働者が不足する地域で共同運営を行い、労働力を集めて費用を抑える案を挙げた。</p>
 
@@ -445,10 +354,6 @@
 
 
       <article class="daily-item" id="article-37">
-        <div class="daily-item-head">
-          <span class="item-number">37</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>公共事業省の問題案件率2.97％、主因は業者側の弱点</h3>
         <p class="daily-summary">公共事業省（KKR）は、施工中の880件のうち「問題案件」とされる割合を、従来の4.2％から2.97％（26件）に引き下げた。アフマド・マスラン副公共事業相によると、問題案件の81％は請負業者側の弱点が要因で、残る19％はその他の要因によるという。弱点として、財務管理、プロジェクト管理、労務管理、建設資材管理が挙げられた。同省は遅延の原因となる問題に対処し、予定どおりの完了につなげるため、問題案件の監視を続けるとしている。</p>
 
@@ -457,10 +362,6 @@
 
 
       <article class="daily-item" id="article-38">
-        <div class="daily-item-head">
-          <span class="item-number">38</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>保健省、公演後の感染をブキット・ジャリル公演のせいとは断定できず</h3>
         <p class="daily-summary">保健省は12月19日、12月12、13日のブキット・ジャリル国立競技場での公演後にインフルエンザA型または新型コロナウイルスの陽性になった人について、感染を公演のせいとは必ずしも断定できないと発表しました。感染は公演の前、最中、後のいずれの曝露でも起こり得るとしています。両ウイルスは年間を通じて地域内で流行しており、人が密集する場所、とくに長時間近くにいる環境では呼吸器感染のリスクが高まる可能性があると説明しました。保健省によると、12月6～12日の疫学週49では、インフルエンザ様疾患と重症急性呼吸器感染症の監視で採取した検体のインフルエンザ陽性率は18.48％となり、前週の24.86％から低下しました。</p>
 
@@ -469,10 +370,6 @@
 
 
       <article class="daily-item" id="article-40">
-        <div class="daily-item-head">
-          <span class="item-number">40</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>リンギット、来週は対ドルで堅調予想 OPR利上げも視野</h3>
         <p class="daily-summary">バンク・ムアマラット・マレーシアのチーフエコノミスト、モハド・アフザニザム・アブドゥル・ラシッド氏は、マレーシアの良好な経済見通しを背景に、リンギットは来週、米ドルに対して堅調圏で推移すると予想しました。米ドル／リンギット相場はRM4.16からRM4.17の範囲で推移するとの見通しです。同氏は、11月のインフレ率が1.9％にとどまり、輸出が2桁成長を続けていることを経済の好調さを示す要因として挙げ、こうした経済実績が2027年第1四半期の翌日物政策金利（OPR）引き上げにつながる可能性があると述べました。また、12月25日のクリスマス後は取引日数が短くなるため、来週の取引は低調になるとしています。</p>
 
@@ -481,10 +378,6 @@
 
 
       <article class="daily-item" id="article-41">
-        <div class="daily-item-head">
-          <span class="item-number">41</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>米商務省、対中AI関連リスクでマレーシアなどを輸出規制リストに追加</h3>
         <p class="daily-summary">米商務省は、国家安全保障と外交政策上の懸念を理由に、12の国・地域に関係する組織・個人47件を輸出規制リストに追加しました。対象にはマレーシアも含まれます。米商務省産業安全保障局（BIS）の最終規則は2026年12月18日に発効し、12月22日の官報掲載に先立つ措置となりました。追加対象のうち19の組織は、中国の超知能に関する研究開発への転用リスクに関連し、中国、マレーシア、シンガポール、韓国、台湾の先端計算・AI供給網に関係するとされています。新たに掲載された組織・個人への輸出には、米輸出管理規則の対象品目すべてで許可が必要となり、申請は原則不許可の前提で審査されるとしています。</p>
 
@@ -493,10 +386,6 @@
 
 
       <article class="daily-item" id="article-42">
-        <div class="daily-item-head">
-          <span class="item-number">42</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>ラハダトゥのGOF第17大隊、押収額RM39.43 million 269人を訴追</h3>
         <p class="daily-summary">ラハダトゥに駐屯する総合作戦部隊（GOF）第17大隊は、2026年1月から12月16日までの297件で、RM39.43 million相当を押収した。<a class="place-link" data-place-key="sabah" href="https://www.openstreetmap.org/?mlat=5.6&amp;mlon=116.5#map=7/5.6/116.5" title="サバ州の概略位置を地図で見る">サバ州</a>GOF旅団司令官のSAC Datuk Nor Omar Sappi氏によると、関連事件で269人が裁判所で訴追されたほか、不法移民146人（男性140人、女性6人）を逮捕した。タンジュン・ラビアン戦術小隊の駐屯地では、麻薬、ガソリン、不法移民、武器に関する47件で36人を逮捕したという。Nor Omar氏は、武装したフィリピン人の最近の逮捕を深刻に受け止め、パトロールと合同作戦を強化したと説明。タンジュン・ラビアンと周辺地域の治安・公共秩序は管理下にあるとして、住民に不審な活動を見かけた場合の情報提供を呼びかけた。</p>
 
@@ -505,10 +394,6 @@
 
 
       <article class="daily-item" id="article-44">
-        <div class="daily-item-head">
-          <span class="item-number">44</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>マレーシア、12月24日から国家サイバー脅威レベル引き上げ</h3>
         <p class="daily-summary">国家サイバー脅威レベルは、2026年12月24日から「中程度」から「注意」に引き上げられる。国家安全保障会議（MKN）は、国内のサイバーセキュリティ状況は制御下にあるとしつつ、米国と欧州で報告されたサイバーセキュリティ事案や、シンガポールのチャンギ空港グループをめぐる最近の事案を受けた措置だと説明した。決定はアンワル首相が議長を務めたMKN特別会合で行われたという。国家サイバーセキュリティ庁（NACSA）は、国家重要情報インフラ（NCII）の関係機関に備えを強化するよう指示し、2026年12月21日に各部門の責任者とNCII関係機関向けの説明会を開く予定。国家サイバー調整・管理センター（NC4）も、24時間体制の監視や脅威の検知・評価、警報とセキュリティ勧告の発出を強化するという。</p>
 
@@ -519,10 +404,6 @@
             </section>
             <section aria-labelledby="related-heading"><h2 id="related-heading">同じ出来事の報道</h2><details class="related-group"><summary>シャーアラムとクランの複数地域で鉄砲水 <span>関連記事 2件</span></summary>
       <article class="daily-item" id="article-2">
-        <div class="daily-item-head">
-          <span class="item-number">2</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>シャーアラムとクランの複数地域で鉄砲水</h3>
         <p class="daily-summary">12月19日午後、シャーアラムとクランの複数地域で大雨に続いて鉄砲水が発生しました。この出来事は、一般の人々によってソーシャルメディアでも共有されました。</p>
 
@@ -530,10 +411,6 @@
       </article>
 
       <article class="daily-item" id="article-3">
-        <div class="daily-item-head">
-          <span class="item-number">3</span>
-          <p class="item-category">暮らしに関わる更新</p>
-        </div>
         <h3>シャーアラムとクランの複数地域で鉄砲水</h3>
         <p class="daily-summary">12月19日午後の大雨を受け、シャーアラムとクランの複数地域で鉄砲水が発生した。影響が報告された場所には、i-City、シャーアラム高速道路（KESAS）、プラウ・インダーやポート・クランへ向かう道路、バンダル・ボタニックが含まれる。クアラ・ランガットのテルク・パンリマ・ガランでも、SMKテルク・パンリマ・ガラン付近など複数の住宅地が冠水したと報告された。SNSに投稿された画像には、冠水した道路や住宅地が写っており、影響を受けた道路では車の流れが遅くなっていた。<a class="place-link" data-place-key="selangor" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=101.5#map=9/3.1/101.5" title="セランゴール州の概略位置を地図で見る">セランゴール州</a>消防救助局のアシュル・リエザル・アスバル作戦担当副局長は、洪水で取り残された人の救助要請はまだ受けていないと述べた。</p>
 
@@ -541,10 +418,6 @@
       </article>
     </details><details class="related-group"><summary>ファーミ氏、MCMCは1月1日前に年齢確認策を説明へ <span>関連記事 2件</span></summary>
       <article class="daily-item" id="article-15">
-        <div class="daily-item-head">
-          <span class="item-number">15</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>ファーミ氏、MCMCは1月1日前に年齢確認策を説明へ</h3>
         <p class="daily-summary">ファーミ通信・マルチメディア相によると、マレーシアで計画されている16歳未満のSNS利用禁止を巡り、マレーシア通信・マルチメディア委員会（MCMC）は1月1日までに年齢確認の方法を説明する。既存アカウントの確認状況や偽プロフィールへの懸念も挙がっている。</p>
 
@@ -552,10 +425,6 @@
       </article>
 
       <article class="daily-item" id="article-28">
-        <div class="daily-item-head">
-          <span class="item-number">28</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>MCMC、SNS利用者の年齢確認策を2027年1月1日前に発表へ</h3>
         <p class="daily-summary">マレーシア通信・マルチメディア委員会（MCMC）は、ソーシャルメディア利用者の年齢確認の仕組みについて、2027年1月1日より前に発表する見通しです。</p>
 
@@ -563,10 +432,6 @@
       </article>
     </details><details class="related-group"><summary>ファーミ氏、司法の独立を損なうとしてハムザ氏に発言撤回求める <span>関連記事 2件</span></summary>
       <article class="daily-item" id="article-16">
-        <div class="daily-item-head">
-          <span class="item-number">16</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>ファーミ氏、司法の独立を損なうとしてハムザ氏に発言撤回求める</h3>
         <p class="daily-summary">通信相兼MADANI政府報道官のファーミ氏は、野党党首ハムザ氏に対し、自陣営が政権を担った場合に取る措置についての発言を撤回するよう求めました。処罰を決める権限は政治家ではなく裁判所にあると指摘し、ハムザ氏の発言は裁判所に誰かを投獄するよう指示できるとの含意があり、司法の独立を損なう危険な発言だと述べました。</p>
 
@@ -574,10 +439,6 @@
       </article>
 
       <article class="daily-item" id="article-29">
-        <div class="daily-item-head">
-          <span class="item-number">29</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>ファーミ氏、司法の独立脅かす発言の撤回をハムザ氏に要求</h3>
         <p class="daily-summary">MADANI政府の報道官でもあるファーミ氏は、司法の独立を脅かすとして、ハムザ氏に発言の撤回を求めた。また、人に刑を言い渡すかどうかを決めるのは政治指導者ではなく、裁判所の権限だと述べた。</p>
 
@@ -585,10 +446,6 @@
       </article>
     </details><details class="related-group"><summary>NPE 2工事は15％進捗、2029年10月完成見込み <span>関連記事 2件</span></summary>
       <article class="daily-item" id="article-17">
-        <div class="daily-item-head">
-          <span class="item-number">17</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>NPE 2工事は15％進捗、2029年10月完成見込み</h3>
         <p class="daily-summary">通信相のファーミ・ファジル氏によると、新パンタイ高速道路2号線（NPE 2）の開発事業は15％まで進み、2029年10月の完成を見込んでいる。第1区間では杭打ちや地盤調査などの工事が始まっており、ジャラン・イーサン・プトラ付近の第2区間は2027年初めに着工する予定だ。建設期間中の交通規制や迂回、交通の流れの変更について、住民に正確な情報を届けるため、ランバ・パンタイ選出の国会議員事務所が開発事業者と連携しているという。ファーミ氏は利用者に対し、道路拡幅工事や通行止めなどの最新情報は公式発表やIJMのウェブサイトなどで確認し、ソーシャルメディアだけに頼らないよう呼びかけた。</p>
 
@@ -596,10 +453,6 @@
       </article>
 
       <article class="daily-item" id="article-25">
-        <div class="daily-item-head">
-          <span class="item-number">25</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>NPE2の工事進捗率は15％、2029年10月完成見込み</h3>
         <p class="daily-summary">新パンタイ高速道路延伸事業（NPE2）は、物理的な工事進捗率が15％に達した。全体の完成は2029年10月の見込み。</p>
 
@@ -607,10 +460,6 @@
       </article>
     </details><details class="related-group"><summary>マレーシア軍、サイバー部隊の創設を計画 <span>関連記事 2件</span></summary>
       <article class="daily-item" id="article-30">
-        <div class="daily-item-head">
-          <span class="item-number">30</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>マレーシア軍、サイバー部隊の創設を計画</h3>
         <p class="daily-summary">マレーシア軍（ATM）は、サイバー部隊「Angkatan Siber」の創設を計画している。複雑化するサイバー脅威に対処し、国家重要情報インフラ（NCII）に影響が及ぶ可能性に備えるとしている。</p>
 
@@ -618,10 +467,6 @@
       </article>
 
       <article class="daily-item" id="article-31">
-        <div class="daily-item-head">
-          <span class="item-number">31</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>国防省、サイバー脅威対策で軍サイバー部隊の設置へ</h3>
         <p class="daily-summary">マレーシア国防省（Mindef）は、複雑化するサイバー脅威への対策として、マレーシア軍（MAF）のサイバー部隊「MAF Cyber Force」の設置を含む防衛力強化を進めています。アドリー・ザハリ副国防相は2026年12月19日、こうした脅威が国の重要情報インフラに影響する可能性があると述べました。また、軍の要件に基づき、計画どおり各種の戦略資産を調達し、軍の即応態勢を維持する方針も示しました。</p>
 
@@ -629,10 +474,6 @@
       </article>
     </details></section><section class="statement-group" aria-labelledby="statement-heading"><div class="statement-heading"><h2 id="statement-heading">政治・行政の発言</h2><span>8件</span></div><details class="statement-story"><summary><span>ザンブリー高等教育相、AUG 2026総合優勝は選手団の奮闘の成果と評価</span></summary>
       <article class="daily-item" id="article-9">
-        <div class="daily-item-head">
-          <span class="item-number">9</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>ザンブリー高等教育相、AUG 2026総合優勝は選手団の奮闘の成果と評価</h3>
         <p class="daily-summary">マレーシアがAUG 2026（ASEAN大学競技大会）で総合優勝したのは、国の名誉を高めようとする選手団全体の並外れた闘志、規律、決意の成果だと、ザンブリー・アブド・カディル高等教育相は述べた。</p>
 
@@ -640,10 +481,6 @@
       </article>
     </details><details class="statement-story"><summary><span>アルミザン氏、政府の迅速対応で西アジア紛争の影響抑制と評価</span></summary>
       <article class="daily-item" id="article-22">
-        <div class="daily-item-head">
-          <span class="item-number">22</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>アルミザン氏、政府の迅速対応で西アジア紛争の影響抑制と評価</h3>
         <p class="daily-summary">アルミザン氏は、MADANI政権の迅速な対応が西アジア紛争の影響を抑えることに成功したと述べた。この成果は、同紛争を受けて他国がより強いインフレ圧力に直面する中で、非常に重要だと説明。フィリピンのインフレ率は6％を超え、インドネシアは3％を超えているとした。</p>
 
@@ -651,10 +488,6 @@
       </article>
     </details><details class="statement-story"><summary><span>カレド国防相、LTATのBPlant株売却をPACが調査しても異議なし</span></summary>
       <article class="daily-item" id="article-33">
-        <div class="daily-item-head">
-          <span class="item-number">33</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>カレド国防相、LTATのBPlant株売却をPACが調査しても異議なし</h3>
         <p class="daily-summary">マレーシア国防省のカレド・ノルディン大臣は、公共会計委員会（PAC）が軍人年金基金（LTAT）によるブーステッド・プランテーションズ（BPlant）株のアチ・ジャヤへの売却を調査しても、同省に異議はないと述べた。PACのマス・エルミヤティ・サムスディン委員長は、LTATの売却判断を調べる提案を委員会が検討するとしている。カレド氏は取引が透明性をもって所定の手続きに沿って実施されたと説明し、時期が来ればLTATが手続きについて説明するとの見方を示した。また、LTATの持ち株の約75％を売却したのは、高リスク投資へのエクスポージャーを減らすためで、2年前の会計検査院報告書の勧告に沿うものだと述べた。</p>
 
@@ -662,10 +495,6 @@
       </article>
     </details><details class="statement-more"><summary>関連ニュースをさらに読む 5件</summary><details class="statement-story"><summary><span>ザヒド氏、議会解散まで統一政府に残留と再確認 「裏口政権」説を否定</span></summary>
       <article class="daily-item" id="article-36">
-        <div class="daily-item-head">
-          <span class="item-number">36</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>ザヒド氏、議会解散まで統一政府に残留と再確認 「裏口政権」説を否定</h3>
         <p class="daily-summary">ウムノ党首で副首相のアハマド・ザヒド・ハミディ氏は、同党が議会解散まで統一政府にとどまる方針を改めて表明した。党大会で、議会任期の終わり、すなわち議会解散まで政府に残るとの決議を採択したと説明した。いわゆる「裏口」方式で新政権を樹立する動きがあるとの主張については、そのような動きはなく、党内会合でも議論されていないとして、筋が通らないと退けた。ザヒド氏は2026年12月19日、国家ゴム産業強化ワークショップの開会後、報道陣に語った。</p>
 
@@ -673,10 +502,6 @@
       </article>
     </details><details class="statement-story"><summary><span>ペナンの露店商、TNGの0.5％手数料に不満 リム氏が政府に保護求める</span></summary>
       <article class="daily-item" id="article-39">
-        <div class="daily-item-head">
-          <span class="item-number">39</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>ペナンの露店商、TNGの0.5％手数料に不満 リム氏が政府に保護求める</h3>
         <p class="daily-summary"><a class="place-link" data-place-key="penang" href="https://www.openstreetmap.org/?mlat=5.4&amp;mlon=100.3#map=9/5.4/100.3" title="ペナン州の概略位置を地図で見る">ペナン州</a>議会議員のリム・グアンエン氏は、露店商から、TNG Digitalが2027年1月1日から導入する0.5％の取引手数料（加盟店割引率）に不満が出ていると述べました。リム氏によると、2026年12月19日に訪れたタマン・リザーバーの市場で、露店商らは厳しい経済状況についても訴えたということです。リム氏は、政府は零細・中小企業を守り、独占企業や大企業に政策を左右させるべきではないと主張しました。</p>
 
@@ -684,10 +509,6 @@
       </article>
     </details><details class="statement-story"><summary><span>ファドリナ教育相、2027年に若者向けマレー語の科学書充実を希望</span></summary>
       <article class="daily-item" id="article-43">
-        <div class="daily-item-head">
-          <span class="item-number">43</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>ファドリナ教育相、2027年に若者向けマレー語の科学書充実を希望</h3>
         <p class="daily-summary">ファドリナ・サイドク教育相は、2027年の国内出版業界に向けた希望の一つとして、若い読者向けの科学・技術分野で、マレー語のオリジナル作品を増やすことを挙げた。出版社が読者のニーズを把握できるよう、Perbadanan Kota Buku（Kota Buku）が出版社との連携を強めることを望んでいる。発言は教育省事務次官が代読したスピーチで示された。ファドリナ氏はまた、学校、家庭、公共図書館の協力を広げ、読書プログラムの終了後も児童が自分の意思で読書を続けるようにしたいと述べた。プログラム終了後に児童が自発的に読書を続けているか、評価する必要があるとも話した。</p>
 
@@ -695,10 +516,6 @@
       </article>
     </details><details class="statement-story"><summary><span>政府事務次官、行政改革はマレーシアの経済成長に重要と強調</span></summary>
       <article class="daily-item" id="article-45">
-        <div class="daily-item-head">
-          <span class="item-number">45</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>政府事務次官、行政改革はマレーシアの経済成長に重要と強調</h3>
         <p class="daily-summary">政府事務次官のシャムスル・アズリ氏は、公務改革はマレーシアの経済変革と国家開発の課題の一環であり、単なる行政上の課題として捉えるべきではないと述べた。公務の効率性は国の経済実績と密接に結び付いているとし、持続的な成長に適した環境をつくるうえで公務部門が大きな責任を担うとの見方を示した。アズリ氏によると、マレーシアのGDP成長率は2024年と2025年にいずれも5.2％を記録し、2026年は第2四半期に6.0％、第3四半期に5.5％となった。氏は2026年12月19日、シャーアラム市議会コンベンションセンターで開かれた初の公務改革アジェンダ（ARPA）表彰式で発言した。</p>
 
@@ -706,10 +523,6 @@
       </article>
     </details><details class="statement-story"><summary><span>ファーミ通信相、就任4年を振り返り「成果あるが課題も」</span></summary>
       <article class="daily-item" id="article-46">
-        <div class="daily-item-head">
-          <span class="item-number">46</span>
-          <p class="item-category">社会・経済の動き</p>
-        </div>
         <h3>ファーミ通信相、就任4年を振り返り「成果あるが課題も」</h3>
         <p class="daily-summary">ファーミ・ファジル通信相は、通信相としての4年と2週間を振り返り、達成したことは多い一方、国民と国に尽くすため、さらに取り組むべきことが残っていると述べた。フェイスブックへの投稿で、在任中の活動に協力したレムバ・パンタイのチームと通信相事務所に感謝を伝えた。</p>
 
