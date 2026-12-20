@@ -354,6 +354,9 @@ def category_label(category: str) -> str:
     return category.strip("【】")
 
 
+DAILY_CATEGORY_LABELS = dict(zip(CATEGORIES, ("暮らし", "社会・経済")))
+
+
 def ordered_items(day: NewsDay) -> list[NewsItem]:
     return [
         item
@@ -752,7 +755,7 @@ def render_daily_sections(day: NewsDay) -> str:
             f"""
             <section class="daily-category" aria-labelledby="{category_id}">
               <div class="daily-category-head">
-                <h2 id="{category_id}">{esc(category_label(category))}</h2>
+                <h2 id="{category_id}">{esc(DAILY_CATEGORY_LABELS[category])}</h2>
                 <span>{len(category_items) if grouped_positions else day.category_counts.get(category, 0)}件</span>
               </div>
               <div class="daily-item-list">
@@ -776,7 +779,7 @@ def render_category_navigation(day: NewsDay) -> str:
         if not grouped_positions:
             count = day.category_counts.get(category, 0)
         if count or not grouped_positions:
-            links.append(f'<a href="#category-{i}">{esc(category_label(category))} {count}件</a>')
+            links.append(f'<a href="#category-{i}">{esc(DAILY_CATEGORY_LABELS[category])} {count}件</a>')
     if related_positions(day):
         links.append(f'<a href="#related-heading">{RELATED_HEADING} {len(related_positions(day))}件</a>')
     if statements:
@@ -845,11 +848,9 @@ def render_daily_page(day: NewsDay, *, is_home: bool = False) -> str:
     }
 ''' if is_home else ''
     group_styles = '''
-    :is(.disaster-group, .statement-group) { border-block: 1px solid var(--line); padding: 18px 0; margin-bottom: 28px; }
     :is(.disaster-heading, .statement-heading) { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 8px; }
     :is(.disaster-heading, .statement-heading) h2 { font-size: 1.15rem; }
     :is(.disaster-heading, .statement-heading) > span { color: var(--muted); font-size: .85rem; }
-    :is(.disaster-story, .statement-story) { border-bottom: 1px solid var(--line); }
     :is(.disaster-story, .statement-story) > summary { position: relative; list-style: none; cursor: pointer; padding: 14px 30px 14px 0; min-height: 44px; font-weight: 700; overflow-wrap: anywhere; }
     :is(.disaster-story, .statement-story, .disaster-more, .statement-more) > summary::-webkit-details-marker { display: none; }
     :is(.disaster-story, .statement-story) > summary::after { content: '+'; position: absolute; right: 4px; top: 14px; color: var(--accent); font-size: 1.2rem; }
@@ -874,7 +875,7 @@ def render_daily_page(day: NewsDay, *, is_home: bool = False) -> str:
   {'''<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous">''' if location_map else ''}
   <style>
 {MALAYSIA_NEWS_TOKENS_CSS}
-    .related-group {{ margin: 12px 0 20px; border-bottom: 1px solid var(--line); }}
+    .related-group {{ margin: 12px 0 20px; }}
     .related-group > summary {{ cursor: pointer; min-height: 44px; padding: 12px 0; font-weight: 700; overflow-wrap: anywhere; }}
     .related-group > summary span {{ color: var(--muted); font-size: .85rem; font-weight: 400; }}
     .related-group > summary:focus-visible {{ outline: 3px solid var(--focus); outline-offset: 3px; }}
@@ -901,9 +902,9 @@ def render_daily_page(day: NewsDay, *, is_home: bool = False) -> str:
     .subhead {{ max-width: 650px; margin-bottom: 0; color: var(--muted); }}
     .category-nav {{ display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }}
     .category-nav a {{ border: 1px solid var(--line); border-radius: var(--radius-pill); background: var(--panel); padding: 6px 11px; color: var(--accent-strong); font-size: .9rem; font-weight: 700; text-decoration: none; }}
-    .daily-category + .daily-category {{ margin-top: 32px; }}
-    .daily-category + section[aria-labelledby="related-heading"] {{ margin-top: 32px; }}
-    .daily-category-head {{ display: flex; justify-content: space-between; gap: 12px; align-items: baseline; border-bottom: 2px solid var(--accent-soft); padding-bottom: 9px; }}
+    section + :is(.daily-category, .disaster-group, .statement-group, .source-only, section[aria-labelledby="related-heading"]) {{ margin-top: 32px; }}
+    :is(.daily-category-head, .disaster-heading, .statement-heading, #related-heading) {{ border-bottom: 1px solid var(--line); padding-bottom: 9px; }}
+    .daily-category-head {{ display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }}
     .daily-category-head span {{ color: var(--muted); font-size: .9rem; }}
     .daily-item-list {{ display: grid; gap: 12px; margin-top: 12px; }}
     .daily-item {{ border: 1px solid var(--line); border-radius: var(--radius-card); background: var(--panel); padding: 18px; box-shadow: var(--shadow); }}
@@ -931,9 +932,8 @@ def render_daily_page(day: NewsDay, *, is_home: bool = False) -> str:
     .item-asof {{ margin: 10px 0 0; color: var(--muted); font-size: .8rem; }}
     .source-link, .source-note {{ display: block; margin: 16px 0 0; font-size: .88rem; overflow-wrap: anywhere; }}
     .source-note {{ color: var(--muted); }}
-    .source-only {{ margin-top: 32px; }}
-    .source-only-list {{ width: 100%; max-width: 100%; margin: 12px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }}
-    .source-only-list li {{ display: block; width: 100%; min-width: 0; max-width: 100%; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: .88rem; overflow-wrap: anywhere; }}
+    .source-only-list {{ width: 100%; max-width: 100%; margin: 12px 0 0; padding: 0; list-style: none; }}
+    .source-only-list li {{ display: block; width: 100%; min-width: 0; max-width: 100%; padding: 12px 0; font-size: .88rem; overflow-wrap: anywhere; }}
     .source-only-title {{ display: block; width: 100%; min-width: 0; max-width: 100%; color: var(--ink); white-space: normal; overflow-wrap: anywhere; word-break: break-all; }}
     .source-only-meta {{ color: var(--muted); font-size: .82rem; }}
     .muted {{ color: var(--muted); }}

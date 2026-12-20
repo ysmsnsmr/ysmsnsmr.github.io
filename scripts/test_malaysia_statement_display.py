@@ -71,7 +71,7 @@ class StatementDisplayTests(unittest.TestCase):
             self.assertEqual(page.count('class="statement-story"'), 4)
             self.assertIn('class="statement-more"', page)
             self.assertIn("政治・行政の発言 4件", page)
-            self.assertIn("暮らしに関わる更新 4件", page)
+            self.assertIn("暮らし 4件", page)
             self.assertLess(page.index('id="category-1"'), page.index('id="statement-heading"'))
             statements = builder.render_headline_group(day, builder.statement_items(day), "statement", "政治・行政の発言")
             self.assertNotIn("料金変更を発表", statements)

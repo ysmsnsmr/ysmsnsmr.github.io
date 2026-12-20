@@ -93,7 +93,7 @@ class DisasterDisplayTests(unittest.TestCase):
             self.assertIn("治水に予算を配分", regular)
             self.assertIn("救助艇を点検", regular)
             self.assertNotIn("シャーアラムの道路が冠水", regular)
-            self.assertIn("暮らしに関わる更新 2件", page)
+            self.assertIn("暮らし 2件", page)
             self.assertIn('href="#article-3"', page)  # Map links retain original positions.
 
     def test_missing_corrupt_and_stale_metadata_use_regular_layout(self):
