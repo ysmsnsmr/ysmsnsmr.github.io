@@ -5,7 +5,7 @@
     "en",
     "ja"
   ],
-  "generatedAt": "2026-12-17T20:36:50Z",
+  "generatedAt": "2026-12-21T23:04:39Z",
   "sources": [
     {
       "id": "meta-product-news-rss",
@@ -91,6 +91,282 @@
   ],
   "items": [
     {
+      "id": "jon-loomer-meta-ads-a75be6f0909e57acda77",
+      "sourceId": "jon-loomer-meta-ads",
+      "title": "Facebook Reel Overlay Placement",
+      "url": "https://www.jonloomer.com/qvt/facebook-reel-overlay-placement/",
+      "publishedDate": "2026-12-21",
+      "updatedDate": null,
+      "firstObservedAt": "2026-12-21T23:04:39Z",
+      "lastObservedAt": "2026-12-21T23:04:39Z",
+      "platformIds": [
+        "meta-ads"
+      ],
+      "matchEvidence": [],
+      "presentation": {
+        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
+        "sourceFingerprint": "a75be6f0909e57acda7718063c4c30bb66569439ba657173d5f052c90bd3324d",
+        "generatorRevision": "bilingual-v1",
+        "locales": {
+          "en": {
+            "status": "machine",
+            "shortHeadline": "Facebook Reel Overlay Replaces Ads on Facebook Reels",
+            "summary": "Ads on Facebook Reels has been renamed Facebook Reel Overlay. These banner ads appear at the bottom of an organic Facebook Reel while it plays. The placement is described as among the cheapest for impressions, but as not particularly effective per impression.",
+            "inputHash": "4ca68710cba3def468b90c93aec45f387a598f37f3a57846a726975711fe3760",
+            "generatedAt": "2026-12-21T23:04:39Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "Facebook Reel Overlay Replaces Ads on Facebook Reels",
+                "inputHash": "4ca68710cba3def468b90c93aec45f387a598f37f3a57846a726975711fe3760",
+                "generatedAt": "2026-12-21T23:04:39Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "Ads on Facebook Reels has been renamed Facebook Reel Overlay. These banner ads appear at the bottom of an organic Facebook Reel while it plays. The placement is described as among the cheapest for impressions, but as not particularly effective per impression.",
+                "inputHash": "4ca68710cba3def468b90c93aec45f387a598f37f3a57846a726975711fe3760",
+                "generatedAt": "2026-12-21T23:04:39Z",
+                "reviewedAt": null
+              }
+            }
+          },
+          "ja": {
+            "status": "machine",
+            "shortHeadline": "Facebookリール広告の配置名が変更",
+            "summary": "「Ads on Facebook Reels」は「Facebook Reel Overlay」に名称変更されました。Facebook Reel Overlayは、オーガニックなFacebookリールの再生中に重ねて表示されるバナー広告です。",
+            "inputHash": "f0eafbaebf99a1e6fac1e2a254dbef3e1d59eeb8c947f1d99991cc5dce36c74e",
+            "generatedAt": "2026-12-21T23:04:39Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "Facebookリール広告の配置名が変更",
+                "inputHash": "f0eafbaebf99a1e6fac1e2a254dbef3e1d59eeb8c947f1d99991cc5dce36c74e",
+                "generatedAt": "2026-12-21T23:04:39Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "「Ads on Facebook Reels」は「Facebook Reel Overlay」に名称変更されました。Facebook Reel Overlayは、オーガニックなFacebookリールの再生中に重ねて表示されるバナー広告です。",
+                "inputHash": "f0eafbaebf99a1e6fac1e2a254dbef3e1d59eeb8c947f1d99991cc5dce36c74e",
+                "generatedAt": "2026-12-21T23:04:39Z",
+                "reviewedAt": null
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "adsuploader-blog-9f498e3bf77f429963d3",
+      "sourceId": "adsuploader-blog",
+      "title": "Meta Ads MCP Prompts (2026): 35 Copy-and-Paste Prompts for Claude and ChatGPT",
+      "url": "https://adsuploader.com/blog/meta-ads-mcp-prompts",
+      "publishedDate": "2026-12-20",
+      "updatedDate": null,
+      "firstObservedAt": "2026-12-21T23:04:39Z",
+      "lastObservedAt": "2026-12-21T23:04:39Z",
+      "platformIds": [
+        "meta-ads"
+      ],
+      "matchEvidence": [],
+      "presentation": {
+        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
+        "sourceFingerprint": "9f498e3bf77f429963d343caa3b014935d06ede64bdb05897ee470a3a2986408",
+        "generatorRevision": "bilingual-v1",
+        "locales": {
+          "en": {
+            "status": "machine",
+            "shortHeadline": "35 Meta Ads MCP Prompts for Claude and ChatGPT",
+            "summary": "A collection of 35 copy-and-paste prompts for Meta Ads MCP, covering reporting, diagnosis, creative, bulk launch preparation, and approved edits in Claude and ChatGPT.",
+            "inputHash": "7bfded05c921b61bd019a00969a29b3a7722352408bd6c6de58b28a90f48f7f6",
+            "generatedAt": "2026-12-21T23:04:39Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "35 Meta Ads MCP Prompts for Claude and ChatGPT",
+                "inputHash": "7bfded05c921b61bd019a00969a29b3a7722352408bd6c6de58b28a90f48f7f6",
+                "generatedAt": "2026-12-21T23:04:39Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "A collection of 35 copy-and-paste prompts for Meta Ads MCP, covering reporting, diagnosis, creative, bulk launch preparation, and approved edits in Claude and ChatGPT.",
+                "inputHash": "7bfded05c921b61bd019a00969a29b3a7722352408bd6c6de58b28a90f48f7f6",
+                "generatedAt": "2026-12-21T23:04:39Z",
+                "reviewedAt": null
+              }
+            }
+          },
+          "ja": {
+            "status": "machine",
+            "shortHeadline": "Meta Ads MCP向けの35個のプロンプト",
+            "summary": "ClaudeとChatGPTで使える、Meta Ads MCP向けのコピー＆ペースト用プロンプト35個を紹介。レポート、診断、クリエイティブ、一括ローンチ準備、承認済みの編集を扱います。",
+            "inputHash": "8c8b44876c6ea33903a7d3a409492833b37605ca7b15bf36c672603fbd7aa4e8",
+            "generatedAt": "2026-12-21T23:04:39Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "Meta Ads MCP向けの35個のプロンプト",
+                "inputHash": "8c8b44876c6ea33903a7d3a409492833b37605ca7b15bf36c672603fbd7aa4e8",
+                "generatedAt": "2026-12-21T23:04:39Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "ClaudeとChatGPTで使える、Meta Ads MCP向けのコピー＆ペースト用プロンプト35個を紹介。レポート、診断、クリエイティブ、一括ローンチ準備、承認済みの編集を扱います。",
+                "inputHash": "8c8b44876c6ea33903a7d3a409492833b37605ca7b15bf36c672603fbd7aa4e8",
+                "generatedAt": "2026-12-21T23:04:39Z",
+                "reviewedAt": null
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "meta-product-news-rss-e691c73c6cd239305f5d",
+      "sourceId": "meta-product-news-rss",
+      "title": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+      "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
+      "publishedDate": "2026-12-18",
+      "updatedDate": null,
+      "firstObservedAt": "2026-12-21T23:04:39Z",
+      "lastObservedAt": "2026-12-21T23:04:39Z",
+      "platformIds": [
+        "meta-platforms"
+      ],
+      "matchEvidence": [],
+      "presentation": {
+        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
+        "sourceFingerprint": "e691c73c6cd239305f5d1374c30cb6de766612cf9f8a3dffa8e06010eeee74c4",
+        "generatorRevision": "bilingual-v1",
+        "locales": {
+          "en": {
+            "status": "machine",
+            "shortHeadline": "Meta shares 2026 highlights in AI and teen protections",
+            "summary": "Meta says it launched Muse, introduced new AI glasses and capabilities, advanced its AI infrastructure, increased protections for teens, and made personal superintelligence available across its apps and products.",
+            "inputHash": "9a13c11670fac76052716ea4d388fbbfd19dbd1d0b54c0146dba3fb7cd2d8541",
+            "generatedAt": "2026-12-21T23:04:39Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "Meta shares 2026 highlights in AI and teen protections",
+                "inputHash": "9a13c11670fac76052716ea4d388fbbfd19dbd1d0b54c0146dba3fb7cd2d8541",
+                "generatedAt": "2026-12-21T23:04:39Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "Meta says it launched Muse, introduced new AI glasses and capabilities, advanced its AI infrastructure, increased protections for teens, and made personal superintelligence available across its apps and products.",
+                "inputHash": "9a13c11670fac76052716ea4d388fbbfd19dbd1d0b54c0146dba3fb7cd2d8541",
+                "generatedAt": "2026-12-21T23:04:39Z",
+                "reviewedAt": null
+              }
+            }
+          },
+          "ja": {
+            "status": "machine",
+            "shortHeadline": "Meta、2026年の主な取り組みを紹介",
+            "summary": "Metaは、Museを「世界初のパーソナルAIエージェント」として公開し、新しいAIグラスと機能を導入したほか、AIインフラの強化や10代向け保護策の拡充を進めたと発表しました。また、パーソナル・スーパーインテリジェンスが誰でも利用でき、アプリや製品に組み込まれているとしています。",
+            "inputHash": "e3dd2a7e7ccdccfc8e4508567e8f0dca3e25c57439af11be0767362c98a28288",
+            "generatedAt": "2026-12-21T23:04:39Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "Meta、2026年の主な取り組みを紹介",
+                "inputHash": "e3dd2a7e7ccdccfc8e4508567e8f0dca3e25c57439af11be0767362c98a28288",
+                "generatedAt": "2026-12-21T23:04:39Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "Metaは、Museを「世界初のパーソナルAIエージェント」として公開し、新しいAIグラスと機能を導入したほか、AIインフラの強化や10代向け保護策の拡充を進めたと発表しました。また、パーソナル・スーパーインテリジェンスが誰でも利用でき、アプリや製品に組み込まれているとしています。",
+                "inputHash": "e3dd2a7e7ccdccfc8e4508567e8f0dca3e25c57439af11be0767362c98a28288",
+                "generatedAt": "2026-12-21T23:04:39Z",
+                "reviewedAt": null
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "adsuploader-blog-e48b502d0b5497d1c267",
+      "sourceId": "adsuploader-blog",
+      "title": "AI Agent Ads Approval Workflow: Paused Drafts, Spend Caps and Read-Only Access (2026)",
+      "url": "https://adsuploader.com/blog/meta-ads-ai-agent-approvals",
+      "publishedDate": "2026-12-18",
+      "updatedDate": null,
+      "firstObservedAt": "2026-12-21T23:04:39Z",
+      "lastObservedAt": "2026-12-21T23:04:39Z",
+      "platformIds": [
+        "meta-ads"
+      ],
+      "matchEvidence": [],
+      "presentation": {
+        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
+        "sourceFingerprint": "e48b502d0b5497d1c267b1e31b7914b384c670457ee5084ca3deee466ebb342d",
+        "generatorRevision": "bilingual-v1",
+        "locales": {
+          "en": {
+            "status": "machine",
+            "shortHeadline": "Meta AI Agent Ads Approval Workflow",
+            "summary": "The workflow covers paused drafts, read-only access, previews, an approval queue and spend caps, using Ads Uploader’s Agent Inbox and Meta’s controls.",
+            "inputHash": "27de2e24daa862f3e1318bf3cead71778e197f6a6b029a9ebb9425544addf85f",
+            "generatedAt": "2026-12-21T23:04:39Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "Meta AI Agent Ads Approval Workflow",
+                "inputHash": "27de2e24daa862f3e1318bf3cead71778e197f6a6b029a9ebb9425544addf85f",
+                "generatedAt": "2026-12-21T23:04:39Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "The workflow covers paused drafts, read-only access, previews, an approval queue and spend caps, using Ads Uploader’s Agent Inbox and Meta’s controls.",
+                "inputHash": "27de2e24daa862f3e1318bf3cead71778e197f6a6b029a9ebb9425544addf85f",
+                "generatedAt": "2026-12-21T23:04:39Z",
+                "reviewedAt": null
+              }
+            }
+          },
+          "ja": {
+            "status": "machine",
+            "shortHeadline": "Meta広告のAIエージェント承認ワークフロー",
+            "summary": "Meta広告向けのAIエージェント承認ワークフローを紹介。読み取り専用アクセス、プレビュー、承認キュー、支出上限を備え、Ads UploaderのAgent InboxとMetaのコントロールを利用します。",
+            "inputHash": "08909ba007e4a17d78dd35bc53a6d88e36794b071f2f85f0243cec6acece9520",
+            "generatedAt": "2026-12-21T23:04:39Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "Meta広告のAIエージェント承認ワークフロー",
+                "inputHash": "08909ba007e4a17d78dd35bc53a6d88e36794b071f2f85f0243cec6acece9520",
+                "generatedAt": "2026-12-21T23:04:39Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "Meta広告向けのAIエージェント承認ワークフローを紹介。読み取り専用アクセス、プレビュー、承認キュー、支出上限を備え、Ads UploaderのAgent InboxとMetaのコントロールを利用します。",
+                "inputHash": "08909ba007e4a17d78dd35bc53a6d88e36794b071f2f85f0243cec6acece9520",
+                "generatedAt": "2026-12-21T23:04:39Z",
+                "reviewedAt": null
+              }
+            }
+          }
+        }
+      }
+    },
+    {
       "id": "social-media-today-meta-ads-fb6d0b9b751ba3893d77",
       "sourceId": "social-media-today-meta-ads",
       "title": "Meta shares early holiday shopping data from Adobe Analytics",
@@ -98,7 +374,7 @@
       "publishedDate": "2026-12-16",
       "updatedDate": null,
       "firstObservedAt": "2026-12-17T20:36:50Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
+      "lastObservedAt": "2026-12-21T23:04:39Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -167,7 +443,7 @@
       "publishedDate": "2026-12-16",
       "updatedDate": null,
       "firstObservedAt": "2026-12-17T20:36:50Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
+      "lastObservedAt": "2026-12-21T23:04:39Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -236,7 +512,7 @@
       "publishedDate": "2026-12-15",
       "updatedDate": null,
       "firstObservedAt": "2026-12-15T13:23:18Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
+      "lastObservedAt": "2026-12-21T23:04:39Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -305,7 +581,7 @@
       "publishedDate": "2026-12-14",
       "updatedDate": null,
       "firstObservedAt": "2026-12-15T13:23:18Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
+      "lastObservedAt": "2026-12-21T23:04:39Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -374,7 +650,7 @@
       "publishedDate": "2026-12-14",
       "updatedDate": null,
       "firstObservedAt": "2026-12-15T13:23:18Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
+      "lastObservedAt": "2026-12-21T23:04:39Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -443,7 +719,7 @@
       "publishedDate": "2026-12-14",
       "updatedDate": null,
       "firstObservedAt": "2026-12-15T13:23:18Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
+      "lastObservedAt": "2026-12-21T23:04:39Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -512,7 +788,7 @@
       "publishedDate": "2026-12-12",
       "updatedDate": null,
       "firstObservedAt": "2026-12-15T13:23:18Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
+      "lastObservedAt": "2026-12-21T23:04:39Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -581,7 +857,7 @@
       "publishedDate": "2026-12-10",
       "updatedDate": null,
       "firstObservedAt": "2026-12-11T08:06:17Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
+      "lastObservedAt": "2026-12-21T23:04:39Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -650,7 +926,7 @@
       "publishedDate": "2026-12-08",
       "updatedDate": null,
       "firstObservedAt": "2026-12-11T08:06:17Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
+      "lastObservedAt": "2026-12-21T23:04:39Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -719,7 +995,7 @@
       "publishedDate": "2026-12-08",
       "updatedDate": null,
       "firstObservedAt": "2026-12-08T05:07:07Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
+      "lastObservedAt": "2026-12-21T23:04:39Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -788,7 +1064,7 @@
       "publishedDate": "2026-12-07",
       "updatedDate": null,
       "firstObservedAt": "2026-12-08T05:07:07Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
+      "lastObservedAt": "2026-12-21T23:04:39Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -857,7 +1133,7 @@
       "publishedDate": "2026-12-07",
       "updatedDate": null,
       "firstObservedAt": "2026-12-08T05:07:07Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
+      "lastObservedAt": "2026-12-21T23:04:39Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -926,7 +1202,7 @@
       "publishedDate": "2026-12-06",
       "updatedDate": null,
       "firstObservedAt": "2026-12-08T05:07:07Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
+      "lastObservedAt": "2026-12-21T23:04:39Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -995,7 +1271,7 @@
       "publishedDate": "2026-12-04",
       "updatedDate": null,
       "firstObservedAt": "2026-12-04T08:57:06Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
+      "lastObservedAt": "2026-12-21T23:04:39Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1133,7 +1409,7 @@
       "publishedDate": "2026-12-02",
       "updatedDate": null,
       "firstObservedAt": "2026-12-04T08:57:06Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
+      "lastObservedAt": "2026-12-21T23:04:39Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1202,7 +1478,7 @@
       "publishedDate": "2026-12-02",
       "updatedDate": null,
       "firstObservedAt": "2026-12-04T08:57:06Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
+      "lastObservedAt": "2026-12-21T23:04:39Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1271,7 +1547,7 @@
       "publishedDate": "2026-12-01",
       "updatedDate": null,
       "firstObservedAt": "2026-12-04T08:57:06Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
+      "lastObservedAt": "2026-12-21T23:04:39Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1340,7 +1616,7 @@
       "publishedDate": "2026-11-30",
       "updatedDate": null,
       "firstObservedAt": "2026-12-01T06:58:11Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
+      "lastObservedAt": "2026-12-21T23:04:39Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1409,7 +1685,7 @@
       "publishedDate": "2026-11-30",
       "updatedDate": null,
       "firstObservedAt": "2026-12-01T06:58:11Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
+      "lastObservedAt": "2026-12-21T23:04:39Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1478,7 +1754,7 @@
       "publishedDate": "2026-11-30",
       "updatedDate": null,
       "firstObservedAt": "2026-12-01T06:58:11Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
+      "lastObservedAt": "2026-12-21T23:04:39Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1547,7 +1823,7 @@
       "publishedDate": "2026-11-29",
       "updatedDate": null,
       "firstObservedAt": "2026-12-01T06:58:11Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
+      "lastObservedAt": "2026-12-21T23:04:39Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1754,7 +2030,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-11-24T02:56:17Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
+      "lastObservedAt": "2026-12-21T23:04:39Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1825,7 +2101,7 @@
       "publishedDate": "2026-11-24",
       "updatedDate": null,
       "firstObservedAt": "2026-11-27T00:38:39Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
+      "lastObservedAt": "2026-12-21T23:04:39Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1963,7 +2239,7 @@
       "publishedDate": "2026-11-23",
       "updatedDate": null,
       "firstObservedAt": "2026-11-24T02:56:17Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
+      "lastObservedAt": "2026-12-21T23:04:39Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -2035,7 +2311,7 @@
       "publishedDate": "2026-11-23",
       "updatedDate": null,
       "firstObservedAt": "2026-11-24T02:56:17Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
+      "lastObservedAt": "2026-12-21T23:04:39Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -2176,7 +2452,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-11-20T11:15:00Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
+      "lastObservedAt": "2026-12-21T23:04:39Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -2247,7 +2523,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-11-20T11:15:00Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
+      "lastObservedAt": "2026-12-21T23:04:39Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -2456,7 +2732,7 @@
       "publishedDate": "2026-11-19",
       "updatedDate": null,
       "firstObservedAt": "2026-11-24T02:56:17Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
+      "lastObservedAt": "2026-12-21T23:04:39Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -2509,75 +2785,6 @@
                 "status": "machine",
                 "value": "Metaは、商品を購入できるマーケットプレイスアプリ「Achados」をブラジルで開始しました。Facebook MarketplaceやFacebookグループ、Instagramの出品をまとめて表示し、価格比較のほか、販売者のプロフィール、レビュー、販売履歴も確認できます。現時点ではAndroidのみで利用できます。",
                 "inputHash": "e9f5b606dade21244321b5482e904d3900e2f225f81263dab3a5f4f0b6e0829b",
-                "generatedAt": "2026-11-24T02:56:17Z",
-                "reviewedAt": null
-              }
-            }
-          }
-        }
-      }
-    },
-    {
-      "id": "social-media-today-meta-ads-cf1ca5c9c52908d28d3b",
-      "sourceId": "social-media-today-meta-ads",
-      "title": "Meta brings its updated Creator Dashboard to the web",
-      "url": "https://www.socialmediatoday.com/news/meta-brings-its-updated-creator-dashboard-to-the-web/875143/",
-      "publishedDate": "2026-11-18",
-      "updatedDate": null,
-      "firstObservedAt": "2026-11-20T11:15:00Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
-      "platformIds": [
-        "meta-ads"
-      ],
-      "matchEvidence": [],
-      "presentation": {
-        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
-        "sourceFingerprint": "cf1ca5c9c52908d28d3b3d2f94eda119be840fb84638c7c5242a009d80140b80",
-        "generatorRevision": "bilingual-v1",
-        "locales": {
-          "en": {
-            "status": "machine",
-            "shortHeadline": "Meta’s updated Creator Dashboard launches on the web",
-            "summary": "Meta says its updated Creator Dashboard is now available on desktop. It includes a redesigned composer for feed posts and Reels, bulk video uploads, an improved content library, performance insights, content protection, follower invitations, web access to Messenger and monetization information.",
-            "inputHash": "a84c3f0b028f870d543cfc9f737347be7030c8a334eed93893946d89805231b5",
-            "generatedAt": "2026-11-24T02:56:17Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Meta’s updated Creator Dashboard launches on the web",
-                "inputHash": "a84c3f0b028f870d543cfc9f737347be7030c8a334eed93893946d89805231b5",
-                "generatedAt": "2026-11-24T02:56:17Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "Meta says its updated Creator Dashboard is now available on desktop. It includes a redesigned composer for feed posts and Reels, bulk video uploads, an improved content library, performance insights, content protection, follower invitations, web access to Messenger and monetization information.",
-                "inputHash": "a84c3f0b028f870d543cfc9f737347be7030c8a334eed93893946d89805231b5",
-                "generatedAt": "2026-11-24T02:56:17Z",
-                "reviewedAt": null
-              }
-            }
-          },
-          "ja": {
-            "status": "machine",
-            "shortHeadline": "Metaの新しいCreator Dashboardがウェブで利用可能に",
-            "summary": "Metaは、クリエイター向けの新しいCreator Dashboardをウェブで提供開始しました。アプリ内の活動を管理する主要な画面として、従来の管理ツールに代わるとしています。フィード投稿やリールの作成・プレビュー、動画の一括アップロード、コンテンツライブラリや分析情報、コンテンツ保護、フォロワーへの招待、ウェブ版Messenger、収益化に関する情報などを利用できます。",
-            "inputHash": "71a62cfb94a25abc84caf3c50a7cc021ed3c9840649ae83f2ef3cd3c2150dd4b",
-            "generatedAt": "2026-11-24T02:56:17Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Metaの新しいCreator Dashboardがウェブで利用可能に",
-                "inputHash": "71a62cfb94a25abc84caf3c50a7cc021ed3c9840649ae83f2ef3cd3c2150dd4b",
-                "generatedAt": "2026-11-24T02:56:17Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "Metaは、クリエイター向けの新しいCreator Dashboardをウェブで提供開始しました。アプリ内の活動を管理する主要な画面として、従来の管理ツールに代わるとしています。フィード投稿やリールの作成・プレビュー、動画の一括アップロード、コンテンツライブラリや分析情報、コンテンツ保護、フォロワーへの招待、ウェブ版Messenger、収益化に関する情報などを利用できます。",
-                "inputHash": "71a62cfb94a25abc84caf3c50a7cc021ed3c9840649ae83f2ef3cd3c2150dd4b",
                 "generatedAt": "2026-11-24T02:56:17Z",
                 "reviewedAt": null
               }
@@ -2663,7 +2870,7 @@
       "publishedDate": "2026-11-17",
       "updatedDate": null,
       "firstObservedAt": "2026-11-20T11:15:00Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
+      "lastObservedAt": "2026-12-21T23:04:39Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -2736,7 +2943,7 @@
       "publishedDate": "2026-11-16",
       "updatedDate": null,
       "firstObservedAt": "2026-11-17T00:17:08Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
+      "lastObservedAt": "2026-12-21T23:04:39Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -2874,7 +3081,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-11-12T22:17:09Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
+      "lastObservedAt": "2026-12-21T23:04:39Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -3014,7 +3221,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-11-10T00:17:31Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
+      "lastObservedAt": "2026-12-21T23:04:39Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -3085,7 +3292,7 @@
       "publishedDate": "2026-11-10",
       "updatedDate": null,
       "firstObservedAt": "2026-11-12T22:17:09Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
+      "lastObservedAt": "2026-12-21T23:04:39Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -3226,7 +3433,7 @@
       "publishedDate": "2026-11-09",
       "updatedDate": null,
       "firstObservedAt": "2026-11-10T00:17:31Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
+      "lastObservedAt": "2026-12-21T23:04:39Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -3298,7 +3505,7 @@
       "publishedDate": "2026-11-08",
       "updatedDate": null,
       "firstObservedAt": "2026-11-10T00:17:31Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
+      "lastObservedAt": "2026-12-21T23:04:39Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -3505,7 +3712,7 @@
       "publishedDate": "2026-11-05",
       "updatedDate": null,
       "firstObservedAt": "2026-11-10T00:17:31Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
+      "lastObservedAt": "2026-12-21T23:04:39Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -3643,7 +3850,7 @@
       "publishedDate": "2026-11-04",
       "updatedDate": null,
       "firstObservedAt": "2026-11-10T00:17:31Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
+      "lastObservedAt": "2026-12-21T23:04:39Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -3783,7 +3990,7 @@
       "publishedDate": "2026-11-03",
       "updatedDate": null,
       "firstObservedAt": "2026-11-05T22:04:36Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
+      "lastObservedAt": "2026-12-21T23:04:39Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -3990,7 +4197,7 @@
       "publishedDate": "2026-11-02",
       "updatedDate": null,
       "firstObservedAt": "2026-11-02T23:36:33Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
+      "lastObservedAt": "2026-12-21T23:04:39Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -4270,7 +4477,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-10-31T02:08:43Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
+      "lastObservedAt": "2026-12-21T23:04:39Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -4341,7 +4548,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-10-31T02:08:43Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
+      "lastObservedAt": "2026-12-21T23:04:39Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -4554,7 +4761,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-10-31T02:08:43Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
+      "lastObservedAt": "2026-12-21T23:04:39Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -4625,7 +4832,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-10-31T02:08:43Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
+      "lastObservedAt": "2026-12-21T23:04:39Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -4767,7 +4974,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-10-31T02:08:43Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
+      "lastObservedAt": "2026-12-21T23:04:39Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -4838,7 +5045,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-10-31T02:08:43Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
+      "lastObservedAt": "2026-12-21T23:04:39Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -4980,7 +5187,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-10-31T02:08:43Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
+      "lastObservedAt": "2026-12-21T23:04:39Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -5469,7 +5676,7 @@
       "publishedDate": "2026-10-27",
       "updatedDate": null,
       "firstObservedAt": "2026-10-27T12:55:38Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
+      "lastObservedAt": "2026-12-21T23:04:39Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -5610,7 +5817,7 @@
       "publishedDate": "2026-10-26",
       "updatedDate": null,
       "firstObservedAt": "2026-10-27T12:55:38Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
+      "lastObservedAt": "2026-12-21T23:04:39Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -6165,7 +6372,7 @@
       "publishedDate": "2026-10-20",
       "updatedDate": null,
       "firstObservedAt": "2026-10-22T20:11:32Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
+      "lastObservedAt": "2026-12-21T23:04:39Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -6308,7 +6515,7 @@
       "publishedDate": "2026-10-19",
       "updatedDate": null,
       "firstObservedAt": "2026-10-19T21:07:34Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
+      "lastObservedAt": "2026-12-21T23:04:39Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -6846,216 +7053,6 @@
                 "status": "machine",
                 "value": "Facebookの旅行広告は、Metaが提供するカタログ駆動型のTravel Ads製品と、旅行全般に関するガイドラインであるTravel Playbookの2つに分かれます。本稿ではそれぞれの概要と、利用者がどちらを選択すべきかを解説します。",
                 "inputHash": "ebbc7be4a53a7b34595f06d73fa65a553f707bb0ffe39cb5a65073f0245c520a",
-                "generatedAt": "2026-10-15T19:54:50Z",
-                "reviewedAt": null
-              }
-            }
-          }
-        }
-      }
-    },
-    {
-      "id": "jon-loomer-meta-ads-ced6b82ff8729175718e",
-      "sourceId": "jon-loomer-meta-ads",
-      "title": "Meta Adds Automatic Customer Exclusions",
-      "url": "https://www.jonloomer.com/meta-automatic-customer-exclusions/",
-      "publishedDate": "2026-10-13",
-      "updatedDate": null,
-      "firstObservedAt": "2026-10-15T19:54:50Z",
-      "lastObservedAt": "2026-12-17T20:36:50Z",
-      "platformIds": [
-        "meta-ads"
-      ],
-      "matchEvidence": [],
-      "presentation": {
-        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
-        "sourceFingerprint": "ced6b82ff8729175718e510ec2e2ba41d1301c596d2fef17b509608098732228",
-        "generatorRevision": "bilingual-v1",
-        "locales": {
-          "en": {
-            "status": "machine",
-            "shortHeadline": "Meta adds automatic customer exclusions to Customer Lifecycle Strategy",
-            "summary": "Meta now automatically excludes existing customers when advertisers select “Acquire new customers” in the Customer Lifecycle Strategy. Exclusions are based on conversion data with a default 730‑day window and can be set to 730, 180, 90, 60 or 30 days. The automatic exclusions cannot be turned off, though custom audiences can still be added.",
-            "inputHash": "6f658ffaffac85df7a9045e47495b017415b95f685c2fad5f3041a6f45b5e6ba",
-            "generatedAt": "2026-10-15T19:54:50Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Meta adds automatic customer exclusions to Customer Lifecycle Strategy",
-                "inputHash": "6f658ffaffac85df7a9045e47495b017415b95f685c2fad5f3041a6f45b5e6ba",
-                "generatedAt": "2026-10-15T19:54:50Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "Meta now automatically excludes existing customers when advertisers select “Acquire new customers” in the Customer Lifecycle Strategy. Exclusions are based on conversion data with a default 730‑day window and can be set to 730, 180, 90, 60 or 30 days. The automatic exclusions cannot be turned off, though custom audiences can still be added.",
-                "inputHash": "6f658ffaffac85df7a9045e47495b017415b95f685c2fad5f3041a6f45b5e6ba",
-                "generatedAt": "2026-10-15T19:54:50Z",
-                "reviewedAt": null
-              }
-            }
-          },
-          "ja": {
-            "status": "machine",
-            "shortHeadline": "Meta、顧客ライフサイクル戦略で自動顧客除外機能を追加",
-            "summary": "Metaは広告セットの顧客ライフサイクル戦略で「新規顧客獲得」を選択した際、既存顧客を自動的に除外する機能を追加した。除外は購入コンバージョンデータに基づき、デフォルトは730日（2年）で、180日、90日、60日、30日から選択できる。カスタムオーディエンスでの除外も併用可能だが、自動除外はオフにできない。",
-            "inputHash": "69cb326360b48b928eba3702982d66987a62095138cc58b5e3e2791e9d9cad19",
-            "generatedAt": "2026-10-15T19:54:50Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Meta、顧客ライフサイクル戦略で自動顧客除外機能を追加",
-                "inputHash": "69cb326360b48b928eba3702982d66987a62095138cc58b5e3e2791e9d9cad19",
-                "generatedAt": "2026-10-15T19:54:50Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "Metaは広告セットの顧客ライフサイクル戦略で「新規顧客獲得」を選択した際、既存顧客を自動的に除外する機能を追加した。除外は購入コンバージョンデータに基づき、デフォルトは730日（2年）で、180日、90日、60日、30日から選択できる。カスタムオーディエンスでの除外も併用可能だが、自動除外はオフにできない。",
-                "inputHash": "69cb326360b48b928eba3702982d66987a62095138cc58b5e3e2791e9d9cad19",
-                "generatedAt": "2026-10-15T19:54:50Z",
-                "reviewedAt": null
-              }
-            }
-          }
-        }
-      },
-      "officialReferences": [
-        "https://www.facebook.com/business/help/1740191093676743/"
-      ]
-    },
-    {
-      "id": "adsuploader-blog-49248bddefcf06ed188c",
-      "sourceId": "adsuploader-blog",
-      "title": "Conversion Ads Examples: 14 Real Meta Ads and What Makes Them Work",
-      "url": "https://adsuploader.com/blog/conversion-ads-examples",
-      "publishedDate": "2026-10-13",
-      "updatedDate": null,
-      "firstObservedAt": "2026-10-15T19:54:50Z",
-      "lastObservedAt": "2026-11-05T22:04:36Z",
-      "platformIds": [
-        "meta-ads"
-      ],
-      "matchEvidence": [],
-      "presentation": {
-        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
-        "sourceFingerprint": "49248bddefcf06ed188c29ec46e8e64011679f24d91190388aa1a8acc499878b",
-        "generatorRevision": "bilingual-v1",
-        "locales": {
-          "en": {
-            "status": "machine",
-            "shortHeadline": "Conversion Ads Examples: 14 Real Meta Ads and What Makes Them Work",
-            "summary": "Fourteen real conversion ads pulled live from the Meta Ad Library, grouped by the job each does to earn the sale, plus what actually makes a Meta ad convert.",
-            "inputHash": "a5721a26cef110076bbf2943dfd1ce235e626c07b09ee6428dc212316b985142",
-            "generatedAt": "2026-10-15T19:54:50Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Conversion Ads Examples: 14 Real Meta Ads and What Makes Them Work",
-                "inputHash": "a5721a26cef110076bbf2943dfd1ce235e626c07b09ee6428dc212316b985142",
-                "generatedAt": "2026-10-15T19:54:50Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "Fourteen real conversion ads pulled live from the Meta Ad Library, grouped by the job each does to earn the sale, plus what actually makes a Meta ad convert.",
-                "inputHash": "a5721a26cef110076bbf2943dfd1ce235e626c07b09ee6428dc212316b985142",
-                "generatedAt": "2026-10-15T19:54:50Z",
-                "reviewedAt": null
-              }
-            }
-          },
-          "ja": {
-            "status": "machine",
-            "shortHeadline": "実例14件のMetaコンバージョン広告と成功要因",
-            "summary": "Meta広告ライブラリから取得した14件の実際のコンバージョン広告を、販売に至る役割別に分類し、各広告がコンバージョンを実現する要因を解説しています。",
-            "inputHash": "4f93297e589724fb1a944a01cb8558955a9b9267f049f4c5673705a36fcf758e",
-            "generatedAt": "2026-10-15T19:54:50Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "実例14件のMetaコンバージョン広告と成功要因",
-                "inputHash": "4f93297e589724fb1a944a01cb8558955a9b9267f049f4c5673705a36fcf758e",
-                "generatedAt": "2026-10-15T19:54:50Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "Meta広告ライブラリから取得した14件の実際のコンバージョン広告を、販売に至る役割別に分類し、各広告がコンバージョンを実現する要因を解説しています。",
-                "inputHash": "4f93297e589724fb1a944a01cb8558955a9b9267f049f4c5673705a36fcf758e",
-                "generatedAt": "2026-10-15T19:54:50Z",
-                "reviewedAt": null
-              }
-            }
-          }
-        }
-      }
-    },
-    {
-      "id": "social-media-today-meta-ads-7ba2707808fc98d06dff",
-      "sourceId": "social-media-today-meta-ads",
-      "title": "Meta offers updated ad placement control guidance",
-      "url": "https://www.socialmediatoday.com/news/meta-offers-updated-ad-placement-control-guidance/832791/",
-      "publishedDate": "2026-10-12",
-      "updatedDate": null,
-      "firstObservedAt": "2026-10-12T23:02:27Z",
-      "lastObservedAt": "2026-11-02T23:36:33Z",
-      "platformIds": [
-        "meta-ads"
-      ],
-      "matchEvidence": [],
-      "presentation": {
-        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
-        "sourceFingerprint": "7ba2707808fc98d06dff22ebb2df2bf2459c70a89098b80987acf874b3350c4c",
-        "generatorRevision": "bilingual-v1",
-        "locales": {
-          "en": {
-            "status": "machine",
-            "shortHeadline": "Meta provides guidance for maintaining ad placement control",
-            "summary": "Meta announced new guidance on ad placement control as it phases out manual placement options for engagement, leads, app promotion and sales objectives. Advertisers can now customize media per placement, use placement value rules to adjust bids, set account‑level exclusions by objective, and manage placements through Advantage+ partnerships.",
-            "inputHash": "a1ac12bc45c39ebeccb7fc88b5c204a1c3fe25234d2a4a0822a2f7faebe3b8e9",
-            "generatedAt": "2026-10-15T19:54:50Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Meta provides guidance for maintaining ad placement control",
-                "inputHash": "a1ac12bc45c39ebeccb7fc88b5c204a1c3fe25234d2a4a0822a2f7faebe3b8e9",
-                "generatedAt": "2026-10-15T19:54:50Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "Meta announced new guidance on ad placement control as it phases out manual placement options for engagement, leads, app promotion and sales objectives. Advertisers can now customize media per placement, use placement value rules to adjust bids, set account‑level exclusions by objective, and manage placements through Advantage+ partnerships.",
-                "inputHash": "a1ac12bc45c39ebeccb7fc88b5c204a1c3fe25234d2a4a0822a2f7faebe3b8e9",
-                "generatedAt": "2026-10-15T19:54:50Z",
-                "reviewedAt": null
-              }
-            }
-          },
-          "ja": {
-            "status": "machine",
-            "shortHeadline": "Meta、広告配置制御の新ガイダンスを提供 手動オプション削除へ",
-            "summary": "Metaは自動広告配信システムの更新に伴い、エンゲージメント・リード・アプリプロモーション・販売目的の広告で手動の配置オプションを削除した。認知・トラフィック目的は残るが、将来的にすべての広告で配置制御が失われる可能性がある。代替策として、マルチメディア広告で配置ごとに画像・動画や比率・テキストをカスタマイズできる機能、配置価値ルールによる入札調整、目的別のアカウントレベル除外設定、Advantage+ 配置とパートナーシップでの媒体選択・配置管理を提供した。",
-            "inputHash": "64e37112cfd7114063fb639524ab5aee1bcfdd061e90039a3bc10b6b635b188c",
-            "generatedAt": "2026-10-15T19:54:50Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Meta、広告配置制御の新ガイダンスを提供 手動オプション削除へ",
-                "inputHash": "64e37112cfd7114063fb639524ab5aee1bcfdd061e90039a3bc10b6b635b188c",
-                "generatedAt": "2026-10-15T19:54:50Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "Metaは自動広告配信システムの更新に伴い、エンゲージメント・リード・アプリプロモーション・販売目的の広告で手動の配置オプションを削除した。認知・トラフィック目的は残るが、将来的にすべての広告で配置制御が失われる可能性がある。代替策として、マルチメディア広告で配置ごとに画像・動画や比率・テキストをカスタマイズできる機能、配置価値ルールによる入札調整、目的別のアカウントレベル除外設定、Advantage+ 配置とパートナーシップでの媒体選択・配置管理を提供した。",
-                "inputHash": "64e37112cfd7114063fb639524ab5aee1bcfdd061e90039a3bc10b6b635b188c",
                 "generatedAt": "2026-10-15T19:54:50Z",
                 "reviewedAt": null
               }

@@ -1910,29 +1910,6 @@
         "error": null
       }
     },
-    "social-media-today-meta-ads-a6cc9c8b8014dea72252": {
-      "zh-Hans": {
-        "status": "machine",
-        "value": "Meta称已在澳大利亚封禁超过150万个青少年账户",
-        "inputHash": "5336b84c25f95b708681e81221bc1fae478e4aa4ab426740231799b0179273a0",
-        "generatedAt": "2026-12-08T05:10:04.136668Z",
-        "error": null
-      },
-      "es": {
-        "status": "machine",
-        "value": "Meta afirma que ha bloqueado más de 1,5 millones de cuentas de adolescentes en Australia",
-        "inputHash": "fe6d3181d2ecfea385f761f20b251872e8ce9ccd3f996704afc139413ba28c0c",
-        "generatedAt": "2026-12-08T05:10:04.136668Z",
-        "error": null
-      },
-      "ko": {
-        "status": "machine",
-        "value": "메타는 호주에서 청소년 계정 150만 개 이상을 차단했다고 밝혔다",
-        "inputHash": "521845216a7be873388c0b3368fa8a7e6b42139b1fd92d496637967cf7fe8388",
-        "generatedAt": "2026-12-08T05:10:04.136668Z",
-        "error": null
-      }
-    },
     "jon-loomer-meta-ads-b5a45d73d41a33b78d3e": {
       "zh-Hans": {
         "status": "machine",
@@ -2140,29 +2117,6 @@
         "error": null
       }
     },
-    "social-media-today-meta-ads-6ac65fd434d2b24bc759": {
-      "zh-Hans": {
-        "status": "machine",
-        "value": "算法信息流助长美国社交媒体用户的后悔情绪",
-        "inputHash": "dc46d3139dca990a0af3e798a6c9c4deb0e891f2e9a21b920631c44a6e1eae02",
-        "generatedAt": "2026-12-15T13:26:56.000958Z",
-        "error": null
-      },
-      "es": {
-        "status": "machine",
-        "value": "Los feeds algorítmicos avivan el arrepentimiento entre los usuarios de redes sociales de EE. UU.",
-        "inputHash": "de7322dc577e1444fa887557a031f5806ce787bb222b5ce17b2886ec200e4cd8",
-        "generatedAt": "2026-12-15T13:26:56.000958Z",
-        "error": null
-      },
-      "ko": {
-        "status": "machine",
-        "value": "알고리즘 피드, 미국 소셜미디어 이용자들의 후회를 부추겨",
-        "inputHash": "1a7a9704536a0d246c318bd166f651223202d2fb6a3bce7cdede3eb4961497ad",
-        "generatedAt": "2026-12-15T13:26:56.000958Z",
-        "error": null
-      }
-    },
     "adsuploader-blog-1c6b0dc93a48fdba2c4e": {
       "zh-Hans": {
         "status": "machine",
@@ -2209,52 +2163,6 @@
         "error": null
       }
     },
-    "social-media-today-meta-ads-239ffd6fb716f8cb6217": {
-      "zh-Hans": {
-        "status": "machine",
-        "value": "Meta因广告和人工智能面临更多罚款和诉讼",
-        "inputHash": "425b19c6d17467d41a64b3f858bfe0d0603aa6f5a0d4ad1a514c9685174be9d3",
-        "generatedAt": "2026-12-17T20:39:34.384041Z",
-        "error": null
-      },
-      "es": {
-        "status": "machine",
-        "value": "Meta se enfrenta a más multas y demandas por los anuncios y la IA",
-        "inputHash": "dfe4ddf83504b3242c87fd46c84b448176d8b8110745b0d01b040f49a17b316a",
-        "generatedAt": "2026-12-17T20:39:34.384041Z",
-        "error": null
-      },
-      "ko": {
-        "status": "machine",
-        "value": "메타, 광고와 AI를 둘러싸고 더 많은 벌금과 소송에 직면",
-        "inputHash": "df9ba3df1a275a72fcf2e5309a224042f720f1aee6e8256cf941981b6f278406",
-        "generatedAt": "2026-12-17T20:39:34.384041Z",
-        "error": null
-      }
-    },
-    "social-media-today-meta-ads-11a1cc23a26a1f0d5d62": {
-      "zh-Hans": {
-        "status": "machine",
-        "value": "Meta在美国实施青少年限制措施",
-        "inputHash": "0757fd021f7b8fb87d5bb0bab1b01a4bcbaafd4576679b4d686eb7798f852f67",
-        "generatedAt": "2026-12-17T20:39:38.349283Z",
-        "error": null
-      },
-      "es": {
-        "status": "machine",
-        "value": "Meta implementa restricciones para adolescentes en EE. UU.",
-        "inputHash": "0ac080075451464cbe249f5f1a3b16e5bbc67af7444d10c90d98b48f1c89ad51",
-        "generatedAt": "2026-12-17T20:39:38.349283Z",
-        "error": null
-      },
-      "ko": {
-        "status": "machine",
-        "value": "메타, 미국에서 청소년 대상 제한 조치 시행",
-        "inputHash": "dd1ac6fd1b2838a8a51ba2b228ec6055a4ad6a01476ab0fcdf18c473efb27d67",
-        "generatedAt": "2026-12-17T20:39:38.349283Z",
-        "error": null
-      }
-    },
     "adsuploader-blog-a908f99e3513e4340448": {
       "zh-Hans": {
         "status": "machine",
@@ -2278,26 +2186,118 @@
         "error": null
       }
     },
-    "social-media-today-meta-ads-cf1ca5c9c52908d28d3b": {
+    "jon-loomer-meta-ads-a75be6f0909e57acda77": {
       "zh-Hans": {
         "status": "machine",
-        "value": "Meta 将更新后的创作者仪表盘带到网页端",
-        "inputHash": "513b52f6b4ced0af7a525f372b3bea56cda35c3741eb495450d9f2f2de51e582",
-        "generatedAt": "2026-12-17T20:39:46.513448Z",
+        "value": "Facebook Reels 覆盖层版位",
+        "inputHash": "8a4d01052359470adb41aeada92261c6df6a7b9c30df4e0c65a10ee3eb171f6d",
+        "generatedAt": "2026-12-21T23:06:47.976758Z",
         "error": null
       },
       "es": {
         "status": "machine",
-        "value": "Meta lleva su panel de control para creadores actualizado a la web",
-        "inputHash": "b4babe3a1b23d2bd249f06c363600e5d73ac1f7d2fa658cc77e6f7cfa19d9375",
-        "generatedAt": "2026-12-17T20:39:46.513448Z",
+        "value": "Ubicación de superposición en Facebook Reels",
+        "inputHash": "28810a028db6e4d22271570a47dcde428a778813fe8837631c0df0f386ff6003",
+        "generatedAt": "2026-12-21T23:06:47.976758Z",
         "error": null
       },
       "ko": {
         "status": "machine",
-        "value": "메타, 업데이트된 크리에이터 대시보드를 웹에서도 선보여",
-        "inputHash": "dce8f21c13db1b2221d9c40cbd325158ff17f4b23fdad009a76723f60e0c49c7",
-        "generatedAt": "2026-12-17T20:39:46.513448Z",
+        "value": "Facebook 릴스 오버레이 게재 위치",
+        "inputHash": "83e65fac485ad34f743ee97fa6515df55be7cbfebdde86b16c2140fa6d33e970",
+        "generatedAt": "2026-12-21T23:06:47.976758Z",
+        "error": null
+      }
+    },
+    "adsuploader-blog-9f498e3bf77f429963d3": {
+      "zh-Hans": {
+        "status": "machine",
+        "value": "Meta Ads MCP 提示词（2026）：适用于 Claude 和 ChatGPT 的 35 条可复制粘贴提示词",
+        "inputHash": "004b210a25970e69bcfb6b25285f6abc0e8bf843fac5f5d5e58c9cdd0bf9297c",
+        "generatedAt": "2026-12-21T23:06:51.905992Z",
+        "error": null
+      },
+      "es": {
+        "status": "machine",
+        "value": "Prompts de Meta Ads MCP (2026): 35 prompts para copiar y pegar en Claude y ChatGPT",
+        "inputHash": "b8852ff89fee540d1c32015da986d5411be574d568976c975e97bd1b18aee4de",
+        "generatedAt": "2026-12-21T23:06:51.905992Z",
+        "error": null
+      },
+      "ko": {
+        "status": "machine",
+        "value": "Meta Ads MCP 프롬프트(2026): Claude와 ChatGPT용 복사해 붙여넣을 수 있는 프롬프트 35개",
+        "inputHash": "7cdcc5b40355df11789d009aa63c5b3b06fdd2c8b85e0831fac33436e3b2892c",
+        "generatedAt": "2026-12-21T23:06:51.905992Z",
+        "error": null
+      }
+    },
+    "meta-product-news-rss-e691c73c6cd239305f5d": {
+      "zh-Hans": {
+        "status": "machine",
+        "value": "Meta 2026 年亮点：Muse、AI 眼镜，以及构建积极的 AI 未来",
+        "inputHash": "226b192c2be2fcf8ec33df1976ec63a3a9501a1759a1d18258b80c73a2ede4be",
+        "generatedAt": "2026-12-21T23:06:55.575677Z",
+        "error": null
+      },
+      "es": {
+        "status": "machine",
+        "value": "Lo más destacado de Meta en 2026: Muse, gafas con IA y la construcción de un futuro positivo para la IA",
+        "inputHash": "d5b162411d5985f906c779f46fae303810d65d7b45a2007b765f488bf2d8b309",
+        "generatedAt": "2026-12-21T23:06:55.575677Z",
+        "error": null
+      },
+      "ko": {
+        "status": "machine",
+        "value": "Meta의 2026년 주요 하이라이트: Muse, AI 안경, 긍정적인 AI 미래 구축",
+        "inputHash": "983acb7eecf961a23652ebed02f3b804b1816ccaab1554a148ec1db98512024f",
+        "generatedAt": "2026-12-21T23:06:55.575677Z",
+        "error": null
+      }
+    },
+    "adsuploader-blog-e48b502d0b5497d1c267": {
+      "zh-Hans": {
+        "status": "machine",
+        "value": "AI代理广告审批工作流：已暂停的草稿、支出上限和只读访问权限（2026年）",
+        "inputHash": "054d15274019085603d0b10f105b06df4bd4d31eaf6e448920af384843a1554e",
+        "generatedAt": "2026-12-21T23:06:59.811650Z",
+        "error": null
+      },
+      "es": {
+        "status": "machine",
+        "value": "Flujo de aprobación de anuncios de agentes de IA: borradores pausados, límites de gasto y acceso de solo lectura (2026)",
+        "inputHash": "9e861513f3b7306658bf6fc56c6b52ae99ade527b76dc5bda02ea4638ebe06b3",
+        "generatedAt": "2026-12-21T23:06:59.811650Z",
+        "error": null
+      },
+      "ko": {
+        "status": "machine",
+        "value": "AI 에이전트 광고 승인 워크플로: 일시 중지된 초안, 지출 한도 및 읽기 전용 액세스(2026)",
+        "inputHash": "0ee4913421d35eef8fc7bc70d7e906add8a77a48f998a2693a2d724a847394f3",
+        "generatedAt": "2026-12-21T23:06:59.811650Z",
+        "error": null
+      }
+    },
+    "adsuploader-blog-868fed1cee3c4667b457": {
+      "zh-Hans": {
+        "status": "machine",
+        "value": "Facebook旅游广告：Meta产品与旅游营销实战指南",
+        "inputHash": "52032b36e2d732d34b4fdb2016fbb99b0b14e576efc4c068b1943ee99f83b6db",
+        "generatedAt": "2026-12-21T23:07:04.192974Z",
+        "error": null
+      },
+      "es": {
+        "status": "machine",
+        "value": "Anuncios de viajes de Facebook: el producto de Meta y el manual de estrategias para viajes",
+        "inputHash": "a18deaefd35cdf992e704bf5724a35645a4d663b8f7628081a0d92eab69cac48",
+        "generatedAt": "2026-12-21T23:07:04.192974Z",
+        "error": null
+      },
+      "ko": {
+        "status": "machine",
+        "value": "페이스북 여행 광고: 메타 제품과 여행 광고 전략 가이드",
+        "inputHash": "a40838828120118240cefa1b41c07c2a826b4384c94cc91f01cf706d6306ffd3",
+        "generatedAt": "2026-12-21T23:07:04.192974Z",
         "error": null
       }
     }
