@@ -1496,75 +1496,6 @@
         "error": null
       }
     },
-    "adsuploader-blog-bcd4975208cfc1001e72": {
-      "zh-Hans": {
-        "status": "machine",
-        "value": "客户评价类 Facebook 广告示例：12 个真实广告（2026）",
-        "inputHash": "4ca136a1c184db484c1a1d7664ed29e61dd06105790e5237d22d3ab71f985181",
-        "generatedAt": "2026-11-26T11:46:23.230994Z",
-        "error": null
-      },
-      "es": {
-        "status": "machine",
-        "value": "Ejemplos de anuncios de Facebook con testimonios: 12 anuncios reales (2026)",
-        "inputHash": "215b20efce3a6268ec418f7494dc25eea5567358d23b9067115a319d8b5fb3cb",
-        "generatedAt": "2026-11-26T11:46:23.230994Z",
-        "error": null
-      },
-      "ko": {
-        "status": "machine",
-        "value": "고객 후기 페이스북 광고 예시: 실제 광고 12개 (2026년)",
-        "inputHash": "dc934f56bdee344a83c965a5b0d7276619da6c2d1ebbb28e2f2fc9f3e8b8f5de",
-        "generatedAt": "2026-11-26T11:46:23.230994Z",
-        "error": null
-      }
-    },
-    "social-media-today-meta-ads-b0804d00bed1b106c2cb": {
-      "zh-Hans": {
-        "status": "machine",
-        "value": "Meta 提供增强的广告活动曝光度",
-        "inputHash": "3c16cc9c2bea0a7673d0497f9fb92c576623a19931f94551822ca08115be99cf",
-        "generatedAt": "2026-11-26T11:46:23.949141Z",
-        "error": null
-      },
-      "es": {
-        "status": "machine",
-        "value": "Meta ofrece mayor exposición a las campañas publicitarias",
-        "inputHash": "a6b594ecffabeff4cd0d1f415989a802c29a6dec481f3e8562b6244ea3ee3331",
-        "generatedAt": "2026-11-26T11:46:23.949141Z",
-        "error": null
-      },
-      "ko": {
-        "status": "machine",
-        "value": "메타, 광고 캠페인 노출 강화 제공",
-        "inputHash": "73d88c8162f77d50d880df9ebd385562e70bad20bf80d36a5783e5b7bacf4151",
-        "generatedAt": "2026-11-26T11:46:23.949141Z",
-        "error": null
-      }
-    },
-    "meta-business-news-discovered-87773f83abd0a8fb86ac": {
-      "zh-Hans": {
-        "status": "machine",
-        "value": "Meta品牌建设峰会：帮助营销人员在Meta打造令人难忘品牌的新方式",
-        "inputHash": "1420a31cbbc48d4a57a731304a459102c713f037cb320c3d15538dd2bc0c9294",
-        "generatedAt": "2026-11-26T11:46:24.305886Z",
-        "error": null
-      },
-      "es": {
-        "status": "machine",
-        "value": "Cumbre de desarrollo de marca de Meta: nuevas formas de ayudar a los profesionales del marketing a crear marcas inolvidables en Meta",
-        "inputHash": "2e9e999694292915db4211b524a998263457de310f21fe5966f6c1a14e9cca0f",
-        "generatedAt": "2026-11-26T11:46:24.305886Z",
-        "error": null
-      },
-      "ko": {
-        "status": "machine",
-        "value": "Meta 브랜드 구축 서밋: 마케터가 Meta에서 잊지 못할 브랜드를 구축하도록 돕는 새로운 방법",
-        "inputHash": "aaedd078f3191d0357725e2215ddbb18868c9b04d4de32dc698bef398d8fbd05",
-        "generatedAt": "2026-11-26T11:46:24.305886Z",
-        "error": null
-      }
-    },
     "adsuploader-blog-5e88a3656a3cc3be07bd": {
       "zh-Hans": {
         "status": "machine",
@@ -2163,29 +2094,6 @@
         "error": null
       }
     },
-    "adsuploader-blog-a908f99e3513e4340448": {
-      "zh-Hans": {
-        "status": "machine",
-        "value": "适用于多个广告账户的 Meta Ads MCP：代理机构指南（2026）",
-        "inputHash": "8358c91118ed8b86329d2f87df0455290c0f1d1ea0d1ef40f6d9b1938a394a48",
-        "generatedAt": "2026-12-17T20:39:42.367183Z",
-        "error": null
-      },
-      "es": {
-        "status": "machine",
-        "value": "MCP de Meta Ads para varias cuentas publicitarias: la guía para agencias (2026)",
-        "inputHash": "a0b19eb0a3f9605897fede876a35458a4bc94b1f7eefbe9cbb07c7c242cc8442",
-        "generatedAt": "2026-12-17T20:39:42.367183Z",
-        "error": null
-      },
-      "ko": {
-        "status": "machine",
-        "value": "여러 광고 계정을 위한 Meta Ads MCP: 대행사 가이드(2026)",
-        "inputHash": "e3cfc0c00e5517f555b2c27958834ea1962797dbfbcbcac0f62a68afe2f75e1a",
-        "generatedAt": "2026-12-17T20:39:42.367183Z",
-        "error": null
-      }
-    },
     "jon-loomer-meta-ads-a75be6f0909e57acda77": {
       "zh-Hans": {
         "status": "machine",
@@ -2278,26 +2186,118 @@
         "error": null
       }
     },
-    "adsuploader-blog-868fed1cee3c4667b457": {
+    "meta-business-help-discovered-d5cdbcea6ac390a79f60": {
       "zh-Hans": {
         "status": "machine",
-        "value": "Facebook旅游广告：Meta产品与旅游营销实战指南",
-        "inputHash": "52032b36e2d732d34b4fdb2016fbb99b0b14e576efc4c068b1943ee99f83b6db",
-        "generatedAt": "2026-12-21T23:07:04.192974Z",
+        "value": "帮助提升广告效果的转化 API 最佳实践",
+        "inputHash": "d939d1619414c90fc9b7cd50d346441dc08b6a1de21123897f17560d94064190",
+        "generatedAt": "2026-12-24T21:22:34.924351Z",
         "error": null
       },
       "es": {
         "status": "machine",
-        "value": "Anuncios de viajes de Facebook: el producto de Meta y el manual de estrategias para viajes",
-        "inputHash": "a18deaefd35cdf992e704bf5724a35645a4d663b8f7628081a0d92eab69cac48",
-        "generatedAt": "2026-12-21T23:07:04.192974Z",
+        "value": "Prácticas recomendadas para la API de conversiones que ayudan a mejorar el rendimiento de los anuncios",
+        "inputHash": "a9996c6b56f6294ca820ca6c2bcb958e6d01a6606c64ddcd406560ef92638951",
+        "generatedAt": "2026-12-24T21:22:34.924351Z",
         "error": null
       },
       "ko": {
         "status": "machine",
-        "value": "페이스북 여행 광고: 메타 제품과 여행 광고 전략 가이드",
-        "inputHash": "a40838828120118240cefa1b41c07c2a826b4384c94cc91f01cf706d6306ffd3",
-        "generatedAt": "2026-12-21T23:07:04.192974Z",
+        "value": "광고 성과 개선에 도움이 되는 전환 API 모범 사례",
+        "inputHash": "4e9f58b5f35efbe4ea3928f7a437076d3fa2da3617fef0296d3b5e93a9d65ff5",
+        "generatedAt": "2026-12-24T21:22:34.924351Z",
+        "error": null
+      }
+    },
+    "adsuploader-blog-534b653e51a3778cadbb": {
+      "zh-Hans": {
+        "status": "machine",
+        "value": "2026年每个广告组放多少条广告（安德洛墨达更新后）",
+        "inputHash": "763d31f0c57cd3ff1dfdcf41fc3591790242aa9e01ccb67b1b8fadb45cc99f8b",
+        "generatedAt": "2026-12-24T21:22:38.661653Z",
+        "error": null
+      },
+      "es": {
+        "status": "machine",
+        "value": "¿Cuántos anuncios por conjunto de anuncios en 2026 (después de Andromeda)?",
+        "inputHash": "9bde950e525df219a1f3a0ac2e9ddde4f87c202a4758610d2228603850ad63f5",
+        "generatedAt": "2026-12-24T21:22:38.661653Z",
+        "error": null
+      },
+      "ko": {
+        "status": "machine",
+        "value": "2026년 광고 세트당 광고는 몇 개일까요? (안드로메다 이후)",
+        "inputHash": "a5a31a41de3fb9f1c7f154ec2bd49c13f7778fc9fc79d3d693b3696e1882b905",
+        "generatedAt": "2026-12-24T21:22:38.661653Z",
+        "error": null
+      }
+    },
+    "jon-loomer-meta-ads-f926557e5981c828848e": {
+      "zh-Hans": {
+        "status": "machine",
+        "value": "将更多事件与您的客户匹配：Meta 新功能如何运作",
+        "inputHash": "7b0fb60896b8940c5cb00766946a959b7731a4f1cfeee44f32cff520a861c448",
+        "generatedAt": "2026-12-24T21:22:42.509114Z",
+        "error": null
+      },
+      "es": {
+        "status": "machine",
+        "value": "Asocia más eventos con tus clientes: cómo funciona la nueva función de Meta",
+        "inputHash": "4d40ab661f42ad3d692ebc331006a512b67771c045df07cd5bf9f4eccb6fd970",
+        "generatedAt": "2026-12-24T21:22:42.509114Z",
+        "error": null
+      },
+      "ko": {
+        "status": "machine",
+        "value": "더 많은 이벤트를 고객과 매칭하세요: Meta의 새로운 기능은 어떻게 작동하나요?",
+        "inputHash": "25fb4cbcb0e441b799bab620775e04977a7d96f9fa2ec645990632f8a7d1d3a7",
+        "generatedAt": "2026-12-24T21:22:42.509114Z",
+        "error": null
+      }
+    },
+    "adsuploader-blog-7dae7291615971562a67": {
+      "zh-Hans": {
+        "status": "machine",
+        "value": "适用于多个广告账户的 Meta Ads MCP：代理机构指南（2026）",
+        "inputHash": "8358c91118ed8b86329d2f87df0455290c0f1d1ea0d1ef40f6d9b1938a394a48",
+        "generatedAt": "2026-12-24T21:22:47.101982Z",
+        "error": null
+      },
+      "es": {
+        "status": "machine",
+        "value": "Meta Ads MCP para múltiples cuentas publicitarias: la guía para agencias (2026)",
+        "inputHash": "a0b19eb0a3f9605897fede876a35458a4bc94b1f7eefbe9cbb07c7c242cc8442",
+        "generatedAt": "2026-12-24T21:22:47.101982Z",
+        "error": null
+      },
+      "ko": {
+        "status": "machine",
+        "value": "여러 광고 계정을 위한 Meta Ads MCP: 에이전시 가이드 (2026)",
+        "inputHash": "e3cfc0c00e5517f555b2c27958834ea1962797dbfbcbcac0f62a68afe2f75e1a",
+        "generatedAt": "2026-12-24T21:22:47.101982Z",
+        "error": null
+      }
+    },
+    "adsuploader-blog-53f5b97c129de2f93658": {
+      "zh-Hans": {
+        "status": "machine",
+        "value": "Meta GEM详解：为你的广告排序的人工智能模型",
+        "inputHash": "58a90ccdaf0721c870be24cd416871955cb8ae35abb2650da31fa13e108c3feb",
+        "generatedAt": "2026-12-24T21:22:54.434678Z",
+        "error": null
+      },
+      "es": {
+        "status": "machine",
+        "value": "Meta GEM explicado: el modelo de IA que clasifica tus anuncios",
+        "inputHash": "8bae5e5aeedc657b26860684da80cbab239e5edd82a64a9d5a0f87d71a2bdff1",
+        "generatedAt": "2026-12-24T21:22:54.434678Z",
+        "error": null
+      },
+      "ko": {
+        "status": "machine",
+        "value": "Meta GEM 설명: 광고 순위를 매기는 AI 모델",
+        "inputHash": "4d8bc7616f5464918b8157471dcc93a1eda4da584ddfad4416f602f55ba8d851",
+        "generatedAt": "2026-12-24T21:22:54.434678Z",
         "error": null
       }
     }
