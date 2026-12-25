@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026年12月26日のニュースまとめ | マレーシア生活ニュース</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&amp;family=Noto+Sans+JP:wght@400..800&amp;display=swap" referrerpolicy="no-referrer">
+  <meta name="theme-color" content="#006b5f">
+  <meta name="apple-mobile-web-app-title" content="MY生活ニュース">
+  <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32-v1.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon-180-v1.png">
+  <link rel="apple-touch-icon" sizes="167x167" href="./apple-touch-icon-167-v1.png">
+  <link rel="apple-touch-icon" sizes="152x152" href="./apple-touch-icon-152-v1.png">
+  <link rel="manifest" href="./site.webmanifest">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous">
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f5f7f4;
+      --panel: #ffffff;
+      --panel-subtle: #fbfcfa;
+      --panel-translucent: rgba(255, 255, 255, 0.68);
+      --ink: #1b2420;
+      --muted: #65716c;
+      --line: #dce3dd;
+      --accent: #006b5f;
+      --accent-strong: #004c45;
+      --accent-soft: #e5f3ef;
+      --warn: #8f4c00;
+      --focus: #f4c04d;
+      --font-sans: "Inter", "Noto Sans JP", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --radius-control: 6px;
+      --radius-card: 8px;
+      --radius-pill: 999px;
+      --target-min: 44px;
+      --shadow: 0 12px 28px rgba(27, 36, 32, 0.07);
+    }
+    .related-group { margin: 12px 0 20px; }
+    .related-group > summary { cursor: pointer; min-height: 44px; padding: 12px 0; font-weight: 700; overflow-wrap: anywhere; }
+    .related-group > summary span { color: var(--muted); font-size: .85rem; font-weight: 400; }
+    .related-group > summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      line-height: 1.7;
+    }
+    main { width: min(880px, calc(100% - 32px)); margin: 0 auto; padding: 28px 0 56px; }
+    h1, h2, h3, p { margin-top: 0; }
+    h1 { margin-bottom: 8px; font-size: 1.65rem; line-height: 1.3; }
+    h2 { margin: 0; font-size: 1.25rem; }
+    h3 { margin: 0; font-size: 1.1rem; line-height: 1.55; overflow-wrap: anywhere; }
+    a { color: var(--accent); text-underline-offset: 0.18em; }
+    a:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: var(--radius-control); }
+    .page-header { margin-bottom: 28px; }
+    .page-nav { display: flex; justify-content: space-between; gap: 16px; align-items: center; margin-bottom: 28px; }
+    .back-link { font-weight: 700; }
+    .markdown-link { color: var(--muted); font-size: .9rem; }
+    .eyebrow { margin-bottom: 3px; color: var(--accent); font-size: .78rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+    .subhead { max-width: 650px; margin-bottom: 0; color: var(--muted); }
+    .category-nav { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+    .category-nav a { border: 1px solid var(--line); border-radius: var(--radius-pill); background: var(--panel); padding: 6px 11px; color: var(--accent-strong); font-size: .9rem; font-weight: 700; text-decoration: none; }
+    section + :is(.daily-category, .disaster-group, .statement-group, .source-only, section[aria-labelledby="related-heading"]) { margin-top: 32px; }
+    :is(.daily-category-head, .disaster-heading, .statement-heading, #related-heading) { border-bottom: 1px solid var(--line); padding-bottom: 9px; }
+    .daily-category-head { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
+    .daily-category-head span { color: var(--muted); font-size: .9rem; }
+    .daily-item-list { display: grid; gap: 12px; margin-top: 12px; }
+    .daily-item { border: 1px solid var(--line); border-radius: var(--radius-card); background: var(--panel); padding: 18px; box-shadow: var(--shadow); }
+    .daily-summary { margin: 16px 0 0; overflow-wrap: anywhere; }
+    .place-link { text-decoration-style: dotted; text-underline-offset: .17em; }
+    .term-trigger { display: inline; border: 0; padding: 0; background: none; color: inherit; font: inherit; cursor: pointer; text-decoration: underline; text-decoration-style: dashed; text-decoration-color: #a26236; text-underline-offset: .18em; }
+    .term-trigger:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+    .term-icon { display: inline-block; margin-left: .18em; color: #8b4e27; font-size: .7em; vertical-align: super; }
+    .term-popover { position: fixed; inset: auto 16px 16px auto; width: min(20rem, calc(100vw - 32px)); margin: 0; border: 1px solid var(--line); border-radius: 6px; padding: 14px 16px; background: var(--panel); color: var(--ink); box-shadow: 0 4px 18px #0003; font-size: .9rem; line-height: 1.6; }
+    .location-map { margin: 0 0 26px; border-block: 1px solid var(--line); padding: 12px 0; }
+    .location-map > h2 { color: var(--accent-strong); font-size: 1rem; }
+    .location-map > h2 span { margin-left: 8px; color: var(--muted); font-size: .86rem; font-weight: 400; }
+    .back-to-top { position: fixed; right: max(16px, env(safe-area-inset-right)); bottom: max(16px, env(safe-area-inset-bottom)); z-index: 1001; display: grid; place-items: center; width: 48px; height: 48px; border: 1px solid var(--line); border-radius: 50%; background: var(--accent-strong); color: #fff; box-shadow: var(--shadow); text-decoration: none; font-size: 1.6rem; line-height: 1; }
+    .back-to-top[hidden] { display: none; }
+    .map-note { margin: 10px 0; color: var(--muted); font-size: .86rem; }
+    .map-layout { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(180px, 1fr); gap: 12px; }
+    #location-map-canvas { min-height: 320px; background: var(--panel-subtle); }
+    .map-index { max-height: 320px; overflow: auto; padding: 4px 12px; }
+    .map-index h2 { font-size: 1rem; }
+    .map-index > ul { margin: 8px 0; padding-left: 20px; }
+    .map-place { margin-bottom: 10px; }
+    .map-place ul { padding-left: 16px; font-size: .84rem; }
+    .map-status { margin: 10px 0 0; color: var(--muted); font-size: .86rem; }
+    .leaflet-popup-content a { display: block; margin-top: 5px; }
+    .item-asof { margin: 10px 0 0; color: var(--muted); font-size: .8rem; }
+    .source-link, .source-note { display: block; margin: 16px 0 0; font-size: .88rem; overflow-wrap: anywhere; }
+    .source-note { color: var(--muted); }
+    .source-only-list { width: 100%; max-width: 100%; margin: 12px 0 0; padding: 0; list-style: none; }
+    .source-only-list li { display: block; width: 100%; min-width: 0; max-width: 100%; padding: 12px 0; font-size: .88rem; overflow-wrap: anywhere; }
+    .source-only-title { display: block; width: 100%; min-width: 0; max-width: 100%; color: var(--ink); white-space: normal; overflow-wrap: anywhere; word-break: break-all; }
+    .source-only-meta { color: var(--muted); font-size: .82rem; }
+    .muted { color: var(--muted); }
+    @media (max-width: 600px) {
+      h1 { font-size: 1.4rem; }
+      main { width: min(100% - 20px, 880px); padding-top: 20px; }
+      .page-nav { align-items: flex-start; flex-direction: column; gap: 6px; margin-bottom: 24px; }
+      .daily-item { padding: 15px; }
+      .map-layout { grid-template-columns: 1fr; }
+      #location-map-canvas { min-height: 260px; }
+      .map-index { max-height: 170px; padding: 4px 0; }
+    }
+
+    :is(.disaster-heading, .statement-heading) { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 8px; }
+    :is(.disaster-heading, .statement-heading) h2 { font-size: 1.15rem; }
+    :is(.disaster-heading, .statement-heading) > span { color: var(--muted); font-size: .85rem; }
+    :is(.disaster-story, .statement-story) > summary { position: relative; list-style: none; cursor: pointer; padding: 14px 30px 14px 0; min-height: 44px; font-weight: 700; overflow-wrap: anywhere; }
+    :is(.disaster-story, .statement-story, .disaster-more, .statement-more) > summary::-webkit-details-marker { display: none; }
+    :is(.disaster-story, .statement-story) > summary::after { content: '+'; position: absolute; right: 4px; top: 14px; color: var(--accent); font-size: 1.2rem; }
+    :is(.disaster-story, .statement-story)[open] > summary::after { content: '\2212'; }
+    .disaster-region { display: block; color: var(--accent-strong); font-size: .8rem; font-weight: 400; margin-bottom: 3px; }
+    :is(.disaster-story, .statement-story) > .daily-item { border: 0; border-radius: 0; box-shadow: none; background: transparent; padding: 0 0 18px; }
+    :is(.disaster-story, .statement-story) > .daily-item > h3 { display: none; }
+    :is(.disaster-more, .statement-more) { margin-top: 8px; }
+    :is(.disaster-more, .statement-more) > summary { cursor: pointer; list-style: none; min-height: 44px; padding: 8px 0; font-size: .9rem; color: var(--accent); font-weight: 700; }
+    :is(.disaster-more, .statement-more) > summary::before { content: '+ '; }
+    :is(.disaster-more, .statement-more)[open] > summary::before { content: '\2212 '; }
+    :is(.disaster-story, .statement-story, .disaster-more, .statement-more) > summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+  </style>
+</head>
+<body>
+  <main id="page-top" tabindex="-1">
+    <header class="page-header">
+      <nav class="page-nav" aria-label="ページ内ナビゲーション">
+        <a class="back-link" href="./index.html">← マレーシア生活ニュース</a>
+        <a class="markdown-link" href="./2026-12-26.md">Markdown版</a>
+      </nav>
+      <p class="eyebrow">Daily summary</p>
+      <h1>2026年12月26日のニュースまとめ</h1>
+      <p class="subhead">2026年12月26日 07:34 MYT 時点のまとめ。期限付きの警報・運行案内は掲載時点の記録です。現在の発表は出典で確認してください。</p>
+    </header>
+    <nav class="category-nav" aria-label="カテゴリへ移動">
+      <a href="#disaster-heading">災害関連 1件</a><a href="#category-1">暮らし 3件</a><a href="#category-2">社会・経済 7件</a><a href="#related-heading">同じ出来事の報道 12件</a><a href="#statement-heading">政治・行政の発言 6件</a>
+    </nav>
+
+    <section class="location-map" id="news-map" aria-labelledby="map-heading">
+      <h2 id="map-heading">記事の場所を地図で見る <span>4地域</span></h2>
+      <p class="map-note">地図の印は地域の概略位置です。記事の発生地点を示すものではありません。地図データ: <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a></p>
+      <div class="map-layout">
+        <div id="location-map-canvas" role="region" aria-label="記事に登場する地域の地図"></div>
+        <div class="map-index"><h2>地域と記事</h2><ul><li class="map-place" data-place-key="ipoh" data-lat="4.6" data-lon="101.09" data-zoom="11"><strong>イポー</strong><ul><li><a href="#article-1">メノラ・トンネル付近のPLUS全車線、トレーラー2台の撤去後に再開</a></li>
+<li><a href="#article-8">イポー近郊でトレーラー横転、南行き全車線をふさぐ</a></li></ul></li>
+<li class="map-place" data-place-key="sabah" data-lat="5.6" data-lon="116.5" data-zoom="7"><strong>サバ州</strong><ul><li><a href="#article-14">ムスタファ氏、サバ州のマレーシア内での主権は確定と表明</a></li>
+<li><a href="#article-15">コタキナバルのごみ処分場火災、消火10日目も0.85ヘクタールで燃焼</a></li>
+<li><a href="#article-28">マレーシア、フィリピンのサバ州領有権主張を拒否</a></li></ul></li>
+<li class="map-place" data-place-key="kota-kinabalu" data-lat="5.98" data-lon="116.07" data-zoom="11"><strong>コタキナバル</strong><ul><li><a href="#article-15">コタキナバルのごみ処分場火災、消火10日目も0.85ヘクタールで燃焼</a></li></ul></li>
+<li class="map-place" data-place-key="pahang" data-lat="3.8" data-lon="103.2" data-zoom="8"><strong>パハン州</strong><ul><li><a href="#article-16">パハン州警察、ベントン―マラン間のECRLケーブル切断を捜査</a></li></ul></li></ul></div>
+      </div>
+      <p id="location-map-status" class="map-status" hidden>地図を読み込めませんでした。右の地域一覧から記事を開けます。</p>
+    </section>
+
+    <section class="disaster-group" aria-labelledby="disaster-heading"><div class="disaster-heading"><h2 id="disaster-heading">災害関連</h2><span>1件</span></div><details class="disaster-story"><summary><span>クアンタンで12月26～28日に洪水の可能性、当局が警戒呼びかけ</span></summary>
+      <article class="daily-item" id="article-9">
+        <h3>クアンタンで12月26～28日に洪水の可能性、当局が警戒呼びかけ</h3>
+        <p class="daily-summary">灌漑排水局の国家洪水予測・警報センター（PRABN）は、クアンタンの低地や洪水が起きやすい地域で、2026年12月26日から28日にかけて洪水が発生する可能性があると予測しました。マレーシア気象局が12月24日午後5時に継続的な雨の警報を出したことを受けた発表です。対象はクアンタン川流域のスンガイ・クアンタン、スンガイ・レンビン、スンガイ・ケナウ、スンガイ・ベセラ、スンガイ・チェレ、スンガイ・ブラット、スンガイ・ソイのほか、チェラティン川、パハン川流域のスンガイ・レパー、ペノール川流域のスンガイ・ペノールです。洪水は予測より早く、または遅く発生する可能性があり、当局は対象地域の住民に警戒し、当局や洪水災害管理機関の指示に従うよう呼びかけています。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/25/kuantan-on-flood-alert-as-authorities-warn-of-possible-flooding-from-dec-26/248401">出典: Malay Mail（2026年12月25日）</a>
+      </article>
+    </details></section>
+            <section class="daily-category" aria-labelledby="category-1">
+              <div class="daily-category-head">
+                <h2 id="category-1">暮らし</h2>
+                <span>3件</span>
+              </div>
+              <div class="daily-item-list">
+
+      <article class="daily-item" id="article-2">
+        <h3>内務省、MyNIISeの外国人利用者向けデジタルID確認を1月1日開始へ</h3>
+        <p class="daily-summary">マレーシア内務省（KDN）は、国家統合移民システム（MyNIISe）アプリの外国人利用者を対象に、デジタルID確認の仕組み「Foreign Digital Identification（FDID）」を1月1日から導入する予定です。</p>
+
+        <a class="source-link" href="https://www.astroawani.com/berita-malaysia/pengesahan-identiti-digital-pengguna-bukan-warganegara-myniise-bermula-1-jan-kdn">出典: Astro Awani（2026年12月25日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-3">
+        <h3>Boost eWallet、利用再開もDuitNow QR決済と送金は停止続く</h3>
+        <p class="daily-summary">12月15日のセキュリティ上の停止から1週間余りを経て、BoostはeWalletアプリへのアクセスを段階的に再開し始めた。追加のセキュリティ対策を進めながらサービスを順次有効にしており、Boostの最新のサービス案内によると、残高の確認やオンラインバンキング・クレジットカードでのチャージができる。一方、DuitNow QR決済や他の利用者への送金は、まだ利用できない。利用再開には、Apple App StoreまたはGoogle Play Storeからアプリを最新版に更新する必要がある。利用可能な機能には、Bantuan Kasih Asnaf Zero Hunger、Bantuan Ceria ke Sekolah Madani、MAIWP 2027のMAIWP Partner Wallet、Boost QRを表示して加盟店に読み取ってもらうScan &amp; Pay、Tap-to-PayまたはサインインによるBoost Walletのオンライン決済も含まれる。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/money/2026/12/25/boost-ewallet-resumes-after-dec-15-security-suspension-duitnow-qr-money-transfers-remain-offline/248468">出典: Malay Mail（2026年12月25日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-4">
+        <h3>CIMB、振込上限をRM1,000に引き下げ、Clicksは深夜停止</h3>
+        <p class="daily-summary">CIMB Bankは2026年12月25日からオンラインバンキングのサービスを変更し、個人・法人向けの標準の1日あたり振込上限をRM5,000からRM1,000に引き下げました。CIMB Clicks Webはメンテナンスのため、2026年12月25日から2027年1月4日まで、毎日午前6時から午後11時59分まで利用できます。午前0時から午前6時までは利用できません。CIMB OCTOアプリでは、適用される取引上限の範囲内で通常どおり取引できます。法人向けのCIMB OCTO BizとBizChannel@CIMBも、ウェブからの利用時間が同様に制限されます。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/money/2026/12/25/cimb-cuts-daily-transfer-limit-from-rm5000-to-rm1000-clicks-offline-midnight-to-6am-octo-app-still-available/248464">出典: Malay Mail（2026年12月25日）</a>
+      </article>
+
+              </div>
+            </section>
+
+
+            <section class="daily-category" aria-labelledby="category-2">
+              <div class="daily-category-head">
+                <h2 id="category-2">社会・経済</h2>
+                <span>7件</span>
+              </div>
+              <div class="daily-item-list">
+
+      <article class="daily-item" id="article-10">
+        <h3>開業30年のLRTアンパン線、整備を支える人と設備</h3>
+        <p class="daily-summary">運行開始から30年を迎えたLRTアンパン線では、部品の摩耗や旧式化が保守上の課題になっている。30年間この路線の整備に携わる上級技術責任者のカイリ・タクリム氏によると、特に注意が必要なのはブレーキ、空気圧、空調の各システム。前の2システムに使われるゴム部品は、使用状況によっては4～5年で劣化や漏れの兆候が出ることがあるという。プトラハイツの車両基地では、技術者らが運行に戻る前の全35編成を毎日点検しており、1編成の点検には通常約1時間かかる。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/26/lrt-ampang-line-at-30-the-people-and-systems-keeping-it-running/247437">出典: Malay Mail（2026年12月26日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-11">
+        <h3>6歳児の小1入学、いじめ懸念とSPM漏えいが教育論議に</h3>
+        <p class="daily-summary">2026年、マレーシアの教育制度では大規模な改革が掲げられる一方、いじめや児童・生徒の安全、公的試験の公正性をめぐる懸念も浮上した。改革の柱の一つは、6歳児の小学校1年生入学を認める政策。アンワル首相が1月20日、国家教育青写真2026～2035の発表時に明らかにした。教育副大臣のウォン・カー・ウォー氏は12月1日、2027年入学の第1期として、6歳児の73,000人が小1に登録したと国会上院で説明した。新たな入学年齢に対応するには、教室の準備や指導方法の調整、十分な教員の確保が必要となる。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/26/year-one-at-six-bullying-fears-and-spm-leaks-shape-malaysias-education-story-in-2026/248460">出典: Malay Mail（2026年12月26日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-15">
+        <h3><a class="place-link" data-place-key="kota-kinabalu" href="https://www.openstreetmap.org/?mlat=5.98&amp;mlon=116.07#map=11/5.98/116.07" title="コタキナバルの概略位置を地図で見る">コタキナバル</a>のごみ処分場火災、消火10日目も0.85ヘクタールで燃焼</h3>
+        <p class="daily-summary"><a class="place-link" data-place-key="sabah" href="https://www.openstreetmap.org/?mlat=5.6&amp;mlon=116.5#map=7/5.6/116.5" title="サバ州の概略位置を地図で見る">サバ州</a><a class="place-link" data-place-key="kota-kinabalu" href="https://www.openstreetmap.org/?mlat=5.98&amp;mlon=116.07#map=11/5.98/116.07" title="コタキナバルの概略位置を地図で見る">コタキナバル</a>のカユ・マダンごみ処分場で、消火活動は2026年12月25日に10日目に入りました。全8ヘクタールのうち、0.85ヘクタールで燃焼が続いています。</p>
+
+        <a class="source-link" href="https://www.astroawani.com/berita-malaysia/tapak-pelupusan-sampah-kayu-madang-masih-terbakar-operasi-masuk-hari-ke-10">出典: Astro Awani（2026年12月25日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-19">
+        <h3>JKSM初代シャリア裁判長のシェイク・ガザーリ氏死去、87歳</h3>
+        <p class="daily-summary">JKSMの元総局長で、同機関初代のシャリア裁判長を務めたTan Sri Dr Sheikh Ghazali Abdul Rahman氏が、87歳で12月25日（金）に亡くなった。</p>
+
+        <a class="source-link" href="https://www.astroawani.com/berita-malaysia/ketua-hakim-syarie-jksm-pertama-sheikh-ghazali-meninggal-dunia">出典: Astro Awani（2026年12月25日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-21">
+        <h3>MCMC、国産AI・暗号技術でデジタル主権強化へ</h3>
+        <p class="daily-summary">マレーシア通信・マルチメディア委員会（MCMC）は、外国技術への依存を減らし、国内の重要インフラを狙うサイバー脅威に対処するため、主権型AIの開発や国産の暗号技術を通じてデジタル主権を強化する方針を示しました。</p>
+
+        <a class="source-link" href="https://www.astroawani.com/berita-malaysia/malaysia-ke-arah-kedaulatan-digital-kurangkan-kebergantungan-teknologi-asing--mcmc">出典: Astro Awani（2026年12月25日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-27">
+        <h3>マレーシアで年末までに新航空会社17社の就航見込み</h3>
+        <p class="daily-summary">マレーシア・エアポーツのマーケティング・航空開発担当ゼネラルマネジャー、ザイヌディン・モハメド氏は、年末までに新たに17社の航空会社がマレーシアで運航を始める見込みだと述べました。同氏によると、今年マレーシア国内で運航している航空会社は計85社で、2025年の約79社から増えています。新規航空会社を引きつける要因として、同氏はマレーシアの魅力ある旅行先や、航空券販売による収益の可能性を挙げました。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/money/2026/12/25/seventeen-new-airlines-expected-to-begin-operations-in-malaysia-by-year-end-lifting-total-to-85/248418">出典: Malay Mail（2026年12月25日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-29">
+        <h3>スマトラ島沖とミンダナオ沖で地震、マレーシアに津波の恐れなし</h3>
+        <p class="daily-summary">マレーシア気象局（MetMalaysia）の国家気象・地震運用センターによると、2026年12月25日午後10時22分にインドネシアのスマトラ島南西沖でマグニチュード5.1、同日午後10時37分にフィリピンのミンダナオ沖でマグニチュード5.4の地震が観測されました。いずれの地震も、マレーシアに津波の恐れはないとしています。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/25/no-tsunami-threat-to-malaysia-after-two-earthquakes-off-sumatra-and-mindanao/248406">出典: Malay Mail（2026年12月25日）</a>
+      </article>
+
+              </div>
+            </section>
+            <section aria-labelledby="related-heading"><h2 id="related-heading">同じ出来事の報道</h2><details class="related-group"><summary>メノラ・トンネル付近のPLUS全車線、トレーラー2台の撤去後に再開 <span>関連記事 3件</span></summary>
+      <article class="daily-item" id="article-1">
+        <h3>メノラ・トンネル付近のPLUS全車線、トレーラー2台の撤去後に再開</h3>
+        <p class="daily-summary">PLUS（南北高速道路）のKM 265.7、<a class="place-link" data-place-key="ipoh" href="https://www.openstreetmap.org/?mlat=4.6&amp;mlon=101.09#map=11/4.6/101.09" title="イポーの概略位置を地図で見る">イポー</a>方面のメノラ・トンネル付近では、トレーラー2台の回収・撤去作業が終わり、2026年12月25日午後2時ごろに全車線が再開した。PLUSの運営担当シニアゼネラルマネジャーによると、作業には6時間以上かかったが、全車線の全面通行止めにはせず、一部車線を通行可能にしたほか、反対側に対面通行を設けて交通の流れを保った。事故は同日午前6時48分ごろに発生し、南行きで20キロ、北行きで7キロに及ぶ渋滞が発生していた。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/25/all-plus-lanes-near-menora-tunnel-reopen-after-six-hour-operation-to-clear-two-trailers/248488">出典: Malay Mail（2026年12月25日）</a>
+      </article>
+
+      <article class="daily-item" id="article-6">
+        <h3>PLUS高速道路メノラ・トンネル付近でトレーラー2台が事故</h3>
+        <p class="daily-summary">PLUS高速道路のKM 265.7、メノラ・トンネル付近でトレーラー2台が事故を起こしました。事故により、南行きで20キロ、北行きで7キロの渋滞が発生したと報じられています。</p>
+
+        <a class="source-link" href="https://www.astroawani.com/berita-malaysia/kemalangan-di-plus-berhampiran-terowong-menora-trafik-sesak-sejauh-20-km">出典: Astro Awani（2026年12月25日）</a>
+      </article>
+
+      <article class="daily-item" id="article-8">
+        <h3><a class="place-link" data-place-key="ipoh" href="https://www.openstreetmap.org/?mlat=4.6&amp;mlon=101.09#map=11/4.6/101.09" title="イポーの概略位置を地図で見る">イポー</a>近郊でトレーラー横転、南行き全車線をふさぐ</h3>
+        <p class="daily-summary">北南高速道路のメノラ・トンネル付近（KM265.7～KM265.8）でトレーラーが横転し、南行き車線をふさいだ。The Starの報道によると、渋滞は南行きで約20km、北行きで約7kmに及んだ。高速道路当局は、2026年12月25日午後0時35分時点でトレーラーを起こしたものの、けん引作業が続いており、南行き全車線がふさがれ、北行きの右車線にも影響が出ていると説明した。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/25/overturned-trailer-brings-southbound-traffic-near-ipoh-to-a-standstill/248442">出典: Malay Mail（2026年12月25日）</a>
+      </article>
+    </details><details class="related-group"><summary>運行開始から2週間足らずのECRL、ケーブル切断・盗難で支障 <span>関連記事 3件</span></summary>
+      <article class="daily-item" id="article-5">
+        <h3>運行開始から2週間足らずのECRL、ケーブル切断・盗難で支障</h3>
+        <p class="daily-summary">運行開始から2週間足らずで、BentongとMaranの間でケーブルの切断・盗難が発生し、ECRLの列車運行に支障が出た。</p>
+
+        <a class="source-link" href="https://www.astroawani.com/berita-malaysia/belum-dua-minggu-beroperasi-ecrl-jadi-mangsa-curi-kabel">出典: Astro Awani（2026年12月25日）</a>
+      </article>
+
+      <article class="daily-item" id="article-7">
+        <h3>ECRL、ベントン―マラン間のケーブル盗難で列車に遅れ</h3>
+        <p class="daily-summary">東海岸鉄道リンク（ECRL）は2026年12月25日、ベントンとマランの間で線路沿いのケーブルが切断・盗難に遭い、列車の運行に乱れが生じた。運営会社のECRL Operation Sdn Bhd（EOSB）によると、安全確保のため該当区間を走る列車は速度を落として運行し、複数の便に遅れが出た。現場の修理・復旧作業は完了し、運行は通常に戻ったが、原因や追加の損傷の有無を確認する調査と点検は続いている。EOSBは同様の事案を防ぐため、警備巡回や監視の頻度を増やすとしている。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/25/cable-theft-disrupts-ecrl-train-services-between-bentong-and-maran/248456">出典: Malay Mail（2026年12月25日）</a>
+      </article>
+
+      <article class="daily-item" id="article-16">
+        <h3><a class="place-link" data-place-key="pahang" href="https://www.openstreetmap.org/?mlat=3.8&amp;mlon=103.2#map=8/3.8/103.2" title="パハン州の概略位置を地図で見る">パハン州</a>警察、ベントン―マラン間のECRLケーブル切断を捜査</h3>
+        <p class="daily-summary"><a class="place-link" data-place-key="pahang" href="https://www.openstreetmap.org/?mlat=3.8&amp;mlon=103.2#map=8/3.8/103.2" title="パハン州の概略位置を地図で見る">パハン州</a>警察は、東海岸鉄道（ECRL）の列車サービス用ケーブルがベントンとマランの間で切断された件を捜査している。発表によると、事案は2026年12月25日に起きた。</p>
+
+        <a class="source-link" href="https://www.astroawani.com/berita-malaysia/polis-siasat-kes-curi-kabel-ecrl-di-bentong">出典: Astro Awani（2026年12月25日）</a>
+      </article>
+    </details><details class="related-group"><summary>アンワル首相、不正や公金流出、権力乱用に厳格対応を警告 <span>関連記事 2件</span></summary>
+      <article class="daily-item" id="article-13">
+        <h3>アンワル首相、不正や公金流出、権力乱用に厳格対応を警告</h3>
+        <p class="daily-summary">アンワル首相は、不正行為、公金の流出、権力の乱用に関与した者に対し、より厳格な措置を取ると警告しました。</p>
+
+        <a class="source-link" href="https://www.astroawani.com/berita-malaysia/pm-anwar-beri-amaran-tindakan-lebih-tegas-terhadap-penyelewengan-ketirisan">出典: Astro Awani（2026年12月25日）</a>
+      </article>
+
+      <article class="daily-item" id="article-18">
+        <h3>アンワル首相、権力乱用や縁故による契約・奨学金配分に厳しい対応を警告</h3>
+        <p class="daily-summary">アンワル首相（内相兼任）は、公金の流用や漏出、権力乱用に対して、関係者を問わず一段と厳しい措置を取ると警告した。法執行の対象者らに不評でも、公金の漏出を防ぐ取り組みを妥協してはならないと述べた。政府機関での立場を利用し、縁故を理由に家族や適格でない人へ契約、事業、奨学金を与える行為は容認できないとし、家族関係にかかわらず、実績に基づいて公平に機会を与えるべきだと訴えた。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/25/anwar-vows-tougher-crackdown-on-abuse-of-power-warns-against-favouritism-in-contracts-and-scholarships/248476">出典: Malay Mail（2026年12月25日）</a>
+      </article>
+    </details><details class="related-group"><summary>アンワル首相、ミャンマー和平支援を再確認 大統領と電話協議 <span>関連記事 2件</span></summary>
+      <article class="daily-item" id="article-20">
+        <h3>アンワル首相、ミャンマー和平支援を再確認 大統領と電話協議</h3>
+        <p class="daily-summary">アンワル首相は12月25日のFacebook投稿で、ミャンマーの和平プロセスを、同国の指導部や関係者との対話を通じて支援するマレーシアの姿勢を改めて示した。ミン・アウン・フライン大統領との電話協議では、ミャンマー情勢や二国間関係のほか、安全保障上の課題に対処するための建設的な対話の重要性を話し合ったという。アンワル首相は、両国関係の回復とミャンマーのASEANへの全面参加は、具体的な進展を踏まえるべきだとのマレーシアの立場を伝えた。また、ミャンマー国民の帰還を進める同国の協力に謝意を示し、2027年初めの貿易代表団の訪問案を含む経済・貿易関係の強化についても協議した。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/25/anwar-reaffirms-malaysias-support-for-myanmar-peace-process-in-call-with-min-aung-hlaing/248469">出典: Malay Mail（2026年12月25日）</a>
+      </article>
+
+      <article class="daily-item" id="article-25">
+        <h3>ミャンマーのASEAN完全参加、実質的な進展が条件とアンワル首相</h3>
+        <p class="daily-summary">アンワル首相は、ミャンマーがASEANに完全参加するには、目に見える具体的な進展が必要だと強調した。特に、五項目合意の履行が条件だとしている。</p>
+
+        <a class="source-link" href="https://www.astroawani.com/berita-malaysia/penyertaan-penuh-myanmar-dalam-asean-perlu-berpaksikan-kemajuan-pm-anwar">出典: Astro Awani（2026年12月25日）</a>
+      </article>
+    </details><details class="related-group"><summary>アンワル首相、政権が安定している限り議会解散は不要と表明 <span>関連記事 2件</span></summary>
+      <article class="daily-item" id="article-22">
+        <h3>アンワル首相、政権が安定している限り議会解散は不要と表明</h3>
+        <p class="daily-summary">アンワル首相は12月25日、マダニ政権は国会議員の過半数から強い支持を得ており、現段階で議会を解散する必要はないと述べました。政権は128人の国会議員の支持を得ているとし、過半数の支持を失うような正当な理由があれば辞任すると語りました。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/25/no-reason-to-dissolve-parliament-when-government-remains-stable-says-anwar/248463">出典: Malay Mail（2026年12月25日）</a>
+      </article>
+
+      <article class="daily-item" id="article-23">
+        <h3>アンワル首相、議会解散の必要なしと強調 政権は安定と説明</h3>
+        <p class="daily-summary">アンワル首相は、マダニ政権は128人の国会議員の支持を得て安定しているとして、議会を解散する必要はないと強調した。</p>
+
+        <a class="source-link" href="https://www.astroawani.com/berita-malaysia/tiada-sebab-bubar-parlimen-dukungan-masih-kuat-anwar">出典: Astro Awani（2026年12月25日）</a>
+      </article>
+    </details></section><section class="statement-group" aria-labelledby="statement-heading"><div class="statement-heading"><h2 id="statement-heading">政治・行政の発言</h2><span>6件</span></div><details class="statement-story"><summary><span>アンワル首相、学校休暇に子どもと過ごすよう保護者に呼びかけ</span></summary>
+      <article class="daily-item" id="article-12">
+        <h3>アンワル首相、学校休暇に子どもと過ごすよう保護者に呼びかけ</h3>
+        <p class="daily-summary">アンワル首相は、学校休暇を活用し、子どもとより多くの時間を過ごすよう保護者に呼びかけた。家族の絆を深め、子どもの人格形成につなげるためだという。</p>
+
+        <a class="source-link" href="https://www.astroawani.com/berita-malaysia/pm-anwar-ingatkan-ibu-bapa-manfaatkan-cuti-sekolah-didik-anak">出典: Astro Awani（2026年12月25日）</a>
+      </article>
+    </details><details class="statement-story"><summary><span>ムスタファ氏、サバ州のマレーシア内での主権は確定と表明</span></summary>
+      <article class="daily-item" id="article-14">
+        <h3>ムスタファ氏、<a class="place-link" data-place-key="sabah" href="https://www.openstreetmap.org/?mlat=5.6&amp;mlon=116.5#map=7/5.6/116.5" title="サバ州の概略位置を地図で見る">サバ州</a>のマレーシア内での主権は確定と表明</h3>
+        <p class="daily-summary">首相府（サバ・サラワク担当）相のムスタファ・サクムド氏は、マレーシアの一部としての<a class="place-link" data-place-key="sabah" href="https://www.openstreetmap.org/?mlat=5.6&amp;mlon=116.5#map=7/5.6/116.5" title="サバ州の概略位置を地図で見る">サバ州</a>の主権は、1963年9月16日のマレーシア連邦成立以来、確定しており、妥協できないと述べた。</p>
+
+        <a class="source-link" href="https://www.astroawani.com/berita-malaysia/kedaulatan-sabah-dalam-malaysia-muktamad-mustapha">出典: Astro Awani（2026年12月25日）</a>
+      </article>
+    </details><details class="statement-story"><summary><span>アンワル首相、ザヒド氏の副首相辞任受理を国王に助言した理由を説明</span></summary>
+      <article class="daily-item" id="article-17">
+        <h3>アンワル首相、ザヒド氏の副首相辞任受理を国王に助言した理由を説明</h3>
+        <p class="daily-summary">アンワル首相は、ザヒド副首相が辞任届を提出した後、国王に辞任を受理するよう助言したと説明した。ザヒド氏は、アンワル首相の指導力への信頼を失い、統一政府への支持を撤回すると表明していた。一方、国王は閣僚と副大臣が政権にとどまるよう命じており、アンワル首相は政治的安定などを重視した国王の指示に、各方面が前向きに応じるよう求めた。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/25/he-lost-confidence-in-me-anwar-explains-why-he-advised-king-to-accept-zahids-resignation/248477">出典: Malay Mail（2026年12月25日）</a>
+      </article>
+    </details><details class="statement-more"><summary>関連ニュースをさらに読む 3件</summary><details class="statement-story"><summary><span>ファーミ氏、クリスマスに相互尊重と違いを認め合う社会を期待</span></summary>
+      <article class="daily-item" id="article-24">
+        <h3>ファーミ氏、クリスマスに相互尊重と違いを認め合う社会を期待</h3>
+        <p class="daily-summary">ダトゥク・セリ・ファーミ・ファジル氏は、クリスマスの祝賀を通じて、調和の取れた社会を築くための相互尊重と、互いの違いを認め合う精神が今後も広がることを期待しています。</p>
+
+        <a class="source-link" href="https://www.astroawani.com/berita-malaysia/krismas-fahmi-seru-rakyat-terus-hormati-perbezaan">出典: Astro Awani（2026年12月25日）</a>
+      </article>
+    </details><details class="statement-story"><summary><span>ハディ氏、UMNOの連立離脱を支持し総選挙前倒しを要求</span></summary>
+      <article class="daily-item" id="article-26">
+        <h3>ハディ氏、UMNOの連立離脱を支持し総選挙前倒しを要求</h3>
+        <p class="daily-summary">PASのアブドゥル・ハディ・アワン党首は、UMNOが統一政府から離脱する決定を支持し、第16回総選挙（GE16）をできるだけ早く実施するよう求めた。ハディ氏は、政府が差し迫った問題に対応できていないとの国民の不満が高まっているとして、民主的な手続きが認めるなら早期選挙が望ましいと述べた。有権者が国の問題に対処できる政府を選べるようにすべきだとし、現政権は既存の問題を解決できていない一方、経済の課題や国家債務の増加にも直面していると批判した。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/25/hadi-backs-umnos-withdrawal-from-anwars-government-wants-ge16-brought-forward/248443">出典: Malay Mail（2026年12月25日）</a>
+      </article>
+    </details><details class="statement-story"><summary><span>マレーシア、フィリピンのサバ州領有権主張を拒否</span></summary>
+      <article class="daily-item" id="article-28">
+        <h3>マレーシア、フィリピンの<a class="place-link" data-place-key="sabah" href="https://www.openstreetmap.org/?mlat=5.6&amp;mlon=116.5#map=7/5.6/116.5" title="サバ州の概略位置を地図で見る">サバ州</a>領有権主張を拒否</h3>
+        <p class="daily-summary">マレーシア外務省は12月24日の声明で、フィリピンが改めて示した<a class="place-link" data-place-key="sabah" href="https://www.openstreetmap.org/?mlat=5.6&amp;mlon=116.5#map=7/5.6/116.5" title="サバ州の概略位置を地図で見る">サバ州</a>の領有権主張を「根拠がない」として全面的に拒否しました。同省は、<a class="place-link" data-place-key="sabah" href="https://www.openstreetmap.org/?mlat=5.6&amp;mlon=116.5#map=7/5.6/116.5" title="サバ州の概略位置を地図で見る">サバ州</a>の地位は確定しており、マレーシアの不可分の一部だと述べています。フィリピン外務省は12月23日の声明で主張を再び示していました。また同省によると、ラハダトゥのセッションズ裁判所は12月17日、銃器および入国管理に関する犯罪について有罪を認めたフィリピン国籍者7人に有罪判決を言い渡しました。<a class="place-link" data-place-key="sabah" href="https://www.openstreetmap.org/?mlat=5.6&amp;mlon=116.5#map=7/5.6/116.5" title="サバ州の概略位置を地図で見る">サバ州</a>でマレーシア法を執行することは、マレーシアだけが担う主権上の問題だと外務省は述べています。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/25/putrajaya-rebuffs-manila-over-sabah-says-states-status-is-not-in-question/248415">出典: Malay Mail（2026年12月25日）</a>
+      </article>
+    </details></details></section>
+
+  </main>
+  <a class="back-to-top" href="#page-top" aria-label="ページの先頭へ戻る" title="ページの先頭へ戻る" hidden><span aria-hidden="true">↑</span></a>
+  <script src="./daily-page.js" defer></script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous" defer></script>
+<script src="./location-map.js" defer></script>
+</body>
+</html>
