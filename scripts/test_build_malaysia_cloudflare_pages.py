@@ -54,6 +54,10 @@ class MalaysiaCloudflareBuildTests(unittest.TestCase):
                 self.assertTrue((target / name).is_file(), name)
             self.assertTrue((target / "location-map.js").is_file())
             self.assertTrue((target / "daily-page.js").is_file())
+            root_home = (output / "index.html").read_text(encoding="utf-8")
+            for asset in ("edition-reader.css", "edition-reader.js"):
+                self.assertTrue((target / asset).is_file())
+                self.assertIn(f'"/news/malaysia/{asset}"', root_home)
             self.assertTrue((target / "archive.html").is_file())
             self.assertIn('href="/news/malaysia/archive.html"', (output / "index.html").read_text(encoding="utf-8"))
 
