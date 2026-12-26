@@ -34,7 +34,7 @@
 }
 
 .reader-pane { display: none; }
-.reader-tabs, .reader-row-meta, .reader-no-rows { display: none; }
+.reader-tabs, .reader-row-meta, .reader-no-rows, .reader-secondary { display: none; }
 .reader-icon { display: none; }
 .reader-embedded .back-link,
 .reader-embedded .locale-switch,
@@ -57,23 +57,27 @@ html:has(.reader-embedded), .reader-embedded { background: var(--tracker-surface
 .reader-embedded .favorite-button { border-radius: 8px; }
 
 @media (min-width: 901px) {
-  .reader-shell { width: min(1320px, 94%); max-width: none; padding-inline: 0; }
+  .tracker-shell.reader-shell { width: min(1320px, 94%); max-width: none; padding: 0 0 24px; }
   .reader-layout.reader-active {
     display: grid;
     grid-template-columns: minmax(0, 39fr) minmax(0, 61fr);
     height: max(440px, calc(100dvh - 160px));
     border: 1px solid var(--tracker-line);
-    border-radius: var(--tracker-radius-md);
+    border-radius: 12px;
     background: var(--tracker-surface);
     overflow: hidden;
   }
   .reader-active .reader-list { overflow: auto; border-inline-end: 1px solid var(--tracker-line); }
-  .reader-active .reader-pane { display: grid; grid-template-rows: minmax(0, 1fr) auto; min-width: 0; }
-  .reader-shell .masthead h1 { font-size: 22px; }
+  .reader-active .reader-pane { display: grid; grid-template-rows: minmax(0, 1fr); min-width: 0; }
+  .reader-shell .masthead { display: block; position: relative; padding: 18px 0; border: 0; }
+  .reader-shell .masthead h1 { font-size: 22px; margin: 0; }
+  .reader-shell .week-stamp { position: absolute; inset-inline-end: 0; top: 50%; transform: translateY(-50%); margin: 0; }
+  .reader-secondary { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding-top: 10px; }
   .reader-icon { display: inline-block; width: 36px; height: 36px; margin-inline-end: 10px; vertical-align: middle; border-radius: 9px; }
   .reader-shell .control-panel { border: 0; padding: 0 0 18px; }
   .reader-shell .filter-field--query { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
-  .reader-shell .filter-field--query input { flex: 1; min-width: 230px; }
+  .reader-shell .filter-field--query input { flex: 1; min-width: 230px; min-height: 44px; padding: 0 14px; border-radius: 8px; }
+  .reader-shell #featured-tags .tag-chip { min-height: 44px; padding: 0 14px; }
   .reader-shell #featured-tags { margin: 0; }
   .reader-shell .tag-hint, .reader-shell #feed-jumps { display: none; }
   .reader-active .reader-list { display: flex; flex-direction: column; }
