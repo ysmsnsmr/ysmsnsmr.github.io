@@ -1,0 +1,129 @@
+(() => {
+  const stories = document.querySelector("#edition-stories");
+  const sections = [...stories.querySelectorAll("section[aria-labelledby]")];
+  const mobile = matchMedia("(max-width: 760px)");
+  const make = (tag, name, value = "") => {
+    const node = document.createElement(tag);
+    node.className = name;
+    node.textContent = value;
+    return node;
+  };
+  const rows = sections.flatMap((section, category) => {
+    const groups = new Map();
+    for (const article of section.querySelectorAll("article.daily-item")) {
+      const key = article.closest(".related-group") || article;
+      if (!groups.has(key)) groups.set(key, []);
+      groups.get(key).push(article);
+    }
+    return [...groups].map(([key, articles]) => ({
+      category, articles,
+      title: key.querySelector("summary")?.firstChild.textContent.trim() ||
+        articles[0].querySelector("h3").textContent,
+      search: articles.map(article => article.textContent).join(" ").toLowerCase(),
+    }));
+  });
+  if (!rows.length) return;
+
+  const controls = make("div", "edition-controls");
+  const query = make("input", "edition-search");
+  query.type = "search";
+  query.placeholder = "この号の記事を検索";
+  query.setAttribute("aria-label", query.placeholder);
+  const tabs = make("nav", "edition-tabs");
+  tabs.setAttribute("aria-label", "記事の分類");
+  const layout = make("div", "edition-layout");
+  const list = make("div", "edition-list");
+  const body = make("div", "edition-body");
+  body.id = "edition-selection";
+  controls.append(query, tabs);
+  layout.append(list, body);
+  stories.before(controls, layout);
+  stories.hidden = true;
+  document.querySelector(".category-nav").hidden = true;
+
+  let category = -1, active, visible = [];
+  const buttons = ["すべて", ...sections.map(section =>
+    document.getElementById(section.getAttribute("aria-labelledby")).textContent
+  )].map((label, index) => {
+    const button = make("button", "", label);
+    button.onclick = () => { category = index - 1; render(); };
+    tabs.append(button);
+    return [button, label];
+  });
+
+  function select(row, focus = false) {
+    if (active) stories.append(...active.articles);
+    active = row;
+    body.replaceChildren();
+    if (!row) {
+      body.hidden = true;
+    } else {
+      body.hidden = false;
+      body.dataset.single = String(row.articles.length === 1);
+      body.append(...row.articles);
+      const index = visible.indexOf(row);
+      const footer = make("div", "edition-pager");
+      const prev = make("button", "", "‹ 前へ");
+      const next = make("button", "", "次へ ›");
+      prev.disabled = index === 0;
+      next.disabled = index === visible.length - 1;
+      prev.onclick = () => select(visible[index - 1], true);
+      next.onclick = () => select(visible[index + 1], true);
+      footer.append(prev, make("span", "", `見出し ${index + 1} / ${visible.length}`), next);
+      body.append(footer);
+      if (mobile.matches) row.button.after(body);
+      else layout.append(body);
+      if (focus) {
+        row.button.focus({ preventScroll: true });
+        row.button.scrollIntoView({ block: mobile.matches ? "start" : "nearest" });
+      }
+    }
+    visible.forEach(item => item.button.setAttribute("aria-expanded", String(item === row)));
+  }
+
+  function render(preferred) {
+    select(null);
+    layout.append(body);
+    list.replaceChildren();
+    const hits = rows.filter(row => row.search.includes(query.value.trim().toLowerCase()));
+    buttons.forEach(([button, label], index) => {
+      const count = hits.reduce((sum, row) =>
+        sum + (index === 0 || row.category === index - 1 ? row.articles.length : 0), 0);
+      button.textContent = `${label} ${count}`;
+      button.setAttribute("aria-pressed", String(category === index - 1));
+    });
+    visible = hits.filter(row => category === -1 || row.category === category);
+    for (const row of visible) {
+      const button = row.button = make("button", "edition-item", row.title);
+      const meta = make("span", "edition-meta", buttons[row.category + 1][1] +
+        (row.articles.length > 1 ? ` · ${row.articles.length}記事` : ""));
+      button.prepend(meta);
+      button.setAttribute("aria-controls", body.id);
+      button.onclick = () => select(active === row && mobile.matches ? null : row);
+      list.append(button);
+    }
+    if (!visible.length) list.append(make("p", "edition-empty", "一致する記事はありません。"));
+    select(visible.includes(preferred) ? preferred : visible[0]);
+  }
+
+  function reveal(hash) {
+    const row = rows.find(item => item.articles.some(article => "#" + article.id === hash));
+    if (!row) return;
+    if (!visible.includes(row)) {
+      category = -1;
+      query.value = "";
+      render(row);
+    } else if (active !== row) select(row);
+    requestAnimationFrame(() => document.getElementById(hash.slice(1))?.scrollIntoView());
+  }
+
+  query.addEventListener("input", () => render());
+  mobile.addEventListener("change", () => select(active));
+  window.addEventListener("hashchange", () => reveal(location.hash));
+  document.addEventListener("click", event => {
+    const hash = event.target.closest('a[href^="#article-"]')?.getAttribute("href");
+    if (hash === location.hash) reveal(hash);
+  });
+  render(rows.find(row => buttons[row.category + 1][1] === "暮らし"));
+  reveal(location.hash);
+})();

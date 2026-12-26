@@ -813,6 +813,14 @@ def render_source_only_section(day: NewsDay) -> str:
 
 def render_daily_page(day: NewsDay, *, is_home: bool = False) -> str:
     location_map = render_location_map(day)
+    sections = render_daily_sections(day)
+    reader_css = '<link rel="stylesheet" href="./edition-reader.css">\n' if is_home else ""
+    reader_js = '<script src="./edition-reader.js" defer></script>\n' if is_home else ""
+    if is_home:
+        sections = f'<div id="edition-stories">{sections}</div>\n    {location_map}'
+        location_markup = ""
+    else:
+        location_markup = location_map
     markdown_navigation = f'<a class="markdown-link" href="{markdown_link(day)}">Markdown版</a>'
     home_navigation = ('<span class="site-name">マレーシア生活ニュース</span>'
                        '<div class="header-actions"><a class="archive-link" href="./archive.html">過去のニュースまとめ</a>'
@@ -947,7 +955,7 @@ def render_daily_page(day: NewsDay, *, is_home: bool = False) -> str:
       .map-index {{ max-height: 170px; padding: 4px 0; }}
     }}
 {home_layout_styles}{group_styles}  </style>
-</head>
+{reader_css}</head>
 <body>
   <main id="page-top" tabindex="-1">
     <header class="page-header">
@@ -961,13 +969,13 @@ def render_daily_page(day: NewsDay, *, is_home: bool = False) -> str:
     {render_air_quality_links() if is_home else ''}<nav class="category-nav" aria-label="カテゴリへ移動">
       {render_category_navigation(day)}
     </nav>
-    {location_map}
-    {render_daily_sections(day)}
+    {location_markup}
+    {sections}
     {render_source_only_section(day)}
   </main>
   <a class="back-to-top" href="#page-top" aria-label="ページの先頭へ戻る" title="ページの先頭へ戻る" hidden><span aria-hidden="true">↑</span></a>
   <script src="./daily-page.js" defer></script>
-{'''<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous" defer></script>
+{reader_js}{'''<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous" defer></script>
 <script src="./location-map.js" defer></script>''' if location_map else ''}
 </body>
 </html>

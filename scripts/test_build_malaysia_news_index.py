@@ -241,6 +241,10 @@ class MalaysiaNewsIndexTests(unittest.TestCase):
             home = (news_dir / "index.html").read_text(encoding="utf-8")
             self.assertIn('<h1>2026年10月13日 08:10 MYT 更新</h1>', home)
             self.assertIn('href="./2026-10-13.md"', home)
+            self.assertIn('class="site-name">マレーシア生活ニュース', home)
+            self.assertIn('id="edition-stories"', home)
+            self.assertIn('src="./edition-reader.js"', home)
+            self.assertIn('href="./edition-reader.css"', home)
             self.assertIn('href="./2026-10-12.html"', (news_dir / "archive.html").read_text(encoding="utf-8"))
             self.assertIn('href="./index.html"', (news_dir / "2026-10-12.html").read_text(encoding="utf-8"))
 
@@ -261,6 +265,7 @@ class MalaysiaNewsIndexTests(unittest.TestCase):
         self.assertIn('href="#page-top"', page)
         self.assertIn('aria-label="ページの先頭へ戻る"', page)
         self.assertIn('src="./daily-page.js"', page)
+        self.assertNotIn("edition-reader", page)
 
     def test_daily_page_map_links_places_to_articles(self) -> None:
         markdown = """【暮らしに関わる更新】
