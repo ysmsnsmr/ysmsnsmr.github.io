@@ -2631,7 +2631,41 @@ must use `supersedes` instead of editing an earlier entry.
 - Action: Implement selection and display grouping; test and observe
 - Revisit when: Incorrect grouping makes independent reporting difficult to find; Operational cost or failures become excessive
 
-<!-- idea-gate:20261226t212154-meta-ads-reader -->
+<!-- idea-gate:20261226t110000-malaysia-edition-reader -->
+## Local reader
+
+- Record ID: `20261226t110000-malaysia-edition-reader`
+- Evaluated: 2026-12-26T11:00:00+08:00
+- Project: Malaysia News
+- Rubric: 1.1.0
+- Decision: **BUILD**
+- Score: 84/100
+- Confidence: medium - Owner tried and explicitly adopted the mock; existing rendering and editorial data are retained.
+
+### Idea Card
+
+- Purpose: Scan headlines
+- First experience: Select and read a story
+- Scope and cost: One hour local only, no paid API
+- Continuation boundary: Stop after desktop and mobile checks
+
+### Assessment
+
+| Axis | Score |
+|---|---:|
+| `personal_value` | 18/20 |
+| `reason_to_make` | 12/15 |
+| `evidence_and_learning` | 13/15 |
+| `expected_outcome` | 10/15 |
+| `scope_and_fit` | 13/15 |
+| `ownership_and_reversibility` | 18/20 |
+| **Total** | **84/100** |
+
+### Next Step
+
+- Action: Integrate the approved reader on the production home only.
+- Revisit when: Revert the home enhancement if browsing or direct article links regress.
+
 ## Publish the approved split reader layout
 
 - Record ID: `20261226t212154-meta-ads-reader`

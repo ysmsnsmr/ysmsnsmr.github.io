@@ -15,7 +15,10 @@ ICON_FILES = (
     "apple-touch-icon-152-v1.png", "apple-touch-icon-167-v1.png", "apple-touch-icon-180-v1.png",
     "icon-192-v1.png", "icon-512-v1.png",
 )
-REQUIRED_FILES = ("index.html", "archive.html", "location-map.js", "daily-page.js", *ICON_FILES)
+REQUIRED_FILES = (
+    "index.html", "archive.html", "location-map.js", "daily-page.js",
+    "edition-reader.css", "edition-reader.js", *ICON_FILES,
+)
 
 
 def build(source: Path, output: Path) -> int:

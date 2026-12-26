@@ -1,0 +1,30 @@
+#page-top:has(.edition-layout) { width: min(1216px, calc(100% - 32px)); }
+.category-nav[hidden] { display: none; }
+.edition-controls { display: grid; gap: 12px; margin: 14px 0 20px; }
+.edition-search { justify-self: end; width: min(100%, 270px); min-height: 42px; padding: 7px 12px; border: 1px solid var(--line); border-radius: 6px; font: inherit; }
+.edition-tabs { display: flex; flex-wrap: wrap; gap: 0 20px; border-bottom: 1px solid var(--line); }
+.edition-layout { display: grid; grid-template-columns: minmax(0, 39fr) minmax(0, 61fr); gap: 24px; align-items: start; margin-bottom: 28px; }
+.edition-tabs button, .edition-layout button { background: none; border: 0; color: inherit; font: inherit; cursor: pointer; }
+.edition-tabs button { min-height: 44px; padding: 8px 0; border-bottom: 3px solid transparent; font-weight: 700; }
+.edition-tabs [aria-pressed="true"] { border-color: var(--accent); color: var(--accent-strong); }
+.edition-list, .edition-body { min-width: 0; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); }
+.edition-list { max-height: max(360px, calc(100dvh - 295px)); overflow: auto; }
+.edition-layout .edition-item { display: block; width: 100%; padding: 14px 18px; border-bottom: 1px solid var(--line); text-align: start; font-weight: 700; overflow-wrap: anywhere; }
+.edition-meta { display: block; font-size: .78rem; color: var(--accent-strong); }
+.edition-layout [aria-expanded="true"] { background: var(--accent-soft); box-shadow: inset 4px 0 var(--accent); }
+.edition-item:hover { color: var(--accent-strong); }
+.edition-body { padding: 24px 32px 12px; }
+.edition-body .daily-item { padding: 0; border: 0; box-shadow: none; }
+.edition-body .daily-item + .daily-item { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line); }
+.edition-pager { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-top: 22px; border-top: 1px solid var(--line); font-size: .85rem; }
+.edition-pager button { min-height: 44px; color: var(--accent); }
+.edition-pager button:disabled { opacity: .45; cursor: default; }
+.edition-empty { padding: 16px; }
+@media (max-width: 760px) {
+  .edition-search { width: 100%; }
+  .edition-tabs { gap: 0 14px; font-size: .86rem; }
+  .edition-layout { display: block; }
+  .edition-list { max-height: none; overflow: visible; }
+  .edition-body { padding: 14px 16px 8px; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; }
+  .edition-body[data-single="true"] .daily-item h3:not(:has(a, button)) { display: none; }
+}

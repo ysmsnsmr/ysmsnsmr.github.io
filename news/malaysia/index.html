@@ -143,6 +143,7 @@
     :is(.disaster-more, .statement-more)[open] > summary::before { content: '\2212 '; }
     :is(.disaster-story, .statement-story, .disaster-more, .statement-more) > summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
   </style>
+<link rel="stylesheet" href="./edition-reader.css">
 </head>
 <body>
   <main id="page-top" tabindex="-1">
@@ -169,23 +170,7 @@
       <a href="#disaster-heading">災害関連 1件</a><a href="#category-1">暮らし 3件</a><a href="#category-2">社会・経済 7件</a><a href="#related-heading">同じ出来事の報道 12件</a><a href="#statement-heading">政治・行政の発言 6件</a>
     </nav>
 
-    <section class="location-map" id="news-map" aria-labelledby="map-heading">
-      <h2 id="map-heading">記事の場所を地図で見る <span>4地域</span></h2>
-      <p class="map-note">地図の印は地域の概略位置です。記事の発生地点を示すものではありません。地図データ: <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a></p>
-      <div class="map-layout">
-        <div id="location-map-canvas" role="region" aria-label="記事に登場する地域の地図"></div>
-        <div class="map-index"><h2>地域と記事</h2><ul><li class="map-place" data-place-key="ipoh" data-lat="4.6" data-lon="101.09" data-zoom="11"><strong>イポー</strong><ul><li><a href="#article-1">メノラ・トンネル付近のPLUS全車線、トレーラー2台の撤去後に再開</a></li>
-<li><a href="#article-8">イポー近郊でトレーラー横転、南行き全車線をふさぐ</a></li></ul></li>
-<li class="map-place" data-place-key="sabah" data-lat="5.6" data-lon="116.5" data-zoom="7"><strong>サバ州</strong><ul><li><a href="#article-14">ムスタファ氏、サバ州のマレーシア内での主権は確定と表明</a></li>
-<li><a href="#article-15">コタキナバルのごみ処分場火災、消火10日目も0.85ヘクタールで燃焼</a></li>
-<li><a href="#article-28">マレーシア、フィリピンのサバ州領有権主張を拒否</a></li></ul></li>
-<li class="map-place" data-place-key="kota-kinabalu" data-lat="5.98" data-lon="116.07" data-zoom="11"><strong>コタキナバル</strong><ul><li><a href="#article-15">コタキナバルのごみ処分場火災、消火10日目も0.85ヘクタールで燃焼</a></li></ul></li>
-<li class="map-place" data-place-key="pahang" data-lat="3.8" data-lon="103.2" data-zoom="8"><strong>パハン州</strong><ul><li><a href="#article-16">パハン州警察、ベントン―マラン間のECRLケーブル切断を捜査</a></li></ul></li></ul></div>
-      </div>
-      <p id="location-map-status" class="map-status" hidden>地図を読み込めませんでした。右の地域一覧から記事を開けます。</p>
-    </section>
-
-    <section class="disaster-group" aria-labelledby="disaster-heading"><div class="disaster-heading"><h2 id="disaster-heading">災害関連</h2><span>1件</span></div><details class="disaster-story"><summary><span>クアンタンで12月26～28日に洪水の可能性、当局が警戒呼びかけ</span></summary>
+    <div id="edition-stories"><section class="disaster-group" aria-labelledby="disaster-heading"><div class="disaster-heading"><h2 id="disaster-heading">災害関連</h2><span>1件</span></div><details class="disaster-story"><summary><span>クアンタンで12月26～28日に洪水の可能性、当局が警戒呼びかけ</span></summary>
       <article class="daily-item" id="article-9">
         <h3>クアンタンで12月26～28日に洪水の可能性、当局が警戒呼びかけ</h3>
         <p class="daily-summary">灌漑排水局の国家洪水予測・警報センター（PRABN）は、クアンタンの低地や洪水が起きやすい地域で、2026年12月26日から28日にかけて洪水が発生する可能性があると予測しました。マレーシア気象局が12月24日午後5時に継続的な雨の警報を出したことを受けた発表です。対象はクアンタン川流域のスンガイ・クアンタン、スンガイ・レンビン、スンガイ・ケナウ、スンガイ・ベセラ、スンガイ・チェレ、スンガイ・ブラット、スンガイ・ソイのほか、チェラティン川、パハン川流域のスンガイ・レパー、ペノール川流域のスンガイ・ペノールです。洪水は予測より早く、または遅く発生する可能性があり、当局は対象地域の住民に警戒し、当局や洪水災害管理機関の指示に従うよう呼びかけています。</p>
@@ -417,11 +402,29 @@
 
         <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/25/putrajaya-rebuffs-manila-over-sabah-says-states-status-is-not-in-question/248415">出典: Malay Mail（2026年12月25日）</a>
       </article>
-    </details></details></section>
+    </details></details></section></div>
+
+    <section class="location-map" id="news-map" aria-labelledby="map-heading">
+      <h2 id="map-heading">記事の場所を地図で見る <span>4地域</span></h2>
+      <p class="map-note">地図の印は地域の概略位置です。記事の発生地点を示すものではありません。地図データ: <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a></p>
+      <div class="map-layout">
+        <div id="location-map-canvas" role="region" aria-label="記事に登場する地域の地図"></div>
+        <div class="map-index"><h2>地域と記事</h2><ul><li class="map-place" data-place-key="ipoh" data-lat="4.6" data-lon="101.09" data-zoom="11"><strong>イポー</strong><ul><li><a href="#article-1">メノラ・トンネル付近のPLUS全車線、トレーラー2台の撤去後に再開</a></li>
+<li><a href="#article-8">イポー近郊でトレーラー横転、南行き全車線をふさぐ</a></li></ul></li>
+<li class="map-place" data-place-key="sabah" data-lat="5.6" data-lon="116.5" data-zoom="7"><strong>サバ州</strong><ul><li><a href="#article-14">ムスタファ氏、サバ州のマレーシア内での主権は確定と表明</a></li>
+<li><a href="#article-15">コタキナバルのごみ処分場火災、消火10日目も0.85ヘクタールで燃焼</a></li>
+<li><a href="#article-28">マレーシア、フィリピンのサバ州領有権主張を拒否</a></li></ul></li>
+<li class="map-place" data-place-key="kota-kinabalu" data-lat="5.98" data-lon="116.07" data-zoom="11"><strong>コタキナバル</strong><ul><li><a href="#article-15">コタキナバルのごみ処分場火災、消火10日目も0.85ヘクタールで燃焼</a></li></ul></li>
+<li class="map-place" data-place-key="pahang" data-lat="3.8" data-lon="103.2" data-zoom="8"><strong>パハン州</strong><ul><li><a href="#article-16">パハン州警察、ベントン―マラン間のECRLケーブル切断を捜査</a></li></ul></li></ul></div>
+      </div>
+      <p id="location-map-status" class="map-status" hidden>地図を読み込めませんでした。右の地域一覧から記事を開けます。</p>
+    </section>
+
 
   </main>
   <a class="back-to-top" href="#page-top" aria-label="ページの先頭へ戻る" title="ページの先頭へ戻る" hidden><span aria-hidden="true">↑</span></a>
   <script src="./daily-page.js" defer></script>
+<script src="./edition-reader.js" defer></script>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous" defer></script>
 <script src="./location-map.js" defer></script>
 </body>
