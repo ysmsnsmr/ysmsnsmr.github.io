@@ -33,6 +33,34 @@
   box-sizing: border-box;
 }
 
+.reader-pane { display: none; }
+.reader-embedded .back-link,
+.reader-embedded .locale-switch,
+.reader-embedded .tracker-footer { display: none; }
+.reader-embedded { background: var(--tracker-surface); }
+.reader-embedded .detail-card { box-shadow: none; border: 0; }
+
+@media (min-width: 901px) {
+  .reader-layout.reader-active {
+    display: grid;
+    grid-template-columns: minmax(0, 39fr) minmax(0, 61fr);
+    height: max(440px, 72dvh);
+    border: 1px solid var(--tracker-line);
+    border-radius: var(--tracker-radius-md);
+    background: var(--tracker-surface);
+    overflow: hidden;
+  }
+  .reader-active .reader-list { overflow: auto; border-inline-end: 1px solid var(--tracker-line); }
+  .reader-active .reader-pane { display: grid; grid-template-rows: auto minmax(0, 1fr); min-width: 0; }
+  .reader-open { justify-self: end; padding: 10px 16px; color: var(--tracker-navy); }
+  .reader-frame { width: 100%; height: 100%; border: 0; }
+  .reader-list .update-summary { display: none; }
+  .reader-list .update-card:has(.update-title-link[aria-current="true"]) {
+    background: var(--tracker-blue-soft);
+    box-shadow: inset 4px 0 var(--tracker-blue);
+  }
+}
+
 html {
   background: var(--tracker-canvas);
   color: var(--tracker-ink);

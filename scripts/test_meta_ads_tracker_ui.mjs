@@ -423,6 +423,9 @@ try {
   assert(await tagPage.evaluate(() => !window.MetaAdsTags.matches({ title: "Unrelated update" }, "meta-one")), "unrelated articles must not match Meta One");
   assert((await tagPage.locator("#locale-en").getAttribute("href")).includes("tag=meta-one"), "language switch must retain the selected tag");
   await tagPage.locator(".update-title-link").first().click();
+  await tagPage.frameLocator(".reader-frame").locator("#detail-source-link").waitFor({ state: "visible" });
+  assert(new URL(tagPage.url()).searchParams.get("tag") === "meta-one", "desktop reader must keep the tagged list open");
+  await tagPage.locator(".reader-open").click();
   assert((await tagPage.locator("#back-link").getAttribute("href")).includes("tag=meta-one"), "detail return must retain the selected tag");
   await tagPage.locator("#back-link").click();
   await tagPage.getByRole("link", { name: "すべてのタグ" }).click();

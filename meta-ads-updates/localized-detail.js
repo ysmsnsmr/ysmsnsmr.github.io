@@ -2,6 +2,9 @@
   "use strict";
 
   const params = new URLSearchParams(window.location.search);
+  if (window.parent !== window && params.get("reader") === "1") {
+    document.body.classList.add("reader-embedded");
+  }
   const locale = document.documentElement.lang === "ja" ? "ja" : "en";
   const root = locale === "ja" ? "../" : "./";
   const itemId = params.get("id");
@@ -104,6 +107,7 @@
       el.favorite.title = isFavorite ? words.removeFavorite : words.addFavorite;
     };
     update(window.MetaAdsFavorites.contains(sourceUrl));
+    window.addEventListener("storage", () => update(window.MetaAdsFavorites.contains(sourceUrl)));
     el.favorite.addEventListener("click", () => update(window.MetaAdsFavorites.toggle(sourceUrl)));
     el.favorite.hidden = false;
   }

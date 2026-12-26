@@ -170,6 +170,56 @@
     return `./detail.html?${query.toString()}`;
   }
 
+  let reader;
+  function syncReader() {
+    if (demoMode || fixtureMode || headingLocale || params.has("personal-fixture")) return;
+    if (!reader) {
+      const layout = make("div", "reader-layout");
+      const list = make("div", "reader-list");
+      const pane = make("section", "reader-pane");
+      const open = make("a", "reader-open", locale === "ja" ? "詳細ページを開く" : "Open full article");
+      const frame = make("iframe", "reader-frame");
+      frame.title = locale === "ja" ? "記事の詳細" : "Article details";
+      frame.setAttribute("allow", "clipboard-write 'self'");
+      pane.append(open, frame);
+      el.officialGroup.before(layout);
+      layout.append(list, pane);
+      list.append(el.officialGroup, el.unofficialGroup, el.sdkGroup);
+      const wide = matchMedia("(min-width: 901px)");
+      reader = { layout, list, open, frame, wide };
+      wide.addEventListener("change", syncReader);
+      list.addEventListener("click", (event) => {
+        const link = event.target.closest(".update-title-link");
+        if (!link || !wide.matches || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        selectReaderLink(link);
+      });
+    }
+    const links = [...reader.list.querySelectorAll(".update-title-link")];
+    reader.layout.classList.toggle("reader-active", links.length > 0);
+    if (!reader.wide.matches || !links.length) {
+      reader.frame.removeAttribute("src");
+      return;
+    }
+    selectReaderLink(links.find((link) => link.href === reader.open.href) || links[0]);
+  }
+
+  function selectReaderLink(link) {
+    for (const candidate of reader.list.querySelectorAll(".update-title-link[aria-current]")) {
+      candidate.removeAttribute("aria-current");
+    }
+    link.setAttribute("aria-current", "true");
+    reader.open.href = link.href;
+    const embedded = new URL(link.href);
+    embedded.searchParams.set("reader", "1");
+    if (reader.frame.src !== embedded.href) reader.frame.src = embedded.href;
+  }
+
+  const favoriteRefresh = new WeakMap();
+  window.addEventListener("storage", () => {
+    for (const button of document.querySelectorAll(".favorite-button")) favoriteRefresh.get(button)?.();
+  });
+
   function favoriteButton(item) {
     const key = item.url;
     if (!window.MetaAdsFavorites || !key) return null;
@@ -180,7 +230,9 @@
       button.setAttribute("aria-label", isFavorite ? words.removeFavorite : words.addFavorite);
       button.title = isFavorite ? words.removeFavorite : words.addFavorite;
     };
-    update(window.MetaAdsFavorites.contains(key));
+    const refresh = () => update(window.MetaAdsFavorites.contains(key));
+    favoriteRefresh.set(button, refresh);
+    refresh();
     button.addEventListener("click", () => update(window.MetaAdsFavorites.toggle(key)));
     return button;
   }
@@ -368,6 +420,7 @@
         el.sdkList.replaceChildren(...groups.sdk.map(sdkLogItem));
         el.sdkGroup.hidden = groups.sdk.length === 0;
         el.legacy.hidden = true;
+        syncReader();
       } else {
         el.list.replaceChildren(...items.map((item) => legacyCard(item)));
         el.legacy.hidden = false;
