@@ -370,6 +370,7 @@ try {
   await tagPage.goto(`${server.origin}/meta-ads-updates/ja/`, { waitUntil: "networkidle" });
   assert(await tagPage.locator(".reader-secondary .locale-switch").isVisible(), "desktop secondary controls must retain language switching");
   assert(await tagPage.locator(".reader-secondary .tag-chip--all").isVisible(), "all-tags directory must remain reachable outside the mock toolbar");
+  assert(await tagPage.locator(".tracker-shell").evaluate((shell) => Math.abs(shell.getBoundingClientRect().width - Math.min(1320, document.documentElement.clientWidth * .94)) <= 1), "desktop reader must use the reference shell width");
   assert((await tagPage.locator(".reader-tabs button").allTextContents()).join("|") === "すべて|Meta公式|非公式|★ 保存", "desktop reader must expose the approved four tabs");
   await tagPage.locator(".reader-tabs button").nth(3).click();
   assert(await tagPage.locator(".reader-no-rows").isVisible(), "empty saved tab must provide feedback");

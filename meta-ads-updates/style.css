@@ -57,7 +57,7 @@ html:has(.reader-embedded), .reader-embedded { background: var(--tracker-surface
 .reader-embedded .favorite-button { border-radius: 8px; }
 
 @media (min-width: 901px) {
-  .reader-shell { width: min(1320px, 94%); max-width: none; padding: 0 0 24px; }
+  .tracker-shell.reader-shell { width: min(1320px, 94%); max-width: none; padding: 0 0 24px; }
   .reader-layout.reader-active {
     display: grid;
     grid-template-columns: minmax(0, 39fr) minmax(0, 61fr);
