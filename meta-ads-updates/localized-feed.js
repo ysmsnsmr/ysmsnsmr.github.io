@@ -195,14 +195,19 @@
       const pane = make("section", "reader-pane");
       const open = make("a", "reader-open", locale === "ja" ? "詳細ページを開く" : "Open full article");
       const frame = make("iframe", "reader-frame");
+      const tools = make("div", "reader-secondary");
+      const localeHome = document.querySelector(".masthead-actions");
+      const localeLinks = localeHome.querySelector(".locale-switch");
       frame.title = locale === "ja" ? "記事の詳細" : "Article details";
       frame.setAttribute("allow", "clipboard-write 'self'");
-      pane.append(frame, open);
+      pane.append(frame);
       el.officialGroup.before(layout);
+      layout.after(tools);
+      tools.append(open);
       layout.append(list, pane);
       list.append(tabs, el.officialGroup, el.unofficialGroup, el.sdkGroup, empty);
       const wide = matchMedia("(min-width: 901px)");
-      reader = { layout, list, open, frame, wide, empty, filter: () => filter };
+      reader = { layout, list, open, frame, wide, empty, tools, localeHome, localeLinks, filter: () => filter };
       document.querySelector(".tracker-shell").classList.add("reader-shell");
       const icon = make("img", "reader-icon");
       icon.src = `${root}feed-icon.svg`;
@@ -215,6 +220,14 @@
         event.preventDefault();
         selectReaderLink(link);
       });
+    }
+    const allTags = el.tags?.querySelector(".tag-chip--all") || reader.tools.querySelector(".tag-chip--all");
+    if (reader.wide.matches) {
+      reader.tools.append(reader.localeLinks);
+      if (allTags) reader.tools.append(allTags);
+    } else {
+      reader.localeHome.append(reader.localeLinks);
+      if (allTags) el.tags.append(allTags);
     }
     const allLinks = [...reader.list.querySelectorAll(".update-title-link")];
     const mode = reader.wide.matches ? reader.filter() : 0;
@@ -434,6 +447,7 @@
         });
         const all = make("a", "tag-chip tag-chip--all", words.allTags || (locale === "ja" ? "すべてのタグ" : "All tags"));
         all.href = "./tags.html";
+        reader?.tools.querySelector(".tag-chip--all")?.remove();
         el.tags.replaceChildren(...featured, all);
       }
       const groups = { official: [], sdk: [], unofficial: [] };

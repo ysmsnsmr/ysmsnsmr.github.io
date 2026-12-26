@@ -368,6 +368,8 @@ try {
 
   const tagPage = await browser.newPage({ viewport: { width: 1440, height: 900 } });
   await tagPage.goto(`${server.origin}/meta-ads-updates/ja/`, { waitUntil: "networkidle" });
+  assert(await tagPage.locator(".reader-secondary .locale-switch").isVisible(), "desktop secondary controls must retain language switching");
+  assert(await tagPage.locator(".reader-secondary .tag-chip--all").isVisible(), "all-tags directory must remain reachable outside the mock toolbar");
   assert((await tagPage.locator(".reader-tabs button").allTextContents()).join("|") === "すべて|Meta公式|非公式|★ 保存", "desktop reader must expose the approved four tabs");
   await tagPage.locator(".reader-tabs button").nth(3).click();
   assert(await tagPage.locator(".reader-no-rows").isVisible(), "empty saved tab must provide feedback");
