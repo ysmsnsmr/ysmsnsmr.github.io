@@ -58,6 +58,9 @@ class MalaysiaCloudflareBuildTests(unittest.TestCase):
             for asset in ("edition-reader.css", "edition-reader.js"):
                 self.assertTrue((target / asset).is_file())
                 self.assertIn(f'"/news/malaysia/{asset}"', root_home)
+            if 'id="news-map"' in index:
+                self.assertIn('href="#news-map" aria-label="地域から探す"', index)
+                self.assertLess(index.index('id="news-map"'), index.index('id="edition-stories"'))
             self.assertTrue((target / "archive.html").is_file())
             self.assertIn('href="/news/malaysia/archive.html"', (output / "index.html").read_text(encoding="utf-8"))
 
