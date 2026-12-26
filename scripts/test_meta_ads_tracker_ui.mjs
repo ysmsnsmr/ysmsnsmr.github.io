@@ -431,6 +431,12 @@ try {
   assert((await tagPage.locator("#locale-en").getAttribute("href")).includes("tag=meta-one"), "language switch must retain the selected tag");
   await tagPage.locator(".update-title-link").first().click();
   await tagPage.frameLocator(".reader-frame").locator("#detail-source-link").waitFor({ state: "visible" });
+  const readerTitle = tagPage.frameLocator(".reader-frame").locator("#detail-title");
+  assert(await readerTitle.evaluate((title) => {
+    const pixels = parseFloat(getComputedStyle(title).fontSize);
+    const expected = Math.max(24, Math.min(32, window.innerWidth * .03843));
+    return Math.abs(pixels - expected) < .2;
+  }), "reader heading must scale with the embedded reading width");
   assert(new URL(tagPage.url()).searchParams.get("tag") === "meta-one", "desktop reader must keep the tagged list open");
   await tagPage.locator(".reader-open").click();
   assert((await tagPage.locator("#back-link").getAttribute("href")).includes("tag=meta-one"), "detail return must retain the selected tag");

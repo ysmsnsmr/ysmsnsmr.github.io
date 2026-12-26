@@ -163,6 +163,10 @@
         el.status.hidden = true;
       }
       el.card.insertBefore(el.notice, el.original.closest(".detail-section"));
+      el.notice.querySelector("span").textContent = locale === "ja"
+        ? "非公式の参考情報です。重要な判断の前に公式情報や実環境でご確認ください。"
+        : "Unofficial reference. Verify against official information or your own environment before making important decisions.";
+      el.heading.querySelector(".source-name").textContent = source.name.replace(/ \(Meta Ads\)$/, "");
       el.copyEmail.textContent = locale === "ja" ? "メール用にコピー" : "Copy for email";
       el.sourceLink.textContent = locale === "ja" ? "原文を開く ↗" : "Open original ↗";
       el.sourceLink.before(el.copyEmail);
