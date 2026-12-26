@@ -29,15 +29,27 @@
   query.type = "search";
   query.placeholder = "この号の記事を検索";
   query.setAttribute("aria-label", query.placeholder);
+  const header = document.querySelector(".page-header");
+  const heading = header.querySelector("h1");
+  const date = heading.textContent.match(/^(\d+)年(\d+)月(\d+)日 (.*)$/);
+  if (date) {
+    const [, year, month, day, update] = date;
+    const weekday = "日月火水木金土"[new Date(Date.UTC(year, month - 1, day)).getUTCDay()];
+    heading.replaceChildren(`${year}年${month}月${day}日`,
+      make("small", "edition-weekday", `（${weekday}）`), make("span", "edition-update", update));
+  }
+  header.classList.add("edition-date");
+  header.append(query);
   const tabs = make("nav", "edition-tabs");
   tabs.setAttribute("aria-label", "記事の分類");
   const layout = make("div", "edition-layout");
   const list = make("div", "edition-list");
   const body = make("div", "edition-body");
   body.id = "edition-selection";
-  controls.append(query, tabs);
+  controls.append(tabs);
   layout.append(list, body);
   stories.before(controls, layout);
+  layout.after(header.querySelector(".notice"));
   stories.hidden = true;
   document.querySelector(".category-nav").hidden = true;
 
@@ -50,6 +62,9 @@
     tabs.append(button);
     return [button, label];
   });
+  const source = article => article.querySelector(".source-link, .source-note")?.textContent.replace(/^出典:\s*/, "") || "";
+  const sourceNames = new Map(rows.flatMap(row => row.articles.map(article => [article, source(article)])));
+  const categoryLabel = row => buttons[row.category + 1][1];
 
   function select(row, focus = false) {
     if (active) stories.append(...active.articles);
@@ -61,6 +76,14 @@
       body.hidden = false;
       body.dataset.single = String(row.articles.length === 1);
       body.append(...row.articles);
+      for (const article of row.articles) {
+        if (article.querySelector(".edition-byline")) continue;
+        const byline = make("div", "edition-byline");
+        byline.append(make("strong", "edition-tag", categoryLabel(row)), sourceNames.get(article));
+        article.prepend(byline);
+        const link = article.querySelector(".source-link");
+        if (link) link.replaceChildren("原文を読む", make("span", "edition-arrow", "↗"));
+      }
       const index = visible.indexOf(row);
       const footer = make("div", "edition-pager");
       const prev = make("button", "", "‹ 前へ");
@@ -89,14 +112,17 @@
     buttons.forEach(([button, label], index) => {
       const count = hits.reduce((sum, row) =>
         sum + (index === 0 || row.category === index - 1 ? row.articles.length : 0), 0);
-      button.textContent = `${label} ${count}`;
+      button.replaceChildren(label, make("span", "edition-count", String(count)));
       button.setAttribute("aria-pressed", String(category === index - 1));
     });
     visible = hits.filter(row => category === -1 || row.category === category);
     for (const row of visible) {
       const button = row.button = make("button", "edition-item", row.title);
-      const meta = make("span", "edition-meta", buttons[row.category + 1][1] +
-        (row.articles.length > 1 ? ` · ${row.articles.length}記事` : ""));
+      const meta = make("span", "edition-meta");
+      const byline = row.articles.length > 1 ? `${row.articles.length}記事` :
+        sourceNames.get(row.articles[0]).split("（")[0];
+      meta.append(make("strong", "edition-tag", categoryLabel(row)), byline);
+      button.dataset.category = categoryLabel(row);
       button.prepend(meta);
       button.setAttribute("aria-controls", body.id);
       button.onclick = () => select(active === row && mobile.matches ? null : row);

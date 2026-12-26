@@ -246,6 +246,9 @@ class MalaysiaNewsIndexTests(unittest.TestCase):
             self.assertIn('id="edition-stories"', home)
             self.assertIn('src="./edition-reader.js"', home)
             self.assertIn('href="./edition-reader.css"', home)
+            self.assertIn('popovertarget="edition-air"', home)
+            self.assertIn('id="edition-air" class="edition-air-menu" popover', home)
+            self.assertEqual(home.count('id="air-quality-heading"'), 1)
             self.assertIn('href="./2026-10-12.html"', (news_dir / "archive.html").read_text(encoding="utf-8"))
             self.assertIn('href="./index.html"', (news_dir / "2026-10-12.html").read_text(encoding="utf-8"))
 
