@@ -8,6 +8,21 @@
     node.textContent = value;
     return node;
   };
+  const icon = name => {
+    const paths = { left: "m15 18-6-6 6-6", right: "m9 18 6-6-6-6", external: "M7 17 17 7M7 7h10v10" };
+    const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+    const path = document.createElementNS(svg.namespaceURI, "path");
+    svg.setAttribute("viewBox", "0 0 24 24");
+    svg.setAttribute("aria-hidden", "true");
+    svg.setAttribute("fill", "none");
+    svg.setAttribute("stroke", "currentColor");
+    svg.setAttribute("stroke-width", "2");
+    svg.setAttribute("stroke-linecap", "round");
+    svg.setAttribute("stroke-linejoin", "round");
+    path.setAttribute("d", paths[name]);
+    svg.append(path);
+    return svg;
+  };
   const rows = sections.flatMap((section, category) => {
     const groups = new Map();
     for (const article of section.querySelectorAll("article.daily-item")) {
@@ -82,12 +97,18 @@
         byline.append(make("strong", "edition-tag", categoryLabel(row)), sourceNames.get(article));
         article.prepend(byline);
         const link = article.querySelector(".source-link");
-        if (link) link.replaceChildren("原文を読む", make("span", "edition-arrow", "↗"));
+        if (link) {
+          const arrow = icon("external");
+          arrow.classList.add("edition-arrow");
+          link.replaceChildren("原文を読む", arrow);
+        }
       }
       const index = visible.indexOf(row);
       const footer = make("div", "edition-pager");
-      const prev = make("button", "", "‹ 前へ");
-      const next = make("button", "", "次へ ›");
+      const prev = make("button", "", "前へ");
+      const next = make("button", "", "次へ");
+      prev.prepend(icon("left"));
+      next.append(icon("right"));
       prev.disabled = index === 0;
       next.disabled = index === visible.length - 1;
       prev.onclick = () => select(visible[index - 1], true);
@@ -117,13 +138,15 @@
     });
     visible = hits.filter(row => category === -1 || row.category === category);
     for (const row of visible) {
-      const button = row.button = make("button", "edition-item", row.title);
+      const button = row.button = make("button", "edition-item");
       const meta = make("span", "edition-meta");
       const byline = row.articles.length > 1 ? `${row.articles.length}記事` :
         sourceNames.get(row.articles[0]).split("（")[0];
       meta.append(make("strong", "edition-tag", categoryLabel(row)), byline);
       button.dataset.category = categoryLabel(row);
-      button.prepend(meta);
+      const title = make("span", "edition-item-title");
+      title.append(meta, row.title);
+      button.append(title, icon("right"));
       button.setAttribute("aria-controls", body.id);
       button.onclick = () => select(active === row && mobile.matches ? null : row);
       list.append(button);
