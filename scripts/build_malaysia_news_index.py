@@ -811,21 +811,41 @@ def render_source_only_section(day: NewsDay) -> str:
             '''
 
 
+def render_edition_header(day: NewsDay, *, has_map: bool) -> str:
+    links = [
+        ("#air-quality-heading", "大気情報", '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12.8 19.6A2 2 0 1 0 14 16H2"/><path d="M17.5 8a2.5 2.5 0 1 1 2 4H2"/><path d="M9.8 4.4A2 2 0 1 1 11 8H2"/></svg>'),
+    ]
+    if has_map:
+        links.append(("#news-map", "地域から探す", '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>'))
+    links.extend([
+        ("./archive.html", "過去のニュース", '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="5" x="2" y="3" rx="1"/><path d="M4 8v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8"/><path d="M10 12h4"/></svg>'),
+        (markdown_link(day), "Markdown版", '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>'),
+    ])
+    actions = "".join(
+        f'<a href="{esc(url)}" aria-label="{label}" title="{label}">{icon}<span>{label}</span></a>'
+        for url, label, icon in links
+    )
+    return f'''
+  <header class="edition-masthead">
+    <div class="edition-masthead-inner">
+      <span class="site-name"><img src="./apple-touch-icon-180-v1.png" alt="" width="44" height="44">マレーシア生活ニュース</span>
+      <nav class="edition-links" aria-label="ニュースのナビゲーション">{actions}</nav>
+    </div>
+  </header>'''
+
+
 def render_daily_page(day: NewsDay, *, is_home: bool = False) -> str:
     location_map = render_location_map(day)
     sections = render_daily_sections(day)
     reader_css = '<link rel="stylesheet" href="./edition-reader.css">\n' if is_home else ""
     reader_js = '<script src="./edition-reader.js" defer></script>\n' if is_home else ""
     if is_home:
-        sections = f'<div id="edition-stories">{sections}</div>\n    {location_map}'
-        location_markup = ""
-    else:
-        location_markup = location_map
+        sections = f'<div id="edition-stories">{sections}</div>'
     markdown_navigation = f'<a class="markdown-link" href="{markdown_link(day)}">Markdown版</a>'
-    home_navigation = ('<span class="site-name">マレーシア生活ニュース</span>'
-                       '<div class="header-actions"><a class="archive-link" href="./archive.html">過去のニュースまとめ</a>'
-                       f'{markdown_navigation}</div>')
     daily_navigation = f'<a class="back-link" href="./index.html">← マレーシア生活ニュース</a>\n        {markdown_navigation}'
+    daily_nav = f'''<nav class="page-nav" aria-label="ページ内ナビゲーション">
+        {daily_navigation}
+      </nav>'''
     note = '期限付きの警報・運行案内は掲載時点の記録です。現在の発表は出典で確認してください。'
     home_updated = f'{format_update_time(day)} 更新' if day.updated_at else as_of_label(day)
     home_note = '警報・運行案内は掲載時点の情報です。最新情報は出典をご確認ください。'
@@ -957,11 +977,10 @@ def render_daily_page(day: NewsDay, *, is_home: bool = False) -> str:
 {home_layout_styles}{group_styles}  </style>
 {reader_css}</head>
 <body>
+  {render_edition_header(day, has_map=bool(location_map)) if is_home else ''}
   <main id="page-top" tabindex="-1">
     <header class="page-header">
-      <nav class="page-nav" aria-label="ページ内ナビゲーション">
-        {home_navigation if is_home else daily_navigation}
-      </nav>
+      {'' if is_home else daily_nav}
       {header_eyebrow}
       <h1>{header_title}</h1>
       {header_note}
@@ -969,7 +988,7 @@ def render_daily_page(day: NewsDay, *, is_home: bool = False) -> str:
     {render_air_quality_links() if is_home else ''}<nav class="category-nav" aria-label="カテゴリへ移動">
       {render_category_navigation(day)}
     </nav>
-    {location_markup}
+    {location_map}
     {sections}
     {render_source_only_section(day)}
   </main>
