@@ -172,7 +172,7 @@
 
   let reader;
   function syncReader() {
-    if (demoMode || fixtureMode) return;
+    if (demoMode || fixtureMode || headingLocale || params.has("personal-fixture")) return;
     if (!reader) {
       const layout = make("div", "reader-layout");
       const list = make("div", "reader-list");
