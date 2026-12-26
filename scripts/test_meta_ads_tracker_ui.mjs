@@ -368,6 +368,10 @@ try {
 
   const tagPage = await browser.newPage({ viewport: { width: 1440, height: 900 } });
   await tagPage.goto(`${server.origin}/meta-ads-updates/ja/`, { waitUntil: "networkidle" });
+  assert((await tagPage.locator(".reader-tabs button").allTextContents()).join("|") === "すべて|Meta公式|非公式|★ 保存", "desktop reader must expose the approved four tabs");
+  await tagPage.locator(".reader-tabs button").nth(3).click();
+  assert(await tagPage.locator(".reader-no-rows").isVisible(), "empty saved tab must provide feedback");
+  await tagPage.locator(".reader-tabs button").first().click();
   assert((await tagPage.locator(".tag-hint").textContent()).includes("記事の主題とは限りません"), "home tag guidance must describe mentions");
   const homeTags = await tagPage.evaluate(() => ({
     expected: ["AI", "キャンペーン", "クリエイティブ", "配置", "オーディエンス"],

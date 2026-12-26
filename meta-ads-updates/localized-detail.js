@@ -156,6 +156,20 @@
     setupEmailCopy(item, source, sourceUrl, result, official);
     setupFavorite(sourceUrl);
     el.notice.hidden = official;
+    if (document.body.classList.contains("reader-embedded")) {
+      const heading = document.querySelector("#detail-summary-heading");
+      if (result.summary) {
+        heading.textContent = el.status.textContent;
+        el.status.hidden = true;
+      }
+      el.card.insertBefore(el.notice, el.original.closest(".detail-section"));
+      el.copyEmail.textContent = locale === "ja" ? "メール用にコピー" : "Copy for email";
+      el.sourceLink.textContent = locale === "ja" ? "原文を開く ↗" : "Open original ↗";
+      el.sourceLink.before(el.copyEmail);
+      el.facts.replaceChildren();
+      if (item.publishedDate) appendFact(words.published, item.publishedDate, words.unknown);
+      el.facts.hidden = !item.publishedDate;
+    }
     el.card.hidden = false;
     document.title = `${el.title.textContent} | Meta Ads Update Feed`;
   } catch (error) {
