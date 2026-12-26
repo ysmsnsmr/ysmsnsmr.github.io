@@ -2630,3 +2630,38 @@ must use `supersedes` instead of editing an earlier entry.
 
 - Action: Implement selection and display grouping; test and observe
 - Revisit when: Incorrect grouping makes independent reporting difficult to find; Operational cost or failures become excessive
+
+<!-- idea-gate:20261226t212154-meta-ads-reader -->
+## Publish the approved split reader layout
+
+- Record ID: `20261226t212154-meta-ads-reader`
+- Evaluated: 2026-12-26T21:21:54+08:00
+- Project: Meta Ads Update Feed
+- Rubric: 1.1.0
+- Decision: **BUILD**
+- Score: 86/100
+- Confidence: medium - 閲覧目的は明確、運用後の使い勝手は未検証
+
+### Idea Card
+
+- Purpose: クライアントに紹介する記事を効率的に探す
+- First experience: 一覧を離れずに記事の要約と原文を確認
+- Scope and cost: 既存静的UIのみ。追加API・定期処理なし
+- Continuation boundary: PCとスマホの閲覧経路が維持できる場合のみ公開
+
+### Assessment
+
+| Axis | Score |
+|---|---:|
+| `personal_value` | 18/20 |
+| `reason_to_make` | 13/15 |
+| `evidence_and_learning` | 11/15 |
+| `expected_outcome` | 12/15 |
+| `scope_and_fit` | 14/15 |
+| `ownership_and_reversibility` | 18/20 |
+| **Total** | **86/100** |
+
+### Next Step
+
+- Action: 既存詳細を再利用し、壊れる場合はレイアウトの変更を戻す。
+- Revisit when: 一覧への復帰・共有に不便がある; デスクトップの動作が重い

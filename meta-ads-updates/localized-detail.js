@@ -2,6 +2,9 @@
   "use strict";
 
   const params = new URLSearchParams(window.location.search);
+  if (window.parent !== window && params.get("reader") === "1") {
+    document.body.classList.add("reader-embedded");
+  }
   const locale = document.documentElement.lang === "ja" ? "ja" : "en";
   const root = locale === "ja" ? "../" : "./";
   const itemId = params.get("id");
