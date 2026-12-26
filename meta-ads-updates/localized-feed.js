@@ -176,17 +176,38 @@
     if (!reader) {
       const layout = make("div", "reader-layout");
       const list = make("div", "reader-list");
+      const tabs = make("div", "reader-tabs");
+      const labels = locale === "ja" ? ["すべて", "Meta公式", "非公式", "★ 保存"] : ["All", "Meta official", "Unofficial", "★ Saved"];
+      let filter = 0;
+      labels.forEach((label, index) => {
+        const button = make("button", "", label);
+        button.type = "button";
+        button.setAttribute("aria-pressed", String(index === 0));
+        button.onclick = () => {
+          filter = index;
+          [...tabs.children].forEach((tab, i) => tab.setAttribute("aria-pressed", String(i === index)));
+          list.scrollTop = 0;
+          syncReader();
+        };
+        tabs.append(button);
+      });
+      const empty = make("p", "reader-no-rows", locale === "ja" ? "このタブに記事はありません。" : "No articles in this tab.");
       const pane = make("section", "reader-pane");
       const open = make("a", "reader-open", locale === "ja" ? "詳細ページを開く" : "Open full article");
       const frame = make("iframe", "reader-frame");
       frame.title = locale === "ja" ? "記事の詳細" : "Article details";
       frame.setAttribute("allow", "clipboard-write 'self'");
-      pane.append(open, frame);
+      pane.append(frame, open);
       el.officialGroup.before(layout);
       layout.append(list, pane);
-      list.append(el.officialGroup, el.unofficialGroup, el.sdkGroup);
+      list.append(tabs, el.officialGroup, el.unofficialGroup, el.sdkGroup, empty);
       const wide = matchMedia("(min-width: 901px)");
-      reader = { layout, list, open, frame, wide };
+      reader = { layout, list, open, frame, wide, empty, filter: () => filter };
+      document.querySelector(".tracker-shell").classList.add("reader-shell");
+      const icon = make("img", "reader-icon");
+      icon.src = `${root}feed-icon.svg`;
+      icon.alt = "";
+      document.querySelector(".masthead h1").prepend(icon);
       wide.addEventListener("change", syncReader);
       list.addEventListener("click", (event) => {
         const link = event.target.closest(".update-title-link");
@@ -195,8 +216,18 @@
         selectReaderLink(link);
       });
     }
-    const links = [...reader.list.querySelectorAll(".update-title-link")];
-    reader.layout.classList.toggle("reader-active", links.length > 0);
+    const allLinks = [...reader.list.querySelectorAll(".update-title-link")];
+    const mode = reader.wide.matches ? reader.filter() : 0;
+    const links = allLinks.filter((link) => {
+      const row = link.closest("li");
+      const show = [true, row.dataset.origin === "official", row.dataset.origin === "unofficial", row.querySelector('.favorite-button[aria-pressed="true"]') !== null][mode];
+      row.hidden = !show;
+      return show;
+    }).sort((left, right) => Number(left.closest("li").style.order) - Number(right.closest("li").style.order));
+    reader.layout.classList.toggle("reader-active", allLinks.length > 0);
+    reader.empty.hidden = links.length > 0;
+    reader.open.hidden = !links.length;
+    reader.frame.hidden = !links.length;
     if (!reader.wide.matches || !links.length) {
       reader.frame.removeAttribute("src");
       return;
@@ -218,6 +249,7 @@
   const favoriteRefresh = new WeakMap();
   window.addEventListener("storage", () => {
     for (const button of document.querySelectorAll(".favorite-button")) favoriteRefresh.get(button)?.();
+    if (reader?.filter() === 3) syncReader();
   });
 
   function favoriteButton(item) {
@@ -239,6 +271,7 @@
 
   function personalCard(item, source) {
     const li = make("li");
+    li.dataset.origin = source.classification;
     const card = make("article", `update-card update-card--${source.classification}`);
     const itemPresentation = presentation(item);
     const favorite = favoriteButton(item);
@@ -250,7 +283,9 @@
     const title = make("h2");
     title.append(titleLink);
     const main = make("div", "update-main");
-    main.append(title);
+    const sourceMeta = make("div", "reader-row-meta");
+    sourceMeta.append(make("span", `origin-label origin-label--${source.classification}`, source.classification === "official" ? words.official : words.unofficial), make("span", "", source.name.replace(/ \(Meta Ads\)$/, "")));
+    main.append(sourceMeta, title);
     if (!headingLocale && itemPresentation.status === "machine" && itemPresentation.shortHeadline && itemPresentation.summary) {
       main.append(make("p", "update-summary", itemPresentation.summary));
     }
@@ -409,11 +444,16 @@
           else if (source?.classification === "unofficial") groups.unofficial.push(item);
           else groups.official.push(item);
         }
+        const positions = new Map(items.map((item, index) => [item.id, index]));
         for (const [list, section, count, target] of [
           [groups.official, el.officialGroup, el.officialCount, el.officialList],
           [groups.unofficial, el.unofficialGroup, el.unofficialCount, el.unofficialList],
         ]) {
-          target.replaceChildren(...list.map((item) => personalCard(item, sources.get(item.sourceId))));
+          target.replaceChildren(...list.map((item) => {
+            const row = personalCard(item, sources.get(item.sourceId));
+            row.style.order = positions.get(item.id);
+            return row;
+          }));
           section.hidden = list.length === 0;
           count.textContent = countLabel(words.groupCount, list.length);
         }
