@@ -107,6 +107,7 @@
       el.favorite.title = isFavorite ? words.removeFavorite : words.addFavorite;
     };
     update(window.MetaAdsFavorites.contains(sourceUrl));
+    window.addEventListener("storage", () => update(window.MetaAdsFavorites.contains(sourceUrl)));
     el.favorite.addEventListener("click", () => update(window.MetaAdsFavorites.toggle(sourceUrl)));
     el.favorite.hidden = false;
   }

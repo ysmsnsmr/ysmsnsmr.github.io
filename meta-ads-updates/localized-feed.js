@@ -215,6 +215,11 @@
     if (reader.frame.src !== embedded.href) reader.frame.src = embedded.href;
   }
 
+  const favoriteRefresh = new WeakMap();
+  window.addEventListener("storage", () => {
+    for (const button of document.querySelectorAll(".favorite-button")) favoriteRefresh.get(button)?.();
+  });
+
   function favoriteButton(item) {
     const key = item.url;
     if (!window.MetaAdsFavorites || !key) return null;
@@ -225,7 +230,9 @@
       button.setAttribute("aria-label", isFavorite ? words.removeFavorite : words.addFavorite);
       button.title = isFavorite ? words.removeFavorite : words.addFavorite;
     };
-    update(window.MetaAdsFavorites.contains(key));
+    const refresh = () => update(window.MetaAdsFavorites.contains(key));
+    favoriteRefresh.set(button, refresh);
+    refresh();
     button.addEventListener("click", () => update(window.MetaAdsFavorites.toggle(key)));
     return button;
   }
