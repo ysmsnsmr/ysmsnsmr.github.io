@@ -1,0 +1,302 @@
+{
+  "schema_version": 1,
+  "status": "applied",
+  "markdown_sha256": "b74a2947e5cebaebfade4996df4be3dab0afe69c6556700cd84752e5a40ea5f4",
+  "labels": {
+    "0f35ccdc7412581bf3e344f60b6683a7b5dfe040f4b4aa98416124461f299d01": {
+      "id": 1,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "6c22a9716ddbd446ad29b2af26f88cc046268c2fbeb451c9f15917d0497826a7": {
+      "id": 2,
+      "kind": "disruption",
+      "area": "other",
+      "area_evidence": "チェラティン駅"
+    },
+    "14faaf3d121c2ab930072931e0d6cf5299eda6245408919e8a100fb913c0de54": {
+      "id": 3,
+      "kind": "damage",
+      "area": "other",
+      "area_evidence": "カユ・マダン、テリポック"
+    },
+    "cb46e416485fe40d521db83d7082e354dd1db47f815ac7ebc801f92ee8431b84": {
+      "id": 4,
+      "kind": "damage",
+      "area": "other",
+      "area_evidence": "フル・ドゥングンのカンプン・パシルラジャ"
+    },
+    "2cb6daaea33abe9cd86f5c45a3d1c85a36952e5c980119111914d7bfed6ecb9f": {
+      "id": 5,
+      "kind": "disruption",
+      "area": "other",
+      "area_evidence": "トレンガヌ州とパハン州"
+    },
+    "02fb3d55b433c5e2fa639ce4aa15e5f5daecf69fd03b4d51217af5d4714c068d": {
+      "id": 6,
+      "kind": "disruption",
+      "area": "other",
+      "area_evidence": "ジョホール州ムルシン"
+    },
+    "181deeee7f8b5d29e46dcc7f601a2c1e621d979f0c014b9c73e57ad39dac3ab5": {
+      "id": 7,
+      "kind": "disruption",
+      "area": "other",
+      "area_evidence": "トレンガヌ州とパハン州"
+    },
+    "68811c5feed21645dd5e54bc486256cd54f323d2f4b0d11abaec258a2e1e9090": {
+      "id": 8,
+      "kind": "warning",
+      "area": "other",
+      "area_evidence": "ジェラントゥ、マラン、ベラ"
+    },
+    "354a09891beab63ff46347a3cdab2a6a0dec1c09e6abac38cd8576b5bfea616f": {
+      "id": 9,
+      "kind": "disruption",
+      "area": "other",
+      "area_evidence": "カンプン・パシル・ラジャ"
+    },
+    "cf59bcf3d40929e2c63096245031f6ce88104335c48d16ad144a517fa775c9a7": {
+      "id": 10,
+      "kind": "disruption",
+      "area": "other",
+      "area_evidence": "ECRLチェラティン駅"
+    },
+    "cd0615e2153af55b860ae20f2e1a01a81bfca96821ddcc8c9d6d283eaccf50fe": {
+      "id": 11,
+      "kind": "warning",
+      "area": "other",
+      "area_evidence": "トレンガヌ州、パハン州、ジョホール州"
+    },
+    "e8e3dc43bb04b331a446c42ec8cdd2fb1e9f25e881ebd4f496ba2d3fc26c961e": {
+      "id": 12,
+      "kind": "disruption",
+      "area": "other",
+      "area_evidence": "チェラティン駅"
+    },
+    "a42cbad0e6294f9701f1278ba264836767a8ee65d713ab9e54cb676649615de9": {
+      "id": 13,
+      "kind": "political_statement",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "4497603374fffe2fb48d6770f73fd54b72b24663cb85053ad35bdda2a2bc5cd4": {
+      "id": 14,
+      "kind": "disruption",
+      "area": "other",
+      "area_evidence": "メルシンのレンバ・テヌス・ジェマルアン"
+    },
+    "8b21cf536567c009759c7caee653aa5a1cea5f3ad824edfb0682589d6f0ce3d8": {
+      "id": 15,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "bd76bb413eab0f982128ce234169905815f507951172ec30715adbdf15293f98": {
+      "id": 16,
+      "kind": "political_statement",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "4093899fc748ae231d78b433dc3676ba5cb538cd6a599f12a5d93ab9a5b4f311": {
+      "id": 17,
+      "kind": "warning",
+      "area": "other",
+      "area_evidence": "クアンタン"
+    },
+    "75c73e5b3f263bf7d3c51b5e6251290b7b4bf52cd853092058c6c489c134dd79": {
+      "id": 18,
+      "kind": "disruption",
+      "area": "other",
+      "area_evidence": "クアラ・クライ"
+    },
+    "e64a9f475a7ee53259bba2b6b3e128de541cd1fae7fdfd4af5c75bb6614cd339": {
+      "id": 19,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "fb99158396e0041a52149fe425d3f7639a286d476b03cb694c8c8430bbf378a2": {
+      "id": 20,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "a33d69a0f76378645a900946fd4224001512ff672765da4c1f3414ba153081c2": {
+      "id": 21,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "d13fdf3f90474982af3f6e306bf80682ebb66b39fd048518a8f363d15763c749": {
+      "id": 22,
+      "kind": "political_statement",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "11212ed19ec0c062c9b9a7575da6eb4d5c16d6d9416cfacd22aa83a262ac1a85": {
+      "id": 23,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "d9f72d1c6d2ddb30170c3ae3847178899fe970cd70bcef879110ea79e9adea76": {
+      "id": 24,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "44369eb7bde0fabbfcfe90a633ba6ebb78ba45821b6ad55d7b50c0f27c747fc9": {
+      "id": 25,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "dd3c8fa826875fb0ac51b266653547ca5e8b789614fe10f24601baa6e0810bbd": {
+      "id": 26,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "6af5afebdca91a9475b50c3c5ca97f912c1adc9f29097c85a7a430c7c9f8a696": {
+      "id": 27,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "d8aa661cbbcd4b81493088b6798fb668a2c6fcbf422021e83794424c8a36e5a1": {
+      "id": 28,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "5665a3514b0475c6877de4fd791b5d0aaa07e58d4abfde298a25df164fa9a1e7": {
+      "id": 29,
+      "kind": "political_statement",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "f2b0f846b0576b10fbe0cf7b4199aee13b8a9f6d2a11171767f675c41f00e973": {
+      "id": 30,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "780c995f17a749414e2a5f2a0918c3e7af321956fbc45200161d596f01fa7048": {
+      "id": 31,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "e26442758e925ee4fd7390e95eceb7039c25f5c185c4b5f55df777e327aca3bb": {
+      "id": 32,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "5337a31e82d1102173b07f6d668a76870d6faa8189c629c6c727f07a440bf4ac": {
+      "id": 33,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "5a7a4c82fe8971197cd7a9e4d346a9ec36b5ec76b594207fe5b1e50b0f378677": {
+      "id": 34,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "aa2f684ee04a450de41ff8c14adf1779dd53b4c58a6d94281ee836121d19b3b5": {
+      "id": 35,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "1346ab62ad1554e8f9765214a8fea000f25e0fd7b49ac6ce779d40a19cd2f3d9": {
+      "id": 36,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "99cba1305147484809e82f823cf9fed74f15445c8f0ca446e0576be432b7bd81": {
+      "id": 37,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "ae0d7d1aa36c9f758825ebc3acb9880a5d0cfe2966d42e6c91749feeda52e490": {
+      "id": 38,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "110adf38a87ae281954e21f08eaeb811ead1784855f00c0d2b10e236f40fd833": {
+      "id": 39,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "78244d365d465332770963acf87bc4c3539b9ba133544514a75f39e21f3cdd44": {
+      "id": 40,
+      "kind": "political_statement",
+      "area": "unclear",
+      "area_evidence": ""
+    }
+  },
+  "failure_class": "",
+  "validation_reason": "",
+  "warnings": [],
+  "diagnostic": {
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "reasoning_effort": "medium",
+    "elapsed_ms": 18630,
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 10797,
+      "completion_tokens": 2914,
+      "total_tokens": 13711
+    },
+    "transport_status": "success",
+    "failure_class": "none",
+    "json_contract_reason": ""
+  },
+  "classification_source": "model",
+  "policy_version": 3,
+  "related": {
+    "status": "applied",
+    "groups": [
+      [
+        "6c22a9716ddbd446ad29b2af26f88cc046268c2fbeb451c9f15917d0497826a7",
+        "cf59bcf3d40929e2c63096245031f6ce88104335c48d16ad144a517fa775c9a7",
+        "e8e3dc43bb04b331a446c42ec8cdd2fb1e9f25e881ebd4f496ba2d3fc26c961e"
+      ],
+      [
+        "14faaf3d121c2ab930072931e0d6cf5299eda6245408919e8a100fb913c0de54",
+        "a33d69a0f76378645a900946fd4224001512ff672765da4c1f3414ba153081c2"
+      ],
+      [
+        "cb46e416485fe40d521db83d7082e354dd1db47f815ac7ebc801f92ee8431b84",
+        "354a09891beab63ff46347a3cdab2a6a0dec1c09e6abac38cd8576b5bfea616f"
+      ],
+      [
+        "2cb6daaea33abe9cd86f5c45a3d1c85a36952e5c980119111914d7bfed6ecb9f",
+        "181deeee7f8b5d29e46dcc7f601a2c1e621d979f0c014b9c73e57ad39dac3ab5"
+      ],
+      [
+        "44369eb7bde0fabbfcfe90a633ba6ebb78ba45821b6ad55d7b50c0f27c747fc9",
+        "dd3c8fa826875fb0ac51b266653547ca5e8b789614fe10f24601baa6e0810bbd"
+      ],
+      [
+        "d9f72d1c6d2ddb30170c3ae3847178899fe970cd70bcef879110ea79e9adea76",
+        "5337a31e82d1102173b07f6d668a76870d6faa8189c629c6c727f07a440bf4ac"
+      ],
+      [
+        "1346ab62ad1554e8f9765214a8fea000f25e0fd7b49ac6ce779d40a19cd2f3d9",
+        "99cba1305147484809e82f823cf9fed74f15445c8f0ca446e0576be432b7bd81",
+        "110adf38a87ae281954e21f08eaeb811ead1784855f00c0d2b10e236f40fd833"
+      ]
+    ]
+  }
+}
