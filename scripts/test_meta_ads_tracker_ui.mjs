@@ -368,8 +368,9 @@ try {
 
   const tagPage = await browser.newPage({ viewport: { width: 1440, height: 900 } });
   await tagPage.goto(`${server.origin}/meta-ads-updates/ja/`, { waitUntil: "networkidle" });
-  assert(await tagPage.locator(".reader-secondary .locale-switch").isVisible(), "desktop secondary controls must retain language switching");
-  assert(await tagPage.locator(".reader-secondary .tag-chip--all").isVisible(), "all-tags directory must remain reachable outside the mock toolbar");
+  assert(await tagPage.locator(".masthead .locale-switch").isVisible(), "language switching must be visible in the header");
+  assert(await tagPage.locator("#featured-tags .tag-chip--all").isVisible(), "all tags must be visible beside the featured tags");
+  assert(await tagPage.locator('.reader-open, a[href="#top"]').count() === 0, "redundant desktop links must not be rendered");
   assert(await tagPage.locator(".tracker-shell").evaluate((shell) => Math.abs(shell.getBoundingClientRect().width - Math.min(1320, document.documentElement.clientWidth * .94)) <= 1), "desktop reader must use the reference shell width");
   assert((await tagPage.locator(".reader-tabs button").allTextContents()).join("|") === "すべて|Meta公式|非公式|★ 保存", "desktop reader must expose the approved four tabs");
   await tagPage.locator(".reader-tabs button").nth(3).click();
@@ -438,7 +439,8 @@ try {
     return Math.abs(pixels - expected) < .2;
   }), "reader heading must scale with the embedded reading width");
   assert(new URL(tagPage.url()).searchParams.get("tag") === "meta-one", "desktop reader must keep the tagged list open");
-  await tagPage.locator(".reader-open").click();
+  await tagPage.setViewportSize({ width: 375, height: 667 });
+  await tagPage.locator(".update-title-link").first().click();
   assert((await tagPage.locator("#back-link").getAttribute("href")).includes("tag=meta-one"), "detail return must retain the selected tag");
   await tagPage.locator("#back-link").click();
   await tagPage.getByRole("link", { name: "すべてのタグ" }).click();
@@ -523,8 +525,7 @@ try {
     if (viewport.name === "desktop") {
       await page.locator('#feed-jumps a[href="#unofficial-group"]').click();
       assert(new URL(page.url()).hash === "#unofficial-group", "unofficial jump must target its section");
-      await page.locator('a[href="#top"]').click();
-      assert(new URL(page.url()).hash === "#top", "back-to-top must target the page top");
+      assert(await page.locator('a[href="#top"]').count() === 0, "back-to-top link must be absent");
       await page.locator('#feed-jumps a[href="#official-group"]').click();
       assert(new URL(page.url()).hash === "#official-group", "official jump must target its section");
       await page.fill("#query-filter", "表示変更");

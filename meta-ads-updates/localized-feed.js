@@ -53,7 +53,7 @@
     }[headingLocale];
     Object.assign(words, copy.words);
     document.documentElement.lang = headingLocale;
-    const [language, search, keyword, placeholder, tags, hint, jumps, notice, warning, top, footer] = copy.common;
+    const [language, search, keyword, placeholder, tags, hint, jumps, notice, warning, , footer] = copy.common;
     el.en.parentElement.setAttribute("aria-label", language);
     el.form.closest(".control-panel").setAttribute("aria-label", search);
     el.form.querySelector('label[for="query-filter"]').textContent = keyword;
@@ -69,7 +69,6 @@
     el.notice.setAttribute("aria-label", notice);
     el.notice.querySelector("strong").textContent = notice;
     el.notice.querySelector("span").textContent = warning;
-    document.querySelector('main > a[href="#top"]').textContent = top;
     el.footer.textContent = footer;
   }
   const state = { q: "", tag: "" };
@@ -193,21 +192,15 @@
       });
       const empty = make("p", "reader-no-rows", locale === "ja" ? "このタブに記事はありません。" : "No articles in this tab.");
       const pane = make("section", "reader-pane");
-      const open = make("a", "reader-open", locale === "ja" ? "詳細ページを開く" : "Open full article");
       const frame = make("iframe", "reader-frame");
-      const tools = make("div", "reader-secondary");
-      const localeHome = document.querySelector(".masthead-actions");
-      const localeLinks = localeHome.querySelector(".locale-switch");
       frame.title = locale === "ja" ? "記事の詳細" : "Article details";
       frame.setAttribute("allow", "clipboard-write 'self'");
       pane.append(frame);
       el.officialGroup.before(layout);
-      layout.after(tools);
-      tools.append(open);
       layout.append(list, pane);
       list.append(tabs, el.officialGroup, el.unofficialGroup, el.sdkGroup, empty);
       const wide = matchMedia("(min-width: 901px)");
-      reader = { layout, list, open, frame, wide, empty, tools, localeHome, localeLinks, filter: () => filter };
+      reader = { layout, list, frame, wide, empty, selectedHref: null, filter: () => filter };
       document.querySelector(".tracker-shell").classList.add("reader-shell");
       const icon = make("img", "reader-icon");
       icon.src = `${root}feed-icon.svg`;
@@ -221,14 +214,6 @@
         selectReaderLink(link);
       });
     }
-    const allTags = el.tags?.querySelector(".tag-chip--all") || reader.tools.querySelector(".tag-chip--all");
-    if (reader.wide.matches) {
-      reader.tools.append(reader.localeLinks);
-      if (allTags) reader.tools.append(allTags);
-    } else {
-      reader.localeHome.append(reader.localeLinks);
-      if (allTags) el.tags.append(allTags);
-    }
     const allLinks = [...reader.list.querySelectorAll(".update-title-link")];
     const mode = reader.wide.matches ? reader.filter() : 0;
     const links = allLinks.filter((link) => {
@@ -239,13 +224,12 @@
     }).sort((left, right) => Number(left.closest("li").style.order) - Number(right.closest("li").style.order));
     reader.layout.classList.toggle("reader-active", allLinks.length > 0);
     reader.empty.hidden = links.length > 0;
-    reader.open.hidden = !links.length;
     reader.frame.hidden = !links.length;
     if (!reader.wide.matches || !links.length) {
       reader.frame.removeAttribute("src");
       return;
     }
-    selectReaderLink(links.find((link) => link.href === reader.open.href) || links[0]);
+    selectReaderLink(links.find((link) => link.href === reader.selectedHref) || links[0]);
   }
 
   function selectReaderLink(link) {
@@ -253,7 +237,7 @@
       candidate.removeAttribute("aria-current");
     }
     link.setAttribute("aria-current", "true");
-    reader.open.href = link.href;
+    reader.selectedHref = link.href;
     const embedded = new URL(link.href);
     embedded.searchParams.set("reader", "1");
     if (reader.frame.src !== embedded.href) reader.frame.src = embedded.href;
@@ -447,7 +431,6 @@
         });
         const all = make("a", "tag-chip tag-chip--all", words.allTags || (locale === "ja" ? "すべてのタグ" : "All tags"));
         all.href = "./tags.html";
-        reader?.tools.querySelector(".tag-chip--all")?.remove();
         el.tags.replaceChildren(...featured, all);
       }
       const groups = { official: [], sdk: [], unofficial: [] };
