@@ -34,6 +34,7 @@
 }
 
 .reader-pane { display: none; }
+.reader-language-note { margin: 0 0 12px; color: var(--tracker-muted); font-size: 0.875rem; }
 .reader-tabs, .reader-row-meta, .reader-no-rows { display: none; }
 .reader-icon { display: none; }
 .reader-embedded .back-link,

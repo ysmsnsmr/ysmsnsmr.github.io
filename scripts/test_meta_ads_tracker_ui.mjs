@@ -312,25 +312,35 @@ try {
   productionPage.on("pageerror", (error) => productionPageErrors.push(error.message));
   await productionPage.goto(`${server.origin}/meta-ads-updates/index.html`, { waitUntil: "networkidle" });
   const multilingualPage = await browser.newPage();
-  for (const [lang, placeholder, official] of [
-    ["zh-Hans", "搜索标题和摘要", "Meta 官方更新"],
-    ["es", "Buscar en titulares y resúmenes", "Novedades oficiales de Meta"],
-    ["ko", "제목 및 요약 검색", "Meta 공식 업데이트"],
+  for (const [lang, placeholder, official, note] of [
+    ["zh-Hans", "搜索标题和摘要", "Meta 官方更新", "文章详情以英文显示。"],
+    ["es", "Buscar en titulares y resúmenes", "Novedades oficiales de Meta", "Los detalles del artículo se muestran en inglés."],
+    ["ko", "제목 및 요약 검색", "Meta 공식 업데이트", "기사 상세 내용은 영어로 표시됩니다."],
   ]) {
+    await multilingualPage.setViewportSize({ width: 1360, height: 900 });
     await multilingualPage.goto(`${server.origin}/meta-ads-updates/?lang=${lang}`);
     assert(await multilingualPage.locator("html").getAttribute("lang") === lang, `Document language: ${lang}`);
     assert(await multilingualPage.locator("#query-filter").getAttribute("placeholder") === placeholder, `Search copy: ${lang}`);
     assert(await multilingualPage.locator("#official-group-heading").textContent() === official, `Section copy: ${lang}`);
+    const notice = multilingualPage.locator(".reader-language-note");
+    await notice.waitFor();
+    assert(await notice.textContent() === note, `English detail notice: ${lang}`);
+    const headline = multilingualPage.locator(".update-title-link").first();
+    await headline.click();
+    const frame = multilingualPage.frameLocator(".reader-frame");
+    await frame.locator("#detail-title").waitFor();
+    assert(await frame.locator("html").getAttribute("lang") === "en", `English detail pane: ${lang}`);
+    assert(new URL(multilingualPage.url()).searchParams.get("lang") === lang, `Desktop stays on translated feed: ${lang}`);
+    await multilingualPage.setViewportSize({ width: 375, height: 800 });
+    assert(await notice.isVisible(), `Mobile English detail notice: ${lang}`);
+    await headline.click();
+    await multilingualPage.waitForURL(/\/detail\.html\?/);
+    assert(await multilingualPage.locator("html").getAttribute("lang") === "en", `Mobile English detail: ${lang}`);
+    assert(new URL(multilingualPage.url()).searchParams.get("fromLang") === lang, `Mobile detail keeps origin: ${lang}`);
+    await multilingualPage.locator("#back-link").click();
+    await multilingualPage.waitForURL((url) => url.searchParams.get("lang") === lang);
+    assert(await multilingualPage.locator("html").getAttribute("lang") === lang, `Mobile returns to original language: ${lang}`);
   }
-  await multilingualPage.goto(`${server.origin}/meta-ads-updates/?lang=es`, { waitUntil: "networkidle" });
-  const spanish = multilingualPage.locator("#headline-language-es");
-  assert(await spanish.getAttribute("aria-current") === "page", "Spanish headline view must be selected");
-  const multilingualDetail = multilingualPage.locator(".update-title-link").first();
-  await multilingualDetail.click();
-  assert(new URL(multilingualPage.url()).pathname === "/meta-ads-updates/detail.html", "Translated headline must open English detail");
-  assert(new URL(multilingualPage.url()).searchParams.get("fromLang") === "es", "Detail must retain the source language");
-  await multilingualPage.locator("#back-link").click();
-  assert(new URL(multilingualPage.url()).searchParams.get("lang") === "es", "Back must return to the Spanish list");
   await multilingualPage.close();
   const productionCards = await productionPage.locator(".update-card").count();
   const productionRegularItems = personalFeedReport.items.filter((item) => item.sourceId !== "meta-business-sdk-releases").length;

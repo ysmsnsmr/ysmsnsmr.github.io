@@ -2699,3 +2699,38 @@ must use `supersedes` instead of editing an earlier entry.
 
 - Action: 既存詳細を再利用し、壊れる場合はレイアウトの変更を戻す。
 - Revisit when: 一覧への復帰・共有に不便がある; デスクトップの動作が重い
+
+<!-- idea-gate:20261228t202154-meta-reader-all-locales -->
+## Extend the split reader to the three translated headline editions
+
+- Record ID: `20261228t202154-meta-reader-all-locales`
+- Evaluated: 2026-12-28T20:21:54+08:00
+- Project: Meta Ads Update Feed
+- Rubric: 1.1.0
+- Decision: **BUILD**
+- Score: 87/100
+- Confidence: high - 既存の詳細URLと同一サイトのペインを再利用できる
+
+### Idea Card
+
+- Purpose: 言語によらず同じ一覧操作を使えるようにする
+- First experience: 現地語の記事一覧から英語詳細を右ペインに表示
+- Scope and cost: 既存の静的UIのみ。翻訳生成・API・定期実行の追加なし
+- Continuation boundary: 3言語のPCとスマホの遷移テストに通る場合に公開
+
+### Assessment
+
+| Axis | Score |
+|---|---:|
+| `personal_value` | 17/20 |
+| `reason_to_make` | 13/15 |
+| `evidence_and_learning` | 12/15 |
+| `expected_outcome` | 12/15 |
+| `scope_and_fit` | 15/15 |
+| `ownership_and_reversibility` | 18/20 |
+| **Total** | **87/100** |
+
+### Next Step
+
+- Action: 既存のペインを3言語に有効化し、英語注釈と携帯の復帰を検証する。
+- Revisit when: 一覧への復帰や言語切替に回帰があれば変更を戻す

@@ -170,13 +170,18 @@
   }
 
   let reader;
+  const localizedReader = {
+    "zh-Hans": { note: "文章详情以英文显示。", tabs: ["全部", "Meta 官方", "非官方", "★ 收藏"], empty: "此标签页没有文章。", title: "文章详情（英文）" },
+    es: { note: "Los detalles del artículo se muestran en inglés.", tabs: ["Todos", "Meta oficial", "No oficial", "★ Guardados"], empty: "No hay artículos en esta pestaña.", title: "Detalles del artículo (en inglés)" },
+    ko: { note: "기사 상세 내용은 영어로 표시됩니다.", tabs: ["전체", "Meta 공식", "비공식", "★ 저장"], empty: "이 탭에 기사가 없습니다.", title: "기사 상세 내용 (영어)" }
+  }[headingLocale];
   function syncReader() {
-    if (demoMode || fixtureMode || headingLocale || params.has("personal-fixture")) return;
+    if (demoMode || fixtureMode || params.has("personal-fixture")) return;
     if (!reader) {
       const layout = make("div", "reader-layout");
       const list = make("div", "reader-list");
       const tabs = make("div", "reader-tabs");
-      const labels = locale === "ja" ? ["すべて", "Meta公式", "非公式", "★ 保存"] : ["All", "Meta official", "Unofficial", "★ Saved"];
+      const labels = localizedReader?.tabs || (locale === "ja" ? ["すべて", "Meta公式", "非公式", "★ 保存"] : ["All", "Meta official", "Unofficial", "★ Saved"]);
       let filter = 0;
       labels.forEach((label, index) => {
         const button = make("button", "", label);
@@ -190,12 +195,13 @@
         };
         tabs.append(button);
       });
-      const empty = make("p", "reader-no-rows", locale === "ja" ? "このタブに記事はありません。" : "No articles in this tab.");
+      const empty = make("p", "reader-no-rows", localizedReader?.empty || (locale === "ja" ? "このタブに記事はありません。" : "No articles in this tab."));
       const pane = make("section", "reader-pane");
       const frame = make("iframe", "reader-frame");
-      frame.title = locale === "ja" ? "記事の詳細" : "Article details";
+      frame.title = localizedReader?.title || (locale === "ja" ? "記事の詳細" : "Article details");
       frame.setAttribute("allow", "clipboard-write 'self'");
       pane.append(frame);
+      if (localizedReader) el.officialGroup.before(make("p", "reader-language-note", localizedReader.note));
       el.officialGroup.before(layout);
       layout.append(list, pane);
       list.append(tabs, el.officialGroup, el.unofficialGroup, el.sdkGroup, empty);
