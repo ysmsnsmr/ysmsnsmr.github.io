@@ -282,6 +282,11 @@
     const main = make("div", "update-main");
     const sourceMeta = make("div", "reader-row-meta");
     sourceMeta.append(make("span", `origin-label origin-label--${source.classification}`, source.classification === "official" ? words.official : words.unofficial), make("span", "", source.name.replace(/ \(Meta Ads\)$/, "")));
+    if (item.publishedDate) {
+      const date = make("time", "reader-publication-date", item.publishedDate);
+      date.dateTime = item.publishedDate;
+      sourceMeta.append(date);
+    }
     main.append(sourceMeta, title);
     if (!headingLocale && itemPresentation.status === "machine" && itemPresentation.shortHeadline && itemPresentation.summary) {
       main.append(make("p", "update-summary", itemPresentation.summary));
