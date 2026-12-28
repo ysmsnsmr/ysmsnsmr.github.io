@@ -336,6 +336,13 @@ try {
   const productionRegularItems = personalFeedReport.items.filter((item) => item.sourceId !== "meta-business-sdk-releases").length;
   const productionSdkItems = personalFeedReport.items.filter((item) => item.sourceId === "meta-business-sdk-releases").length;
   assert(productionCards === productionRegularItems, `production route did not read regular personal-feed items: ${[...productionConsoleErrors, ...productionPageErrors].join("; ")}`);
+  const publicationDates = await productionPage.locator(".update-card").evaluateAll((cards) => cards.map((card) => {
+    const link = card.querySelector(".update-title-link");
+    const date = card.querySelector(".reader-row-meta time");
+    return [new URL(link.href).searchParams.get("id"), date?.dateTime ?? null, date?.textContent ?? null];
+  }));
+  const datesById = new Map(personalFeedReport.items.map((item) => [item.id, item.publishedDate || null]));
+  assert(publicationDates.every(([id, date, text]) => datesById.get(id) === date && date === text), "reader metadata must show the publication date only, without a date fallback");
   assert(await productionPage.locator("#sdk-list .sdk-update-log-item").count() === productionSdkItems, "production route did not render SDK releases in the update log");
   assert(await productionPage.locator("#sdk-list .update-card").count() === 0, "SDK releases must not use ordinary news cards");
   assert(await productionPage.locator(".lane-label").count() === 0, "production route must not expose ACTION or WATCH labels");

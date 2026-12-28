@@ -95,6 +95,7 @@ html:has(.reader-embedded), .reader-embedded { background: var(--tracker-surface
   .reader-active .reader-list .update-card { min-height: 0; display: block; padding: 18px 22px; border: 0; border-bottom: 1px solid var(--tracker-line); border-radius: 0; }
   .reader-active .reader-list .update-title-link { min-height: 0; }
   .reader-row-meta .origin-label--unofficial { color: #455775; background: #eef2f8; }
+  .reader-publication-date { white-space: nowrap; font-variant-numeric: tabular-nums; }
   .reader-active .reader-list .update-card h2 { font-size: 16px; line-height: 1.55; }
   .reader-active .reader-list .favorite-button { display: none; }
   .reader-active .reader-no-rows:not([hidden]) { display: block; padding: 16px; }
