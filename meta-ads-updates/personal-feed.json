@@ -5,7 +5,7 @@
     "en",
     "ja"
   ],
-  "generatedAt": "2026-12-24T21:19:51Z",
+  "generatedAt": "2026-12-29T00:38:43Z",
   "sources": [
     {
       "id": "meta-product-news-rss",
@@ -91,6 +91,213 @@
   ],
   "items": [
     {
+      "id": "jon-loomer-meta-ads-8f37f39594a238c18d17",
+      "sourceId": "jon-loomer-meta-ads",
+      "title": "Call Transcriptions for Call Ads",
+      "url": "https://www.jonloomer.com/qvt/call-transcriptions-call-ads/",
+      "publishedDate": "2026-12-28",
+      "updatedDate": null,
+      "firstObservedAt": "2026-12-29T00:38:43Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
+      "platformIds": [
+        "meta-ads"
+      ],
+      "matchEvidence": [],
+      "presentation": {
+        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
+        "sourceFingerprint": "8f37f39594a238c18d17a6ac672c87e4a8ea5610d2794e77ff18d1cdc0e71ce1",
+        "generatorRevision": "bilingual-v1",
+        "locales": {
+          "en": {
+            "status": "machine",
+            "shortHeadline": "Meta adds call transcription settings for call ads",
+            "summary": "A new Call Transcription option in Meta’s Call Settings lets advertisers allow transcription of calls from call ads; it is off by default. Meta says it processes the information to measure call quality and rank ads toward people likely to make high-intent calls, and callers will be notified that calls may be transcribed or recorded.",
+            "inputHash": "8f76e7a4f076e0e15e6dab167b0d0263bbd57561f7420286f8a6bdbbb9b15698",
+            "generatedAt": "2026-12-29T00:38:43Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "Meta adds call transcription settings for call ads",
+                "inputHash": "8f76e7a4f076e0e15e6dab167b0d0263bbd57561f7420286f8a6bdbbb9b15698",
+                "generatedAt": "2026-12-29T00:38:43Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "A new Call Transcription option in Meta’s Call Settings lets advertisers allow transcription of calls from call ads; it is off by default. Meta says it processes the information to measure call quality and rank ads toward people likely to make high-intent calls, and callers will be notified that calls may be transcribed or recorded.",
+                "inputHash": "8f76e7a4f076e0e15e6dab167b0d0263bbd57561f7420286f8a6bdbbb9b15698",
+                "generatedAt": "2026-12-29T00:38:43Z",
+                "reviewedAt": null
+              }
+            }
+          },
+          "ja": {
+            "status": "machine",
+            "shortHeadline": "Meta、通話広告の文字起こし設定を追加",
+            "summary": "広告設定に「通話設定」が表示され、通話広告の通話をMetaが文字起こしする機能をオン・オフできます。初期設定はオフです。Metaは、通話品質の測定や、意欲の高い通話につながりそうな人への広告配信に情報を利用すると説明しています。利用者には通話が文字起こしまたは録音される可能性が通知されるとされています。",
+            "inputHash": "f2c52643cfeb0891eacb518fe51e5dfa8b6153dfaea0f6ad16e9449e2a3ab32b",
+            "generatedAt": "2026-12-29T00:38:43Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "Meta、通話広告の文字起こし設定を追加",
+                "inputHash": "f2c52643cfeb0891eacb518fe51e5dfa8b6153dfaea0f6ad16e9449e2a3ab32b",
+                "generatedAt": "2026-12-29T00:38:43Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "広告設定に「通話設定」が表示され、通話広告の通話をMetaが文字起こしする機能をオン・オフできます。初期設定はオフです。Metaは、通話品質の測定や、意欲の高い通話につながりそうな人への広告配信に情報を利用すると説明しています。利用者には通話が文字起こしまたは録音される可能性が通知されるとされています。",
+                "inputHash": "f2c52643cfeb0891eacb518fe51e5dfa8b6153dfaea0f6ad16e9449e2a3ab32b",
+                "generatedAt": "2026-12-29T00:38:43Z",
+                "reviewedAt": null
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "adsuploader-blog-457d2b53f0d45e938f20",
+      "sourceId": "adsuploader-blog",
+      "title": "Facebook Hotel Ads: Setup, Costs and the OTA Math",
+      "url": "https://adsuploader.com/blog/facebook-hotel-ads",
+      "publishedDate": "2026-12-28",
+      "updatedDate": null,
+      "firstObservedAt": "2026-12-29T00:38:43Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
+      "platformIds": [
+        "meta-ads"
+      ],
+      "matchEvidence": [],
+      "presentation": {
+        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
+        "sourceFingerprint": "457d2b53f0d45e938f2008e910d6fba8697104bd980ee3ba79a4f4746b873b4a",
+        "generatorRevision": "bilingual-v1",
+        "locales": {
+          "en": {
+            "status": "machine",
+            "shortHeadline": "Facebook Hotel Ads: Setup, Costs and OTA Math",
+            "summary": "An overview of Facebook hotel ads in 2026, covering catalog and booking-event setup, costs, and OTA-commission math for assessing whether a booking was worth buying.",
+            "inputHash": "a0add195ff8e55103df20c4b0152b89aef3709c546b99e5073ac4051f49333d2",
+            "generatedAt": "2026-12-29T00:38:43Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "Facebook Hotel Ads: Setup, Costs and OTA Math",
+                "inputHash": "a0add195ff8e55103df20c4b0152b89aef3709c546b99e5073ac4051f49333d2",
+                "generatedAt": "2026-12-29T00:38:43Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "An overview of Facebook hotel ads in 2026, covering catalog and booking-event setup, costs, and OTA-commission math for assessing whether a booking was worth buying.",
+                "inputHash": "a0add195ff8e55103df20c4b0152b89aef3709c546b99e5073ac4051f49333d2",
+                "generatedAt": "2026-12-29T00:38:43Z",
+                "reviewedAt": null
+              }
+            }
+          },
+          "ja": {
+            "status": "machine",
+            "shortHeadline": "Facebookホテル広告の設定・費用とOTA手数料の計算",
+            "summary": "2026年のFacebookホテル広告の概要、カタログや予約イベントの設定方法、予約を獲得する価値があったかを判断するためのOTA手数料の計算について紹介します。",
+            "inputHash": "280eb647caeb55d9b8b83fb1b5d794dd8ed4c85239fbe1de5ebc6d84944c7b09",
+            "generatedAt": "2026-12-29T00:38:43Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "Facebookホテル広告の設定・費用とOTA手数料の計算",
+                "inputHash": "280eb647caeb55d9b8b83fb1b5d794dd8ed4c85239fbe1de5ebc6d84944c7b09",
+                "generatedAt": "2026-12-29T00:38:43Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "2026年のFacebookホテル広告の概要、カタログや予約イベントの設定方法、予約を獲得する価値があったかを判断するためのOTA手数料の計算について紹介します。",
+                "inputHash": "280eb647caeb55d9b8b83fb1b5d794dd8ed4c85239fbe1de5ebc6d84944c7b09",
+                "generatedAt": "2026-12-29T00:38:43Z",
+                "reviewedAt": null
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "adsuploader-blog-9cb43e2cd0aed33f896e",
+      "sourceId": "adsuploader-blog",
+      "title": "Facebook Value Optimization: How Meta's Value Bidding Works (2026)",
+      "url": "https://adsuploader.com/blog/facebook-value-optimization",
+      "publishedDate": "2026-12-26",
+      "updatedDate": null,
+      "firstObservedAt": "2026-12-29T00:38:43Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
+      "platformIds": [
+        "meta-ads"
+      ],
+      "matchEvidence": [],
+      "presentation": {
+        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
+        "sourceFingerprint": "9cb43e2cd0aed33f896e8b7813d9ba6f08c59714e0937692046fec35f956da1f",
+        "generatorRevision": "bilingual-v1",
+        "locales": {
+          "en": {
+            "status": "machine",
+            "shortHeadline": "How Meta’s Value Bidding Works in 2026",
+            "summary": "An overview of Meta value optimization, including where it can be used, current eligibility thresholds, Highest value versus ROAS goal bidding, the new 28-day app window, and how to judge a test.",
+            "inputHash": "e06b9af2a9a2ad21ce401efcff4c764e03829d5e799e4b4eac07f03bd6d6bcad",
+            "generatedAt": "2026-12-29T00:38:43Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "How Meta’s Value Bidding Works in 2026",
+                "inputHash": "e06b9af2a9a2ad21ce401efcff4c764e03829d5e799e4b4eac07f03bd6d6bcad",
+                "generatedAt": "2026-12-29T00:38:43Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "An overview of Meta value optimization, including where it can be used, current eligibility thresholds, Highest value versus ROAS goal bidding, the new 28-day app window, and how to judge a test.",
+                "inputHash": "e06b9af2a9a2ad21ce401efcff4c764e03829d5e799e4b4eac07f03bd6d6bcad",
+                "generatedAt": "2026-12-29T00:38:43Z",
+                "reviewedAt": null
+              }
+            }
+          },
+          "ja": {
+            "status": "machine",
+            "shortHeadline": "Metaの価値最適化と入札の仕組み",
+            "summary": "Metaの価値最適化について、利用できる場所、現在の利用条件の基準、Highest valueとROAS目標の違い、新しいアプリの28日間ウィンドウ、テストの評価方法を取り上げています。",
+            "inputHash": "919f4164b9eb47e085a47087983cbc100520712933f2692692735b791e5d21db",
+            "generatedAt": "2026-12-29T00:38:43Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "Metaの価値最適化と入札の仕組み",
+                "inputHash": "919f4164b9eb47e085a47087983cbc100520712933f2692692735b791e5d21db",
+                "generatedAt": "2026-12-29T00:38:43Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "Metaの価値最適化について、利用できる場所、現在の利用条件の基準、Highest valueとROAS目標の違い、新しいアプリの28日間ウィンドウ、テストの評価方法を取り上げています。",
+                "inputHash": "919f4164b9eb47e085a47087983cbc100520712933f2692692735b791e5d21db",
+                "generatedAt": "2026-12-29T00:38:43Z",
+                "reviewedAt": null
+              }
+            }
+          }
+        }
+      }
+    },
+    {
       "id": "meta-business-help-discovered-d5cdbcea6ac390a79f60",
       "sourceId": "meta-business-help-discovered",
       "title": "Best Practices For Conversions API To Help Improve Ad Performance",
@@ -98,7 +305,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-12-24T21:19:51Z",
-      "lastObservedAt": "2026-12-24T21:19:51Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -169,7 +376,7 @@
       "publishedDate": "2026-12-24",
       "updatedDate": null,
       "firstObservedAt": "2026-12-24T21:19:51Z",
-      "lastObservedAt": "2026-12-24T21:19:51Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -238,7 +445,7 @@
       "publishedDate": "2026-12-22",
       "updatedDate": null,
       "firstObservedAt": "2026-12-24T21:19:51Z",
-      "lastObservedAt": "2026-12-24T21:19:51Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -310,7 +517,7 @@
       "publishedDate": "2026-12-22",
       "updatedDate": null,
       "firstObservedAt": "2026-12-17T20:36:50Z",
-      "lastObservedAt": "2026-12-24T21:19:51Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -379,7 +586,7 @@
       "publishedDate": "2026-12-22",
       "updatedDate": null,
       "firstObservedAt": "2026-12-24T21:19:51Z",
-      "lastObservedAt": "2026-12-24T21:19:51Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -448,7 +655,7 @@
       "publishedDate": "2026-12-21",
       "updatedDate": null,
       "firstObservedAt": "2026-12-21T23:04:39Z",
-      "lastObservedAt": "2026-12-24T21:19:51Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -517,7 +724,7 @@
       "publishedDate": "2026-12-20",
       "updatedDate": null,
       "firstObservedAt": "2026-12-21T23:04:39Z",
-      "lastObservedAt": "2026-12-24T21:19:51Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -586,7 +793,7 @@
       "publishedDate": "2026-12-18",
       "updatedDate": null,
       "firstObservedAt": "2026-12-21T23:04:39Z",
-      "lastObservedAt": "2026-12-24T21:19:51Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
       "platformIds": [
         "meta-platforms"
       ],
@@ -655,7 +862,7 @@
       "publishedDate": "2026-12-18",
       "updatedDate": null,
       "firstObservedAt": "2026-12-21T23:04:39Z",
-      "lastObservedAt": "2026-12-24T21:19:51Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -724,7 +931,7 @@
       "publishedDate": "2026-12-16",
       "updatedDate": null,
       "firstObservedAt": "2026-12-17T20:36:50Z",
-      "lastObservedAt": "2026-12-24T21:19:51Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -793,7 +1000,7 @@
       "publishedDate": "2026-12-15",
       "updatedDate": null,
       "firstObservedAt": "2026-12-15T13:23:18Z",
-      "lastObservedAt": "2026-12-24T21:19:51Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -862,7 +1069,7 @@
       "publishedDate": "2026-12-14",
       "updatedDate": null,
       "firstObservedAt": "2026-12-15T13:23:18Z",
-      "lastObservedAt": "2026-12-24T21:19:51Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -931,7 +1138,7 @@
       "publishedDate": "2026-12-14",
       "updatedDate": null,
       "firstObservedAt": "2026-12-15T13:23:18Z",
-      "lastObservedAt": "2026-12-24T21:19:51Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1000,7 +1207,7 @@
       "publishedDate": "2026-12-14",
       "updatedDate": null,
       "firstObservedAt": "2026-12-15T13:23:18Z",
-      "lastObservedAt": "2026-12-24T21:19:51Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1069,7 +1276,7 @@
       "publishedDate": "2026-12-12",
       "updatedDate": null,
       "firstObservedAt": "2026-12-15T13:23:18Z",
-      "lastObservedAt": "2026-12-24T21:19:51Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1138,7 +1345,7 @@
       "publishedDate": "2026-12-10",
       "updatedDate": null,
       "firstObservedAt": "2026-12-11T08:06:17Z",
-      "lastObservedAt": "2026-12-24T21:19:51Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1207,7 +1414,7 @@
       "publishedDate": "2026-12-08",
       "updatedDate": null,
       "firstObservedAt": "2026-12-11T08:06:17Z",
-      "lastObservedAt": "2026-12-24T21:19:51Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1276,7 +1483,7 @@
       "publishedDate": "2026-12-08",
       "updatedDate": null,
       "firstObservedAt": "2026-12-08T05:07:07Z",
-      "lastObservedAt": "2026-12-24T21:19:51Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1345,7 +1552,7 @@
       "publishedDate": "2026-12-07",
       "updatedDate": null,
       "firstObservedAt": "2026-12-08T05:07:07Z",
-      "lastObservedAt": "2026-12-24T21:19:51Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1414,7 +1621,7 @@
       "publishedDate": "2026-12-07",
       "updatedDate": null,
       "firstObservedAt": "2026-12-08T05:07:07Z",
-      "lastObservedAt": "2026-12-24T21:19:51Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1483,7 +1690,7 @@
       "publishedDate": "2026-12-06",
       "updatedDate": null,
       "firstObservedAt": "2026-12-08T05:07:07Z",
-      "lastObservedAt": "2026-12-24T21:19:51Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1690,7 +1897,7 @@
       "publishedDate": "2026-12-02",
       "updatedDate": null,
       "firstObservedAt": "2026-12-04T08:57:06Z",
-      "lastObservedAt": "2026-12-24T21:19:51Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1828,7 +2035,7 @@
       "publishedDate": "2026-12-01",
       "updatedDate": null,
       "firstObservedAt": "2026-12-04T08:57:06Z",
-      "lastObservedAt": "2026-12-24T21:19:51Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1897,7 +2104,7 @@
       "publishedDate": "2026-11-30",
       "updatedDate": null,
       "firstObservedAt": "2026-12-01T06:58:11Z",
-      "lastObservedAt": "2026-12-24T21:19:51Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1966,7 +2173,7 @@
       "publishedDate": "2026-11-30",
       "updatedDate": null,
       "firstObservedAt": "2026-12-01T06:58:11Z",
-      "lastObservedAt": "2026-12-24T21:19:51Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -2311,7 +2518,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-11-24T02:56:17Z",
-      "lastObservedAt": "2026-12-24T21:19:51Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -2382,7 +2589,7 @@
       "publishedDate": "2026-11-24",
       "updatedDate": null,
       "firstObservedAt": "2026-11-27T00:38:39Z",
-      "lastObservedAt": "2026-12-24T21:19:51Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -2520,7 +2727,7 @@
       "publishedDate": "2026-11-23",
       "updatedDate": null,
       "firstObservedAt": "2026-11-24T02:56:17Z",
-      "lastObservedAt": "2026-12-24T21:19:51Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -2592,7 +2799,7 @@
       "publishedDate": "2026-11-23",
       "updatedDate": null,
       "firstObservedAt": "2026-11-24T02:56:17Z",
-      "lastObservedAt": "2026-12-24T21:19:51Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -2733,7 +2940,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-11-20T11:15:00Z",
-      "lastObservedAt": "2026-12-24T21:19:51Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -2804,7 +3011,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-11-20T11:15:00Z",
-      "lastObservedAt": "2026-12-24T21:19:51Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -3013,7 +3220,7 @@
       "publishedDate": "2026-11-19",
       "updatedDate": null,
       "firstObservedAt": "2026-11-24T02:56:17Z",
-      "lastObservedAt": "2026-12-24T21:19:51Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -3151,7 +3358,7 @@
       "publishedDate": "2026-11-17",
       "updatedDate": null,
       "firstObservedAt": "2026-11-20T11:15:00Z",
-      "lastObservedAt": "2026-12-24T21:19:51Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -3224,7 +3431,7 @@
       "publishedDate": "2026-11-16",
       "updatedDate": null,
       "firstObservedAt": "2026-11-17T00:17:08Z",
-      "lastObservedAt": "2026-12-24T21:19:51Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -3362,7 +3569,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-11-12T22:17:09Z",
-      "lastObservedAt": "2026-12-24T21:19:51Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -3502,7 +3709,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-11-10T00:17:31Z",
-      "lastObservedAt": "2026-12-24T21:19:51Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -3573,7 +3780,7 @@
       "publishedDate": "2026-11-10",
       "updatedDate": null,
       "firstObservedAt": "2026-11-12T22:17:09Z",
-      "lastObservedAt": "2026-12-24T21:19:51Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -3714,7 +3921,7 @@
       "publishedDate": "2026-11-09",
       "updatedDate": null,
       "firstObservedAt": "2026-11-10T00:17:31Z",
-      "lastObservedAt": "2026-12-24T21:19:51Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -3786,7 +3993,7 @@
       "publishedDate": "2026-11-08",
       "updatedDate": null,
       "firstObservedAt": "2026-11-10T00:17:31Z",
-      "lastObservedAt": "2026-12-24T21:19:51Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -3993,7 +4200,7 @@
       "publishedDate": "2026-11-05",
       "updatedDate": null,
       "firstObservedAt": "2026-11-10T00:17:31Z",
-      "lastObservedAt": "2026-12-24T21:19:51Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -4131,7 +4338,7 @@
       "publishedDate": "2026-11-04",
       "updatedDate": null,
       "firstObservedAt": "2026-11-10T00:17:31Z",
-      "lastObservedAt": "2026-12-24T21:19:51Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -4271,7 +4478,7 @@
       "publishedDate": "2026-11-03",
       "updatedDate": null,
       "firstObservedAt": "2026-11-05T22:04:36Z",
-      "lastObservedAt": "2026-12-24T21:19:51Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -4478,7 +4685,7 @@
       "publishedDate": "2026-11-02",
       "updatedDate": null,
       "firstObservedAt": "2026-11-02T23:36:33Z",
-      "lastObservedAt": "2026-12-24T21:19:51Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -4758,7 +4965,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-10-31T02:08:43Z",
-      "lastObservedAt": "2026-12-24T21:19:51Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -4829,7 +5036,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-10-31T02:08:43Z",
-      "lastObservedAt": "2026-12-24T21:19:51Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -5042,7 +5249,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-10-31T02:08:43Z",
-      "lastObservedAt": "2026-12-24T21:19:51Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -5113,7 +5320,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-10-31T02:08:43Z",
-      "lastObservedAt": "2026-12-24T21:19:51Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -5255,7 +5462,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-10-31T02:08:43Z",
-      "lastObservedAt": "2026-12-24T21:19:51Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -5326,7 +5533,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-10-31T02:08:43Z",
-      "lastObservedAt": "2026-12-24T21:19:51Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -5468,7 +5675,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-10-31T02:08:43Z",
-      "lastObservedAt": "2026-12-24T21:19:51Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -5957,7 +6164,7 @@
       "publishedDate": "2026-10-27",
       "updatedDate": null,
       "firstObservedAt": "2026-10-27T12:55:38Z",
-      "lastObservedAt": "2026-12-24T21:19:51Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -6098,7 +6305,7 @@
       "publishedDate": "2026-10-26",
       "updatedDate": null,
       "firstObservedAt": "2026-10-27T12:55:38Z",
-      "lastObservedAt": "2026-12-24T21:19:51Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -6653,7 +6860,7 @@
       "publishedDate": "2026-10-20",
       "updatedDate": null,
       "firstObservedAt": "2026-10-22T20:11:32Z",
-      "lastObservedAt": "2026-12-24T21:19:51Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -6796,7 +7003,7 @@
       "publishedDate": "2026-10-19",
       "updatedDate": null,
       "firstObservedAt": "2026-10-19T21:07:34Z",
-      "lastObservedAt": "2026-12-24T21:19:51Z",
+      "lastObservedAt": "2026-12-29T00:38:43Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -6850,213 +7057,6 @@
                 "value": "米国では10月27日午前0時1分（太平洋時間）から11月3日午後11時59分まで、新規広告の配信が制限されます。この期間に政治広告を配信するには、期間開始前に審査を通過し、少なくとも1回表示されている必要があります。期間中に変更できるのは入札額、予算、終了予定日、配信の一時停止・再開です。",
                 "inputHash": "0fb998ae157e1737c022275e273cb7ccb1d3a59b1942adcea854a775005c08a0",
                 "generatedAt": "2026-10-22T20:11:32Z",
-                "reviewedAt": null
-              }
-            }
-          }
-        }
-      }
-    },
-    {
-      "id": "adsuploader-blog-f02784ae8650dc3ae212",
-      "sourceId": "adsuploader-blog",
-      "title": "Facebook Ads for Gyms: Costs, Offers and the Math That Pays",
-      "url": "https://adsuploader.com/blog/facebook-ads-for-gyms",
-      "publishedDate": "2026-10-19",
-      "updatedDate": null,
-      "firstObservedAt": "2026-10-19T21:07:34Z",
-      "lastObservedAt": "2026-11-10T00:17:31Z",
-      "platformIds": [
-        "meta-ads"
-      ],
-      "matchEvidence": [],
-      "presentation": {
-        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
-        "sourceFingerprint": "f02784ae8650dc3ae2128b4477194a50e8fb7e3bd2e65807db6f68738b06c9ee",
-        "generatorRevision": "bilingual-v1",
-        "locales": {
-          "en": {
-            "status": "machine",
-            "shortHeadline": "Facebook Ads for Gyms: Costs, Offers, and Meta Health Rules",
-            "summary": "This feed explains the actual costs of Facebook advertising for gyms, identifies which promotional offers are most effective at converting viewers into members, and outlines the Meta health policies that can cause fitness ads to be rejected.",
-            "inputHash": "42f167b63fb83e0330396b16f27a1fb7d2647d0135da415e63f898bd238b6f99",
-            "generatedAt": "2026-10-19T21:07:34Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Facebook Ads for Gyms: Costs, Offers, and Meta Health Rules",
-                "inputHash": "42f167b63fb83e0330396b16f27a1fb7d2647d0135da415e63f898bd238b6f99",
-                "generatedAt": "2026-10-19T21:07:34Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "This feed explains the actual costs of Facebook advertising for gyms, identifies which promotional offers are most effective at converting viewers into members, and outlines the Meta health policies that can cause fitness ads to be rejected.",
-                "inputHash": "42f167b63fb83e0330396b16f27a1fb7d2647d0135da415e63f898bd238b6f99",
-                "generatedAt": "2026-10-19T21:07:34Z",
-                "reviewedAt": null
-              }
-            }
-          },
-          "ja": {
-            "status": "machine",
-            "shortHeadline": "ジム向けFacebook広告の費用と効果的なオファー",
-            "summary": "ジム向けのFacebook広告が実際にかかる費用や、どのオファーが会員獲得に結びつくか、さらにMetaのヘルス関連ポリシーによりフィットネス広告が却下される基準について解説しています。",
-            "inputHash": "f921a1879731e94c4590987cd04bddc481599bd80458d5278dc5cbf0e111f171",
-            "generatedAt": "2026-10-19T21:07:34Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "ジム向けFacebook広告の費用と効果的なオファー",
-                "inputHash": "f921a1879731e94c4590987cd04bddc481599bd80458d5278dc5cbf0e111f171",
-                "generatedAt": "2026-10-19T21:07:34Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "ジム向けのFacebook広告が実際にかかる費用や、どのオファーが会員獲得に結びつくか、さらにMetaのヘルス関連ポリシーによりフィットネス広告が却下される基準について解説しています。",
-                "inputHash": "f921a1879731e94c4590987cd04bddc481599bd80458d5278dc5cbf0e111f171",
-                "generatedAt": "2026-10-19T21:07:34Z",
-                "reviewedAt": null
-              }
-            }
-          }
-        }
-      }
-    },
-    {
-      "id": "social-media-today-meta-ads-e6b833e73fe70dcdbed5",
-      "sourceId": "social-media-today-meta-ads",
-      "title": "Meta updates terms of service amid concerns around data scraping",
-      "url": "https://www.socialmediatoday.com/news/meta-updates-terms-of-service-amid-concerns-around-data-scraping/833305/",
-      "publishedDate": "2026-10-18",
-      "updatedDate": null,
-      "firstObservedAt": "2026-10-19T21:07:34Z",
-      "lastObservedAt": "2026-11-05T22:04:36Z",
-      "platformIds": [
-        "meta-ads"
-      ],
-      "matchEvidence": [],
-      "presentation": {
-        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
-        "sourceFingerprint": "e6b833e73fe70dcdbed5496b35fdfa2250196cc55c274d84ef510f14bd50ac84",
-        "generatorRevision": "bilingual-v1",
-        "locales": {
-          "en": {
-            "status": "machine",
-            "shortHeadline": "Meta clarifies terms on web crawling",
-            "summary": "After concerns about data scraping, Meta revised its terms to clarify that crawler provisions apply to its ads and business products. The company says the update does not change how it uses web crawlers, and content owners can signal preferences through robots.txt. The terms still allow data gathering from business websites for ad targeting.",
-            "inputHash": "a1d6f5f0831a25141c612423e3784ae0f6aa759f07950f5e348cbfac147472a9",
-            "generatedAt": "2026-10-22T20:11:32Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Meta clarifies terms on web crawling",
-                "inputHash": "a1d6f5f0831a25141c612423e3784ae0f6aa759f07950f5e348cbfac147472a9",
-                "generatedAt": "2026-10-22T20:11:32Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "After concerns about data scraping, Meta revised its terms to clarify that crawler provisions apply to its ads and business products. The company says the update does not change how it uses web crawlers, and content owners can signal preferences through robots.txt. The terms still allow data gathering from business websites for ad targeting.",
-                "inputHash": "a1d6f5f0831a25141c612423e3784ae0f6aa759f07950f5e348cbfac147472a9",
-                "generatedAt": "2026-10-22T20:11:32Z",
-                "reviewedAt": null
-              }
-            }
-          },
-          "ja": {
-            "status": "machine",
-            "shortHeadline": "Meta、利用規約のクローリング条項を明確化",
-            "summary": "データ収集への懸念を受け、Metaは今後の利用規約の文言を変更しました。Metaの広報担当者によると、クローリングに関する条項は広告・ビジネス製品にのみ適用され、ウェブクローラーの利用方法は変わらず、robots.txtによるサイト運営者の意向を上回る新たな権利を与えるものではないとしています。規約では、10月30日以降もMetaのサービスを利用する事業者に関連するウェブサイトなどから、広告ターゲティングに使うデータを収集できるとされています。",
-            "inputHash": "9295b9540c6af101e66fc3b51f6ac3f994c1176cf4e6cc9d33df4736a6d9f803",
-            "generatedAt": "2026-10-22T20:11:32Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Meta、利用規約のクローリング条項を明確化",
-                "inputHash": "9295b9540c6af101e66fc3b51f6ac3f994c1176cf4e6cc9d33df4736a6d9f803",
-                "generatedAt": "2026-10-22T20:11:32Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "データ収集への懸念を受け、Metaは今後の利用規約の文言を変更しました。Metaの広報担当者によると、クローリングに関する条項は広告・ビジネス製品にのみ適用され、ウェブクローラーの利用方法は変わらず、robots.txtによるサイト運営者の意向を上回る新たな権利を与えるものではないとしています。規約では、10月30日以降もMetaのサービスを利用する事業者に関連するウェブサイトなどから、広告ターゲティングに使うデータを収集できるとされています。",
-                "inputHash": "9295b9540c6af101e66fc3b51f6ac3f994c1176cf4e6cc9d33df4736a6d9f803",
-                "generatedAt": "2026-10-22T20:11:32Z",
-                "reviewedAt": null
-              }
-            }
-          }
-        }
-      }
-    },
-    {
-      "id": "social-media-today-meta-ads-14ee9261deab99beaad0",
-      "sourceId": "social-media-today-meta-ads",
-      "title": "Meta outlines Muse AI use cases for businesses",
-      "url": "https://www.socialmediatoday.com/news/meta-outlines-muse-ai-use-cases-for-businesses/833308/",
-      "publishedDate": "2026-10-18",
-      "updatedDate": null,
-      "firstObservedAt": "2026-10-19T21:07:34Z",
-      "lastObservedAt": "2026-11-05T22:04:36Z",
-      "platformIds": [
-        "meta-ads"
-      ],
-      "matchEvidence": [],
-      "presentation": {
-        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
-        "sourceFingerprint": "14ee9261deab99beaad0c598d2109814071f450349efc89a04efba2b110d64a6",
-        "generatorRevision": "bilingual-v1",
-        "locales": {
-          "en": {
-            "status": "machine",
-            "shortHeadline": "Meta shares Muse AI use cases for SMBs",
-            "summary": "Meta launched its Muse for SMBs package with third‑party connectors and analysis tools, outlining use cases that include assessing ad performance, conversationally building ad campaigns, creating automation flows with apps such as Shopify, Canva and HighLevel, and setting up product catalogs and pixel tracking.",
-            "inputHash": "77909ba9a400c12e22d98498c01b761143cea1ccfa7971a97a17a9f71b704185",
-            "generatedAt": "2026-10-19T21:07:34Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Meta shares Muse AI use cases for SMBs",
-                "inputHash": "77909ba9a400c12e22d98498c01b761143cea1ccfa7971a97a17a9f71b704185",
-                "generatedAt": "2026-10-19T21:07:34Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "Meta launched its Muse for SMBs package with third‑party connectors and analysis tools, outlining use cases that include assessing ad performance, conversationally building ad campaigns, creating automation flows with apps such as Shopify, Canva and HighLevel, and setting up product catalogs and pixel tracking.",
-                "inputHash": "77909ba9a400c12e22d98498c01b761143cea1ccfa7971a97a17a9f71b704185",
-                "generatedAt": "2026-10-19T21:07:34Z",
-                "reviewedAt": null
-              }
-            }
-          },
-          "ja": {
-            "status": "machine",
-            "shortHeadline": "Meta、SMB向けMuse AIの活用事例を提示",
-            "summary": "MetaはMuse AIエージェントの利用例を示し、SMB向けパッケージを提供した。事例はコンテンツ改善、キャッシュフロー管理、顧客コミュニケーション、マーケティング計画、広告パフォーマンス評価、会話型広告作成支援、Shopify・Canva・HighLevelなどのサードパーティ連携による自動化フロー構築、商品カタログ設定、ピクセルトラッキング導入などである。Museは分析とプロセス自動化で業務効率化を支援する。",
-            "inputHash": "c79786cd0b11ef8fa1115e54104701b77b37203674472aaf0195668f09c7818f",
-            "generatedAt": "2026-10-19T21:07:34Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Meta、SMB向けMuse AIの活用事例を提示",
-                "inputHash": "c79786cd0b11ef8fa1115e54104701b77b37203674472aaf0195668f09c7818f",
-                "generatedAt": "2026-10-19T21:07:34Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "MetaはMuse AIエージェントの利用例を示し、SMB向けパッケージを提供した。事例はコンテンツ改善、キャッシュフロー管理、顧客コミュニケーション、マーケティング計画、広告パフォーマンス評価、会話型広告作成支援、Shopify・Canva・HighLevelなどのサードパーティ連携による自動化フロー構築、商品カタログ設定、ピクセルトラッキング導入などである。Museは分析とプロセス自動化で業務効率化を支援する。",
-                "inputHash": "c79786cd0b11ef8fa1115e54104701b77b37203674472aaf0195668f09c7818f",
-                "generatedAt": "2026-10-19T21:07:34Z",
                 "reviewedAt": null
               }
             }
