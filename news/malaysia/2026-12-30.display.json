@@ -1,0 +1,355 @@
+{
+  "schema_version": 1,
+  "status": "applied",
+  "markdown_sha256": "5b5487918508a03c19b1d9905050810db2f149c84fc7185fe806bef4843ced48",
+  "labels": {
+    "ff1fe3323400fff1a0d4e0e6d7089131715bc90470517c0b44465350bf61add0": {
+      "id": 1,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "8cc2b97eb90990fd1fe4969925698d8fe62d8a3e770a7dba456f526eb4a2e932": {
+      "id": 2,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "f21d5bb529c6150f633cfdb3ee7e2dc4b4deb01134a037bca0766a7e91212b59": {
+      "id": 3,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "8176ec66d2ab50c077bfd0237e7383a6464f6a2a9e3e3cb57ca1ad2a4e76df75": {
+      "id": 4,
+      "kind": "disruption",
+      "area": "other",
+      "area_evidence": "カシミールで大雪により移動に支障"
+    },
+    "41c623a65d5c78cea2a8b816749e95d82750f403c876e9d8a4f88f722f87ebea": {
+      "id": 5,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "ecae8f3b8df72ed6cb68a2663e38d30f571a17c1592bc452b4ad49e0f67e475b": {
+      "id": 6,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "1c9c752b221579bbc6c8af7c95dea1ffcc09f7e88751dbbddb38d4333749d192": {
+      "id": 7,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "dcca229a063ff5111bb1c9867969df0b369917f7ad409e4261f857c6d8982d9a": {
+      "id": 8,
+      "kind": "disruption",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "8cfc7fabd1afac9cbbc0446c85ed9a33b46a820a4e724e62f7081b956d69962b": {
+      "id": 9,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "8d6763b3cf6c05adc7434c3c56338cc2cd7b9c9cbccbe4aded3e58f0394877d6": {
+      "id": 10,
+      "kind": "warning",
+      "area": "other",
+      "area_evidence": "ペナン島のエア・イタム貯水池とテロック・バハン貯水池"
+    },
+    "a83844873d347a8282fad4ab2aa80b9d107bf33b0d565258c27380c7d0985d1f": {
+      "id": 11,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "b2a26770ab3d303b27153605af46f8f7bfe20cf586fb9fd244faabf1a150c882": {
+      "id": 12,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "186cd6d38d89b8fd1da0fdbe07254d31f1ee18ad26cba3b0f3a1c56a2d31808c": {
+      "id": 13,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "d4f9e7bacae2f90a92be53a6c3bbeba7b2ec53251105a676e85aabf3d04cb8a8": {
+      "id": 14,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "5d0bba1df8db286d4edf87c994cdf5941aa336c95097388abf5eca33ab564b3a": {
+      "id": 15,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "a75de29bb36433d59cca5f382e67ed18ca917e5c0e295a84cce2c2f7dfee2864": {
+      "id": 16,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "b3b8af62652db6f9c0ce20cdeef58f66e346d1e7bc6a18df0a094cd6065f149b": {
+      "id": 17,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "bba9fddff61f6ad1d34eb67a393ac04ff3c7eaea559916fb201f65c1cef226da": {
+      "id": 18,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "a3eda0051ec779a0b418d57bb45e3ff7823b1a6784552940bb18f59a36263986": {
+      "id": 19,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "cb4ce6ff2509cdcc09146e0c4a9684b51b5fd77d2aa5a7c871f88d6a40307091": {
+      "id": 20,
+      "kind": "disruption",
+      "area": "other",
+      "area_evidence": "カシミール地方の冬季の大雪で航空便や道路の移動に影響"
+    },
+    "bbeff2bc0f39d348e8858330fe4d5ca67c42d57966be5284e0a9788813b28b3f": {
+      "id": 21,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "219239c62ff2ef86a0618470e2a1088be5a185d24e6ba1c17ae1b2a4e0242c5c": {
+      "id": 22,
+      "kind": "political_statement",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "d6786eb0ca2a68d31f98442f240e529d33f21dee8144f469cc14d0fc7fcc7c49": {
+      "id": 23,
+      "kind": "political_statement",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "12f6fb22a6fecf1da45153ed382a846d56d35cad0a41386fb840c532a1a3c5d9": {
+      "id": 24,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "735216a9f4ae39fbf1882eb8f8e5969569757bb0a5e224202ea9790baeea5a2b": {
+      "id": 25,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "89045582a63291e4cafb54a3f3a3485e050c5da9a0771dbd3eb73e74a0351ecd": {
+      "id": 26,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "c9215e8128c8d0861f2e1eebd98fc262353b38cb4f46eebe56d1c93a8ffd0d4c": {
+      "id": 27,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "49dfbd2ed1d5ebf6f8b4ca4f150724f35250af160a8dbeb18c095e339da0cc19": {
+      "id": 28,
+      "kind": "political_statement",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "d6351d6036fd7e0ecd202ad28812e440e82a7b25cb450f62e5b49c5f378a4c7d": {
+      "id": 29,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "4fcb41b9a45304e84ee20fd4b2574016073e72ae130fdf7c9c90838fdc150beb": {
+      "id": 30,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "6318b6451da529e930e79a13635f86ad3252ce1374efdd643afc50b9fabbae8b": {
+      "id": 31,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "8253bb1547121b805f9067613378985749d054457543412deb044ded1d945fb8": {
+      "id": 32,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "5a7ee1440356ac30f7940969c6f460a14fb0c25dfa594c5ee09a1bd67a16b1f9": {
+      "id": 33,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "7550603602d72bcb780d8311b4d20b0f1dae2144de7d19f4c060b73a0e995edf": {
+      "id": 34,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "d0eb6f669c689dd8e90fe569e5b56b119aad4616378e63ab6b77c4f78eff9f19": {
+      "id": 35,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "da2fd7172b2b8de62886164cd415f6b147a2cc199211750ff297db74bd765136": {
+      "id": 36,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "4ec00ca79b604ad5e57ff57a4aef6d276843fb07c162b53c718fda4a967de9e5": {
+      "id": 37,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "e415de6f8e51a18fc81da2162dd520853e0b9a57a4b521ee16dcb1818885e1ef": {
+      "id": 38,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "842998a1893396286586980f86ec5f84e4bb76105efb5fa1a36f56b0c8ff87a5": {
+      "id": 39,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "146077b604b49e59e4c881ac4b581aab1b5682b5cb8a66cb06c9856f5b79bab4": {
+      "id": 40,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "806a539ff2fe2e13c89387bfe8aebbe055be3394dccb04f7a9c5487149ba7c18": {
+      "id": 41,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "86ed4232ca21656d55b3a1d38d7bb5e8e32d2558e27dcf206daacfb713bd3423": {
+      "id": 42,
+      "kind": "political_statement",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "967bad9791549c6ca8e80a9938756c98659830f302f953f1246f4220eef84f4a": {
+      "id": 43,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "bc2d74029fa0f56aad12eef91c192fdc33fbe59b8fb1742d67fc18a3d4cc3277": {
+      "id": 44,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "13bc86d02899141a99ca1898f53463d1861b9efeff54ebe7898486d31e13fce7": {
+      "id": 45,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "d846e8835a4f1ad0febc4d1f780ea634661391b6ba812882b9b0f226918ebbb7": {
+      "id": 46,
+      "kind": "none",
+      "area": "unclear",
+      "area_evidence": ""
+    },
+    "f18ed14c8e966511cbf4a3d98b133e879468121b6fbc44126435fe176a704ae4": {
+      "id": 47,
+      "kind": "political_statement",
+      "area": "unclear",
+      "area_evidence": ""
+    }
+  },
+  "failure_class": "",
+  "validation_reason": "",
+  "warnings": [
+    {
+      "id": 8,
+      "reason": "display_ungrounded_area"
+    }
+  ],
+  "diagnostic": {
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "reasoning_effort": "medium",
+    "elapsed_ms": 14276,
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 11756,
+      "completion_tokens": 2198,
+      "total_tokens": 13954
+    },
+    "transport_status": "success",
+    "failure_class": "none",
+    "json_contract_reason": ""
+  },
+  "classification_source": "model",
+  "policy_version": 3,
+  "related": {
+    "status": "applied",
+    "groups": [
+      [
+        "ff1fe3323400fff1a0d4e0e6d7089131715bc90470517c0b44465350bf61add0",
+        "f21d5bb529c6150f633cfdb3ee7e2dc4b4deb01134a037bca0766a7e91212b59"
+      ],
+      [
+        "8176ec66d2ab50c077bfd0237e7383a6464f6a2a9e3e3cb57ca1ad2a4e76df75",
+        "cb4ce6ff2509cdcc09146e0c4a9684b51b5fd77d2aa5a7c871f88d6a40307091"
+      ],
+      [
+        "b2a26770ab3d303b27153605af46f8f7bfe20cf586fb9fd244faabf1a150c882",
+        "a75de29bb36433d59cca5f382e67ed18ca917e5c0e295a84cce2c2f7dfee2864"
+      ],
+      [
+        "186cd6d38d89b8fd1da0fdbe07254d31f1ee18ad26cba3b0f3a1c56a2d31808c",
+        "5d0bba1df8db286d4edf87c994cdf5941aa336c95097388abf5eca33ab564b3a"
+      ],
+      [
+        "bbeff2bc0f39d348e8858330fe4d5ca67c42d57966be5284e0a9788813b28b3f",
+        "d846e8835a4f1ad0febc4d1f780ea634661391b6ba812882b9b0f226918ebbb7"
+      ],
+      [
+        "219239c62ff2ef86a0618470e2a1088be5a185d24e6ba1c17ae1b2a4e0242c5c",
+        "49dfbd2ed1d5ebf6f8b4ca4f150724f35250af160a8dbeb18c095e339da0cc19"
+      ],
+      [
+        "d6786eb0ca2a68d31f98442f240e529d33f21dee8144f469cc14d0fc7fcc7c49",
+        "146077b604b49e59e4c881ac4b581aab1b5682b5cb8a66cb06c9856f5b79bab4"
+      ],
+      [
+        "4fcb41b9a45304e84ee20fd4b2574016073e72ae130fdf7c9c90838fdc150beb",
+        "bc2d74029fa0f56aad12eef91c192fdc33fbe59b8fb1742d67fc18a3d4cc3277"
+      ],
+      [
+        "6318b6451da529e930e79a13635f86ad3252ce1374efdd643afc50b9fabbae8b",
+        "d0eb6f669c689dd8e90fe569e5b56b119aad4616378e63ab6b77c4f78eff9f19"
+      ]
+    ]
+  }
+}
