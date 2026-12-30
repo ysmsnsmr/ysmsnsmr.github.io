@@ -242,6 +242,32 @@ button:hover {
   gap: var(--tracker-space-2);
 }
 
+.masthead-actions.feedback-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.feedback-board {
+  width: min(34rem, 92vw);
+  padding: 1.25rem;
+  border: 1px solid var(--tracker-line);
+  border-radius: 12px;
+  color: var(--tracker-ink);
+  background: var(--tracker-surface);
+  overflow-wrap: anywhere;
+}
+
+.feedback-board::backdrop { background: rgb(21 34 56 / 38%); }
+.feedback-board header { display: flex; align-items: center; justify-content: space-between; }
+.feedback-board h2 { margin: 0; font-size: 1.25rem; letter-spacing: 0; }
+.feedback-board h3 { border-top: 1px solid var(--tracker-line); padding-top: 1rem; font-size: 1rem; letter-spacing: 0; }
+.feedback-board p { color: var(--tracker-muted); }
+.feedback-board strong { color: var(--tracker-navy); }
+@media (max-width: 960px) {
+  .masthead-actions.feedback-actions { flex-direction: column; align-items: flex-end; gap: 8px; }
+}
+
 .locale-switch {
   display: inline-flex;
   overflow: hidden;
