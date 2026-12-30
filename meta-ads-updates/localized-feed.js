@@ -339,7 +339,9 @@
     // Only a public Tally form ID, never a URL or parameters from the page.
     const formId = "RWRZzK";
     // Manually reviewed summaries only: { status: "review" | "planned" | "done", en, ja }.
-    const entries = [];
+    const entries = [
+      { status: "review", en: "I’d like to save my frequently used tags.", ja: "よく使うタグを保存したい" }
+    ];
     const language = headingLocale || locale;
     const [title, send, pending, heading, empty, close, statuses, notice] = {
       ja: ["改善掲示板", "要望を送る", "受付準備中", "対応状況", "公開中の要望はまだありません。", "閉じる", ["検討中", "対応予定", "対応済み"], "個人情報や顧客情報は書かないでください。投稿は自動公開されません。"],
