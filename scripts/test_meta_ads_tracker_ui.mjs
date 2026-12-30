@@ -181,7 +181,7 @@ async function startServer() {
       if (!isInside(repositoryRoot, filePath)) return response.writeHead(403).end("Forbidden");
       const stat = await fs.stat(filePath).catch(() => null);
       if (stat?.isDirectory()) filePath = path.join(filePath, "index.html");
-      const mime = { ".html": "text/html", ".css": "text/css", ".js": "text/javascript", ".json": "application/json" }[path.extname(filePath)] || "application/octet-stream";
+      const mime = { ".html": "text/html", ".css": "text/css", ".js": "text/javascript", ".json": "application/json", ".svg": "image/svg+xml" }[path.extname(filePath)] || "application/octet-stream";
       response.writeHead(200, { "content-type": `${mime}; charset=utf-8` });
       response.end(await fs.readFile(filePath));
     } catch {
@@ -279,6 +279,41 @@ const server = await startServer();
 const browser = await chromium.launch({ headless: true });
 let caseCount = 0;
 try {
+  for (const width of [375, 1360]) {
+    const page = await browser.newPage({ viewport: { width, height: 800 }, hasTouch: width === 375 });
+    const tallyRequests = [];
+    await page.context().route("**/*", route => {
+      const url = new URL(route.request().url());
+      if (url.hostname === "tally.so") tallyRequests.push({ url: url.href, referer: route.request().headers().referer });
+      return url.origin === server.origin ? route.continue() : route.abort();
+    });
+    await page.goto(server.origin + "/meta-ads-updates/ja/?q=Meta", { waitUntil: "networkidle" });
+    const trigger = page.locator('a[href="#feedback"]');
+    if (width === 375) await trigger.tap();
+    else await trigger.press("Enter");
+    await page.locator("#feedback[open]").waitFor({ timeout: 3000 });
+    const intake = page.locator("#feedback a");
+    assert(await intake.getAttribute("href") === "https://tally.so/r/RWRZzK", "use the published respondent URL without parameters");
+    assert(await intake.getAttribute("referrerpolicy") === "no-referrer", "do not send the feed URL");
+    assert(await intake.getAttribute("rel") === "noopener noreferrer", "isolate the external tab");
+    assert(!await page.locator("#feedback form, #feedback iframe").count(), "intake must stay external");
+    assert(tallyRequests.length === 0, "opening the board must not contact Tally");
+    assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), "feedback overflow");
+    if (artifactDirectory) await page.screenshot({ path: path.join(artifactDirectory, "board-" + width + ".png") });
+    if (width === 375) await page.locator("#feedback button").tap();
+    else await page.keyboard.press("Escape");
+    await page.waitForFunction(() => !location.hash && document.activeElement.matches('a[href="#feedback"]'));
+    assert(page.url().endsWith("?q=Meta"), "feedback preserves search");
+    await page.goto(server.origin + "/meta-ads-updates/#feedback");
+    assert(await page.getByRole("dialog", { name: "Feedback" }).isVisible(), "direct English feedback link");
+    await page.goto(server.origin + "/meta-ads-updates/ja/?q=Meta#feedback");
+    const [request] = await Promise.all([
+      page.context().waitForEvent("request", { predicate: candidate => new URL(candidate.url()).hostname === "tally.so", timeout: 5000 }),
+      intake.click(),
+    ]);
+    assert(request.url() === "https://tally.so/r/RWRZzK" && !(await request.headerValue("referer")), "outgoing link must not pass search or referrer");
+    await page.close();
+  }
   for (const fixtureName of fixtureNames) {
     const fixture = fixtures.get(fixtureName);
     for (const viewport of viewports) {

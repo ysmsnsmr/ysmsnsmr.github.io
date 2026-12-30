@@ -333,6 +333,71 @@
   }
 
   setupLocaleLinks();
+  if (!demoMode && !fixtureMode && !params.has("personal-fixture")) setupFeedback();
+
+  function setupFeedback() {
+    // Only a public Tally form ID, never a URL or parameters from the page.
+    const formId = "RWRZzK";
+    // Manually reviewed summaries only: { status: "review" | "planned" | "done", en, ja }.
+    const entries = [];
+    const language = headingLocale || locale;
+    const [title, send, pending, heading, empty, close, statuses, notice] = {
+      ja: ["改善掲示板", "要望を送る", "受付準備中", "対応状況", "公開中の要望はまだありません。", "閉じる", ["検討中", "対応予定", "対応済み"], "個人情報や顧客情報は書かないでください。投稿は自動公開されません。"],
+      en: ["Feedback", "Send feedback", "Submissions are not open yet.", "Request status", "No requests published yet.", "Close", ["Under review", "Planned", "Done"], "Do not include personal or client information. Posts are not published automatically."],
+      "zh-Hans": ["反馈板", "提交建议", "暂未开放提交", "处理进度", "暂无公开建议。", "关闭", ["审核中", "已计划", "已完成"], "请勿填写个人或客户信息。建议不会自动公开。"],
+      es: ["Sugerencias", "Enviar sugerencia", "Aún no se aceptan sugerencias.", "Estado", "Aún no hay sugerencias publicadas.", "Cerrar", ["En revisión", "Prevista", "Resuelta"], "No incluyas datos personales ni de clientes. Las sugerencias no se publican automáticamente."],
+      ko: ["개선 게시판", "의견 보내기", "접수 준비 중", "진행 상황", "아직 공개된 요청이 없습니다.", "닫기", ["검토 중", "예정", "완료"], "개인 정보나 고객 정보를 입력하지 마세요. 의견은 자동으로 공개되지 않습니다."]
+    }[language];
+    const open = make("a", "tag-back", title);
+    open.href = "#feedback";
+    open.setAttribute("aria-haspopup", "dialog");
+    const nav = el.en.parentElement;
+    nav.parentElement.classList.add("feedback-actions");
+    nav.before(open);
+    const board = make("dialog", "feedback-board");
+    board.id = "feedback";
+    board.setAttribute("aria-labelledby", "feedback-title");
+    const label = make("h2", "", title);
+    label.id = "feedback-title";
+    const dismiss = make("button", "", close);
+    dismiss.type = "button";
+    dismiss.onclick = () => board.close();
+    const header = make("header");
+    header.append(label, dismiss);
+    board.append(header);
+    if (/^[A-Za-z0-9]+$/.test(formId)) {
+      const link = make("a", "tag-back", send + " (Tally) ↗");
+      link.href = "https://tally.so/r/" + formId;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.referrerPolicy = "no-referrer";
+      board.append(make("p", "", notice), link);
+    } else {
+      board.append(make("p", "", pending));
+    }
+    board.append(make("h3", "", heading));
+    if (!entries.length) board.append(make("p", "", empty));
+    for (const entry of entries) {
+      const row = make("p");
+      const status = statuses[["review", "planned", "done"].indexOf(entry.status)];
+      const summary = make("span", "", entry[locale]);
+      summary.lang = locale;
+      row.append(make("strong", "", status), " · ", summary);
+      board.append(row);
+    }
+    document.body.append(board);
+    function syncBoard() {
+      if (location.hash === "#feedback") {
+        if (!board.open) board.showModal();
+      } else if (board.open) board.close();
+    }
+    board.onclose = () => {
+      if (location.hash === "#feedback") history.replaceState(history.state, "", location.pathname + location.search);
+      open.focus({ preventScroll: true });
+    };
+    window.addEventListener("hashchange", syncBoard);
+    syncBoard();
+  }
   if (headingLocale) {
     const notices = {
       "zh-Hans": "仅翻译标题；无译文时显示英文。文章详情为英文。",

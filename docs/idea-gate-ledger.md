@@ -2734,3 +2734,74 @@ must use `supersedes` instead of editing an earlier entry.
 
 - Action: 既存のペインを3言語に有効化し、英語注釈と携帯の復帰を検証する。
 - Revisit when: 一覧への復帰や言語切替に回帰があれば変更を戻す
+
+<!-- idea-gate:20261229t223538-meta-tally -->
+## 静的改善掲示板とTally受付の分離
+
+- Record ID: `20261229t223538-meta-tally`
+- Evaluated: 2026-12-29T22:35:38+00:00
+- Project: Meta Ads Update Feed
+- Rubric: 1.1.0
+- Decision: **BUILD**
+- Score: 78/100
+- Confidence: medium - 表示は試せるが実運用は未検証
+
+### Idea Card
+
+- Purpose: 改善状況を共有
+- First experience: 掲示板を開いて状況を確認
+- Scope and cost: サイト管理者による手動更新、追加費用なし
+- Continuation boundary: 管理負担が大きければ入口を撤去
+
+### Assessment
+
+| Axis | Score |
+|---|---:|
+| `personal_value` | 16/20 |
+| `reason_to_make` | 12/15 |
+| `evidence_and_learning` | 10/15 |
+| `expected_outcome` | 10/15 |
+| `scope_and_fit` | 13/15 |
+| `ownership_and_reversibility` | 17/20 |
+| **Total** | **78/100** |
+
+### Next Step
+
+- Action: 管理者が選んだ要望のみ掲載しURL未設定時は受付停止
+- Revisit when: 本番と実受付は別途承認
+
+<!-- idea-gate:20261230t184600-meta-tally-public -->
+## 改善掲示板の本番公開とTally受付
+
+- Record ID: `20261230t184600-meta-tally-public`
+- Evaluated: 2026-12-30T18:46:00+08:00
+- Project: Meta Ads Update Feed
+- Rubric: 1.1.0
+- Decision: **BUILD**
+- Score: 78/100
+- Confidence: medium - 送受信と導線は確認済み。投稿量と運用負担は未確認。
+
+### Idea Card
+
+- Purpose: 利用者から改善要望を受け、対応状況を知らせる
+- First experience: サイトの改善掲示板からTallyへ送り、運営者が受信する
+- Scope and cost: 追加の有料サービスなし。受付はTally、掲載は運営者が手動で確認した要約のみ
+- Continuation boundary: 負担や迷惑投稿が増えたら受付を停止できる
+
+### Assessment
+
+| Axis | Score |
+|---|---:|
+| `personal_value` | 16/20 |
+| `reason_to_make` | 12/15 |
+| `evidence_and_learning` | 10/15 |
+| `expected_outcome` | 10/15 |
+| `scope_and_fit` | 13/15 |
+| `ownership_and_reversibility` | 17/20 |
+| **Total** | **78/100** |
+
+### Next Step
+
+- Action: 回帰テストとPR CIを確認して掲示板を公開し、公開URLで導線を確認する。
+- Revisit when: 迷惑投稿が増えたらTally受付を停止; 手動確認の負担が増えたら公開項目を絞る
+- Supersedes: `20261229t223538-meta-tally`
