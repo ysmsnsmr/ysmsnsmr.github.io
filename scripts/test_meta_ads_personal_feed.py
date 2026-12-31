@@ -218,7 +218,7 @@ class PersonalFeedTest(unittest.TestCase):
         sources = {source["id"]: source for source in self.config["sources"]}
         discovered = {source["id"]: source for source in self.config["discoveredSources"]}
         self.assertEqual(set(sources), {"meta-product-news-rss", "meta-business-sdk-releases", "social-media-today-meta-ads", "jon-loomer-meta-ads", "adsuploader-blog"})
-        self.assertEqual(set(discovered), {"meta-business-news-discovered", "meta-developer-blog-discovered", "meta-business-help-discovered"})
+        self.assertEqual(set(discovered), {"meta-business-news-discovered", "meta-developer-blog-discovered", "meta-business-help-discovered", "meta-engineering-discovered"})
         self.assertEqual(sources["social-media-today-meta-ads"]["sourceUrl"], "https://www.socialmediatoday.com/topic/facebook/")
         self.assertEqual(sources["social-media-today-meta-ads"]["fetchUrl"], "https://www.socialmediatoday.com/feeds/topic/facebook/")
         self.assertEqual(sources["social-media-today-meta-ads"]["match"]["kind"], "all_groups")
@@ -1518,6 +1518,81 @@ class PersonalFeedTest(unittest.TestCase):
             source_pipeline_stats=excluded_pipeline,
         )
         self.assertEqual(excluded_pipeline["sources"]["meta-developer-blog-discovered"]["attemptedLinks"], 0)
+
+    def test_engineering_collection_separates_news_from_reference_only(self) -> None:
+        from test_meta_ads_engineering_article import HTML, URL
+
+        origin = "https://www.jonloomer.com/meta-ads-manager-rollout/"
+        secondary = "https://www.socialmediatoday.com/news/meta-expands-ads-manager-campaign-controls/123456/"
+        base = "https://engineering.fb.com/"
+        fresh = base + "2025/08/29/ml-applications/fresh/"
+        old = base + "2025/08/28/ml-applications/old/"
+        noise = base + "2025/08/29/ml-applications/codec/"
+        failed = base + "2025/08/29/ml-applications/failed/"
+        rss_only = base + "2025/08/29/ml-applications/rss-only/"
+        nav_only = base + "2025/08/29/ml-applications/navigation/"
+        html_by_url = {
+            url: HTML.replace(URL, url).replace("2026-10-28", date).replace("OCTOBER 28, 2026", label)
+                .replace("Example <em>engineering</em> article", headline)
+            for url, date, label, headline in (
+                (fresh, "2025-08-29", "AUGUST 29, 2025", "Fresh ads ranking"),
+                (old, "2025-08-28", "AUGUST 28, 2025", "Old ads ranking"),
+                (noise, "2025-08-29", "AUGUST 29, 2025", "Audio codec"),
+            )
+        }
+        html_by_url[noise] = html_by_url[noise].replace("Ads retrieval &amp; ranking", "Audio compression for calls")
+        rss = JON.replace("Review the new setting before changing a campaign.", f'<![CDATA[<a href="{rss_only}">RSS only</a>]]>')
+        fallback = self.fetcher(bodies={"jon-loomer-meta-ads": rss})
+        requests, judgments = [], []
+
+        def fetch(source, timeout):
+            url = source["fetchUrl"]
+            if source["parser"] == "article_page_html":
+                if url == origin:
+                    links = "".join(f'<li><a href="{target}">source</a></li>' for target in (fresh, old, noise, failed))
+                    return f'<article><nav><p><a href="{nav_only}">menu</a></p></nav><details class="post-sources"><ul>{links}</ul></details></article>', "text/html"
+                if url == secondary:
+                    return f'<article><p><a href="{fresh}?utm_source=other">cited independently</a></p></article>', "text/html"
+            if source["id"] == "meta-engineering-discovered":
+                self.assertEqual(source["transport"]["maxRedirects"], 0)
+                self.assertLessEqual(timeout, 5)
+                requests.append(url)
+                if url == failed:
+                    raise URLError("not available")
+                return html_by_url[url], "text/html"
+            return fallback(source, timeout)
+
+        def classify(source, raw):
+            if source["id"] == "meta-engineering-discovered":
+                judgments.append(raw["title"])
+            return "included", ["jev:strategic_signal"]
+
+        feed, state = collect(
+            self.config, {"schemaVersion": STATE_SCHEMA_VERSION, "updatedAt": None, "sources": {}},
+            15, NOW, fetch, jev_classifier=classify,
+        )
+        self.assertCountEqual(requests, [fresh, old, noise, failed])
+        self.assertCountEqual(judgments, ["Fresh ads ranking", "Old ads ranking"])
+        public = {item["url"]: item for item in feed["items"]}
+        self.assertEqual(public[origin]["officialReferences"], [fresh, old])
+        self.assertEqual(public[secondary]["officialReferences"], [fresh])
+        self.assertEqual(public[fresh]["sourceId"], "meta-engineering-discovered")
+        self.assertEqual(set(state["sources"]["meta-engineering-discovered"]["items"]), {fresh})
+        self.assertNotIn(old, public)
+        self.assertNotIn(noise, json.dumps(feed))
+
+        for settings in (
+            {"article_page_discovery": False, "jev_classifier": classify},
+            {"jev_classifier": None},
+            {"jev_classifier": classify, "manual_exclusions": frozenset({origin, secondary})},
+        ):
+            requests.clear()
+            result, _ = collect(
+                self.config, {"schemaVersion": STATE_SCHEMA_VERSION, "updatedAt": None, "sources": {}},
+                15, NOW, fetch, **settings,
+            )
+            self.assertEqual(requests, [])
+            self.assertNotIn("engineering.fb.com", json.dumps(result))
 
     def test_official_discovery_runs_even_when_parent_relevance_is_excluded(self) -> None:
         social_without_ads_term = """<rss><channel>

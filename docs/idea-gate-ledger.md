@@ -2805,3 +2805,38 @@ must use `supersedes` instead of editing an earlier entry.
 - Action: 回帰テストとPR CIを確認して掲示板を公開し、公開URLで導線を確認する。
 - Revisit when: 迷惑投稿が増えたらTally受付を停止; 手動確認の負担が増えたら公開項目を絞る
 - Supersedes: `20261229t223538-meta-tally`
+
+<!-- idea-gate:20270101t072754-engineering-production -->
+## 既存定期収集へのEngineering at Meta取り込み
+
+- Record ID: `20270101t072754-engineering-production`
+- Evaluated: 2027-01-01T07:27:54+08:00
+- Project: Meta Ads Update Feed
+- Rubric: 1.1.0
+- Decision: **BUILD**
+- Score: 82/100
+- Confidence: medium - 隔離収集と実Jev4件を確認済みだがサイトごとに本文取得可否が異なる
+
+### Idea Card
+
+- Purpose: 広告関連の公式技術資料を引用元とともに見られるようにする
+- First experience: 定期実行が引用された個別記事だけを検証し、新着記事と参考資料を区別する
+- Scope and cost: 既存の収集・Jevを再利用、1回最大5記事。運用責任者はサイト管理者
+- Continuation boundary: CI、公開反映まで。取得失敗や誤判定が続く場合は設定やPRを見直す
+
+### Assessment
+
+| Axis | Score |
+|---|---:|
+| `personal_value` | 17/20 |
+| `reason_to_make` | 12/15 |
+| `evidence_and_learning` | 10/15 |
+| `expected_outcome` | 10/15 |
+| `scope_and_fit` | 15/15 |
+| `ownership_and_reversibility` | 18/20 |
+| **Total** | **82/100** |
+
+### Next Step
+
+- Action: PRとCIで収集・表示の回帰を確認し、マージ後に配信を確認
+- Revisit when: 上限超過や本文取得失敗が続く; 既知のコーパス外で誤判定が見つかる

@@ -20,6 +20,17 @@
 
   function make(tag, className, text) { const node = document.createElement(tag); if (className) node.className = className; if (text !== undefined) node.textContent = text; return node; }
   function safeHttps(value) { try { const url = new URL(value); return url.protocol === "https:" ? url.href : null; } catch { return null; } }
+  const engineeringReferencePattern = /^https:\/\/engineering\.fb\.com\/(20\d{2})\/(\d{2})\/(\d{2})\/[a-z0-9-]+\/([a-z0-9-]+)\/$/;
+  function engineeringReferenceLabel(value) {
+    if (typeof value !== "string") return null;
+    const match = engineeringReferencePattern.exec(value);
+    if (!match || match[0] !== value) return null;
+    const [, year, month, day, slug] = match;
+    const stamp = `${year}-${month}-${day}`;
+    const date = new Date(`${stamp}T00:00:00Z`);
+    if (!Number.isFinite(date.getTime()) || date.toISOString().slice(0, 10) !== stamp) return null;
+    return `Engineering at Meta — ${slug.replace(/-/g, " ")} (${stamp})`;
+  }
   function safeOfficialReference(value) {
     try {
       const url = new URL(value);
@@ -140,16 +151,27 @@
     el.sourceLink.href = sourceUrl;
     el.sourceLink.textContent = official ? words.sourceOfficial : words.sourceUnofficial;
     if (!official && Array.isArray(item.officialReferences)) {
+      const seen = new Set();
+      let hasEngineering = false;
       for (const value of item.officialReferences.slice(0, 10)) {
-        const url = safeOfficialReference(value);
-        if (!url) continue;
-        const link = make("a", "official-reference-link", url);
+        const label = engineeringReferenceLabel(value);
+        const url = label ? value : safeOfficialReference(value);
+        if (!url || seen.has(url)) continue;
+        seen.add(url);
+        if (label) hasEngineering = true;
+        const link = make("a", "official-reference-link", label || url);
+        if (label) link.lang = "en";
         link.href = url;
         link.target = "_blank";
         link.rel = "noopener noreferrer";
         const row = make("li");
         row.append(link);
         el.referencesList.append(row);
+      }
+      if (hasEngineering) {
+        el.references.querySelector(".reference-note").textContent = locale === "ja"
+          ? "非公式記事で引用された資料です。過去の公式資料も、ニュース一覧とは別に参考リンクとして表示します。"
+          : "Resources cited by this unofficial article. Older official resources are shown here separately from the news feed.";
       }
     }
     el.references.hidden = official || !el.referencesList.children.length;
