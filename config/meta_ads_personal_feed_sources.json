@@ -212,6 +212,30 @@
       }
     },
     {
+      "id": "meta-engineering-discovered",
+      "name": "Engineering at Meta",
+      "classification": "official",
+      "sourceUrl": "https://engineering.fb.com/",
+      "parser": "meta_engineering_html",
+      "expectedContentTypes": ["text/html"],
+      "contentLanguage": "en",
+      "platforms": ["Meta Ads"],
+      "platformIds": ["meta-ads"],
+      "relevanceRevision": "meta-engineering-discovered-v1",
+      "transport": {
+        "allowedFetchHosts": ["engineering.fb.com"],
+        "allowedContentHosts": ["engineering.fb.com"],
+        "maxResponseBytes": 1048576,
+        "maxRedirects": 0,
+        "maxItems": 5
+      },
+      "discovery": {
+        "fromSourceIds": ["jon-loomer-meta-ads", "social-media-today-meta-ads"],
+        "allowedPathPrefix": "/",
+        "maxLinksPerSourceItem": 5
+      }
+    },
+    {
       "id": "meta-business-help-discovered",
       "name": "Meta Business Help Center",
       "classification": "official",

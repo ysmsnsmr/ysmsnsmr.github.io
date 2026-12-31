@@ -32,6 +32,7 @@ const demoReport = JSON.parse(await fs.readFile(path.join(repositoryRoot, "meta-
 const personalFeedReport = JSON.parse(await fs.readFile(path.join(repositoryRoot, "meta-ads-updates/personal-feed.json"), "utf8"));
 const personalFeedV3Report = JSON.parse(await fs.readFile(path.join(repositoryRoot, "scripts/fixtures/meta_ads_personal_feed_v3.json"), "utf8"));
 const personalFeedV4Report = JSON.parse(await fs.readFile(path.join(repositoryRoot, "scripts/fixtures/meta_ads_personal_feed_v4.json"), "utf8"));
+const engineeringReference = "https://engineering.fb.com/2024/12/02/production-engineering/meta-andromeda-advantage-automation-next-gen-personalized-ads-retrieval-engine/";
 const personalFeedV5Report = {
   ...personalFeedV4Report,
   schemaVersion: "meta-ads-personal-feed/v5",
@@ -52,7 +53,16 @@ const personalFeedV5Report = {
       laneEvidence: undefined
     }
   ].map(({ lane, laneEvidence, ...item }) => item.sourceId === "social-media-today-meta-ads"
-    ? { ...item, officialReferences: ["https://www.facebook.com/business/help/1546753450586085/"] }
+    ? { ...item, officialReferences: [
+        "https://www.facebook.com/business/help/1546753450586085/",
+        engineeringReference,
+        engineeringReference,
+        engineeringReference.replace("fb.com/", "fb.com.example/"),
+        engineeringReference.replace("/12/02/", "/02/30/"),
+        engineeringReference + "?next=elsewhere",
+        engineeringReference.replace("https:", "http:"),
+        engineeringReference.replace("fb.com/", "fb.com:443/"),
+      ] }
     : item)
 };
 function presentationV3WithMissingJapaneseSummary(presentation) {
@@ -633,6 +643,8 @@ try {
   const v5List = await browser.newPage({ viewport: { width: 1440, height: 900 } });
   await v5List.goto(`${server.origin}/meta-ads-updates/ja/?personal-fixture=v5`, { waitUntil: "networkidle" });
   assert(await v5List.locator(".update-card").count() === personalFeedV5Report.items.length - 1, "v5 regular Personal Feed cards did not render");
+  assert(new Date(personalFeedV5Report.generatedAt) - new Date("2024-12-02") > 365 * 86400000, "the Engineering reference fixture must be over 365 days old");
+  assert(await v5List.locator('a[href*="engineering.fb.com"]').count() === 0, "an old Engineering reference must not appear in the list");
   assert(await v5List.locator("#sdk-group").isVisible(), "v5 SDK releases must be an independent group");
   assert((await v5List.locator("#sdk-group").textContent()).includes("SDK更新ログ"), "v5 SDK group heading is missing");
   assert(await v5List.locator("#sdk-list .sdk-update-log-item").count() === 1, "v5 SDK release log item is missing");
@@ -651,14 +663,28 @@ try {
   }
   await v5List.close();
 
-  const referencesDetail = await browser.newPage({ viewport: { width: 1440, height: 900 } });
   const referencedItem = personalFeedV5Report.items.find((item) => item.sourceId === "social-media-today-meta-ads");
-  await referencesDetail.goto(`${server.origin}/meta-ads-updates/ja/detail.html?id=${referencedItem.id}&personal-fixture=v5`, { waitUntil: "networkidle" });
-  assert(await referencesDetail.locator("#detail-official-references").isVisible(), "unofficial detail must show discovered Meta references");
-  assert((await referencesDetail.locator("#detail-heading").textContent()).includes("非公式"), "references must not promote the article");
-  assert(await referencesDetail.locator("#detail-official-references-list a").evaluate((link) => link.href === "https://www.facebook.com/business/help/1546753450586085/" && link.target === "_blank" && link.rel.includes("noreferrer")), "reference link is unsafe");
-  await assertDetailAccessibilityAndLayout(referencesDetail, "personal-detail-references/desktop");
-  await referencesDetail.close();
+  for (const [locale, width] of [["ja", 375], ["ja", 1440], ["en", 375], ["en", 1440]]) {
+    const referencesDetail = await browser.newPage({ viewport: { width, height: 900 } });
+    const prefix = locale === "ja" ? "ja/" : "";
+    await referencesDetail.goto(`${server.origin}/meta-ads-updates/${prefix}detail.html?id=${referencedItem.id}&personal-fixture=v5`, { waitUntil: "networkidle" });
+    assert(await referencesDetail.locator("#detail-official-references").isVisible(), "unofficial detail must show discovered Meta references");
+    assert((await referencesDetail.locator("#detail-heading").textContent()).includes(locale === "ja" ? "非公式" : "Unofficial"), "references must not promote the article");
+    const links = referencesDetail.locator("#detail-official-references-list a");
+    assert(await links.count() === 2, "duplicate and invalid references must not render");
+    assert(await links.first().evaluate((link) => link.href === "https://www.facebook.com/business/help/1546753450586085/" && link.target === "_blank" && link.rel.includes("noreferrer")), "existing reference link is unsafe");
+    const engineering = links.last();
+    assert(await engineering.getAttribute("href") === engineeringReference, "old Engineering reference lost its canonical target");
+    assert(await engineering.evaluate((link) => link.target === "_blank" && link.relList.contains("noopener") && link.relList.contains("noreferrer")), "Engineering reference must isolate the external tab");
+    assert((await engineering.textContent()).includes("2024-12-02"), "Engineering reference must show the article date");
+    await engineering.focus();
+    assert(await engineering.evaluate((link) => link === document.activeElement && getComputedStyle(link).outlineStyle !== "none"), "Engineering reference must show keyboard focus");
+    await assertDetailAccessibilityAndLayout(referencesDetail, `personal-detail-references/${locale}-${width}`);
+    if (artifactDirectory) {
+      await referencesDetail.screenshot({ path: path.join(artifactDirectory, `engineering-reference-${locale}-${width}.png`), fullPage: true });
+    }
+    await referencesDetail.close();
+  }
 
   const officialDetail = await browser.newPage({ viewport: { width: 1440, height: 900 } });
   const officialItem = personalFeedV5Report.items.find((item) => item.sourceId === "meta-product-news-rss");

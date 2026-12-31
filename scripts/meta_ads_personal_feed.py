@@ -30,6 +30,10 @@ from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 from defusedxml import ElementTree as SafeElementTree
 from defusedxml.common import DefusedXmlException
 
+from meta_ads_engineering_article import EngineeringArticleError, canonical_engineering_article_url, validate_engineering_article
+from meta_ads_engineering_discovery import discover_engineering_citations
+from meta_ads_engineering_relevance import SOURCE_ID as ENGINEERING_SOURCE_ID, classify_engineering_relevance
+from meta_ads_engineering_routing import route_engineering_citations
 from meta_ads_tracker_collect import SourceFetchError, _request as bounded_request
 from meta_ads_tracker_contract import ContractError, _expect_hostname, _expect_https_url, _expect_identifier
 from meta_ads_tracker_publication import write_json
@@ -88,6 +92,7 @@ CONTENT_TYPES = {
     "meta_business_news_html": ["text/html"],
     "meta_business_help_html": ["text/html"],
     "meta_developer_blog_html": ["text/html"],
+    "meta_engineering_html": ["text/html"],
 }
 PRESENTATION_STATUSES = {"generated", "pending"}
 BILINGUAL_PRESENTATION_STATUSES = {"machine", "missing", "reviewed"}
@@ -382,8 +387,10 @@ def validate_config(payload: Any) -> dict[str, Any]:
         _expect_identifier(source["relevanceRevision"], f"{label}.relevanceRevision")
         if source["classification"] != "official":
             raise ContractError(f"{label}.classification must be official")
-        if source["parser"] not in {"meta_business_news_html", "meta_business_help_html", "meta_developer_blog_html"}:
+        if source["parser"] not in {"meta_business_news_html", "meta_business_help_html", "meta_developer_blog_html", "meta_engineering_html"}:
             raise ContractError(f"{label}.parser is unsupported")
+        if (source["parser"] == "meta_engineering_html") != (source_id == ENGINEERING_SOURCE_ID):
+            raise ContractError(f"{label}.Engineering parser and source ID must match")
         if source["expectedContentTypes"] != CONTENT_TYPES[source["parser"]]:
             raise ContractError(f"{label}.expectedContentTypes must match parser")
         source_url = _expect_https_url(source["sourceUrl"], f"{label}.sourceUrl")
@@ -415,11 +422,18 @@ def validate_config(payload: Any) -> dict[str, Any]:
             "meta_business_news_html": ("www.facebook.com", "/business/news/"),
             "meta_business_help_html": ("www.facebook.com", "/business/help/"),
             "meta_developer_blog_html": ("developers.facebook.com", "/blog/post/"),
+            "meta_engineering_html": ("engineering.fb.com", "/"),
         }[source["parser"]]
         if source["transport"]["allowedFetchHosts"] != [expected_host] or source["transport"]["allowedContentHosts"] != [expected_host]:
             raise ContractError(f"{label}.transport must be restricted to its official host")
         if discovery["allowedPathPrefix"] != expected_prefix:
             raise ContractError(f"{label}.discovery.allowedPathPrefix is unsupported")
+        if source_id == ENGINEERING_SOURCE_ID and (
+            transport["maxRedirects"] != 0
+            or transport["maxItems"] > 5
+            or transport["maxResponseBytes"] > MAX_ARTICLE_PAGE_BYTES
+        ):
+            raise ContractError(f"{label}.Engineering transport exceeds its safety limits")
         _limit(discovery["maxLinksPerSourceItem"], f"{label}.discovery.maxLinksPerSourceItem", 1, 25)
     return config
 
@@ -740,6 +754,9 @@ def _canonical_official_news_url(value: str, source: dict[str, Any]) -> str | No
 
 
 def _official_news_links(markup: str, source: dict[str, Any], *, article_only: bool = False) -> tuple[list[str], int]:
+    # Engineering is sourced exclusively from scoped article HTML, not RSS.
+    if source["id"] == ENGINEERING_SOURCE_ID:
+        return [], 0
     parser = _ArticleLinkExtractor() if article_only else _LinkExtractor()
     parser.feed(markup)
     links: list[str] = []
@@ -758,7 +775,7 @@ def _canonical_official_reference_url(value: str) -> str | None:
     """Allow only known Meta document URL shapes, never arbitrary same-domain links.
 
     This validates URL ownership and shape, not the document's content or date.
-    Help URLs are references only and must never become news candidates.
+    News eligibility is decided separately.
     """
     try:
         parsed = urlsplit(value)
@@ -800,8 +817,14 @@ def _validate_official_references(value: Any, label: str) -> list[str]:
     if not isinstance(value, list) or len(value) > 10 or not all(isinstance(url, str) for url in value) or len(value) != len(set(value)):
         raise ContractError(f"{label} must contain at most ten unique URLs")
     for url in value:
-        if not isinstance(url, str) or _canonical_official_reference_url(url) != url:
-            raise ContractError(f"{label} contains an unsupported official reference URL")
+        if _canonical_official_reference_url(url) == url:
+            continue
+        try:
+            if canonical_engineering_article_url(url) == url:
+                continue
+        except EngineeringArticleError:
+            pass
+        raise ContractError(f"{label} contains an unsupported official reference URL")
     return value
 
 
@@ -1444,7 +1467,10 @@ def _discover_links_from_article_pages(
                     reference_candidates.setdefault(origin["id"], {})[raw["key"]] = _article_official_references(body)
                 for discovered in discoveries:
                     previous, previous_deferred = stored_links[discovered["id"]][raw["key"]]
-                    page_links, page_deferred = _official_news_links(body, discovered, article_only=True)
+                    if discovered["id"] == ENGINEERING_SOURCE_ID:
+                        page_links, page_deferred = discover_engineering_citations(raw["url"], body), 0
+                    else:
+                        page_links, page_deferred = _official_news_links(body, discovered, article_only=True)
                     combined = list(dict.fromkeys([*previous, *page_links]))
                     maximum = discovered["discovery"]["maxLinksPerSourceItem"]
                     selected = combined[:maximum]
@@ -2146,6 +2172,10 @@ def build_feed(
                 continue
             if _canonical_url(record["url"]) in manual_exclusions:
                 continue
+            references = [
+                url for url in record.get("officialReferences", [])
+                if _canonical_url(url) not in manual_exclusions
+            ]
             items.append({
                 "id": f"{source['id']}-{record['fingerprint'][:20]}",
                 "sourceId": source["id"],
@@ -2158,7 +2188,7 @@ def build_feed(
                 "platformIds": source["platformIds"],
                 "matchEvidence": record["matchEvidence"],
                 "presentation": record["presentation"],
-                **({"officialReferences": record["officialReferences"]} if source["classification"] == "unofficial" and record.get("officialReferences") else {}),
+                **({"officialReferences": references} if source["classification"] == "unofficial" and references else {}),
             })
     items.sort(key=_sort_key, reverse=True)
     return {
@@ -3188,10 +3218,13 @@ def collect(
             pipeline, manual_exclusions, fetch_body, timeout, reference_candidates, scan_history, generated_at,
         )
 
+    engineering_evidence: dict[str, str] = {}
+    engineering_references: set[str] = set()
+    scan_date = now.astimezone(timezone.utc).date()
     # A discovered official source is deliberately independent: an inaccessible
-    # article rejects that article only, never a successfully collected direct
-    # source.  It still passes freshness before becoming state or model input.
+    # article rejects that article only, never a successfully collected direct source.
     for source in config["discoveredSources"]:
+        is_engineering = source["id"] == ENGINEERING_SOURCE_ID
         source_pipeline = pipeline["sources"][source["id"]]
         candidate_origins: dict[str, list[str]] = {}
         candidates: list[str] = []
@@ -3200,6 +3233,8 @@ def collect(
             for links, deferred in discovered_links_by_source.get(origin_id, {}).get(source["id"], {}).values():
                 per_item_deferred += deferred
                 for url in links:
+                    if is_engineering and (_canonical_url(url) in manual_exclusions or not jev_enabled):
+                        continue
                     is_new_candidate = url not in candidate_origins
                     origins = candidate_origins.setdefault(url, [])
                     if origin_id not in origins:
@@ -3214,13 +3249,43 @@ def collect(
             source_pipeline["attemptedLinks"] += 1
             request_source = {**source, "fetchUrl": url}
             try:
-                body, content_type = fetch_body(request_source, timeout)
+                fetch_timeout = min(timeout, MAX_ARTICLE_PAGE_FETCH_SECONDS) if is_engineering else timeout
+                body, content_type = fetch_body(request_source, fetch_timeout)
                 source_pipeline["fetched"] = True
                 source_pipeline["responseBytes"] += len(body.encode("utf-8")) if isinstance(body, str) else 0
                 normalized_content_type = (content_type or "").split(";", 1)[0].strip().lower()
                 if not isinstance(body, str) or normalized_content_type not in source["expectedContentTypes"]:
                     raise ContractError("discovered official article returned an unexpected response")
                 source_pipeline["parsedItems"] += 1
+                if is_engineering:
+                    if len(body.encode("utf-8")) > source["transport"]["maxResponseBytes"]:
+                        raise ContractError("Engineering article exceeds its byte limit")
+                    # Redirects are forbidden for this source, so the final URL is the request URL.
+                    article = validate_engineering_article(url, url, body, as_of=scan_date)
+                    source_pipeline["validItems"] += 1
+                    decision = classify_engineering_relevance(article, jev_classifier)
+                    routes = route_engineering_citations([url], {url: article}, lambda _: decision, as_of=scan_date)
+                    engineering_references.update(routes.official_references)
+                    if routes.news_candidates:
+                        engineering_evidence[url] = decision.reason
+                        published = article.published_date.isoformat()
+                        promoted.append({
+                            "key": url, "url": url, "title": article.title,
+                            "publishedDate": published, "updatedDate": None,
+                            "matchEvidence": [f"discovered-via:{origin_id}" for origin_id in candidate_origins[url]],
+                            "sourceContext": article.description,
+                            "presentationContext": article.description,
+                            "presentationContextKind": "plain",
+                            "fingerprint": _fingerprint(url, article.title, published, article.description),
+                        })
+                    elif not routes.official_references:
+                        source_pipeline["relevanceExcludedItems"] += 1
+                        source_pipeline["excludedItems"] += 1
+                        rejected_by_source.setdefault(source["id"], set()).add(url)
+                    else:
+                        source_pipeline["freshnessExcludedItems"] += 1
+                        source_pipeline["excludedItems"] += 1
+                    continue
                 item_parser = {
                     "meta_business_news_html": _meta_business_news_item,
                     "meta_business_help_html": _meta_business_help_item,
@@ -3233,7 +3298,7 @@ def collect(
                 # response, or exception text, and keep the direct-source collection usable.
                 source_pipeline["rejectedLinks"] += 1
         prior = state["sources"].get(source["id"], {"items": {}})["items"]
-        raw_by_source[source["id"]], rejected_by_source[source["id"]] = _filter_items(
+        raw_by_source[source["id"]], filtered_out = _filter_items(
             source,
             promoted,
             prior,
@@ -3242,6 +3307,7 @@ def collect(
             config["policies"]["freshness"],
             source_pipeline,
         )
+        rejected_by_source.setdefault(source["id"], set()).update(filtered_out)
 
     # Build state only after every candidate has been parsed and screened.
     # sourceContext, release notes, markup, and any model response remain local
@@ -3295,6 +3361,8 @@ def collect(
                     if existing is not None
                     else ("drop", ["manual-exclusion"])
                 )
+            elif source["id"] == ENGINEERING_SOURCE_ID:
+                publication_status, publication_evidence = PUBLICATION_INCLUDED, [engineering_evidence[raw["key"]]]
             else:
                 publication_status, publication_evidence = (
                     jev_classifier(source, raw)
@@ -3318,8 +3386,12 @@ def collect(
                 discovered_references = reference_candidates.get(source["id"], {}).get(raw["key"])
                 if discovered_references is not None:
                     references = [url for url in discovered_references if "/business/help/" in url or url in verified_news_urls]
+                    cited = discovered_links_by_source.get(source["id"], {}).get(ENGINEERING_SOURCE_ID, {})
+                    engineering_links, _ = cited.get(raw["key"], ([], 0))
+                    references.extend(url for url in engineering_links if url in engineering_references)
                 else:
                     references = existing.get("officialReferences", []) if existing else []
+                references = [url for url in dict.fromkeys(references) if _canonical_url(url) not in manual_exclusions][:10]
                 if references:
                     record["officialReferences"] = references
             current[raw["key"]] = record
