@@ -1404,29 +1404,6 @@
         "error": null
       }
     },
-    "jon-loomer-meta-ads-9c21e8eb6a68d8b37cf0": {
-      "zh-Hans": {
-        "status": "machine",
-        "value": "美国政治广告限制期",
-        "inputHash": "76d7fd14b193e12ed45644a4ca32cb96d3d928a94e32b42dda572acbc89f0ea4",
-        "generatedAt": "2026-11-26T11:46:20.091864Z",
-        "error": null
-      },
-      "es": {
-        "status": "machine",
-        "value": "Periodo de restricción para los anuncios políticos en EE. UU.",
-        "inputHash": "5a24224f5866bd7ca08919257544c1b624be539a283d39842627242687261869",
-        "generatedAt": "2026-11-26T11:46:20.091864Z",
-        "error": null
-      },
-      "ko": {
-        "status": "machine",
-        "value": "미국 정치 광고 제한 기간",
-        "inputHash": "f08d0802c2762cfc5b00a7b448c2ea15ffeb50f711deb8eea7c9d920c5d7c1e5",
-        "generatedAt": "2026-11-26T11:46:20.091864Z",
-        "error": null
-      }
-    },
     "adsuploader-blog-5e88a3656a3cc3be07bd": {
       "zh-Hans": {
         "status": "machine",
@@ -2298,6 +2275,29 @@
         "value": "Facebook 가치 최적화: Meta의 가치 입찰은 어떻게 작동하는가 (2026)",
         "inputHash": "de80fac02d2d026afeda7113cc606d3a1c105a92c4d010398fd7752520a50e63",
         "generatedAt": "2026-12-29T00:40:41.465556Z",
+        "error": null
+      }
+    },
+    "jon-loomer-meta-ads-6f85ff10d70ce50d2771": {
+      "zh-Hans": {
+        "status": "machine",
+        "value": "2026年Meta广告的八大变化",
+        "inputHash": "e1ed92320b176f887265de5a6be8e243faa64c6264cd78f9049b9da1772851e9",
+        "generatedAt": "2026-12-31T21:55:59.201705Z",
+        "error": null
+      },
+      "es": {
+        "status": "machine",
+        "value": "Los 8 mayores cambios en Meta Ads de 2026",
+        "inputHash": "d69b6c785a724707323446b4bf41d2b405b469e4017be84cf760402ad339d055",
+        "generatedAt": "2026-12-31T21:55:59.201705Z",
+        "error": null
+      },
+      "ko": {
+        "status": "machine",
+        "value": "2026년 메타 광고의 가장 큰 변화 8가지",
+        "inputHash": "f8eaaa68cec4c531d04c068badc237cc01e68d6d9c5021988765ce50ce8ce7b1",
+        "generatedAt": "2026-12-31T21:55:59.201705Z",
         "error": null
       }
     }

@@ -5,7 +5,7 @@
     "en",
     "ja"
   ],
-  "generatedAt": "2026-12-29T00:38:43Z",
+  "generatedAt": "2026-12-31T21:55:07Z",
   "sources": [
     {
       "id": "meta-product-news-rss",
@@ -91,6 +91,75 @@
   ],
   "items": [
     {
+      "id": "jon-loomer-meta-ads-6f85ff10d70ce50d2771",
+      "sourceId": "jon-loomer-meta-ads",
+      "title": "The 8 Biggest Meta Ads Changes of 2026",
+      "url": "https://www.jonloomer.com/meta-ads-changes-2026/",
+      "publishedDate": "2026-12-29",
+      "updatedDate": null,
+      "firstObservedAt": "2026-12-31T21:55:07Z",
+      "lastObservedAt": "2026-12-31T21:55:07Z",
+      "platformIds": [
+        "meta-ads"
+      ],
+      "matchEvidence": [],
+      "presentation": {
+        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
+        "sourceFingerprint": "6f85ff10d70ce50d2771efc76cbcce93ad18e5f110d9fbee9c540871c379818f",
+        "generatorRevision": "bilingual-v1",
+        "locales": {
+          "en": {
+            "status": "machine",
+            "shortHeadline": "Meta’s 2026 ad changes include AI and attribution updates",
+            "summary": "A roundup selects eight of 141 documented Meta ads changes from 2026. Topics in this excerpt include official AI connectors, attribution breakdowns, and a change to the definition of click-through attribution announced in March.",
+            "inputHash": "0d7808410c36ecd75edcef89c8f0e031c30c7f158c076d6f9f7d6c6e3be35d61",
+            "generatedAt": "2026-12-31T21:55:07Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "Meta’s 2026 ad changes include AI and attribution updates",
+                "inputHash": "0d7808410c36ecd75edcef89c8f0e031c30c7f158c076d6f9f7d6c6e3be35d61",
+                "generatedAt": "2026-12-31T21:55:07Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "A roundup selects eight of 141 documented Meta ads changes from 2026. Topics in this excerpt include official AI connectors, attribution breakdowns, and a change to the definition of click-through attribution announced in March.",
+                "inputHash": "0d7808410c36ecd75edcef89c8f0e031c30c7f158c076d6f9f7d6c6e3be35d61",
+                "generatedAt": "2026-12-31T21:55:07Z",
+                "reviewedAt": null
+              }
+            }
+          },
+          "ja": {
+            "status": "machine",
+            "shortHeadline": "2026年のMeta広告に関する主な8つの変更",
+            "summary": "筆者が2026年に記録した141件の変更から、主な8つを取り上げる記事です。抜粋では、Claude、ChatGPT、Perplexity向けの公式AIコネクタ、アトリビューション別の内訳表示、3月に発表されたクリック経由アトリビューションの定義変更について触れています。",
+            "inputHash": "b849c231a6ababf2c190dca3d09b7d2d2d392713c7f604fc3c1b60c50c078693",
+            "generatedAt": "2026-12-31T21:55:07Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "2026年のMeta広告に関する主な8つの変更",
+                "inputHash": "b849c231a6ababf2c190dca3d09b7d2d2d392713c7f604fc3c1b60c50c078693",
+                "generatedAt": "2026-12-31T21:55:07Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "筆者が2026年に記録した141件の変更から、主な8つを取り上げる記事です。抜粋では、Claude、ChatGPT、Perplexity向けの公式AIコネクタ、アトリビューション別の内訳表示、3月に発表されたクリック経由アトリビューションの定義変更について触れています。",
+                "inputHash": "b849c231a6ababf2c190dca3d09b7d2d2d392713c7f604fc3c1b60c50c078693",
+                "generatedAt": "2026-12-31T21:55:07Z",
+                "reviewedAt": null
+              }
+            }
+          }
+        }
+      }
+    },
+    {
       "id": "jon-loomer-meta-ads-8f37f39594a238c18d17",
       "sourceId": "jon-loomer-meta-ads",
       "title": "Call Transcriptions for Call Ads",
@@ -98,7 +167,7 @@
       "publishedDate": "2026-12-28",
       "updatedDate": null,
       "firstObservedAt": "2026-12-29T00:38:43Z",
-      "lastObservedAt": "2026-12-29T00:38:43Z",
+      "lastObservedAt": "2026-12-31T21:55:07Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -305,7 +374,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-12-24T21:19:51Z",
-      "lastObservedAt": "2026-12-29T00:38:43Z",
+      "lastObservedAt": "2026-12-31T21:55:07Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -445,7 +514,7 @@
       "publishedDate": "2026-12-22",
       "updatedDate": null,
       "firstObservedAt": "2026-12-24T21:19:51Z",
-      "lastObservedAt": "2026-12-29T00:38:43Z",
+      "lastObservedAt": "2026-12-31T21:55:07Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -655,7 +724,7 @@
       "publishedDate": "2026-12-21",
       "updatedDate": null,
       "firstObservedAt": "2026-12-21T23:04:39Z",
-      "lastObservedAt": "2026-12-29T00:38:43Z",
+      "lastObservedAt": "2026-12-31T21:55:07Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -793,7 +862,7 @@
       "publishedDate": "2026-12-18",
       "updatedDate": null,
       "firstObservedAt": "2026-12-21T23:04:39Z",
-      "lastObservedAt": "2026-12-29T00:38:43Z",
+      "lastObservedAt": "2026-12-31T21:55:07Z",
       "platformIds": [
         "meta-platforms"
       ],
@@ -931,7 +1000,7 @@
       "publishedDate": "2026-12-16",
       "updatedDate": null,
       "firstObservedAt": "2026-12-17T20:36:50Z",
-      "lastObservedAt": "2026-12-29T00:38:43Z",
+      "lastObservedAt": "2026-12-31T21:55:07Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1000,7 +1069,7 @@
       "publishedDate": "2026-12-15",
       "updatedDate": null,
       "firstObservedAt": "2026-12-15T13:23:18Z",
-      "lastObservedAt": "2026-12-29T00:38:43Z",
+      "lastObservedAt": "2026-12-31T21:55:07Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1069,7 +1138,7 @@
       "publishedDate": "2026-12-14",
       "updatedDate": null,
       "firstObservedAt": "2026-12-15T13:23:18Z",
-      "lastObservedAt": "2026-12-29T00:38:43Z",
+      "lastObservedAt": "2026-12-31T21:55:07Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1138,7 +1207,7 @@
       "publishedDate": "2026-12-14",
       "updatedDate": null,
       "firstObservedAt": "2026-12-15T13:23:18Z",
-      "lastObservedAt": "2026-12-29T00:38:43Z",
+      "lastObservedAt": "2026-12-31T21:55:07Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1414,7 +1483,7 @@
       "publishedDate": "2026-12-08",
       "updatedDate": null,
       "firstObservedAt": "2026-12-11T08:06:17Z",
-      "lastObservedAt": "2026-12-29T00:38:43Z",
+      "lastObservedAt": "2026-12-31T21:55:07Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1552,7 +1621,7 @@
       "publishedDate": "2026-12-07",
       "updatedDate": null,
       "firstObservedAt": "2026-12-08T05:07:07Z",
-      "lastObservedAt": "2026-12-29T00:38:43Z",
+      "lastObservedAt": "2026-12-31T21:55:07Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1621,7 +1690,7 @@
       "publishedDate": "2026-12-07",
       "updatedDate": null,
       "firstObservedAt": "2026-12-08T05:07:07Z",
-      "lastObservedAt": "2026-12-29T00:38:43Z",
+      "lastObservedAt": "2026-12-31T21:55:07Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -1897,7 +1966,7 @@
       "publishedDate": "2026-12-02",
       "updatedDate": null,
       "firstObservedAt": "2026-12-04T08:57:06Z",
-      "lastObservedAt": "2026-12-29T00:38:43Z",
+      "lastObservedAt": "2026-12-31T21:55:07Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -2035,7 +2104,7 @@
       "publishedDate": "2026-12-01",
       "updatedDate": null,
       "firstObservedAt": "2026-12-04T08:57:06Z",
-      "lastObservedAt": "2026-12-29T00:38:43Z",
+      "lastObservedAt": "2026-12-31T21:55:07Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -2104,7 +2173,7 @@
       "publishedDate": "2026-11-30",
       "updatedDate": null,
       "firstObservedAt": "2026-12-01T06:58:11Z",
-      "lastObservedAt": "2026-12-29T00:38:43Z",
+      "lastObservedAt": "2026-12-31T21:55:07Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -2173,7 +2242,7 @@
       "publishedDate": "2026-11-30",
       "updatedDate": null,
       "firstObservedAt": "2026-12-01T06:58:11Z",
-      "lastObservedAt": "2026-12-29T00:38:43Z",
+      "lastObservedAt": "2026-12-31T21:55:07Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -2518,7 +2587,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-11-24T02:56:17Z",
-      "lastObservedAt": "2026-12-29T00:38:43Z",
+      "lastObservedAt": "2026-12-31T21:55:07Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -2589,7 +2658,7 @@
       "publishedDate": "2026-11-24",
       "updatedDate": null,
       "firstObservedAt": "2026-11-27T00:38:39Z",
-      "lastObservedAt": "2026-12-29T00:38:43Z",
+      "lastObservedAt": "2026-12-31T21:55:07Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -2727,7 +2796,7 @@
       "publishedDate": "2026-11-23",
       "updatedDate": null,
       "firstObservedAt": "2026-11-24T02:56:17Z",
-      "lastObservedAt": "2026-12-29T00:38:43Z",
+      "lastObservedAt": "2026-12-31T21:55:07Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -2799,7 +2868,7 @@
       "publishedDate": "2026-11-23",
       "updatedDate": null,
       "firstObservedAt": "2026-11-24T02:56:17Z",
-      "lastObservedAt": "2026-12-29T00:38:43Z",
+      "lastObservedAt": "2026-12-31T21:55:07Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -2940,7 +3009,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-11-20T11:15:00Z",
-      "lastObservedAt": "2026-12-29T00:38:43Z",
+      "lastObservedAt": "2026-12-31T21:55:07Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -3011,7 +3080,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-11-20T11:15:00Z",
-      "lastObservedAt": "2026-12-29T00:38:43Z",
+      "lastObservedAt": "2026-12-31T21:55:07Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -3220,7 +3289,7 @@
       "publishedDate": "2026-11-19",
       "updatedDate": null,
       "firstObservedAt": "2026-11-24T02:56:17Z",
-      "lastObservedAt": "2026-12-29T00:38:43Z",
+      "lastObservedAt": "2026-12-31T21:55:07Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -3358,7 +3427,7 @@
       "publishedDate": "2026-11-17",
       "updatedDate": null,
       "firstObservedAt": "2026-11-20T11:15:00Z",
-      "lastObservedAt": "2026-12-29T00:38:43Z",
+      "lastObservedAt": "2026-12-31T21:55:07Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -3431,7 +3500,7 @@
       "publishedDate": "2026-11-16",
       "updatedDate": null,
       "firstObservedAt": "2026-11-17T00:17:08Z",
-      "lastObservedAt": "2026-12-29T00:38:43Z",
+      "lastObservedAt": "2026-12-31T21:55:07Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -3569,7 +3638,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-11-12T22:17:09Z",
-      "lastObservedAt": "2026-12-29T00:38:43Z",
+      "lastObservedAt": "2026-12-31T21:55:07Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -3709,7 +3778,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-11-10T00:17:31Z",
-      "lastObservedAt": "2026-12-29T00:38:43Z",
+      "lastObservedAt": "2026-12-31T21:55:07Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -3780,7 +3849,7 @@
       "publishedDate": "2026-11-10",
       "updatedDate": null,
       "firstObservedAt": "2026-11-12T22:17:09Z",
-      "lastObservedAt": "2026-12-29T00:38:43Z",
+      "lastObservedAt": "2026-12-31T21:55:07Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -3921,7 +3990,7 @@
       "publishedDate": "2026-11-09",
       "updatedDate": null,
       "firstObservedAt": "2026-11-10T00:17:31Z",
-      "lastObservedAt": "2026-12-29T00:38:43Z",
+      "lastObservedAt": "2026-12-31T21:55:07Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -3993,7 +4062,7 @@
       "publishedDate": "2026-11-08",
       "updatedDate": null,
       "firstObservedAt": "2026-11-10T00:17:31Z",
-      "lastObservedAt": "2026-12-29T00:38:43Z",
+      "lastObservedAt": "2026-12-31T21:55:07Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -4200,7 +4269,7 @@
       "publishedDate": "2026-11-05",
       "updatedDate": null,
       "firstObservedAt": "2026-11-10T00:17:31Z",
-      "lastObservedAt": "2026-12-29T00:38:43Z",
+      "lastObservedAt": "2026-12-31T21:55:07Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -4338,7 +4407,7 @@
       "publishedDate": "2026-11-04",
       "updatedDate": null,
       "firstObservedAt": "2026-11-10T00:17:31Z",
-      "lastObservedAt": "2026-12-29T00:38:43Z",
+      "lastObservedAt": "2026-12-31T21:55:07Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -4478,7 +4547,7 @@
       "publishedDate": "2026-11-03",
       "updatedDate": null,
       "firstObservedAt": "2026-11-05T22:04:36Z",
-      "lastObservedAt": "2026-12-29T00:38:43Z",
+      "lastObservedAt": "2026-12-31T21:55:07Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -4685,7 +4754,7 @@
       "publishedDate": "2026-11-02",
       "updatedDate": null,
       "firstObservedAt": "2026-11-02T23:36:33Z",
-      "lastObservedAt": "2026-12-29T00:38:43Z",
+      "lastObservedAt": "2026-12-31T21:55:07Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -4965,7 +5034,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-10-31T02:08:43Z",
-      "lastObservedAt": "2026-12-29T00:38:43Z",
+      "lastObservedAt": "2026-12-31T21:55:07Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -5036,7 +5105,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-10-31T02:08:43Z",
-      "lastObservedAt": "2026-12-29T00:38:43Z",
+      "lastObservedAt": "2026-12-31T21:55:07Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -5249,7 +5318,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-10-31T02:08:43Z",
-      "lastObservedAt": "2026-12-29T00:38:43Z",
+      "lastObservedAt": "2026-12-31T21:55:07Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -5320,7 +5389,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-10-31T02:08:43Z",
-      "lastObservedAt": "2026-12-29T00:38:43Z",
+      "lastObservedAt": "2026-12-31T21:55:07Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -5462,7 +5531,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-10-31T02:08:43Z",
-      "lastObservedAt": "2026-12-29T00:38:43Z",
+      "lastObservedAt": "2026-12-31T21:55:07Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -5533,7 +5602,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-10-31T02:08:43Z",
-      "lastObservedAt": "2026-12-29T00:38:43Z",
+      "lastObservedAt": "2026-12-31T21:55:07Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -5675,7 +5744,7 @@
       "publishedDate": null,
       "updatedDate": null,
       "firstObservedAt": "2026-10-31T02:08:43Z",
-      "lastObservedAt": "2026-12-29T00:38:43Z",
+      "lastObservedAt": "2026-12-31T21:55:07Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -6164,7 +6233,7 @@
       "publishedDate": "2026-10-27",
       "updatedDate": null,
       "firstObservedAt": "2026-10-27T12:55:38Z",
-      "lastObservedAt": "2026-12-29T00:38:43Z",
+      "lastObservedAt": "2026-12-31T21:55:07Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -6305,7 +6374,7 @@
       "publishedDate": "2026-10-26",
       "updatedDate": null,
       "firstObservedAt": "2026-10-27T12:55:38Z",
-      "lastObservedAt": "2026-12-29T00:38:43Z",
+      "lastObservedAt": "2026-12-31T21:55:07Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -6860,7 +6929,7 @@
       "publishedDate": "2026-10-20",
       "updatedDate": null,
       "firstObservedAt": "2026-10-22T20:11:32Z",
-      "lastObservedAt": "2026-12-29T00:38:43Z",
+      "lastObservedAt": "2026-12-31T21:55:07Z",
       "platformIds": [
         "meta-ads"
       ],
@@ -6987,75 +7056,6 @@
                 "status": "machine",
                 "value": "広告クリエイティブごとにオーディエンスを選択することを扱っています。",
                 "inputHash": "97960a08e94364574b44c30032c0376ff4daedb152bd3108253a34a3f7c16299",
-                "generatedAt": "2026-10-22T20:11:32Z",
-                "reviewedAt": null
-              }
-            }
-          }
-        }
-      }
-    },
-    {
-      "id": "jon-loomer-meta-ads-9c21e8eb6a68d8b37cf0",
-      "sourceId": "jon-loomer-meta-ads",
-      "title": "Restriction Period for Political Ads in the US",
-      "url": "https://www.jonloomer.com/qvt/restriction-period-political-ads/",
-      "publishedDate": "2026-10-19",
-      "updatedDate": null,
-      "firstObservedAt": "2026-10-19T21:07:34Z",
-      "lastObservedAt": "2026-12-29T00:38:43Z",
-      "platformIds": [
-        "meta-ads"
-      ],
-      "matchEvidence": [],
-      "presentation": {
-        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
-        "sourceFingerprint": "9c21e8eb6a68d8b37cf082dfcd35b8170238aa51547968578a1948b2b41ec384",
-        "generatorRevision": "bilingual-v1",
-        "locales": {
-          "en": {
-            "status": "machine",
-            "shortHeadline": "US Political Ad Restriction Period: October 27–November 3",
-            "summary": "Meta’s restriction period runs from 12:01 a.m. Pacific Time on October 27 through 11:59 p.m. on November 3. New ads are blocked during this period. Existing ads need approval and at least one impression beforehand to run. Edits are limited to bids, budgets, scheduled end dates, and pausing or unpausing.",
-            "inputHash": "f24b14822b28941e935f1107ba46ddf7bf47b5ee7fd00d1670d8d643c76a69c9",
-            "generatedAt": "2026-10-22T20:11:32Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "US Political Ad Restriction Period: October 27–November 3",
-                "inputHash": "f24b14822b28941e935f1107ba46ddf7bf47b5ee7fd00d1670d8d643c76a69c9",
-                "generatedAt": "2026-10-22T20:11:32Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "Meta’s restriction period runs from 12:01 a.m. Pacific Time on October 27 through 11:59 p.m. on November 3. New ads are blocked during this period. Existing ads need approval and at least one impression beforehand to run. Edits are limited to bids, budgets, scheduled end dates, and pausing or unpausing.",
-                "inputHash": "f24b14822b28941e935f1107ba46ddf7bf47b5ee7fd00d1670d8d643c76a69c9",
-                "generatedAt": "2026-10-22T20:11:32Z",
-                "reviewedAt": null
-              }
-            }
-          },
-          "ja": {
-            "status": "machine",
-            "shortHeadline": "米国の政治広告に制限期間",
-            "summary": "米国では10月27日午前0時1分（太平洋時間）から11月3日午後11時59分まで、新規広告の配信が制限されます。この期間に政治広告を配信するには、期間開始前に審査を通過し、少なくとも1回表示されている必要があります。期間中に変更できるのは入札額、予算、終了予定日、配信の一時停止・再開です。",
-            "inputHash": "0fb998ae157e1737c022275e273cb7ccb1d3a59b1942adcea854a775005c08a0",
-            "generatedAt": "2026-10-22T20:11:32Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "米国の政治広告に制限期間",
-                "inputHash": "0fb998ae157e1737c022275e273cb7ccb1d3a59b1942adcea854a775005c08a0",
-                "generatedAt": "2026-10-22T20:11:32Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "米国では10月27日午前0時1分（太平洋時間）から11月3日午後11時59分まで、新規広告の配信が制限されます。この期間に政治広告を配信するには、期間開始前に審査を通過し、少なくとも1回表示されている必要があります。期間中に変更できるのは入札額、予算、終了予定日、配信の一時停止・再開です。",
-                "inputHash": "0fb998ae157e1737c022275e273cb7ccb1d3a59b1942adcea854a775005c08a0",
                 "generatedAt": "2026-10-22T20:11:32Z",
                 "reviewedAt": null
               }
