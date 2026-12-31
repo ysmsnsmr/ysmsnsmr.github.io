@@ -26,7 +26,7 @@ class EngineeringArticle:
 
 def canonical_engineering_article_url(value: str) -> str:
     """Accept exact HTTPS host and dated article paths; remove tracking only."""
-    if any(c.isspace() or ord(c) < 32 or ord(c) == 127 for c in value):
+    if len(value) > 2048 or any(c.isspace() or ord(c) < 32 or ord(c) == 127 for c in value):
         raise EngineeringArticleError("Invalid Engineering article URL")
     try:
         parts = urlsplit(value)

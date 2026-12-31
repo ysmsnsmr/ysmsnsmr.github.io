@@ -226,13 +226,11 @@
         "allowedFetchHosts": ["engineering.fb.com"],
         "allowedContentHosts": ["engineering.fb.com"],
         "maxResponseBytes": 1048576,
-        "maxRedirects": 0,
-        "maxItems": 5
+        "maxRedirects": 0
       },
       "discovery": {
         "fromSourceIds": ["jon-loomer-meta-ads", "social-media-today-meta-ads"],
-        "allowedPathPrefix": "/",
-        "maxLinksPerSourceItem": 5
+        "allowedPathPrefix": "/"
       }
     },
     {
