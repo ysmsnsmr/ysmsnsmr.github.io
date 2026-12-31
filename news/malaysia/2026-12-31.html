@@ -1,0 +1,655 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026年12月31日のニュースまとめ | マレーシア生活ニュース</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&amp;family=Noto+Sans+JP:wght@400..800&amp;display=swap" referrerpolicy="no-referrer">
+  <meta name="theme-color" content="#006b5f">
+  <meta name="apple-mobile-web-app-title" content="MY生活ニュース">
+  <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32-v1.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon-180-v1.png">
+  <link rel="apple-touch-icon" sizes="167x167" href="./apple-touch-icon-167-v1.png">
+  <link rel="apple-touch-icon" sizes="152x152" href="./apple-touch-icon-152-v1.png">
+  <link rel="manifest" href="./site.webmanifest">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous">
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f5f7f4;
+      --panel: #ffffff;
+      --panel-subtle: #fbfcfa;
+      --panel-translucent: rgba(255, 255, 255, 0.68);
+      --ink: #1b2420;
+      --muted: #65716c;
+      --line: #dce3dd;
+      --accent: #006b5f;
+      --accent-strong: #004c45;
+      --accent-soft: #e5f3ef;
+      --warn: #8f4c00;
+      --focus: #f4c04d;
+      --font-sans: "Inter", "Noto Sans JP", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --radius-control: 6px;
+      --radius-card: 8px;
+      --radius-pill: 999px;
+      --target-min: 44px;
+      --shadow: 0 12px 28px rgba(27, 36, 32, 0.07);
+    }
+    .related-group { margin: 12px 0 20px; }
+    .related-group > summary { cursor: pointer; min-height: 44px; padding: 12px 0; font-weight: 700; overflow-wrap: anywhere; }
+    .related-group > summary span { color: var(--muted); font-size: .85rem; font-weight: 400; }
+    .related-group > summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      line-height: 1.7;
+    }
+    main { width: min(880px, calc(100% - 32px)); margin: 0 auto; padding: 28px 0 56px; }
+    h1, h2, h3, p { margin-top: 0; }
+    h1 { margin-bottom: 8px; font-size: 1.65rem; line-height: 1.3; }
+    h2 { margin: 0; font-size: 1.25rem; }
+    h3 { margin: 0; font-size: 1.1rem; line-height: 1.55; overflow-wrap: anywhere; }
+    a { color: var(--accent); text-underline-offset: 0.18em; }
+    a:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: var(--radius-control); }
+    .page-header { margin-bottom: 28px; }
+    .page-nav { display: flex; justify-content: space-between; gap: 16px; align-items: center; margin-bottom: 28px; }
+    .back-link { font-weight: 700; }
+    .markdown-link { color: var(--muted); font-size: .9rem; }
+    .eyebrow { margin-bottom: 3px; color: var(--accent); font-size: .78rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+    .subhead { max-width: 650px; margin-bottom: 0; color: var(--muted); }
+    .category-nav { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+    .category-nav a { border: 1px solid var(--line); border-radius: var(--radius-pill); background: var(--panel); padding: 6px 11px; color: var(--accent-strong); font-size: .9rem; font-weight: 700; text-decoration: none; }
+    section + :is(.daily-category, .disaster-group, .statement-group, .source-only, section[aria-labelledby="related-heading"]) { margin-top: 32px; }
+    :is(.daily-category-head, .disaster-heading, .statement-heading, #related-heading) { border-bottom: 1px solid var(--line); padding-bottom: 9px; }
+    .daily-category-head { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
+    .daily-category-head span { color: var(--muted); font-size: .9rem; }
+    .daily-item-list { display: grid; gap: 12px; margin-top: 12px; }
+    .daily-item { border: 1px solid var(--line); border-radius: var(--radius-card); background: var(--panel); padding: 18px; box-shadow: var(--shadow); }
+    .daily-summary { margin: 16px 0 0; overflow-wrap: anywhere; }
+    .place-link { text-decoration-style: dotted; text-underline-offset: .17em; }
+    .term-trigger { display: inline; border: 0; padding: 0; background: none; color: inherit; font: inherit; cursor: pointer; text-decoration: underline; text-decoration-style: dashed; text-decoration-color: #a26236; text-underline-offset: .18em; }
+    .term-trigger:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+    .term-icon { display: inline-block; margin-left: .18em; color: #8b4e27; font-size: .7em; vertical-align: super; }
+    .term-popover { position: fixed; inset: auto 16px 16px auto; width: min(20rem, calc(100vw - 32px)); margin: 0; border: 1px solid var(--line); border-radius: 6px; padding: 14px 16px; background: var(--panel); color: var(--ink); box-shadow: 0 4px 18px #0003; font-size: .9rem; line-height: 1.6; }
+    .location-map { margin: 0 0 26px; border-block: 1px solid var(--line); padding: 12px 0; }
+    .location-map > h2 { color: var(--accent-strong); font-size: 1rem; }
+    .location-map > h2 span { margin-left: 8px; color: var(--muted); font-size: .86rem; font-weight: 400; }
+    .back-to-top { position: fixed; right: max(16px, env(safe-area-inset-right)); bottom: max(16px, env(safe-area-inset-bottom)); z-index: 1001; display: grid; place-items: center; width: 48px; height: 48px; border: 1px solid var(--line); border-radius: 50%; background: var(--accent-strong); color: #fff; box-shadow: var(--shadow); text-decoration: none; font-size: 1.6rem; line-height: 1; }
+    .back-to-top[hidden] { display: none; }
+    .map-note { margin: 10px 0; color: var(--muted); font-size: .86rem; }
+    .map-layout { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(180px, 1fr); gap: 12px; }
+    #location-map-canvas { min-height: 320px; background: var(--panel-subtle); }
+    .map-index { max-height: 320px; overflow: auto; padding: 4px 12px; }
+    .map-index h2 { font-size: 1rem; }
+    .map-index > ul { margin: 8px 0; padding-left: 20px; }
+    .map-place { margin-bottom: 10px; }
+    .map-place ul { padding-left: 16px; font-size: .84rem; }
+    .map-status { margin: 10px 0 0; color: var(--muted); font-size: .86rem; }
+    .leaflet-popup-content a { display: block; margin-top: 5px; }
+    .item-asof { margin: 10px 0 0; color: var(--muted); font-size: .8rem; }
+    .source-link, .source-note { display: block; margin: 16px 0 0; font-size: .88rem; overflow-wrap: anywhere; }
+    .source-note { color: var(--muted); }
+    .source-only-list { width: 100%; max-width: 100%; margin: 12px 0 0; padding: 0; list-style: none; }
+    .source-only-list li { display: block; width: 100%; min-width: 0; max-width: 100%; padding: 12px 0; font-size: .88rem; overflow-wrap: anywhere; }
+    .source-only-title { display: block; width: 100%; min-width: 0; max-width: 100%; color: var(--ink); white-space: normal; overflow-wrap: anywhere; word-break: break-all; }
+    .source-only-meta { color: var(--muted); font-size: .82rem; }
+    .muted { color: var(--muted); }
+    @media (max-width: 600px) {
+      h1 { font-size: 1.4rem; }
+      main { width: min(100% - 20px, 880px); padding-top: 20px; }
+      .page-nav { align-items: flex-start; flex-direction: column; gap: 6px; margin-bottom: 24px; }
+      .daily-item { padding: 15px; }
+      .map-layout { grid-template-columns: 1fr; }
+      #location-map-canvas { min-height: 260px; }
+      .map-index { max-height: 170px; padding: 4px 0; }
+    }
+
+    :is(.disaster-heading, .statement-heading) { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 8px; }
+    :is(.disaster-heading, .statement-heading) h2 { font-size: 1.15rem; }
+    :is(.disaster-heading, .statement-heading) > span { color: var(--muted); font-size: .85rem; }
+    :is(.disaster-story, .statement-story) > summary { position: relative; list-style: none; cursor: pointer; padding: 14px 30px 14px 0; min-height: 44px; font-weight: 700; overflow-wrap: anywhere; }
+    :is(.disaster-story, .statement-story, .disaster-more, .statement-more) > summary::-webkit-details-marker { display: none; }
+    :is(.disaster-story, .statement-story) > summary::after { content: '+'; position: absolute; right: 4px; top: 14px; color: var(--accent); font-size: 1.2rem; }
+    :is(.disaster-story, .statement-story)[open] > summary::after { content: '\2212'; }
+    .disaster-region { display: block; color: var(--accent-strong); font-size: .8rem; font-weight: 400; margin-bottom: 3px; }
+    :is(.disaster-story, .statement-story) > .daily-item { border: 0; border-radius: 0; box-shadow: none; background: transparent; padding: 0 0 18px; }
+    :is(.disaster-story, .statement-story) > .daily-item > h3 { display: none; }
+    :is(.disaster-more, .statement-more) { margin-top: 8px; }
+    :is(.disaster-more, .statement-more) > summary { cursor: pointer; list-style: none; min-height: 44px; padding: 8px 0; font-size: .9rem; color: var(--accent); font-weight: 700; }
+    :is(.disaster-more, .statement-more) > summary::before { content: '+ '; }
+    :is(.disaster-more, .statement-more)[open] > summary::before { content: '\2212 '; }
+    :is(.disaster-story, .statement-story, .disaster-more, .statement-more) > summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+  </style>
+</head>
+<body>
+
+  <main id="page-top" tabindex="-1">
+    <header class="page-header">
+      <nav class="page-nav" aria-label="ページ内ナビゲーション">
+        <a class="back-link" href="./index.html">← マレーシア生活ニュース</a>
+        <a class="markdown-link" href="./2026-12-31.md">Markdown版</a>
+      </nav>
+      <p class="eyebrow">Daily summary</p>
+      <h1>2026年12月31日のニュースまとめ</h1>
+      <p class="subhead">2026年12月31日 08:40 MYT 時点のまとめ。期限付きの警報・運行案内は掲載時点の記録です。現在の発表は出典で確認してください。</p>
+    </header>
+    <nav class="category-nav" aria-label="カテゴリへ移動">
+      <a href="#disaster-heading">災害関連 1件</a><a href="#category-1">暮らし 9件</a><a href="#category-2">社会・経済 29件</a><a href="#related-heading">同じ出来事の報道 12件</a><a href="#statement-heading">政治・行政の発言 9件</a>
+    </nav>
+
+    <section class="location-map" id="news-map" aria-labelledby="map-heading">
+      <h2 id="map-heading">記事の場所を地図で見る <span>10地域</span></h2>
+      <p class="map-note">地図の印は地域の概略位置です。記事の発生地点を示すものではありません。地図データ: <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a></p>
+      <div class="map-layout">
+        <div id="location-map-canvas" role="region" aria-label="記事に登場する地域の地図"></div>
+        <div class="map-index"><h2>地域と記事</h2><ul><li class="map-place" data-place-key="perak" data-lat="4.8" data-lon="101.1" data-zoom="8"><strong>ペラ州</strong><ul><li><a href="#article-5">ペラ州の保護者、新学期前にラーマー企画で学用品を準備</a></li></ul></li>
+<li class="map-place" data-place-key="kuala-lumpur" data-lat="3.14" data-lon="101.69" data-zoom="11"><strong>クアラルンプール</strong><ul><li><a href="#article-7">大みそかのKL、12月31日22時から18カ所で交通規制へ</a></li>
+<li><a href="#article-15">クアラルンプールが独自の夜間観光体験を提供</a></li>
+<li><a href="#article-43">KLのラマダン市場、運営にはDBKLの事前承認が必要</a></li>
+<li><a href="#article-50">連邦直轄区、モールの礼拝所で金曜礼拝の場を拡大</a></li></ul></li>
+<li class="map-place" data-place-key="penang" data-lat="5.4" data-lon="100.3" data-zoom="9"><strong>ペナン州</strong><ul><li><a href="#article-8">ペナン州警察、飲み物への薬物混入やひったくりに注意喚起</a></li>
+<li><a href="#article-10">ペナン州、2027年1月以降に婚姻登録する対象者へRM500</a></li>
+<li><a href="#article-22">ブキッ・ベンダラのケーブルカーで来訪者が失神、PBBPPは換気問題を否定</a></li>
+<li><a href="#article-59">ラシディ氏、辞表を撤回し州議会任期末まで州執行評議会に残留</a></li></ul></li>
+<li class="map-place" data-place-key="selangor" data-lat="3.1" data-lon="101.5" data-zoom="9"><strong>セランゴール州</strong><ul><li><a href="#article-12">JPJ eBidでBTA・VSKのナンバープレート入札へ</a></li></ul></li>
+<li class="map-place" data-place-key="sabah" data-lat="5.6" data-lon="116.5" data-zoom="7"><strong>サバ州</strong><ul><li><a href="#article-14">サバ州、住宅価格と所得の格差で若者の老後に懸念</a></li></ul></li>
+<li class="map-place" data-place-key="pahang" data-lat="3.8" data-lon="103.2" data-zoom="8"><strong>パハン州</strong><ul><li><a href="#article-17">アンワル首相、クアンタンの診療所のソファ苦情に対応指示</a></li></ul></li>
+<li class="map-place" data-place-key="putrajaya" data-lat="2.93" data-lon="101.68" data-zoom="11"><strong>プトラジャヤ</strong><ul><li><a href="#article-28">軍用資産を使った密輸を許した疑い、空軍幹部をMACCが逮捕</a></li>
+<li><a href="#article-50">連邦直轄区、モールの礼拝所で金曜礼拝の場を拡大</a></li></ul></li>
+<li class="map-place" data-place-key="labuan" data-lat="5.28" data-lon="115.24" data-zoom="11"><strong>ラブアン</strong><ul><li><a href="#article-28">軍用資産を使った密輸を許した疑い、空軍幹部をMACCが逮捕</a></li>
+<li><a href="#article-50">連邦直轄区、モールの礼拝所で金曜礼拝の場を拡大</a></li></ul></li>
+<li class="map-place" data-place-key="melaka" data-lat="2.3" data-lon="102.3" data-zoom="9"><strong>マラッカ州</strong><ul><li><a href="#article-31">中国CGN、マラッカでRM5 billion超の発電投資を計画</a></li></ul></li>
+<li class="map-place" data-place-key="kelantan" data-lat="5.4" data-lon="102.0" data-zoom="8"><strong>ケランタン州</strong><ul><li><a href="#article-52">ECRL開業後2週間でケランタンに1万6,253人が来訪</a></li></ul></li></ul></div>
+      </div>
+      <p id="location-map-status" class="map-status" hidden>地図を読み込めませんでした。右の地域一覧から記事を開けます。</p>
+    </section>
+
+    <section class="disaster-group" aria-labelledby="disaster-heading"><div class="disaster-heading"><h2 id="disaster-heading">災害関連</h2><span>1件</span></div><details class="disaster-story"><summary><span>保健省、避難所で感染症の集団発生なし 2か所で蚊の繁殖確認</span></summary>
+      <article class="daily-item" id="article-51">
+        <h3>保健省、避難所で感染症の集団発生なし 2か所で蚊の繁殖確認</h3>
+        <p class="daily-summary">保健省は12月30日、2026／2027年北東モンスーンによる洪水の避難所で、感染症の集団発生は報告されていないと発表した。55か所の避難所を調べたところ、2か所で蚊の繁殖が確認され、繁殖源となる可能性のある容器が3個見つかった。保健省によると、煙霧消毒や幼虫の駆除などの対策は実施済み。避難所では洪水被災者5,482人が健康診断を受け、17人がさらなる治療のため病院に紹介された。洪水の影響を受けた医療施設13か所は、すべて通常どおり稼働しているという。保健省は12月28日に国家危機準備・対応センター（CPRC）の洪水対応室を稼働させ、保健対応の監視と調整を強化した。浸水しやすい地域の住民や避難所の滞在者には、食品や飲料水、周辺環境の衛生を保つよう呼びかけている。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/30/health-ministry-no-disease-outbreaks-but-mosquito-breeding-found-at-two-flood-evacuation-centres/248960">出典: Malay Mail（2026年12月30日）</a>
+      </article>
+    </details></section>
+            <section class="daily-category" aria-labelledby="category-1">
+              <div class="daily-category-head">
+                <h2 id="category-1">暮らし</h2>
+                <span>9件</span>
+              </div>
+              <div class="daily-item-list">
+
+      <article class="daily-item" id="article-1">
+        <h3>マレーシア、AIサブスクやペット予防接種などを2027年の税優遇対象に</h3>
+        <p class="daily-summary">マレーシアで2027年に導入される新たな税優遇として、AIのサブスクリプション、ペットの予防接種、スポーツシューズが挙げられている。記事では、2027年1月1日から施行予定の措置のほか、同年中に実施する取り組みとして発表された政策変更なども紹介している。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/31/ai-subscriptions-pet-vaccinations-and-sports-shoes-the-new-tax-reliefs-awaiting-malaysians-in-2027/248927">出典: Malay Mail（2026年12月31日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-2">
+        <h3>ブキッ・ビンタンの新年パレード、1月2日に一時閉鎖</h3>
+        <p class="daily-summary">ブキッ・ビンタンで2027年1月2日に開かれる「I LITE U 2.0」の新年パレードには、10万人を超える来場者が見込まれています。開催に伴い、13カ所と道路ルートが一時閉鎖されます。</p>
+
+        <a class="source-link" href="https://www.astroawani.com/berita-malaysia/lebih-100000-pengunjung-dijangka-meriahkani-lite-u-20-di-bukit-bintang-2-jan-ini">出典: Astro Awani（2026年12月31日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-3">
+        <h3>EPF、引き出し制度の基準額を2027年RM1.2m、2028年RM1.3mに引き上げ</h3>
+        <p class="daily-summary">従業員積立基金（EPF）は、引き出し制度の基準額を現在のRM1.1 millionから2027年にRM1.2 millionへ、2028年にRM1.3 millionへ段階的に引き上げる。退職後所得充足度（RIA）枠組みに沿った変更だ。基準額を超える貯蓄がある加入者は、超過分を引き出すか、年次配当を得られるよう運用を続けるかを選べる。EPFはベルナマへの書面回答で、この制度は引き出しを促すものではなく、資金を各自の必要や目標に応じて管理する選択肢だと説明した。引き上げは、平均寿命の伸びを踏まえて退職後の収入を確保する必要性も反映しているという。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/30/rm12m-next-year-rm13m-in-2028-what-epfs-new-withdrawal-thresholds-mean-for-you/248931">出典: Malay Mail（2026年12月30日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-4">
+        <h3>バハウの店、制服をRM2・RM5で販売 2027年度の新学期前に</h3>
+        <p class="daily-summary">2027年度の新学期を前に、バハウの衣料品・繊維店が制服を販売しています。白いシャツとバジュ・クルンは各RM2、色違いの制服は各RM5です。店主のアブドゥル・ジャバル・アブド・ハミドさんによると、価格を抑えたのは旧在庫を整理し、特に低所得世帯の保護者が制服を手頃に購入できるようにするためです。衣類は破れや中古品ではなく、状態の良い旧在庫だといいます。購入できる商品はサイズの在庫状況によって異なり、希望サイズの在庫があれば未開封のものを、なければ陳列品を購入できます。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/30/yes-just-rm2-bahau-shop-offers-school-uniforms-at-bargain-prices-ahead-of-new-term/248936">出典: Malay Mail（2026年12月30日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-5">
+        <h3><a class="place-link" data-place-key="perak" href="https://www.openstreetmap.org/?mlat=4.8&amp;mlon=101.1#map=8/4.8/101.1" title="ペラ州の概略位置を地図で見る">ペラ州</a>の保護者、新学期前にラーマー企画で学用品を準備</h3>
+        <p class="daily-summary">1月4日の新学期を前に、マダニ・ラーマー販売プログラム（PJRM）の新学期向け企画が、手頃な価格で学用品をそろえたい保護者に利用されています。最大30％の割引があり、子どもの学用品購入に伴う家計負担を和らげることを目指しています。主婦のサプナ・イブスさんは、Facebookで企画を知り、16歳の双子と7歳の子どもの学用品を初めて購入したと話しました。3人分の学用品には普段RM1,000ほどかかるものの、この企画の価格で、特に学用品や文房具の費用を節約できたといいます。起業家のA・ヴィグネサランさんは、5歳の第2子が幼稚園に入るため新学年の準備で出費が増え、学用品に約RM800を使ったと話しました。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/30/schools-almost-in-and-perak-parents-are-on-the-hunt-for-rahmah-bargains/248935">出典: Malay Mail（2026年12月30日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-7">
+        <h3>大みそかのKL、12月31日22時から18カ所で交通規制へ</h3>
+        <p class="daily-summary"><a class="place-link" data-place-key="kuala-lumpur" href="https://www.openstreetmap.org/?mlat=3.14&amp;mlon=101.69#map=11/3.14/101.69" title="クアラルンプールの概略位置を地図で見る">クアラルンプール</a>警察は、2026年12月31日の大みそかの祝賀行事に向かう車に対し、同日22時から市内18カ所で道路閉鎖や迂回が始まる可能性があると発表しました。対象道路にはJalan Tun Razak、Jalan Bukit Bintang、Jalan Ampang、Jalan Parlimenなどが含まれます。規制は運用上の必要性や交通状況に応じて段階的に実施され、祝賀行事の終了後も交通状況と警察の指示に従って順次解除される予定です。警察は、Dataran Merdeka、Bukit BintangとPavilion <a class="place-link" data-place-key="kuala-lumpur" href="https://www.openstreetmap.org/?mlat=3.14&amp;mlon=101.69#map=11/3.14/101.69" title="クアラルンプールの概略位置を地図で見る">Kuala Lumpur</a>、Sunway Velocity、The Exchange TRX、KLCCとKL Tower、Desa ParkCity、Publika（Sri Hartamas）の7カ所で大勢の人出を見込んでいます。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/30/heading-into-kl-for-new-years-eve-here-are-18-locations-to-watch-for-road-closures-and-diversions-from-as-early-as-10pm/249002">出典: Malay Mail（2026年12月30日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-10">
+        <h3><a class="place-link" data-place-key="penang" href="https://www.openstreetmap.org/?mlat=5.4&amp;mlon=100.3#map=9/5.4/100.3" title="ペナン州の概略位置を地図で見る">ペナン州</a>、2027年1月以降に婚姻登録する対象者へRM500</h3>
+        <p class="daily-summary"><a class="place-link" data-place-key="penang" href="https://www.openstreetmap.org/?mlat=5.4&amp;mlon=100.3#map=9/5.4/100.3" title="ペナン州の概略位置を地図で見る">ペナン州</a>では、2027年1月1日以降に婚姻登録するカップルを対象に、州政府の「Mempelai Emas」プログラムでRM500を給付する。申請は1月1日に始まり、婚姻登録日から3カ月以内に行う必要がある。州社会開発・福祉・非イスラム教宗教問題委員会のLim Siew Khim委員長によると、金額は対象となる配偶者それぞれにRM250。申請者はマレーシア国民で、<a class="place-link" data-place-key="penang" href="https://www.openstreetmap.org/?mlat=5.4&amp;mlon=100.3#map=9/5.4/100.3" title="ペナン州の概略位置を地図で見る">ペナン州</a>の有権者として登録され、婚姻登録日に18歳以上であることが条件となる。また、過去に結婚したことがなく、マレーシア国内で法的に婚姻登録し、関係当局が発行した証明書を持っている必要がある。人種や宗教は問われず、所得も審査要件ではない。資格確認には身分証番号が使われるため、夫婦はそれぞれ別に申請するようLim委員長は勧めている。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/30/getting-married-in-penang-next-year-you-could-get-a-rm500-ang-pow-from-the-state/248937">出典: Malay Mail（2026年12月30日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-11">
+        <h3>送金の一時上限RM10,000は1日単位でなく1回ごと</h3>
+        <p class="daily-summary">銀行業界団体は、DuitNow Transfer、DuitNow QR、共有ATMネットワーク（SAN）経由の即時振込に設けられた一時的なRM10,000の上限について、1日の上限ではなく、1回の取引ごとに適用されると説明しました。</p>
+
+        <a class="source-link" href="https://paultan.org/2026/12/30/temporary-rm10k-transfer-limit-applies-per-transaction-not-to-daily-limits-according-to-banking-associations/">出典: Paul Tan（2026年12月30日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-12">
+        <h3>JPJ eBidでBTA・VSKのナンバープレート入札へ</h3>
+        <p class="daily-summary">JPJは、オンライン入札プラットフォーム「JPJ eBid」で、次に入札対象となるナンバープレートのシリーズをBTAとVSKと発表しました。<a class="place-link" data-place-key="selangor" href="https://www.openstreetmap.org/?mlat=3.1&amp;mlon=101.5#map=9/3.1/101.5" title="セランゴール州の概略位置を地図で見る">セランゴール州</a>の最新の番号シリーズは「BTA」です。</p>
+
+        <a class="source-link" href="https://paultan.org/2026/12/30/jpj-ebid-bta-and-vsk-number-plates-up-for-bidding/">出典: Paul Tan（2026年12月30日）</a>
+      </article>
+
+              </div>
+            </section>
+
+
+            <section class="daily-category" aria-labelledby="category-2">
+              <div class="daily-category-head">
+                <h2 id="category-2">社会・経済</h2>
+                <span>29件</span>
+              </div>
+              <div class="daily-item-list">
+
+      <article class="daily-item" id="article-14">
+        <h3><a class="place-link" data-place-key="sabah" href="https://www.openstreetmap.org/?mlat=5.6&amp;mlon=116.5#map=7/5.6/116.5" title="サバ州の概略位置を地図で見る">サバ州</a>、住宅価格と所得の格差で若者の老後に懸念</h3>
+        <p class="daily-summary"><a class="place-link" data-place-key="sabah" href="https://www.openstreetmap.org/?mlat=5.6&amp;mlon=116.5#map=7/5.6/116.5" title="サバ州の概略位置を地図で見る">サバ州</a>青年評議会（MBS）のアブカリー・ファワズ・アベカン会長は、州内の住宅価格と所得の格差が広がり、若者が生涯にわたって賃貸を続けることになりかねないと懸念を示しました。家族を持つことや経済的な安定、老後の備えにも影響する可能性があると述べています。2025年、<a class="place-link" data-place-key="sabah" href="https://www.openstreetmap.org/?mlat=5.6&amp;mlon=116.5#map=7/5.6/116.5" title="サバ州の概略位置を地図で見る">サバ州</a>の平均住宅価格は全国で4番目に高かった一方、正規部門の従業員の月額賃金中央値は3番目に低かったとされています。マレーシア統計局のデータを青少年発展研究所（IYRES）が集計した推計では、州内の若者人口は2026年に128万人、2030年には約130万人に達する見込みです。MBSは賃貸を選ぶ人の意思を尊重する一方、生涯にわたり賃貸を余儀なくされるのではなく、本人が選択できる状況を確保すべきだとしています。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/31/sabahs-housing-divide-raises-fears-of-a-generation-retiring-without-homes-of-their-own/248938">出典: Malay Mail（2026年12月31日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-15">
+        <h3><a class="place-link" data-place-key="kuala-lumpur" href="https://www.openstreetmap.org/?mlat=3.14&amp;mlon=101.69#map=11/3.14/101.69" title="クアラルンプールの概略位置を地図で見る">クアラルンプール</a>が独自の夜間観光体験を提供</h3>
+        <p class="daily-summary"><a class="place-link" data-place-key="kuala-lumpur" href="https://www.openstreetmap.org/?mlat=3.14&amp;mlon=101.69#map=11/3.14/101.69" title="クアラルンプールの概略位置を地図で見る">クアラルンプール</a>が独自の夜間観光体験を提供している。マレーシアの夜間観光は都市部に限らず、地方での星空観察なども含む。森林、島、川、滝といった自然も観光の魅力として挙げられている。</p>
+
+        <a class="source-link" href="https://www.astroawani.com/berita-malaysia/kuala-lumpur-tawar-pengalaman-pelancongan-malam-unik">出典: Astro Awani（2026年12月31日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-17">
+        <h3>アンワル首相、クアンタンの診療所のソファ苦情に対応指示</h3>
+        <p class="daily-summary">クアンタンのクルニア・ヘルス・クリニックで、傷んだソファが母親らの不快感につながっているとの苦情を受け、アンワル首相は政治秘書のアハマド・ファルハン・ファウジ氏に直ちに対応するよう指示しました。首相府実施調整ユニット（ICU JPM）<a class="place-link" data-place-key="pahang" href="https://www.openstreetmap.org/?mlat=3.8&amp;mlon=103.2#map=8/3.8/103.2" title="パハン州の概略位置を地図で見る">パハン州</a>の幹部らが施設を視察し、その後、クアンタン地区保健事務所が新しいソファを購入してクリニックに届けました。苦情は12月29日にThreadsの投稿で明らかになったとされています。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/30/anwar-intervenes-after-complaint-over-kuantan-clinic-sofas-causing-discomfort-to-new-mothers/249012">出典: Malay Mail（2026年12月30日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-18">
+        <h3>ブリスベン五輪まで残り2,032日、マレーシアは初の金目指す</h3>
+        <p class="daily-summary">ブリスベン五輪までのカウントダウンが、象徴的な残り2,032日に達した。マレーシアは、同国が五輪に参加して以来初となる金メダルの獲得を目指し続けている。</p>
+
+        <a class="source-link" href="https://www.astroawani.com/berita-sukan-terkini-malaysia/2032-hari-menuju-brisbane-2032-malaysia-terus-buru-emas-olimpik-sulung">出典: Astro Awani（2026年12月30日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-19">
+        <h3>議会解散、第55条を誤解しないようアジズ・バリ氏が指摘</h3>
+        <p class="daily-summary">アジズ・バリ氏は、議会解散に関する第55条は、ヤン・ディペルトゥアン・アゴンの権限をめぐる混乱を避けるため、第40条(2)(b)と併せて読む必要があると述べた。</p>
+
+        <a class="source-link" href="https://www.astroawani.com/berita-malaysia/bubar-parlimen-jangan-salah-tafsir-perkara-55-aziz-bari">出典: Astro Awani（2026年12月30日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-21">
+        <h3>マレーシア、子どもの身体活動促進で進展</h3>
+        <p class="daily-summary">「マレーシア子ども・青少年身体活動報告カード2026」によると、マレーシアでは、子どもや青少年の身体活動を支える環境づくりで顕著な進展がみられた。特に、学校、家庭、地域社会の役割を通じた取り組みが挙げられている。</p>
+
+        <a class="source-link" href="https://www.astroawani.com/berita-malaysia/malaysia-catat-kemajuan-dalam-promosi-aktiviti-fizikal-kanak-kanak">出典: Astro Awani（2026年12月30日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-22">
+        <h3>ブキッ・ベンダラのケーブルカーで来訪者が失神、PBBPPは換気問題を否定</h3>
+        <p class="daily-summary">ブキッ・ベンダラのケーブルカー車内で来訪者が失神した。冷房が機能せず失神につながったとの情報が拡散する中、<a class="place-link" data-place-key="penang" href="https://www.openstreetmap.org/?mlat=5.4&amp;mlon=100.3#map=9/5.4/100.3" title="ペナン州の概略位置を地図で見る">ペナン州</a>ブキッ・ベンダラ公社（PBBPP）は、車両の換気システムは電力で作動すると説明し、システムの問題を否定した。</p>
+
+        <a class="source-link" href="https://www.astroawani.com/berita-malaysia/pengunjung-pengsan-dalam-tren-bukit-bendera-pbbpp-nafi-isu-sistem-pengudaraan">出典: Astro Awani（2026年12月30日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-25">
+        <h3>MICSEA、雇用主にサイバー犯罪コンプライアンス担当者の任命を要請</h3>
+        <p class="daily-summary">マレーシア産業・商業・サービス雇用主協会（MICSEA）は、雇用主に対し、サイバー犯罪コンプライアンス担当者を任命して研修を行い、電子診断書（e-MC）の確認を厳格化するよう求めています。2026年サイバー犯罪法の施行は2027年1月1日に予定されています。</p>
+
+        <a class="source-link" href="https://www.astroawani.com/berita-malaysia/jenayah-siber-micsea-gesa-majikan-lantik-pegawai-pematuhan">出典: Astro Awani（2026年12月30日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-26">
+        <h3>WestportsのRM39.6b拡張、世界貿易での役割拡大を目指すマレーシアの動きを主導</h3>
+        <p class="daily-summary">マレーシアの港湾各社は、同国がコスト競争力のある戦略的な物流・製造・流通拠点として成長することを目指し、インフラに数十億リンギを投じている。WestportsのRM39.6bの拡張は、世界貿易での役割拡大に向けた動きの中心となる。国際貿易の拡大や海運網の接続性向上を背景に、マレーシアは積み替え拠点として見られるようになっている。Westportsのルーベン・エミール・ガナリンガム・アブドラ執行会長は、同国の地理的な立地と物流面の優位性、国際企業が地域配送拠点にマレーシアを選んでいることを挙げ、同国の港湾に自信を示した。港湾投資は、予測が難しさを増す世界の海上貿易環境のなか、海運業界の船隊拡大を補完するという。マレーシアと中国の鉄道・水路インフラ整備は、地域貿易の地理を徐々に変え、マラッカ海峡を越えて海上接続性を強化する機会になる可能性がある。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/money/2026/12/30/westports-rm396b-expansion-leads-malaysias-push-for-a-bigger-role-in-global-trade/248933">出典: Malay Mail（2026年12月30日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-31">
+        <h3>中国CGN、マラッカでRM5 billion超の発電投資を計画</h3>
+        <p class="daily-summary"><a class="place-link" data-place-key="melaka" href="https://www.openstreetmap.org/?mlat=2.3&amp;mlon=102.3#map=9/2.3/102.3" title="マラッカ州の概略位置を地図で見る">マラッカ州</a>首相のアブ・ラウフ・ユソ氏によると、中国広核集団（CGN）は州内の発電能力を高めるため、RM5 billionを超える新規投資の意向を示した。投資は、マラッカで開発が計画されているデータセンターへの電力供給にも役立つ可能性があるという。この件は、最近の中国・深圳への公式訪問で協議された。州政府はデータセンター産業に関する新たな方針を近く発表する予定で、首相は今回の協力がその方針を後押しすると述べた。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/money/2026/12/30/chinese-energy-giant-cgn-eyes-over-rm5b-investment-to-power-melakas-data-centre-ambitions/248992">出典: Malay Mail（2026年12月30日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-32">
+        <h3>UKMの栄養学科学生、子どもに健康的な食品選びを教える</h3>
+        <p class="daily-summary">UKMの栄養学専攻の学生が、対話型の活動を通じて子どもたちに健康的な食品の選び方を教えた。栄養士の職業についても紹介した。</p>
+
+        <a class="source-link" href="https://www.astroawani.com/gaya-hidup-terkini-malaysia/dietitian-junior-didik-anak-bijak-memilih-makanan">出典: Astro Awani（2026年12月30日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-34">
+        <h3>SPM 2.0、継続評価を柱にする案</h3>
+        <p class="daily-summary">コラムは、SPM 2.0の主要な要素として継続評価を取り入れる案を示している。課題、実技、プロジェクトと、範囲をより限定した中央試験を組み合わせる内容だ。</p>
+
+        <a class="source-link" href="https://www.astroawani.com/berita-malaysia/kolumnis-spm-20-pentaksiran-berterusan-sebagai-jalan-keluar">出典: Astro Awani（2026年12月30日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-35">
+        <h3>リンギ、米ドルに対しRM4.17に下落 シンガポールドルにも弱含み</h3>
+        <p class="daily-summary">12月30日の取引でリンギは主要通貨の大半に対して上昇した一方、米ドルとシンガポールドルに対しては下落しました。午後6時時点の対米ドル相場は4.1695/1730で、火曜日の終値4.1575/1610からリンギ安となりました。市場参加者は米連邦公開市場委員会（FOMC）の議事要旨公表を前に慎重な姿勢を見せていました。12月8、9日の会合の議事要旨は12月31日に公表予定とされ、SPIアセット・マネジメントのマネジングパートナー、スティーブン・イネス氏は、これが市場の次の新たな手掛かりになるとの見方を示しました。一方で同氏は、市場を大きく動かす可能性は低く、1月の米連邦準備制度理事会（FRB）利上げ確率（当時80～90％）を大きく変えることもなさそうだと述べました。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/money/2026/12/30/ringgit-slips-to-rm417-against-us-dollar-loses-ground-to-singapore-dollar-too/248987">出典: Malay Mail（2026年12月30日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-36">
+        <h3>財務相、資本市場にシステム障害なく不正取引の報告もなし</h3>
+        <p class="daily-summary">マレーシアのヨハン・マフムード・メリカン財務相は12月30日の編集者向け説明会で、サイバー事案が相次ぐ中でも資本市場は秩序立って運営され、取引システムや市場インフラに全体的な混乱は起きていないと述べた。これまでに、事案に関連した不正取引の報告もないという。事案は主に個々の仲介業者に限られ、それぞれの環境内で封じ込められていると説明。一部の影響を受けたサービスは、適切なセキュリティ評価を経て復旧した。証券委員会は引き続き状況を注視している。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/money/2026/12/30/malaysias-capital-market-weathers-cyber-incidents-no-unauthorised-transactions-reported-says-finance-minister/248986">出典: Malay Mail（2026年12月30日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-39">
+        <h3>Matta、サイバー攻撃による不正航空券で旅行会社が負担を迫られる恐れ</h3>
+        <p class="daily-summary">マレーシア旅行・旅行代理店協会（Matta）は、旅行会社や発券システムを狙ったと報じられているサイバー攻撃を注視している。Mattaのナイジェル・ウォン会長によると、協会が受け取った初期情報では、12月24日から旅行会社の認識や同意なしに航空券が発券される不正取引が起きているという。損失は数百万リンギに達する可能性があるが、影響額や業界への影響はまだ確定していない。ウォン会長は、影響を受けた旅行会社が負担を求められる可能性などを懸念している。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/30/matta-travel-agents-may-be-left-to-foot-the-bill-for-fraudulent-tickets-after-reported-cyberattack/248983">出典: Malay Mail（2026年12月30日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-40">
+        <h3>タンジュンペレパス港、電動トラック54台導入 2030年に排出45％減目標</h3>
+        <p class="daily-summary">運輸省（MOT）によると、タンジュンペレパス港（PTP）は電動ターミナルトラック54台を導入した。PTPは2021年を基準として、2030年までに炭素排出量を45％削減する目標を掲げている。運輸省は、B7からB20へのバイオディーゼル切り替えや、再生可能エネルギーを利用するためのグリーン電力料金への加入も、港湾運営の脱炭素化に向けた取り組みとして挙げた。PTPはさらに、2040年までのカーボンニュートラルと2050年までの炭素排出ネットゼロを目指している。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/money/2026/12/30/tanjung-pelepas-rolls-out-54-electric-trucks-targets-45pc-emissions-cut-by-2030/248984">出典: Malay Mail（2026年12月30日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-42">
+        <h3>PLUS、高速道路109地点のトイレ改修にRM50 million超を投入</h3>
+        <p class="daily-summary">PLUS Malaysia Berhad（PLUS）は2026年12月30日の発表で、2023年以降、高速道路網の109地点にあるトイレの改善・改修にRM50 million超を支出したと明らかにしました。対象は休憩・サービスエリア（R&amp;R）、高架橋レストラン、レイバイ、選定された料金所で、1日あたり約200万人の利用者の快適性向上を目指すとしています。PLUSによると、個室の数や配置、建材は、各地点の利用状況やピーク時間帯などに関する社内調査をもとに設計し、日本や韓国の高速道路・公共休憩施設の事例も参考にしています。2026年分の改修工事は17地点で完了し、発表時点ではブキット・ガンタンの南行きレイバイとペダス・リンギの北行きレイバイの2地点で工事中でした。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/30/plus-spends-over-rm50m-upgrading-highway-toilets-at-109-locations-since-2023/248981">出典: Malay Mail（2026年12月30日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-43">
+        <h3>KLのラマダン市場、運営にはDBKLの事前承認が必要</h3>
+        <p class="daily-summary"><a class="place-link" data-place-key="kuala-lumpur" href="https://www.openstreetmap.org/?mlat=3.14&amp;mlon=101.69#map=11/3.14/101.69" title="クアラルンプールの概略位置を地図で見る">クアラルンプール</a>市庁（DBKL）は12月30日、連邦直轄領<a class="place-link" data-place-key="kuala-lumpur" href="https://www.openstreetmap.org/?mlat=3.14&amp;mlon=101.69#map=11/3.14/101.69" title="クアラルンプールの概略位置を地図で見る">クアラルンプール</a>のラマダン市場は、ジャラン・ラジャ・アラン、ジャラン・ラジャ・ムダ・ムサ、ジャラン・ラジャ・ウダ沿いを含め、すべて事前にDBKLの承認を得て、定められた条件や規則を守る必要があると発表しました。特定地域の管理を担っていることだけで、市場を運営したり管理を引き継いだりする排他的な権利が生じるわけではなく、一方的な告知や主張によって運営権を得たり、DBKLの決定を変更したりすることもできないとしています。DBKLは、特に出店者に対し、申し込みや予約、支払いの前に市当局へ情報を確認するよう呼びかけました。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/30/dbkl-all-ramadan-bazaars-in-kl-need-our-approval-no-party-has-exclusive-rights/248980">出典: Malay Mail（2026年12月30日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-46">
+        <h3>リム氏、アンワル首相にTNG手数料基準の引き上げを要請</h3>
+        <p class="daily-summary">DAP顧問のLim Guan Eng氏は、零細・中小企業を支援する5項目の承認をアンワル首相に求めました。12月16日付の書簡で提案した項目の一つは、中央銀行にCIMB Groupを通じて、TNG eWallet決済の加盟店割引率（MDR）の適用基準を年RM48,000からRM500,000へ引き上げさせることです。2027年に導入予定の0.5％のMDRは、年RM500,000を超える額だけに適用すべきだと主張しています。リム氏は、この手数料によってTNGが年RM500 millionを追加で徴収できると述べました。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/30/lim-guan-eng-urges-anwar-to-lift-tng-ewallet-fee-threshold-to-rm500000-a-year-to-help-small-traders/248977">出典: Malay Mail（2026年12月30日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-47">
+        <h3>NUTP、6歳児の2027年小1入学判断で読解力を基準にしないよう助言</h3>
+        <p class="daily-summary">マレーシア教職員組合（NUTP）のフーzi・シンゴン事務局長は、2027年に6歳で小学1年に入学させるか判断する際、読解力を主な基準にしないよう保護者に呼びかけました。子どもが自分のことを管理し、学校環境に適応できるかを重視し、特に同級生と交流・社交できる力に目を向けるべきだと述べています。読む力は学校で教師が教える一方、他者と関われないと孤立したり、プレッシャーを感じたりする可能性があると説明しました。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/30/dont-use-reading-ability-to-decide-on-year-one-entry-at-six-nutp-tells-parents/248972">出典: Malay Mail（2026年12月30日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-48">
+        <h3>マレーシアの2026年11月車両販売、3.4％減</h3>
+        <p class="daily-summary">マレーシア自動車協会（MAA）が発表した2026年11月の車両販売データによると、購入者への納車台数は68,092台で、販売は3.4％減少しました。</p>
+
+        <a class="source-link" href="https://paultan.org/2026/12/30/nov-2026-malaysian-vehicle-sales-down-by-3-4-maa/">出典: Paul Tan（2026年12月30日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-49">
+        <h3>ナジブ氏の自宅拘禁やサイド・サディク氏らの無罪判決、2026年の裁判を振り返る</h3>
+        <p class="daily-summary">2026年にマレーシアで注目を集めた10件の裁判を振り返る記事です。ナジブ元首相はSRCインターナショナル事件の残りの刑期を自宅拘禁で務め始めました。ムアル選出のサイド・サディク・アブドゥル・ラーマン氏は4つの刑事罪状をめぐる法廷闘争で勝訴し、ムヒディン氏にも無罪判決が出ました。元フェルダ会長のモハメド・イサ・サマド氏は収監されました。このほか、汚職や殺人事件での注目度の高い無罪判決、市民権や宝くじ販売に関する重要な司法判断を取り上げ、係争が続く一部の事件の今後にも触れています。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/30/house-arrest-for-najib-acquittals-for-syed-saddiq-and-muhyiddin-how-2026-unfolded-in-malaysias-courts/248870">出典: Malay Mail（2026年12月30日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-50">
+        <h3>連邦直轄区、モールの礼拝所で金曜礼拝の場を拡大</h3>
+        <p class="daily-summary">ズルキフリ・ハサン首相府宗教担当相によると、連邦直轄区の金曜礼拝施設は新しいモスクの建設に限らず、ショッピングモールや商業施設にある既存の礼拝所（surau）を改修し、利用する方針に広げられています。連邦直轄区イスラム宗教局（Jawi）は、都市部の人口密度や商業地区の拡大、生活様式の変化を踏まえ、宗教当局の審査と承認を条件に、既存の礼拝所を金曜礼拝ができる「Surau Jumaat」に格上げする可能性を検討しています。この取り組みは2026年を通じて<a class="place-link" data-place-key="kuala-lumpur" href="https://www.openstreetmap.org/?mlat=3.14&amp;mlon=101.69#map=11/3.14/101.69" title="クアラルンプールの概略位置を地図で見る">クアラルンプール</a>、<a class="place-link" data-place-key="putrajaya" href="https://www.openstreetmap.org/?mlat=2.93&amp;mlon=101.68#map=11/2.93/101.68" title="プトラジャヤの概略位置を地図で見る">プトラジャヤ</a>、<a class="place-link" data-place-key="labuan" href="https://www.openstreetmap.org/?mlat=5.28&amp;mlon=115.24#map=11/5.28/115.24" title="ラブアンの概略位置を地図で見る">ラブアン</a>で、Jawiや連邦直轄区ムフティ局、連邦直轄区イスラム評議会（MAIWP）などの連携により進められました。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/30/more-mall-surau-in-federal-territories-approved-for-friday-prayers-to-meet-urban-needs-says-minister/248965">出典: Malay Mail（2026年12月30日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-52">
+        <h3>ECRL開業後2週間でケランタンに1万6,253人が来訪</h3>
+        <p class="daily-summary">州執行評議会委員のヒルミ・アブドラ氏によると、東海岸鉄道リンク（ECRL）は12月12日の運行開始から2週間で、1万6,253人を<a class="place-link" data-place-key="kelantan" href="https://www.openstreetmap.org/?mlat=5.4&amp;mlon=102.0#map=8/5.4/102.0" title="ケランタン州の概略位置を地図で見る">ケランタン州</a>へ運びました。1日平均では約1,161人です。同氏は、この初期の反応から、ECRLが州を訪れる人の新たな交通手段となり、観光業を支える可能性があると述べました。州内の選定された7ホテルの平均客室稼働率は58.93％だったということです。州政府は、ECRL利用者向けのツアー商品を提供するため、州内の100人を超えるツアーガイドとも連携する計画です。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/30/ecrl-brings-over-16000-passengers-to-kelantan-in-first-two-weeks-says-state-exco/248957">出典: Malay Mail（2026年12月30日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-54">
+        <h3>テスラの運転支援「FSD」V14、マレーシアで近日提供へ</h3>
+        <p class="daily-summary">テスラの運転支援ソフト「FSD（Supervised）」のバージョン14が、マレーシアで近日提供される予定です。Tesla Malaysiaは12月30日正午、Xに「マレーシアで近日提供」と投稿しました。タイトルによると、市街地と高速道路での運転に対応し、サブスクリプション方式で提供されます。</p>
+
+        <a class="source-link" href="https://paultan.org/2026/12/30/tesla-fsd-supervised-v14-coming-soon-malaysia/">出典: Paul Tan（2026年12月30日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-55">
+        <h3>6歳児のYear One、7歳児と同じ課程で別クラス設けずと教育総局長</h3>
+        <p class="daily-summary">2027年度のYear One（1年生）に登録した6歳児は約7万3500人。教育総局長のDatuk Dr Mohd Azam Ahmad氏は、6歳児は7歳児と同じ課程で学び、別クラスは設けないと説明しました。教育省は、この登録状況を2029年の就学義務化に向けた準備の基礎とし、推定38万人の児童を受け入れるため、教室の増設や学校の受け入れ能力の拡充を検討しています。教室は工業化建築システム（IBS）で建設する方針で、土地などの制約がある場合には、児童の分散配置や二部制の導入も選択肢として挙げています。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/30/six-year-olds-in-year-one-same-syllabus-as-seven-year-olds-no-separate-classes-says-education-dg/248930">出典: Malay Mail（2026年12月30日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-56">
+        <h3>セパン選出議員、サイバージャヤ無許可屋台の月利益は最大RM15,000と推定</h3>
+        <p class="daily-summary">セパン選出議員のダトゥク・アイマン・アティラ・サブ氏によると、サイバージャヤの無許可屋台の営業利益は月RM12,000～RM15,000と推定され、屋台の場所は月約RM2,000で貸し出されているとみられます。住民からの苦情を受け、セパン市議会の執行部門と同氏は12月29日に取り締まりを実施し、地元住民と外国人が関わる無許可屋台6カ所に対処しました。同氏によれば、同じ場所での取り締まりは今回が4回目で、過去の押収や禁止看板の設置後も営業が続いていたということです。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/30/illegal-cyberjaya-stalls-believed-to-rake-in-up-to-rm15000-a-month-says-sepang-mp/248929">出典: Malay Mail（2026年12月30日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-57">
+        <h3>ローク氏、ECRL車内でマナー啓発動画の上映を提案</h3>
+        <p class="daily-summary">東海岸鉄道（ECRL）の運行開始から1カ月もたたないうちに、一部乗客の振る舞いをめぐる複数の出来事がソーシャルメディアで拡散した。ローク氏は、乗客の意識を高め、より良い乗車マナーを促すため、車内で短い市民マナー啓発動画を上映するよう提案した。</p>
+
+        <a class="source-link" href="https://paultan.org/2026/12/30/ecrl-coaches-should-screen-short-civic-etiquette-videos-to-raise-awareness-build-better-passenger-habits-loke/">出典: Paul Tan（2026年12月30日）</a>
+      </article>
+
+
+      <article class="daily-item" id="article-59">
+        <h3>ラシディ氏、辞表を撤回し州議会任期末まで州執行評議会に残留</h3>
+        <p class="daily-summary"><a class="place-link" data-place-key="penang" href="https://www.openstreetmap.org/?mlat=5.4&amp;mlon=100.3#map=9/5.4/100.3" title="ペナン州の概略位置を地図で見る">ペナン州</a>首相のチョウ・コンヨウ氏は2026年12月30日、スンガイ・アチェ選出議員のダトゥク・ラシディ・ジノル氏が辞表を撤回し、第15期<a class="place-link" data-place-key="penang" href="https://www.openstreetmap.org/?mlat=5.4&amp;mlon=100.3#map=9/5.4/100.3" title="ペナン州の概略位置を地図で見る">ペナン州</a>議会の任期末まで州執行評議会のメンバーとして職務を続けると明らかにしました。チョウ氏によると、州元首のトゥン・ラムリ・ンガ・タリブ氏がラシディ氏に留任を求め、チョウ氏は2026年12月14日付の辞表の撤回を受け入れました。ラシディ氏は12月15日、引き継ぎを円滑にするための用件を済ませた後、12月31日までに退任すると述べていました。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/30/penang-cm-sungai-acheh-assemblyman-withdraws-resignation-to-remain-exco-until-end-of-state-assembly-term/248917">出典: Malay Mail（2026年12月30日）</a>
+      </article>
+
+              </div>
+            </section>
+            <section aria-labelledby="related-heading"><h2 id="related-heading">同じ出来事の報道</h2><details class="related-group"><summary>世界最低税の対象企業向け、2027年追加税申告プログラムを公開 <span>関連記事 2件</span></summary>
+      <article class="daily-item" id="article-6">
+        <h3>世界最低税の対象企業向け、2027年追加税申告プログラムを公開</h3>
+        <p class="daily-summary">世界最低税（GMT）の適用対象となる構成事業体向けに、2027年の追加税申告書提出プログラムがマレーシア内国歳入庁（LHDN）の公式ポータルで利用できるようになりました。</p>
+
+        <a class="source-link" href="https://www.astroawani.com/berita-malaysia/program-memfail-penyata-cukai-tokokan-gmt-2027-tersedia-di-portal-lhdn">出典: Astro Awani（2026年12月30日）</a>
+      </article>
+
+      <article class="daily-item" id="article-41">
+        <h3>最低税の申告、2027年分の対象企業と要件</h3>
+        <p class="daily-summary">マレーシア内国歳入庁（LHDN）は、グローバル・ミニマム課税（GMT）の対象となる構成会社向けに、2027年分のトップアップ税申告プログラムを公式ポータルで公開した。LHDNによると、2025年1月1日以降に始まる事業年度から、マレーシアに所在し、多国籍企業グループに属する構成会社が対象となる。グループの連結年間収入が、対象事業年度の直前4事業年度のうち少なくとも2年度で€750 million以上であることが条件。対象範囲内の各構成会社は、報告対象となる各事業年度について、MyTaxポータルから電子申告でトップアップ税申告書を提出する必要がある。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/money/2026/12/30/malaysias-global-minimum-tax-filing-begins-in-2027-who-needs-to-comply-and-when/248982">出典: Malay Mail（2026年12月30日）</a>
+      </article>
+    </details><details class="related-group"><summary>RON97、無補助RON95と無補助ディーゼルの価格、1月6日まで据え置き <span>関連記事 2件</span></summary>
+      <article class="daily-item" id="article-9">
+        <h3>RON97、無補助<button type="button" class="term-trigger" popovertarget="term-9-ron95" title="オクタン価95のガソリンです。" aria-label="RON95の説明">RON95<span aria-hidden="true" class="term-icon">?</span></button><span popover id="term-9-ron95" class="term-popover"><strong>RON95</strong> オクタン価95のガソリンです。</span>と無補助ディーゼルの価格、1月6日まで据え置き</h3>
+        <p class="daily-summary">2026年12月31日から2027年1月6日まで、RON97、無補助RON95、無補助ディーゼルの小売価格はそれぞれ1リットル当たりRM3.70、RM3.37、RM4.22に据え置かれます。</p>
+
+        <a class="source-link" href="https://www.astroawani.com/berita-malaysia/harga-ron97-ron95-tanpa-subsidi-dan-diesel-kekal-hingga-6-jan">出典: Astro Awani（2026年12月30日）</a>
+      </article>
+
+      <article class="daily-item" id="article-44">
+        <h3>マレーシアの燃料価格、12月31日～2027年1月6日は据え置き</h3>
+        <p class="daily-summary">マレーシア財務省が発表した12月31日～2027年1月6日の燃料小売価格は、前週から変更ありません。ディーゼルはRM4.22、<button type="button" class="term-trigger" popovertarget="term-44-ron95" title="オクタン価95のガソリンです。" aria-label="RON95の説明">RON95<span aria-hidden="true" class="term-icon">?</span></button><span popover id="term-44-ron95" class="term-popover"><strong>RON95</strong> オクタン価95のガソリンです。</span>はRM3.37、RON97はRM3.70です。</p>
+
+        <a class="source-link" href="https://paultan.org/2026/12/30/malaysian-fuel-prices-dec-31-jan-6-2027-no-change-diesel-at-rm4-22-ron95-at-rm3-37-ron97-at-rm3-70/">出典: Paul Tan（2026年12月30日）</a>
+      </article>
+    </details><details class="related-group"><summary>サイバー犯罪法、2027年1月1日施行へ 対象犯罪を拡大 <span>関連記事 2件</span></summary>
+      <article class="daily-item" id="article-27">
+        <h3>サイバー犯罪法、2027年1月1日施行へ 対象犯罪を拡大</h3>
+        <p class="daily-summary">MKNによると、2026年サイバー犯罪法（法律889号）は2027年1月1日に施行される。同法はサイバー犯罪の対象範囲を広げ、コンピューター関連の偽造、コンピューター詐欺、人工知能（AI）技術の悪用などを含める。</p>
+
+        <a class="source-link" href="https://www.astroawani.com/berita-malaysia/akta-jenayah-siber-berkuat-kuasa-1-jan-perluas-skop-kesalahan-siber-mkn">出典: Astro Awani（2026年12月30日）</a>
+      </article>
+
+      <article class="daily-item" id="article-29">
+        <h3>マレーシアの新サイバー犯罪法、AI悪用や詐欺を対象に</h3>
+        <p class="daily-summary">マレーシアの国家安全保障会議（NSC）によると、サイバー犯罪の対象を拡大する「Cybercrimes Act 2026（Act 889）」が2027年1月1日に施行される。コンピューター関連の偽造・詐欺やAI技術の悪用などを新たな犯罪として定め、これまで主な関連法だった「Computer Crimes Act 1997（Act 563）」に取って代わる。新法は、パスワードや生体識別情報、国家デジタルIDのデジタル証明書などの認証情報の開示や、認証情報への不正アクセスも禁じる。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/30/fake-voices-stolen-identities-and-online-fraud-in-the-crosshairs-of-malaysias-new-cybercrime-law/249001">出典: Malay Mail（2026年12月30日）</a>
+      </article>
+    </details><details class="related-group"><summary>軍用資産を使った密輸を許した疑い、空軍幹部をMACCが逮捕 <span>関連記事 2件</span></summary>
+      <article class="daily-item" id="article-28">
+        <h3>軍用資産を使った密輸を許した疑い、空軍幹部をMACCが逮捕</h3>
+        <p class="daily-summary">マレーシア汚職防止委員会（MACC）は12月30日午後6時ごろ、密輸組織から賄賂を受け取り、軍の資産を使った密輸を許した疑いで、マレーシア空軍（RMAF）の幹部を逮捕しました。幹部は声明録取のため<a class="place-link" data-place-key="putrajaya" href="https://www.openstreetmap.org/?mlat=2.93&amp;mlon=101.68#map=11/2.93/101.68" title="プトラジャヤの概略位置を地図で見る">プトラジャヤ</a>のMACC本部に出頭した際に逮捕されました。MACCのアブド・ハリム・アマン委員長によると、密輸された物品には薬物が含まれ、半島マレーシアから<a class="place-link" data-place-key="labuan" href="https://www.openstreetmap.org/?mlat=5.28&amp;mlon=115.24#map=11/5.28/115.24" title="ラブアンの概略位置を地図で見る">ラブアン</a>へ運ばれた疑いがあります。同委員長は、容疑者が2020年から2022年にかけて活動に関与したとみられると述べました。捜査は警察が扱った薬物密輸事件を端緒とし、MACC法17条に基づいて、MACCの情報部門が警察と空軍の協力を得て進めています。容疑者は12月31日に<a class="place-link" data-place-key="putrajaya" href="https://www.openstreetmap.org/?mlat=2.93&amp;mlon=101.68#map=11/2.93/101.68" title="プトラジャヤの概略位置を地図で見る">プトラジャヤ</a>の治安判事裁判所で勾留される予定です。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/30/macc-arrests-senior-rmaf-officer-over-alleged-bribes-to-let-syndicate-smuggle-drugs-using-military-assets/249003">出典: Malay Mail（2026年12月30日）</a>
+      </article>
+
+      <article class="daily-item" id="article-30">
+        <h3>麻薬密輸疑いで空軍幹部を拘束 汚職摘発委員会</h3>
+        <p class="daily-summary">マレーシア汚職摘発委員会（SPRM）は、麻薬密輸に関与した疑いでマレーシア空軍（TUDM）の幹部を拘束した。幹部は密輸組織から賄賂を受け取り、軍の資産を使って麻薬を含むさまざまな物品を運んだ疑いがある。</p>
+
+        <a class="source-link" href="https://www.astroawani.com/berita-malaysia/sprm-tahan-pegawai-kanan-tudm-disyaki-seludup-dadah">出典: Astro Awani（2026年12月30日）</a>
+      </article>
+    </details><details class="related-group"><summary>ズルキフリ氏、預言者伝記巡る論争受け政治・宗教議論で節度求める <span>関連記事 2件</span></summary>
+      <article class="daily-item" id="article-37">
+        <h3>ズルキフリ氏、預言者伝記巡る論争受け政治・宗教議論で節度求める</h3>
+        <p class="daily-summary">首相府（宗教問題担当）相のズルキフリ・ハサン氏は、預言者の伝記を巡るPHとハディ氏の論争を受け、解釈や政治を巡って意見が異なる場合も、互いを尊重し、節度を保って発言するよう呼びかけた。不適切な言葉やふさわしくないたとえを避けるよう求めたほか、マレーシア・イスラム理解研究所（IKIM）とイスラム開発局（Jakim）が、イスラムの教えや著名な宗教学者の見解に基づく、意見の違いを表明する際の指針を示しており、参考になると述べた。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/30/zulkifli-urges-decorum-in-political-religious-debates-after-pakatan-hadi-row-over-prophets-biography/248985">出典: Malay Mail（2026年12月30日）</a>
+      </article>
+
+      <article class="daily-item" id="article-38">
+        <h3>ズルキフリ氏、意見の違いを尊重し不適切な比喩を避けるよう呼びかけ</h3>
+        <p class="daily-summary">ズルキフリ氏は、意見の相違や政治問題に向き合う際、各方面が異なる意見を尊重する作法を守り、不適切な比喩を使わないよう呼びかけた。</p>
+
+        <a class="source-link" href="https://www.astroawani.com/berita-malaysia/hormati-adab-berbeza-pandangan-jangan-guna-analogi-tidak-sesuai-zulkifli">出典: Astro Awani（2026年12月30日）</a>
+      </article>
+    </details><details class="related-group"><summary>マレーシア株が6営業日続伸、KLCIは1,600ポイント視野 <span>関連記事 2件</span></summary>
+      <article class="daily-item" id="article-45">
+        <h3>マレーシア株が6営業日続伸、KLCIは1,600ポイント視野</h3>
+        <p class="daily-summary">マレーシア証券取引所は12月30日の取引で6営業日連続の上昇となり、主要指数FBM KLCIは前日比6.49ポイント（0.41％）高の1,582.98で、日中の高値で取引を終えました。値上がり銘柄は476、値下がり銘柄は429でした。ラクテン・トレードの株式調査担当副社長、Thong Pak Leng氏は、年末の上昇を受けた利益確定売りが断続的に出て、指数は取引時間の大半で上昇と下落を行き来したと述べました。売買高は27億2,000万株、売買代金はRM1.76 billionで、前日の28億7,000万株、RM1.82 billionから縮小しました。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/money/2026/12/30/bursa-makes-it-six-in-a-row-with-1600-points-in-sight/248978">出典: Malay Mail（2026年12月30日）</a>
+      </article>
+
+      <article class="daily-item" id="article-60">
+        <h3>マレーシア株、米株安などを受け寄り付き後に下落</h3>
+        <p class="daily-summary">Bursa Malaysiaは2026年12月30日の取引開始後、前夜のウォール街での株安を受けて下落しました。投資家による5営業日続伸後の利益確定売りも重なり、午前9時5分時点でFTSE Bursa Malaysia KLCIは前日終値から5.37ポイント（0.34％）下落し、1,571.12でした。値下がり銘柄は128、値上がり銘柄は70でした。Rakuten Tradeの株式調査担当副社長Thong Pak Leng氏は、米国債利回りの上昇、米国による半導体輸出規制の強化を控えたこと、米国のキューバ攻撃を巡る地政学的な影響が、米国の主要なテクノロジー株や旅行関連株の重しになったと説明しました。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/money/2026/12/30/bursa-malaysia-slips-in-early-trade-as-wall-street-losses-dampen-sentiment/248910">出典: Malay Mail（2026年12月30日）</a>
+      </article>
+    </details></section><section class="statement-group" aria-labelledby="statement-heading"><div class="statement-heading"><h2 id="statement-heading">政治・行政の発言</h2><span>9件</span></div><details class="statement-story"><summary><span>ペナン州警察、飲み物への薬物混入やひったくりに注意喚起</span></summary>
+      <article class="daily-item" id="article-8">
+        <h3><a class="place-link" data-place-key="penang" href="https://www.openstreetmap.org/?mlat=5.4&amp;mlon=100.3#map=9/5.4/100.3" title="ペナン州の概略位置を地図で見る">ペナン州</a>警察、飲み物への薬物混入やひったくりに注意喚起</h3>
+        <p class="daily-summary"><a class="place-link" data-place-key="penang" href="https://www.openstreetmap.org/?mlat=5.4&amp;mlon=100.3#map=9/5.4/100.3" title="ペナン州の概略位置を地図で見る">ペナン州</a>警察は、2027年を迎える大みそかの祝賀行事に合わせ、12月31日夜に州内全域へ警察官・職員計1,531人を配置する。デニス・リム・クワンケン州警察本部長は、観光客の増加が見込まれるとして、移動の計画や交通規則の順守、現場の警察官の指示に従うことを呼びかけた。また、外出時は自宅の施錠を確認し、指定場所に駐車して車内に貴重品を残さないよう促した。人混みでは、飲み物への薬物混入、ひったくり、スリ、空き巣、詐欺に警戒し、節度を持って祝うよう呼びかけている。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/30/watch-out-for-spiked-drinks-and-snatch-thieves-penang-police-warn-new-years-eve-revellers/248999">出典: Malay Mail（2026年12月30日）</a>
+      </article>
+    </details><details class="statement-story"><summary><span>ファディラ副首相、AI悪用や情報操作への警戒呼びかけ</span></summary>
+      <article class="daily-item" id="article-13">
+        <h3>ファディラ副首相、AI悪用や情報操作への警戒呼びかけ</h3>
+        <p class="daily-summary">2027年の新年に際し、ファディラ副首相は国民に対し、サイバーセキュリティ上の脅威やAIの悪用、情報操作、社会の団結と調和を損ないかねないソーシャルメディアの影響に、より警戒するよう呼びかけた。</p>
+
+        <a class="source-link" href="https://www.astroawani.com/berita-malaysia/tahun-baharu-2027-rakyat-perlu-bijak-tangani-ancaman-ai-manipulasi-maklumat-tpm-fadillah">出典: Astro Awani（2026年12月31日）</a>
+      </article>
+    </details><details class="statement-story"><summary><span>UMNO、内閣改造は国王命令の趣旨に反すると主張 判断は1月9日</span></summary>
+      <article class="daily-item" id="article-16">
+        <h3>UMNO、内閣改造は国王命令の趣旨に反すると主張 判断は1月9日</h3>
+        <p class="daily-summary">UMNOは、アンワル首相が発表した小規模な内閣改造について、連邦政府の現状維持を求める国王の命令の趣旨に反すると主張しています。UMNO情報部門責任者のアザリナ・オスマン・サイド氏は、第2副首相職の廃止や、ザンブリー・アブドゥル・カディル元高等教育相が閣僚から外れたことは、現状維持の原則と、イブラヒム国王が同意した小規模改造の双方にそぐわないと述べました。UMNOは最終判断を1月9日の特別党大会に委ねます。アンワル首相は12月29日、閣僚に対し12月31日までに内閣に残るか明確な回答をするよう求め、回答しなければ自動的に閣僚から外れると述べていました。新任閣僚は来月初めに宣誓する見込みです。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/31/with-anwars-cabinet-deadline-due-today-umno-says-reshuffle-goes-against-spirit-of-kings-decree-leaves-final-call-to-jan-9/249017">出典: Malay Mail（2026年12月31日）</a>
+      </article>
+    </details><details class="statement-more"><summary>関連ニュースをさらに読む 6件</summary><details class="statement-story"><summary><span>運輸省、持続可能な海事産業へ向けグリーン港湾整備を推進</span></summary>
+      <article class="daily-item" id="article-20">
+        <h3>運輸省、持続可能な海事産業へ向けグリーン港湾整備を推進</h3>
+        <p class="daily-summary">マレーシア運輸省（MOT）によると、同国の海事部門の発展では、持続可能性の取り組みを引き続き重視しています。低炭素技術の導入、クリーンエネルギーの利用、港湾運営の効率向上を通じて、持続可能な海事産業に向けたグリーン港湾の整備を進めるとしています。</p>
+
+        <a class="source-link" href="https://www.astroawani.com/berita-malaysia/mot-pacu-pembangunan-pelabuhan-hijau-ke-arah-industri-maritim-mampan">出典: Astro Awani（2026年12月30日）</a>
+      </article>
+    </details><details class="statement-story"><summary><span>アンワル首相、権力は常に信義と責任で律されるべきと訴え</span></summary>
+      <article class="daily-item" id="article-23">
+        <h3>アンワル首相、権力は常に信義と責任で律されるべきと訴え</h3>
+        <p class="daily-summary">2026年の国政をめぐるさまざまな動きの中、アンワル首相は新年を前に、権力は常に信義と責任によって律されなければならないとのメッセージを寄せた。</p>
+
+        <a class="source-link" href="https://www.astroawani.com/berita-malaysia/kekuasaan-mesti-sentiasa-dipagari-amanah-pm-anwar">出典: Astro Awani（2026年12月30日）</a>
+      </article>
+    </details><details class="statement-story"><summary><span>UMNO青年部、UMNO・BN抜きでも政権運営可能と主張</span></summary>
+      <article class="daily-item" id="article-24">
+        <h3>UMNO青年部、UMNO・BN抜きでも政権運営可能と主張</h3>
+        <p class="daily-summary">UMNO青年部は、アンワル首相が国会議員128人の支持を得ているため、UMNOとBNが内閣に参加しなくても政権運営できると主張した。青年部長のムハマド・アクマル・サレ氏は、UMNOが担っていた副首相職を失い、閣僚1人が交代したことを「小規模な改造」と呼ぶことに疑問を呈した。アンワル首相は12月31日を期限に、UMNO閣僚に政権に残る意向を確認するよう求めており、確認しなければ自動的に外れるとしている。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/30/with-128-mps-anwar-can-govern-without-bn-in-cabinet-says-umno-youth-as-it-challenges-reshuffle/249006">出典: Malay Mail（2026年12月30日）</a>
+      </article>
+    </details><details class="statement-story"><summary><span>新財務相、アンワル首相のマダニ経済政策継続を表明</span></summary>
+      <article class="daily-item" id="article-33">
+        <h3>新財務相、アンワル首相のマダニ経済政策継続を表明</h3>
+        <p class="daily-summary">新たに財務相に任命されたジョハン・マフムード・メリカン氏は、アンワル首相が導入した政策とマダニ経済枠組みを継続すると述べた。政策の継続により、好調な経済成長の勢いを2027年以降も維持し、国民の生活向上につなげることが重要だとしている。また、首相が提出した2027年度予算の円滑な実施も自身の主要な責務の一つだと説明。政府は枠組みに沿って、競争力の強化、投資の促進、より高賃金の雇用機会につながる経済成長に引き続き取り組むという。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/30/new-finance-minister-johan-merican-vows-to-keep-anwars-madani-economic-policies-on-track/248988">出典: Malay Mail（2026年12月30日）</a>
+      </article>
+    </details><details class="statement-story"><summary><span>宗教担当相、女性割礼を安全と危害防止の観点から慎重に検討するよう要請</span></summary>
+      <article class="daily-item" id="article-53">
+        <h3>宗教担当相、女性割礼を安全と危害防止の観点から慎重に検討するよう要請</h3>
+        <p class="daily-summary">マレーシア首相府の宗教担当相、ズルキフリ・ハサン氏は、イスラムにおける女性割礼について、シャリーア法と最新の医学的根拠に照らし、安全と危害の防止を重視して包括的に検討すべきだと述べました。シャリーアと医療の双方の専門知識に基づき、イスラム学者の見解と最新の医学的根拠も考慮すべきだとしています。また、12月28日にマレーシア国家イスラム宗教問題評議会（MKI）の協議委員会委員長とマレーシア医療評議会（MMC）が出した声明を歓迎しました。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/30/minister-calls-for-careful-study-of-female-circumcision-in-islam-with-focus-on-safety-and-preventing-harm/248955">出典: Malay Mail（2026年12月30日）</a>
+      </article>
+    </details><details class="statement-story"><summary><span>ザンブリー氏、退任にあたり後任ルカニスマン氏に期待</span></summary>
+      <article class="daily-item" id="article-58">
+        <h3>ザンブリー氏、退任にあたり後任ルカニスマン氏に期待</h3>
+        <p class="daily-summary">前高等教育相のザンブリー・アブド・カディル氏は12月30日のFacebook投稿で、約4年間の閣僚としての任務を託したアンワル・イブラヒム首相に謝意を示しました。12月29日に発表された内閣改造で、シブティ選出のルカニスマン・アワン・サウニ氏が新たな高等教育相に任命されました。ザンブリー氏は、後任のルカニスマン氏にも新たな役職での健闘を祈り、国家高等教育ブループリント（RPTM）2026～2035の方針に沿って、高等教育の発展を推進・強化するよう期待を寄せました。また、閣僚を務める機会を与えた国民戦線（BN）のアフマド・ザヒド・ハミディ議長にも感謝を伝えました。</p>
+
+        <a class="source-link" href="https://www.malaymail.com/news/malaysia/2026/12/30/zambry-bows-out-as-higher-education-minister-wishes-successor-lukanisman-well/248918">出典: Malay Mail（2026年12月30日）</a>
+      </article>
+    </details></details></section>
+
+  </main>
+  <a class="back-to-top" href="#page-top" aria-label="ページの先頭へ戻る" title="ページの先頭へ戻る" hidden><span aria-hidden="true">↑</span></a>
+  <script src="./daily-page.js" defer></script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous" defer></script>
+<script src="./location-map.js" defer></script>
+</body>
+</html>
