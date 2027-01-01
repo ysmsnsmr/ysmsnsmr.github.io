@@ -155,7 +155,8 @@ class PersonalFeedTest(unittest.TestCase):
     def setUp(self) -> None:
         self.config = load_config()
         # Existing parser/collector fixtures exercise all supported sources.
-        next(source for source in self.config["sources"] if source["id"] == "meta-business-sdk-releases")["fetchEnabled"] = True
+        sdk = next(source for source in self.config["sources"] if source["id"] == "meta-business-sdk-releases")
+        sdk.update(fetchEnabled=True, publishEnabled=True)
 
     def test_sdk_fetch_disabled_preserves_existing_entries_and_blocks_reseed(self) -> None:
         enabled = copy.deepcopy(self.config)
@@ -177,14 +178,18 @@ class PersonalFeedTest(unittest.TestCase):
         updated_feed, updated_state = collect(disabled, state, 1, NOW, guarded_fetch, source_pipeline_stats=stats)
         self.assertNotIn(sdk_id, calls)
         self.assertEqual(updated_state["sources"][sdk_id], state["sources"][sdk_id])
-        self.assertEqual([item for item in updated_feed["items"] if item["sourceId"] == sdk_id],
-                         [item for item in feed["items"] if item["sourceId"] == sdk_id])
+        self.assertTrue(any(item["sourceId"] == sdk_id for item in feed["items"]))
+        self.assertFalse(any(item["sourceId"] == sdk_id for item in updated_feed["items"]))
         self.assertFalse(stats["sources"][sdk_id]["fetchEnabled"])
         with self.assertRaisesRegex(ContractError, "cannot reseed"):
             collect(disabled, state, 1, NOW, guarded_fetch, reseed_source_id=sdk_id)
         invalid = copy.deepcopy(disabled)
         next(source for source in invalid["sources"] if source["id"] == sdk_id)["fetchEnabled"] = "false"
         with self.assertRaisesRegex(ContractError, "fetchEnabled must be a boolean"):
+            validate_config(invalid)
+        invalid = copy.deepcopy(disabled)
+        next(source for source in invalid["sources"] if source["id"] == sdk_id)["publishEnabled"] = "false"
+        with self.assertRaisesRegex(ContractError, "publishEnabled must be a boolean"):
             validate_config(invalid)
 
     def fetcher(self, *, fail: bool = False, bodies: dict[str, str] | None = None):

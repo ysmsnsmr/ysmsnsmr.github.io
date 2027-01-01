@@ -15,6 +15,7 @@ class OfficialArchiveTest(unittest.TestCase):
         urls = [_canonical_url(item["url"]) for item in [*archive["dated"], *archive["undatedHelp"]]]
         self.assertFalse(excluded.intersection(urls), "regenerate the archive after editing manual exclusions")
         self.assertEqual(len(set(urls)), len(urls))
+        self.assertFalse(any("github.com/facebook/facebook-nodejs-business-sdk/releases" in url for url in urls))
 
     def test_cutoff_verified_update_and_undated_help(self):
         def record(slug, published=None, updated=None, status=PUBLICATION_INCLUDED):
@@ -28,6 +29,7 @@ class OfficialArchiveTest(unittest.TestCase):
         help_id = "meta-business-help-discovered"
         config = {
             "sources": [{"id": blog, "name": "Blog", "classification": "official"},
+                        {"id": "private-blog", "name": "Private", "classification": "official", "publishEnabled": False},
                         {"id": "third-party", "name": "Other", "classification": "unofficial"}],
             "discoveredSources": [{"id": help_id, "name": "Help", "classification": "official"}],
         }
@@ -38,6 +40,7 @@ class OfficialArchiveTest(unittest.TestCase):
                    record("excluded", "2026-11-07"), record("not-included", "2026-11-07", status="drop")],
             help_id: [record("undated-help"), record("old-help", "2025-12-31")],
             "third-party": [record("unofficial", "2026-11-07")],
+            "private-blog": [record("hidden", "2026-11-07")],
         }
         state = {"sources": {key: {"items": {r["title"]: r for r in items}} for key, items in records.items()}}
         excluded = frozenset({_canonical_url("https://example.org/excluded")})

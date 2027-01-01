@@ -471,6 +471,8 @@ try {
   const datesById = new Map(personalFeedReport.items.map((item) => [item.id, item.publishedDate || null]));
   assert(publicationDates.every(([id, date, text]) => datesById.get(id) === date && date === text), "reader metadata must show the publication date only, without a date fallback");
   assert(await productionPage.locator("#sdk-list .sdk-update-log-item").count() === productionSdkItems, "production route did not render SDK releases in the update log");
+  assert(productionSdkItems === 0 && !await productionPage.locator("#sdk-group").isVisible(),
+    "SDK releases must not be published or show an empty log in the ordinary production feed");
   assert(await productionPage.locator("#sdk-list .update-card").count() === 0, "SDK releases must not use ordinary news cards");
   assert(await productionPage.locator(".lane-label").count() === 0, "production route must not expose ACTION or WATCH labels");
   assert(!(await productionPage.locator("#demo-banner").isVisible()), "production route must not show the demo banner");

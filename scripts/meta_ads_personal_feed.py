@@ -341,8 +341,8 @@ def validate_config(payload: Any) -> dict[str, Any]:
         expected_keys = {"id", "name", "classification", "sourceUrl", "fetchUrl", "parser", "expectedContentTypes", "contentLanguage", "platforms", "platformIds", "transport", "relevanceRevision", "match"}
         if isinstance(value, dict) and "failurePolicy" in value:
             expected_keys.add("failurePolicy")
-        if isinstance(value, dict) and "fetchEnabled" in value:
-            expected_keys.add("fetchEnabled")
+        if isinstance(value, dict):
+            expected_keys.update(value.keys() & {"fetchEnabled", "publishEnabled"})
         source = _expect_keys(value, expected_keys, label)
         source_id = _expect_identifier(source["id"], f"{label}.id")
         if source_id in ids:
@@ -350,6 +350,8 @@ def validate_config(payload: Any) -> dict[str, Any]:
         ids.add(source_id)
         if not isinstance(source.get("fetchEnabled", True), bool):
             raise ContractError(f"{label}.fetchEnabled must be a boolean")
+        if not isinstance(source.get("publishEnabled", True), bool):
+            raise ContractError(f"{label}.publishEnabled must be a boolean")
         _text(source["name"], f"{label}.name")
         _expect_identifier(source["relevanceRevision"], f"{label}.relevanceRevision")
         if source["classification"] not in {"official", "unofficial"}:
@@ -2214,6 +2216,8 @@ def build_feed(
         if state["sources"].get(source["id"], {"items": {}})["items"]
     }
     for source in _all_sources(config):
+        if not source.get("publishEnabled", True):
+            continue
         for key, record in state["sources"].get(source["id"], {"items": {}})["items"].items():
             if record.get("publicationStatus") != PUBLICATION_INCLUDED:
                 continue

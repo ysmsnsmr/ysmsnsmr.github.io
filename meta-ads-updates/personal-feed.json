@@ -9564,76 +9564,6 @@
       ]
     },
     {
-      "id": "meta-business-sdk-releases-eed8ce943afb8409ed2f",
-      "sourceId": "meta-business-sdk-releases",
-      "title": "v26.0.2",
-      "url": "https://github.com/facebook/facebook-nodejs-business-sdk/releases/tag/v26.0.2",
-      "publishedDate": "2026-09-21",
-      "updatedDate": "2026-09-21",
-      "firstObservedAt": "2026-09-22T05:01:36Z",
-      "lastObservedAt": "2026-10-22T20:11:32Z",
-      "platformIds": [
-        "meta-business-sdk",
-        "marketing-api"
-      ],
-      "matchEvidence": [],
-      "presentation": {
-        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
-        "sourceFingerprint": "eed8ce943afb8409ed2fbdd518ba54d81c5644043e4ca8f976f188c790e98f76",
-        "generatorRevision": "bilingual-v1",
-        "locales": {
-          "en": {
-            "status": "machine",
-            "shortHeadline": "Version v26.0.2 released",
-            "summary": "A new release v26.0.2 of the Facebook Node.js Business SDK is now available.",
-            "inputHash": "4c5530127c3c8c2ff26218bb1f5ba1d799cb407ac3b20f68a72bf84d214893b9",
-            "generatedAt": "2026-09-22T05:01:36Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Version v26.0.2 released",
-                "inputHash": "4c5530127c3c8c2ff26218bb1f5ba1d799cb407ac3b20f68a72bf84d214893b9",
-                "generatedAt": "2026-09-22T05:01:36Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "A new release v26.0.2 of the Facebook Node.js Business SDK is now available.",
-                "inputHash": "4c5530127c3c8c2ff26218bb1f5ba1d799cb407ac3b20f68a72bf84d214893b9",
-                "generatedAt": "2026-09-22T05:01:36Z",
-                "reviewedAt": null
-              }
-            }
-          },
-          "ja": {
-            "status": "machine",
-            "shortHeadline": "Facebook Node.js Business SDK v26.0.2 がリリース",
-            "summary": "Facebook の Node.js 用 Business SDK がバージョン 26.0.2 に更新されました。前バージョン 26.0.1 からの変更点や修正が含まれます。",
-            "inputHash": "beb4337907aa251cef65a3bb74274e4d5dbf02dcde101424b65e346b8c972d45",
-            "generatedAt": "2026-09-22T05:01:36Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Facebook Node.js Business SDK v26.0.2 がリリース",
-                "inputHash": "beb4337907aa251cef65a3bb74274e4d5dbf02dcde101424b65e346b8c972d45",
-                "generatedAt": "2026-09-22T05:01:36Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "Facebook の Node.js 用 Business SDK がバージョン 26.0.2 に更新されました。前バージョン 26.0.1 からの変更点や修正が含まれます。",
-                "inputHash": "beb4337907aa251cef65a3bb74274e4d5dbf02dcde101424b65e346b8c972d45",
-                "generatedAt": "2026-09-22T05:01:36Z",
-                "reviewedAt": null
-              }
-            }
-          }
-        }
-      }
-    },
-    {
       "id": "jon-loomer-meta-ads-4aa58a1d9015c2e87532",
       "sourceId": "jon-loomer-meta-ads",
       "title": "What is the Landing Page Experience Enhancement?",
@@ -11089,76 +11019,6 @@
       }
     },
     {
-      "id": "meta-business-sdk-releases-8ada906f14c5e1731d04",
-      "sourceId": "meta-business-sdk-releases",
-      "title": "v26.0.1",
-      "url": "https://github.com/facebook/facebook-nodejs-business-sdk/releases/tag/v26.0.1",
-      "publishedDate": "2026-08-25",
-      "updatedDate": "2026-08-25",
-      "firstObservedAt": "2026-08-29T09:59:42Z",
-      "lastObservedAt": "2026-10-22T20:11:32Z",
-      "platformIds": [
-        "meta-business-sdk",
-        "marketing-api"
-      ],
-      "matchEvidence": [],
-      "presentation": {
-        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
-        "sourceFingerprint": "8ada906f14c5e1731d046519dbd04825d379d50f5df2eeb9c7d327e4c1176bbb",
-        "generatorRevision": "bilingual-v1",
-        "locales": {
-          "en": {
-            "status": "machine",
-            "shortHeadline": "Version v26.0.1 released",
-            "summary": "The Facebook Node.js Business SDK has been updated to version v26.0.1.",
-            "inputHash": "6048a24b2f27a322478bd36981f16817d22c47fc6a2a11705024cb17ccbfe367",
-            "generatedAt": "2026-09-02T11:59:49Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Version v26.0.1 released",
-                "inputHash": "6048a24b2f27a322478bd36981f16817d22c47fc6a2a11705024cb17ccbfe367",
-                "generatedAt": "2026-09-02T11:59:49Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "The Facebook Node.js Business SDK has been updated to version v26.0.1.",
-                "inputHash": "6048a24b2f27a322478bd36981f16817d22c47fc6a2a11705024cb17ccbfe367",
-                "generatedAt": "2026-09-02T11:59:49Z",
-                "reviewedAt": null
-              }
-            }
-          },
-          "ja": {
-            "status": "machine",
-            "shortHeadline": "バージョン v26.0.1 がリリースされました",
-            "summary": "Facebook の Node.js Business SDK がバージョン v26.0.1 に更新されました。",
-            "inputHash": "4dd947980137e05819079425ac0d59ce5ed951cd467bfd0439292b4395e9a835",
-            "generatedAt": "2026-09-02T11:59:49Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "バージョン v26.0.1 がリリースされました",
-                "inputHash": "4dd947980137e05819079425ac0d59ce5ed951cd467bfd0439292b4395e9a835",
-                "generatedAt": "2026-09-02T11:59:49Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "Facebook の Node.js Business SDK がバージョン v26.0.1 に更新されました。",
-                "inputHash": "4dd947980137e05819079425ac0d59ce5ed951cd467bfd0439292b4395e9a835",
-                "generatedAt": "2026-09-02T11:59:49Z",
-                "reviewedAt": null
-              }
-            }
-          }
-        }
-      }
-    },
-    {
       "id": "jon-loomer-meta-ads-3ce7456cf5a0fb23730c",
       "sourceId": "jon-loomer-meta-ads",
       "title": "Reply to Keywords Meta Ads Feature",
@@ -11930,76 +11790,6 @@
       ]
     },
     {
-      "id": "meta-business-sdk-releases-408c6109ca988aaba7c0",
-      "sourceId": "meta-business-sdk-releases",
-      "title": "Meta Business SDK v26.0.0",
-      "url": "https://github.com/facebook/facebook-nodejs-business-sdk/releases/tag/v26.0.0",
-      "publishedDate": "2026-08-06",
-      "updatedDate": "2026-08-06",
-      "firstObservedAt": "2026-08-29T09:59:42Z",
-      "lastObservedAt": "2026-10-22T20:11:32Z",
-      "platformIds": [
-        "meta-business-sdk",
-        "marketing-api"
-      ],
-      "matchEvidence": [],
-      "presentation": {
-        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
-        "sourceFingerprint": "408c6109ca988aaba7c02212d5aa3a05f1b7f4eaf86bfe4f5d241446edbd57e5",
-        "generatorRevision": "bilingual-v1",
-        "locales": {
-          "en": {
-            "status": "missing",
-            "shortHeadline": null,
-            "summary": null,
-            "inputHash": "fc170ad2e5a3c061b7522a52c2035a643e87564774e1b06b5a6796e9c478cae5",
-            "generatedAt": null,
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "missing",
-                "value": null,
-                "inputHash": "fc170ad2e5a3c061b7522a52c2035a643e87564774e1b06b5a6796e9c478cae5",
-                "generatedAt": null,
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "missing",
-                "value": null,
-                "inputHash": "fc170ad2e5a3c061b7522a52c2035a643e87564774e1b06b5a6796e9c478cae5",
-                "generatedAt": null,
-                "reviewedAt": null
-              }
-            }
-          },
-          "ja": {
-            "status": "missing",
-            "shortHeadline": "Meta Business SDK バージョン 26.0.0",
-            "summary": null,
-            "inputHash": "61576cf2983407f0faa71cb8b7fa806dd1fa1c99b598ac869605365e91c098fe",
-            "generatedAt": null,
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Meta Business SDK バージョン 26.0.0",
-                "inputHash": "61576cf2983407f0faa71cb8b7fa806dd1fa1c99b598ac869605365e91c098fe",
-                "generatedAt": "2026-10-03T13:32:27Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "missing",
-                "value": null,
-                "inputHash": "61576cf2983407f0faa71cb8b7fa806dd1fa1c99b598ac869605365e91c098fe",
-                "generatedAt": null,
-                "reviewedAt": null
-              }
-            }
-          }
-        }
-      }
-    },
-    {
       "id": "jon-loomer-meta-ads-152caae0169d70f7130e",
       "sourceId": "jon-loomer-meta-ads",
       "title": "Meta Can Now Rewrite the Text on Your Ad Images",
@@ -12276,76 +12066,6 @@
       }
     },
     {
-      "id": "meta-business-sdk-releases-b48f1577740a7f61cf2a",
-      "sourceId": "meta-business-sdk-releases",
-      "title": "v25.0.3",
-      "url": "https://github.com/facebook/facebook-nodejs-business-sdk/releases/tag/v25.0.3",
-      "publishedDate": "2026-07-17",
-      "updatedDate": "2026-07-17",
-      "firstObservedAt": "2026-08-29T09:59:42Z",
-      "lastObservedAt": "2026-10-22T20:11:32Z",
-      "platformIds": [
-        "meta-business-sdk",
-        "marketing-api"
-      ],
-      "matchEvidence": [],
-      "presentation": {
-        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
-        "sourceFingerprint": "b48f1577740a7f61cf2a79cfe6e02f0671b2bfd803899ee494465663f6429b55",
-        "generatorRevision": "bilingual-v1",
-        "locales": {
-          "en": {
-            "status": "machine",
-            "shortHeadline": "Release v25.0.3 of Facebook Node.js Business SDK",
-            "summary": "The Facebook Node.js Business SDK has been updated to version 25.0.3, introducing changes listed in the changelog.",
-            "inputHash": "aaf497da0486bd968aa3f979f5ff12b8118982212d34ed279f8d705c5270a3d8",
-            "generatedAt": "2026-09-03T04:35:39Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Release v25.0.3 of Facebook Node.js Business SDK",
-                "inputHash": "aaf497da0486bd968aa3f979f5ff12b8118982212d34ed279f8d705c5270a3d8",
-                "generatedAt": "2026-09-03T04:35:39Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "The Facebook Node.js Business SDK has been updated to version 25.0.3, introducing changes listed in the changelog.",
-                "inputHash": "aaf497da0486bd968aa3f979f5ff12b8118982212d34ed279f8d705c5270a3d8",
-                "generatedAt": "2026-09-03T04:35:39Z",
-                "reviewedAt": null
-              }
-            }
-          },
-          "ja": {
-            "status": "machine",
-            "shortHeadline": "Facebook Node.js Business SDK バージョン v25.0.3 のリリース",
-            "summary": "Facebook Node.js Business SDK がバージョン 25.0.3 に更新され、変更点は changelog に記載されています。",
-            "inputHash": "182e0895cb01a711ab4db1ff47b09e8134b41b18ec2e9cc684bb719329ae3489",
-            "generatedAt": "2026-09-03T04:35:39Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Facebook Node.js Business SDK バージョン v25.0.3 のリリース",
-                "inputHash": "182e0895cb01a711ab4db1ff47b09e8134b41b18ec2e9cc684bb719329ae3489",
-                "generatedAt": "2026-09-03T04:35:39Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "Facebook Node.js Business SDK がバージョン 25.0.3 に更新され、変更点は changelog に記載されています。",
-                "inputHash": "182e0895cb01a711ab4db1ff47b09e8134b41b18ec2e9cc684bb719329ae3489",
-                "generatedAt": "2026-09-03T04:35:39Z",
-                "reviewedAt": null
-              }
-            }
-          }
-        }
-      }
-    },
-    {
       "id": "jon-loomer-meta-ads-e09a122675845e3c27ec",
       "sourceId": "jon-loomer-meta-ads",
       "title": "Meta Redesigns Audiences Around Labels",
@@ -12555,76 +12275,6 @@
         "https://www.facebook.com/business/help/1002957652106672/",
         "https://www.facebook.com/business/news/muse-image-for-businesses"
       ]
-    },
-    {
-      "id": "meta-business-sdk-releases-b95e254b06f33f760c08",
-      "sourceId": "meta-business-sdk-releases",
-      "title": "v25.0.2",
-      "url": "https://github.com/facebook/facebook-nodejs-business-sdk/releases/tag/v25.0.2",
-      "publishedDate": "2026-06-08",
-      "updatedDate": "2026-07-06",
-      "firstObservedAt": "2026-08-29T09:59:42Z",
-      "lastObservedAt": "2026-10-22T20:11:32Z",
-      "platformIds": [
-        "meta-business-sdk",
-        "marketing-api"
-      ],
-      "matchEvidence": [],
-      "presentation": {
-        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
-        "sourceFingerprint": "b95e254b06f33f760c0880208a8d5b7ee4948e71451a2e0f2b8e38f87b75705a",
-        "generatorRevision": "bilingual-v1",
-        "locales": {
-          "en": {
-            "status": "machine",
-            "shortHeadline": "v25.0.2 adds Conversions API Parameter Builder integration",
-            "summary": "Version 25.0.2 introduces a Conversions API Parameter Builder integration. Server‑side Event objects can auto‑fill empty fbc, fbp, event_source_url, referrer_url, client_ip_address and apply automatic PII normalization/hashing on PHP and NodeJS when setRequestContext is called, respecting Preference allowlists and never overwriting existing values.",
-            "inputHash": "46236d8686f80cc75347eca8d3fd175a2def47cd23489a222d1d8d5e998ab9f4",
-            "generatedAt": "2026-09-05T08:40:34Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "v25.0.2 adds Conversions API Parameter Builder integration",
-                "inputHash": "46236d8686f80cc75347eca8d3fd175a2def47cd23489a222d1d8d5e998ab9f4",
-                "generatedAt": "2026-09-05T08:40:34Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "Version 25.0.2 introduces a Conversions API Parameter Builder integration. Server‑side Event objects can auto‑fill empty fbc, fbp, event_source_url, referrer_url, client_ip_address and apply automatic PII normalization/hashing on PHP and NodeJS when setRequestContext is called, respecting Preference allowlists and never overwriting existing values.",
-                "inputHash": "46236d8686f80cc75347eca8d3fd175a2def47cd23489a222d1d8d5e998ab9f4",
-                "generatedAt": "2026-09-05T08:40:34Z",
-                "reviewedAt": null
-              }
-            }
-          },
-          "ja": {
-            "status": "machine",
-            "shortHeadline": "v25.0.2 リリース：Conversions API パラメータビルダー統合で自動入力機能を追加",
-            "summary": "このリリース v25.0.2 では、Conversions API Parameter Builder の統合が追加されました。サーバーサイドの Event/ServerEvent は setRequestContext(request) を呼び出すことで、受信した HTTP リクエストから fbc、fbp、event_source_url、referrer_url などの空欄パラメータを自動的に埋めます。PHP と NodeJS では client_ip_address の取得や PII の正規化・ハッシュ化も自動で行われます。自動入力は Preference により制御され、設定した値は上書きされず、呼び出しを行わなければ動作は変わりません。",
-            "inputHash": "5c831d182724a95616f262e352d92b68fb47223a32ba92c063a7e3ef7d45b779",
-            "generatedAt": "2026-09-09T04:45:10Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "v25.0.2 リリース：Conversions API パラメータビルダー統合で自動入力機能を追加",
-                "inputHash": "5c831d182724a95616f262e352d92b68fb47223a32ba92c063a7e3ef7d45b779",
-                "generatedAt": "2026-09-09T04:45:10Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "このリリース v25.0.2 では、Conversions API Parameter Builder の統合が追加されました。サーバーサイドの Event/ServerEvent は setRequestContext(request) を呼び出すことで、受信した HTTP リクエストから fbc、fbp、event_source_url、referrer_url などの空欄パラメータを自動的に埋めます。PHP と NodeJS では client_ip_address の取得や PII の正規化・ハッシュ化も自動で行われます。自動入力は Preference により制御され、設定した値は上書きされず、呼び出しを行わなければ動作は変わりません。",
-                "inputHash": "5c831d182724a95616f262e352d92b68fb47223a32ba92c063a7e3ef7d45b779",
-                "generatedAt": "2026-09-09T04:45:10Z",
-                "reviewedAt": null
-              }
-            }
-          }
-        }
-      }
     },
     {
       "id": "jon-loomer-meta-ads-b2ef048b0c23833baaff",
@@ -14024,6 +13674,77 @@
                 "value": null,
                 "inputHash": "61576cf2983407f0faa71cb8b7fa806dd1fa1c99b598ac869605365e91c098fe",
                 "generatedAt": null,
+                "reviewedAt": null
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "meta-business-news-discovered-d2dc0dc1c4efc057c1c0",
+      "sourceId": "meta-business-news-discovered",
+      "title": "Removing Technical Barriers to Help Businesses of All Sizes Get More From Their Ads",
+      "url": "https://www.facebook.com/business/news/pixel-conversionsapi-updates",
+      "publishedDate": "2026-04-15",
+      "updatedDate": null,
+      "firstObservedAt": "2026-09-02T11:59:49Z",
+      "lastObservedAt": "2026-09-20T08:51:33Z",
+      "platformIds": [
+        "meta-ads"
+      ],
+      "matchEvidence": [
+        "discovered-via:jon-loomer-meta-ads"
+      ],
+      "presentation": {
+        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
+        "sourceFingerprint": "d2dc0dc1c4efc057c1c0191e0388749eee34a824f326f4644babbc1469695685",
+        "generatorRevision": "bilingual-v1",
+        "locales": {
+          "en": {
+            "status": "machine",
+            "shortHeadline": "Meta updates Pixel and Conversions API to reduce technical barriers",
+            "summary": "Meta announced updates to the Meta Pixel and Conversions API designed to simplify setup, keep integrations current, and help businesses of all sizes achieve stronger ad performance.",
+            "inputHash": "4a00dd5090d52c6096d32429a24bb6b31830b6339857ed7086119b5680d0b85b",
+            "generatedAt": "2026-09-07T04:44:41Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "Meta updates Pixel and Conversions API to reduce technical barriers",
+                "inputHash": "4a00dd5090d52c6096d32429a24bb6b31830b6339857ed7086119b5680d0b85b",
+                "generatedAt": "2026-09-07T04:44:41Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "Meta announced updates to the Meta Pixel and Conversions API designed to simplify setup, keep integrations current, and help businesses of all sizes achieve stronger ad performance.",
+                "inputHash": "4a00dd5090d52c6096d32429a24bb6b31830b6339857ed7086119b5680d0b85b",
+                "generatedAt": "2026-09-07T04:44:41Z",
+                "reviewedAt": null
+              }
+            }
+          },
+          "ja": {
+            "status": "machine",
+            "shortHeadline": "MetaがPixelとConversions APIを更新し、技術的障壁を削減",
+            "summary": "MetaはMeta PixelとConversions APIの更新を発表し、設定を簡素化し、連携を最新に保ち、あらゆる規模の企業が広告パフォーマンスを向上させることを支援します。",
+            "inputHash": "f5a39c99b364d38c501846dfbf094ce9141cee2e07077f69fe5902643b3f6c20",
+            "generatedAt": "2026-09-07T04:44:41Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "MetaがPixelとConversions APIを更新し、技術的障壁を削減",
+                "inputHash": "f5a39c99b364d38c501846dfbf094ce9141cee2e07077f69fe5902643b3f6c20",
+                "generatedAt": "2026-09-07T04:44:41Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "MetaはMeta PixelとConversions APIの更新を発表し、設定を簡素化し、連携を最新に保ち、あらゆる規模の企業が広告パフォーマンスを向上させることを支援します。",
+                "inputHash": "f5a39c99b364d38c501846dfbf094ce9141cee2e07077f69fe5902643b3f6c20",
+                "generatedAt": "2026-09-07T04:44:41Z",
                 "reviewedAt": null
               }
             }

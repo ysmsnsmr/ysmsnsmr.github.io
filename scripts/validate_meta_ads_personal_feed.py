@@ -69,6 +69,9 @@ def main() -> int:
         state = validate_state(json.loads(args.state.read_text(encoding="utf-8")), config)
         feed = validate_feed(json.loads(args.input.read_text(encoding="utf-8")), config)
         assert_no_manual_exclusions(feed, manual_exclusions)
+        hidden_sources = {source["id"] for source in config["sources"] if not source.get("publishEnabled", True)}
+        if any(item["sourceId"] in hidden_sources for item in feed["items"]):
+            raise ContractError("personal feed contains an item from a publication-disabled source")
         if args.require_current_relevance_revisions:
             validate_current_relevance_revisions(state, config)
     except (ContractError, OSError, ValueError, json.JSONDecodeError) as error:
