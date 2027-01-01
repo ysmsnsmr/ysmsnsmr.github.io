@@ -23,8 +23,7 @@
     #news-settings {display:block;margin:16px auto;font-size:14px}
     #news-settings[hidden],#news-consent[hidden] {display:none}
   </style>
-  <div><p>ニュースを探しやすくするため、同意した場合のみGoogle アナリティクスでCookieを使い、記事・カテゴリの選択、原文リンクの利用状況、滞在時間、端末情報などをGoogleに送ります。拒否しても閲覧できます。ページ下部で変更できます。
-  <a href="https://policies.google.com/technologies/partner-sites?hl=ja" rel="noreferrer" target="_blank">Googleのデータ利用</a>
+  <div><p>サイト改善のため、Google アナリティクス（Cookie）で利用状況を計測します。同意はいつでも変更できます。<a href="https://policies.google.com/technologies/partner-sites?hl=ja" rel="noreferrer" target="_blank">詳細を見る</a>
   <span role="status"></span></p>
   <button type="button">拒否する</button><button type="button">同意する</button></div>`;
   const [deny, allow] = panel.querySelectorAll("button");
