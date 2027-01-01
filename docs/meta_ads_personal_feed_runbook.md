@@ -16,7 +16,7 @@ TOPにはAI、キャンペーン、クリエイティブ、配置、オーディ
 
 Search Engine Land Meta RSSは、2026-08-30にGitHub ActionsでHTTP 403が繰り返し再現したため一時停止しています。安定した自動取得を確認できるまで再導入しません。
 
-Meta Business SDK Releases（Node.js）の取得は利用頻度が低いため停止中です。設定の `fetchEnabled: false` により通常収集でAPIへアクセスせず、再seedも受け付けません。取得済み項目は内部履歴に保持しますが、`publishEnabled: false` により通常一覧と公式アーカイブには掲載しません。実行ログの `fetch_enabled=false` で停止状態を確認できます。
+Meta Business SDK Releases（Node.js）の取得は利用頻度が低いため停止中です。設定の `fetchEnabled: false` により通常収集でAPIへアクセスせず、再seedも受け付けません。取得済み項目は内部履歴に保持しますが、`publishEnabled: false` により公開一覧には掲載しません。実行ログの `fetch_enabled=false` で停止状態を確認できます。
 
 Social Media TodayはFacebook専用RSSを使います。タイトルにMeta／Facebook／Instagramの語があり、さらにタイトルまたはRSS説明に広告・キャンペーン・Advertiser・Advantage+などの語がある記事だけを掲載候補にします。Creator Studioのようなクリエイター運用の記事は除外します。これは記事の正確性を保証するものではなく、フィードの対象範囲を絞るための機械的な条件です。
 
@@ -70,15 +70,15 @@ Meta Newsroom Product News RSSは候補を広く取得し、広告・計測・AP
 
 この判定は記事の重要度や、読者が取るべき対応を示すものではありません。掲載対象は、ソースと日付で並べて表示します。
 
-通常一覧は、掲載対象かつ手動除外されていない項目を公式・非公式合わせて最大200件表示します。この上限は公開件数の設定であり、鮮度や履歴保持の設定とは別です。
+通常枠は掲載対象かつ手動除外されていない公式・非公式合わせて最大200件で、直近365日の公式記事のみ追加表示します。この上限は公開件数の設定であり、鮮度や履歴保持の設定とは別です。
 
 ### 人間確認済みURLの除外
 
 明らかな誤掲載は `config/meta_ads_personal_feed_manual_exclusions.json` に記事のcanonical URLと理由を1件ずつ追加します。これはURL単位の公開除外であり、同じ媒体の他記事や似た見出しを一括で消しません。Jevの判定が後日変わっても、一覧にあるURLは公開feedへ戻りません。次の収集runからは、除外された非公式記事を公式リンクの発見元にも使いません。同じ公式URLが別の非除外記事から見つかれば、そちらからの発見は維持します。元の判定結果と表示データはstateに保持し、除外された記事には新たな生成を行いません。
 
-一覧の変更後は `python3 scripts/meta_ads_personal_feed.py --apply-manual-exclusions-only` で既存stateから公開feedを再生成します。続けて `python3 scripts/build_meta_ads_official_archive.py` で公式アーカイブも再生成し、両方の公開JSONを変更対象に含めます。これらの処理は外部ソースやモデルAPIを呼ばず、stateを変更しません。`python3 scripts/validate_meta_ads_personal_feed.py` を実行し、対象URLが公開feedにないことを確認します。除外を取り消す場合は該当行を一覧から削除して同じ再生成を行います。収集workflowも毎回この一覧を読み、公開と表示データ生成に同じ除外を適用します。発見元の除外は次の収集runに適用され、過去に検証済みでstateに残る公式記事を遡って削除するものではありません。
+一覧の変更後は `python3 scripts/meta_ads_personal_feed.py --apply-manual-exclusions-only` で既存stateから公開feedを再生成します。公開JSONを変更対象に含めます。これらの処理は外部ソースやモデルAPIを呼ばず、stateを変更しません。`python3 scripts/validate_meta_ads_personal_feed.py` を実行し、対象URLが公開feedにないことを確認します。除外を取り消す場合は該当行を一覧から削除して同じ再生成を行います。収集workflowも毎回この一覧を読み、公開と表示データ生成に同じ除外を適用します。発見元の除外は次の収集runに適用され、過去に検証済みでstateに残る公式記事を遡って削除するものではありません。
 
-日英一覧から開ける公式アーカイブは、収集済みの掲載対象の公式記事のみを対象にします。UTCの日付で発表日または確認済み更新日が直近365日以内なら、新しい方の日付を表示します。日付のないMeta Business Help Center資料は別枠に分けます。初回生成は保持済みstateを使い、過去記事の追加巡回は行いません。
+「Meta公式」はEngineering at Metaを含む掲載対象の公式記事を通常の詳細付きで表示します。生成時点（UTC）で発表日か確認済み更新日が直近365日以内の公式記事は通常200件の枠を超えても収録します。日付不明のヘルプは通常枠のみで、発表日は空欄です。
 
 `workflow_dispatch`で`reseed_source_id`に設定済みのソースIDを指定すると、そのソースだけを現行の鮮度・関連性条件で再構築します。同じURLが引き続き採用される場合、`firstObservedAt`は維持されます。未登録IDはcollectorが失敗して既存公開物を保持します。
 

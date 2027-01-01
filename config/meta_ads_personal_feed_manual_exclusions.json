@@ -2,6 +2,10 @@
   "schemaVersion": "meta-ads-personal-feed-manual-exclusions/v1",
   "entries": [
     {
+      "url": "https://engineering.fb.com/2026/04/02/developer-tools/kernelevolve-how-metas-ranking-engineer-agent-optimizes-ai-infrastructure/",
+      "reason": "human-reviewed-out-of-scope"
+    },
+    {
       "url": "https://www.jonloomer.com/qvt/text-customization-chatgpt-ads-ai-enhancement/",
       "reason": "human-reviewed-out-of-scope"
     },

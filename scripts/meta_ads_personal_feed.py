@@ -2209,7 +2209,7 @@ def build_feed(
 ) -> dict[str, Any]:
     items: list[dict[str, Any]] = []
     generated = datetime.fromisoformat(generated_at.replace("Z", "+00:00"))
-    normal_history_cutoff = generated - timedelta(days=config["policies"]["historyRetentionDays"])
+    as_of = generated.date()
     active_discovered_ids = {
         source["id"]
         for source in config["discoveredSources"]
@@ -2221,10 +2221,9 @@ def build_feed(
         for key, record in state["sources"].get(source["id"], {"items": {}})["items"].items():
             if record.get("publicationStatus") != PUBLICATION_INCLUDED:
                 continue
-            if source["classification"] == "official" and source["id"] != ENGINEERING_SOURCE_ID and (
-                datetime.fromisoformat(record["lastObservedAt"].replace("Z", "+00:00")) < normal_history_cutoff
-            ):
-                # Retained for the archive only; do not grow the everyday feed.
+            if (source["classification"] == "official"
+                    and (record["publishedDate"] or record["updatedDate"])
+                    and not official_archive_date(record, as_of)):
                 continue
             if _canonical_url(record["url"]) in manual_exclusions:
                 continue
@@ -2247,13 +2246,20 @@ def build_feed(
                 **({"officialReferences": references} if source["classification"] == "unofficial" and references else {}),
             })
     items.sort(key=_sort_key, reverse=True)
+    limit = config["policies"]["maxPublishedItems"]
+    official = {s["id"] for s in _all_sources(config) if s["classification"] == "official"}
+    # Keep the normal selection intact and include verified official overflow.
+    items = items[:limit] + [
+        item for item in items[limit:]
+        if item["sourceId"] in official and official_archive_date(item, as_of)
+    ]
     return {
         "schemaVersion": FEED_V5_SCHEMA_VERSION,
         "defaultLocale": "en",
         "availableLocales": list(SUPPORTED_LOCALES),
         "generatedAt": generated_at,
         "sources": _source_descriptors_v3(config, active_discovered_ids),
-        "items": items[:config["policies"]["maxPublishedItems"]],
+        "items": items,
     }
 
 
@@ -2547,8 +2553,8 @@ def _validate_feed_v5(payload: Any, config: dict[str, Any]) -> dict[str, Any]:
         raise ContractError("personal feed v5 locales must be default en with en and ja overlays")
     _timestamp(feed["generatedAt"], "personal feed v5.generatedAt", nullable=True)
     descriptor_ids = _validate_v3_sources(feed, config)
-    if not isinstance(feed["items"], list) or len(feed["items"]) > config["policies"]["maxPublishedItems"]:
-        raise ContractError("personal feed v5 items exceed configured limit")
+    if not isinstance(feed["items"], list):
+        raise ContractError("personal feed v5 items must be a list")
     known_sources = {source["id"]: source for source in _all_sources(config)}
     ids: set[str] = set()
     for index, item in enumerate(feed["items"]):
@@ -2581,6 +2587,11 @@ def _validate_feed_v5(payload: Any, config: dict[str, Any]) -> dict[str, Any]:
             if source["classification"] != "unofficial":
                 raise ContractError("official references require an unofficial source")
             _validate_official_references(entry["officialReferences"], f"personal feed v5.items[{index}].officialReferences")
+    for item in feed["items"][config["policies"]["maxPublishedItems"]:]:
+        if (known_sources[item["sourceId"]]["classification"] != "official"
+                or not feed["generatedAt"]
+                or not official_archive_date(item, date.fromisoformat(feed["generatedAt"][:10]))):
+            raise ContractError("only dated official updates may exceed the normal limit")
     return feed
 
 

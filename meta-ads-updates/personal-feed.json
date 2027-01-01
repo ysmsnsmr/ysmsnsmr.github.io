@@ -5,7 +5,7 @@
     "en",
     "ja"
   ],
-  "generatedAt": "2026-12-31T21:55:07Z",
+  "generatedAt": "2027-01-01T02:15:25Z",
   "sources": [
     {
       "id": "meta-product-news-rss",
@@ -73,6 +73,16 @@
       "name": "Meta for Developers Blog",
       "classification": "official",
       "sourceUrl": "https://developers.facebook.com/blog/",
+      "contentLanguage": "en",
+      "platformIds": [
+        "meta-ads"
+      ]
+    },
+    {
+      "id": "meta-engineering-discovered",
+      "name": "Engineering at Meta",
+      "classification": "official",
+      "sourceUrl": "https://engineering.fb.com/",
       "contentLanguage": "en",
       "platformIds": [
         "meta-ads"
@@ -1131,6 +1141,77 @@
       }
     },
     {
+      "id": "meta-engineering-discovered-e0490bf53f45fb30fd7a",
+      "sourceId": "meta-engineering-discovered",
+      "title": "From Batch to Streaming: Reusing a Migration Methodology at Meta Scale",
+      "url": "https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/",
+      "publishedDate": "2026-12-14",
+      "updatedDate": null,
+      "firstObservedAt": "2027-01-01T02:15:25Z",
+      "lastObservedAt": "2027-01-01T02:15:25Z",
+      "platformIds": [
+        "meta-ads"
+      ],
+      "matchEvidence": [
+        "discovered-via:engineering-sitemap"
+      ],
+      "presentation": {
+        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
+        "sourceFingerprint": "e0490bf53f45fb30fd7a488ba30b0f21c3091da603aa32ea99cbe5bd96193594",
+        "generatorRevision": "bilingual-v1",
+        "locales": {
+          "en": {
+            "status": "machine",
+            "shortHeadline": "From Batch to Streaming: Reusing a Migration Methodology at Meta Scale",
+            "summary": "Meta adapted its data ingestion migration process to move ads ranking pipelines from batch to streaming.",
+            "inputHash": "4029692f4de12fd7da2230a8f05a15b5a3fc553ccaa3c161b2c67200cc499922",
+            "generatedAt": "2027-01-01T05:58:30Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "From Batch to Streaming: Reusing a Migration Methodology at Meta Scale",
+                "inputHash": "4029692f4de12fd7da2230a8f05a15b5a3fc553ccaa3c161b2c67200cc499922",
+                "generatedAt": "2027-01-01T05:58:30Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "Meta adapted its data ingestion migration process to move ads ranking pipelines from batch to streaming.",
+                "inputHash": "4029692f4de12fd7da2230a8f05a15b5a3fc553ccaa3c161b2c67200cc499922",
+                "generatedAt": "2027-01-01T05:58:30Z",
+                "reviewedAt": null
+              }
+            }
+          },
+          "ja": {
+            "status": "machine",
+            "shortHeadline": "広告ランキングのデータ処理をストリーミングへ移行",
+            "summary": "Metaはデータ取り込み基盤で使った移行手法を広告ランキングにも適用し、一括処理から逐次処理に切り替えた経緯を説明しています。",
+            "inputHash": "7ec2866b338cb5a3727ebb0d10223cca464fca6e9d15e929caeb9f03ddfa3c54",
+            "generatedAt": "2027-01-01T05:58:30Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "広告ランキングのデータ処理をストリーミングへ移行",
+                "inputHash": "7ec2866b338cb5a3727ebb0d10223cca464fca6e9d15e929caeb9f03ddfa3c54",
+                "generatedAt": "2027-01-01T05:58:30Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "Metaはデータ取り込み基盤で使った移行手法を広告ランキングにも適用し、一括処理から逐次処理に切り替えた経緯を説明しています。",
+                "inputHash": "7ec2866b338cb5a3727ebb0d10223cca464fca6e9d15e929caeb9f03ddfa3c54",
+                "generatedAt": "2027-01-01T05:58:30Z",
+                "reviewedAt": null
+              }
+            }
+          }
+        }
+      }
+    },
+    {
       "id": "jon-loomer-meta-ads-58e1a9cbdd99fe2bfcc1",
       "sourceId": "jon-loomer-meta-ads",
       "title": "Lead Quality Preference",
@@ -1614,6 +1695,77 @@
       }
     },
     {
+      "id": "meta-engineering-discovered-0149d91ea6be4f6fcafd",
+      "sourceId": "meta-engineering-discovered",
+      "title": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
+      "url": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/",
+      "publishedDate": "2026-12-07",
+      "updatedDate": null,
+      "firstObservedAt": "2027-01-01T02:15:25Z",
+      "lastObservedAt": "2027-01-01T02:15:25Z",
+      "platformIds": [
+        "meta-ads"
+      ],
+      "matchEvidence": [
+        "discovered-via:engineering-sitemap"
+      ],
+      "presentation": {
+        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
+        "sourceFingerprint": "0149d91ea6be4f6fcafdccc96d0c7494d4580a640fd262c416b3596de4094a33",
+        "generatorRevision": "bilingual-v1",
+        "locales": {
+          "en": {
+            "status": "machine",
+            "shortHeadline": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
+            "summary": "Meta describes how ASEA coordinates optimization tasks across the servers running ads inference.",
+            "inputHash": "62d37a63d86ecc24283682ee3afdacf68adecb13f4eeece5ecd1eb718a7cf591",
+            "generatedAt": "2027-01-01T05:58:30Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
+                "inputHash": "62d37a63d86ecc24283682ee3afdacf68adecb13f4eeece5ecd1eb718a7cf591",
+                "generatedAt": "2027-01-01T05:58:30Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "Meta describes how ASEA coordinates optimization tasks across the servers running ads inference.",
+                "inputHash": "62d37a63d86ecc24283682ee3afdacf68adecb13f4eeece5ecd1eb718a7cf591",
+                "generatedAt": "2027-01-01T05:58:30Z",
+                "reviewedAt": null
+              }
+            }
+          },
+          "ja": {
+            "status": "machine",
+            "shortHeadline": "広告配信の推論基盤をAIエージェントで最適化",
+            "summary": "広告配信に使う計算資源を効率よく運用するため、専門家の知識を組み込んだエージェントASEAが複数の最適化作業を調整します。",
+            "inputHash": "953b0e52f8ab2e5a187ea25a6500fab1f9b31d34cf9cdd8950967be3f5be3d48",
+            "generatedAt": "2027-01-01T05:58:30Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "広告配信の推論基盤をAIエージェントで最適化",
+                "inputHash": "953b0e52f8ab2e5a187ea25a6500fab1f9b31d34cf9cdd8950967be3f5be3d48",
+                "generatedAt": "2027-01-01T05:58:30Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "広告配信に使う計算資源を効率よく運用するため、専門家の知識を組み込んだエージェントASEAが複数の最適化作業を調整します。",
+                "inputHash": "953b0e52f8ab2e5a187ea25a6500fab1f9b31d34cf9cdd8950967be3f5be3d48",
+                "generatedAt": "2027-01-01T05:58:30Z",
+                "reviewedAt": null
+              }
+            }
+          }
+        }
+      }
+    },
+    {
       "id": "jon-loomer-meta-ads-b5a45d73d41a33b78d3e",
       "sourceId": "jon-loomer-meta-ads",
       "title": "Customer Lifecycle Strategy Updates",
@@ -1813,6 +1965,77 @@
                 "value": "Personal Agent Protocol（Poppy）が、MetaのMuseなどのAIエージェントによる店舗の扱いを定める仕組みとして紹介されています。記事では、バージョン1.0での変更点や、Shopify加盟店がすでに利用できるものも取り上げています。",
                 "inputHash": "a607e6a10ab959dc05eba0e91f69e5b9741d9afc3cbd17aff86251f1ec53499d",
                 "generatedAt": "2026-12-08T05:07:07Z",
+                "reviewedAt": null
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "meta-engineering-discovered-7bc67e69c63b71dd8540",
+      "sourceId": "meta-engineering-discovered",
+      "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
+      "url": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
+      "publishedDate": "2026-12-04",
+      "updatedDate": null,
+      "firstObservedAt": "2027-01-01T02:15:25Z",
+      "lastObservedAt": "2027-01-01T02:15:25Z",
+      "platformIds": [
+        "meta-ads"
+      ],
+      "matchEvidence": [
+        "discovered-via:engineering-sitemap"
+      ],
+      "presentation": {
+        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
+        "sourceFingerprint": "7bc67e69c63b71dd85405b84f51df18e893ce983c081083cd03eb79cda3a6bf8",
+        "generatorRevision": "bilingual-v1",
+        "locales": {
+          "en": {
+            "status": "machine",
+            "shortHeadline": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
+            "summary": "Long Memory Search retrieves relevant events from extended histories to inform ads recommendations.",
+            "inputHash": "f4205c9b656eb2116044829faffee01ddae69781303da75eac1087e20ee6411d",
+            "generatedAt": "2027-01-01T05:58:30Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
+                "inputHash": "f4205c9b656eb2116044829faffee01ddae69781303da75eac1087e20ee6411d",
+                "generatedAt": "2027-01-01T05:58:30Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "Long Memory Search retrieves relevant events from extended histories to inform ads recommendations.",
+                "inputHash": "f4205c9b656eb2116044829faffee01ddae69781303da75eac1087e20ee6411d",
+                "generatedAt": "2027-01-01T05:58:30Z",
+                "reviewedAt": null
+              }
+            }
+          },
+          "ja": {
+            "status": "machine",
+            "shortHeadline": "広告推薦に長期の行動履歴を活用するMeta Long Memory Search",
+            "summary": "長期間の行動履歴から広告推薦に関係する情報を探し、モデルの予測に取り込む仕組みを解説しています。",
+            "inputHash": "8017acb48fe1452f6e98a72ecccb8946a7416b92a37c0fa5d86dc5f5583023e2",
+            "generatedAt": "2027-01-01T05:58:30Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "広告推薦に長期の行動履歴を活用するMeta Long Memory Search",
+                "inputHash": "8017acb48fe1452f6e98a72ecccb8946a7416b92a37c0fa5d86dc5f5583023e2",
+                "generatedAt": "2027-01-01T05:58:30Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "長期間の行動履歴から広告推薦に関係する情報を探し、モデルの予測に取り込む仕組みを解説しています。",
+                "inputHash": "8017acb48fe1452f6e98a72ecccb8946a7416b92a37c0fa5d86dc5f5583023e2",
+                "generatedAt": "2027-01-01T05:58:30Z",
                 "reviewedAt": null
               }
             }
@@ -3771,6 +3994,77 @@
       }
     },
     {
+      "id": "meta-engineering-discovered-137d4b7cfaea650e5973",
+      "sourceId": "meta-engineering-discovered",
+      "title": "Intelligent Delivery: Making Every Unit of Compute Serve Better Ads",
+      "url": "https://engineering.fb.com/2026/11/11/ml-applications/intelligent-delivery-serve-better-ads/",
+      "publishedDate": "2026-11-11",
+      "updatedDate": null,
+      "firstObservedAt": "2027-01-01T02:15:25Z",
+      "lastObservedAt": "2027-01-01T02:15:25Z",
+      "platformIds": [
+        "meta-ads"
+      ],
+      "matchEvidence": [
+        "discovered-via:engineering-sitemap"
+      ],
+      "presentation": {
+        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
+        "sourceFingerprint": "137d4b7cfaea650e5973dd424507edfcc1f66396be20157e8c03a2f68d70a17a",
+        "generatorRevision": "bilingual-v1",
+        "locales": {
+          "en": {
+            "status": "machine",
+            "shortHeadline": "Intelligent Delivery: Making Every Unit of Compute Serve Better Ads",
+            "summary": "Intelligent Delivery allocates additional computing power where it can improve ad selection.",
+            "inputHash": "38741b1dabd4a284f4278302a81e1dfae3f94187a7326d9e4ac71fee6e804b73",
+            "generatedAt": "2027-01-01T05:58:30Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "Intelligent Delivery: Making Every Unit of Compute Serve Better Ads",
+                "inputHash": "38741b1dabd4a284f4278302a81e1dfae3f94187a7326d9e4ac71fee6e804b73",
+                "generatedAt": "2027-01-01T05:58:30Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "Intelligent Delivery allocates additional computing power where it can improve ad selection.",
+                "inputHash": "38741b1dabd4a284f4278302a81e1dfae3f94187a7326d9e4ac71fee6e804b73",
+                "generatedAt": "2027-01-01T05:58:30Z",
+                "reviewedAt": null
+              }
+            }
+          },
+          "ja": {
+            "status": "machine",
+            "shortHeadline": "広告配信で計算資源を振り分けるIntelligent Delivery",
+            "summary": "Metaは広告の選定に使う計算量を一律にせず、追加の処理で推薦の質が高まる場面に資源を割り当てる手法を紹介しています。",
+            "inputHash": "78643776955e46dd3180fda79281541a6a2cb96e90f0b7351811d6cadcafc75f",
+            "generatedAt": "2027-01-01T05:58:30Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "広告配信で計算資源を振り分けるIntelligent Delivery",
+                "inputHash": "78643776955e46dd3180fda79281541a6a2cb96e90f0b7351811d6cadcafc75f",
+                "generatedAt": "2027-01-01T05:58:30Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "Metaは広告の選定に使う計算量を一律にせず、追加の処理で推薦の質が高まる場面に資源を割り当てる手法を紹介しています。",
+                "inputHash": "78643776955e46dd3180fda79281541a6a2cb96e90f0b7351811d6cadcafc75f",
+                "generatedAt": "2027-01-01T05:58:30Z",
+                "reviewedAt": null
+              }
+            }
+          }
+        }
+      }
+    },
+    {
       "id": "meta-business-help-discovered-e3da71d0dc97dfdc6277",
       "sourceId": "meta-business-help-discovered",
       "title": "About measuring conversions on customer devices",
@@ -4532,6 +4826,77 @@
                 "value": "2026年のMetaパートナーシップ広告について、広告主向けに仕組みや設定方法を解説する記事です。広告でどのアカウントのアイデンティティが表示されるか、コードとアカウント単位の権限の違い、FacebookとInstagramでの扱い、パートナーシップ広告ハブ、活用例や大規模運用のパターンを取り上げています。",
                 "inputHash": "753344090bade09fb75610864c2ae917fbac92d4d6fe1f8c4fc509ccfc25bdad",
                 "generatedAt": "2026-11-05T22:04:36Z",
+                "reviewedAt": null
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "meta-engineering-discovered-4d6dc0f7d4e94e185fc8",
+      "sourceId": "meta-engineering-discovered",
+      "title": "F3 Lightning: How Meta Accelerates Ads ML Features to Production at Scale",
+      "url": "https://engineering.fb.com/2026/11/03/ml-applications/f3-lightning-how-meta-accelerates-ads-ml-features-to-production/",
+      "publishedDate": "2026-11-03",
+      "updatedDate": null,
+      "firstObservedAt": "2027-01-01T02:15:25Z",
+      "lastObservedAt": "2027-01-01T02:15:25Z",
+      "platformIds": [
+        "meta-ads"
+      ],
+      "matchEvidence": [
+        "discovered-via:engineering-sitemap"
+      ],
+      "presentation": {
+        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
+        "sourceFingerprint": "4d6dc0f7d4e94e185fc8af3d099e0476f8d84f8fe595a0807b1c2382a068468e",
+        "generatorRevision": "bilingual-v1",
+        "locales": {
+          "en": {
+            "status": "machine",
+            "shortHeadline": "F3 Lightning: How Meta Accelerates Ads ML Features to Production at Scale",
+            "summary": "F3 Lightning streamlines the path from developing ads model features to deploying them at scale.",
+            "inputHash": "f57c2833e10a56e8d11d28c7a87979679e1632db9b3ce7bb668696579ff41e2b",
+            "generatedAt": "2027-01-01T05:58:30Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "F3 Lightning: How Meta Accelerates Ads ML Features to Production at Scale",
+                "inputHash": "f57c2833e10a56e8d11d28c7a87979679e1632db9b3ce7bb668696579ff41e2b",
+                "generatedAt": "2027-01-01T05:58:30Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "F3 Lightning streamlines the path from developing ads model features to deploying them at scale.",
+                "inputHash": "f57c2833e10a56e8d11d28c7a87979679e1632db9b3ce7bb668696579ff41e2b",
+                "generatedAt": "2027-01-01T05:58:30Z",
+                "reviewedAt": null
+              }
+            }
+          },
+          "ja": {
+            "status": "machine",
+            "shortHeadline": "F3 Lightningで広告モデルの特徴量導入を高速化",
+            "summary": "広告モデルが予測に使うデータ項目を開発段階から本番環境へ移す工程を、F3 Lightningで効率化した事例です。",
+            "inputHash": "3c906e29d62dd80de90ca215a8faa732f708cc43a22aaecfdcf3cefa5ecb108d",
+            "generatedAt": "2027-01-01T05:58:30Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "F3 Lightningで広告モデルの特徴量導入を高速化",
+                "inputHash": "3c906e29d62dd80de90ca215a8faa732f708cc43a22aaecfdcf3cefa5ecb108d",
+                "generatedAt": "2027-01-01T05:58:30Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "広告モデルが予測に使うデータ項目を開発段階から本番環境へ移す工程を、F3 Lightningで効率化した事例です。",
+                "inputHash": "3c906e29d62dd80de90ca215a8faa732f708cc43a22aaecfdcf3cefa5ecb108d",
+                "generatedAt": "2027-01-01T05:58:30Z",
                 "reviewedAt": null
               }
             }
@@ -6015,6 +6380,77 @@
       }
     },
     {
+      "id": "meta-engineering-discovered-d353d24837cbccdd7ee4",
+      "sourceId": "meta-engineering-discovered",
+      "title": "Meta Andromeda: Powering the Next Generation of Ads Retrieval Through Model-System Co-Design",
+      "url": "https://engineering.fb.com/2026/10/28/ml-applications/meta-andromeda-next-gen-ads-retrieval-gpu-co-design/",
+      "publishedDate": "2026-10-28",
+      "updatedDate": null,
+      "firstObservedAt": "2027-01-01T02:15:25Z",
+      "lastObservedAt": "2027-01-01T02:15:25Z",
+      "platformIds": [
+        "meta-ads"
+      ],
+      "matchEvidence": [
+        "discovered-via:engineering-sitemap"
+      ],
+      "presentation": {
+        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
+        "sourceFingerprint": "d353d24837cbccdd7ee44a8d84f9b918f8e1d53808cee32c377b955e062f9d8c",
+        "generatorRevision": "bilingual-v1",
+        "locales": {
+          "en": {
+            "status": "machine",
+            "shortHeadline": "Meta Andromeda: Powering the Next Generation of Ads Retrieval Through Model-System Co-Design",
+            "summary": "Meta explains how Andromeda combines model and system design to retrieve ad candidates before ranking.",
+            "inputHash": "24723441398c81a385652fb73a4602b90e590fa3dcc6696d47ad3dc9eef99bb7",
+            "generatedAt": "2027-01-01T05:58:30Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "Meta Andromeda: Powering the Next Generation of Ads Retrieval Through Model-System Co-Design",
+                "inputHash": "24723441398c81a385652fb73a4602b90e590fa3dcc6696d47ad3dc9eef99bb7",
+                "generatedAt": "2027-01-01T05:58:30Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "Meta explains how Andromeda combines model and system design to retrieve ad candidates before ranking.",
+                "inputHash": "24723441398c81a385652fb73a4602b90e590fa3dcc6696d47ad3dc9eef99bb7",
+                "generatedAt": "2027-01-01T05:58:30Z",
+                "reviewedAt": null
+              }
+            }
+          },
+          "ja": {
+            "status": "machine",
+            "shortHeadline": "Andromedaの広告候補検索をモデルとシステムの両面から改善",
+            "summary": "広告のランキング前に候補を絞るAndromedaについて、モデルと実行基盤を一緒に設計する理由を解説しています。",
+            "inputHash": "d9ca1b83a24d083998bd449942e85ad2a6e5a2be854d0efcd8c578d91835f121",
+            "generatedAt": "2027-01-01T05:58:30Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "Andromedaの広告候補検索をモデルとシステムの両面から改善",
+                "inputHash": "d9ca1b83a24d083998bd449942e85ad2a6e5a2be854d0efcd8c578d91835f121",
+                "generatedAt": "2027-01-01T05:58:30Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "広告のランキング前に候補を絞るAndromedaについて、モデルと実行基盤を一緒に設計する理由を解説しています。",
+                "inputHash": "d9ca1b83a24d083998bd449942e85ad2a6e5a2be854d0efcd8c578d91835f121",
+                "generatedAt": "2027-01-01T05:58:30Z",
+                "reviewedAt": null
+              }
+            }
+          }
+        }
+      }
+    },
+    {
       "id": "meta-business-news-discovered-9759afda47f94b4f1d11",
       "sourceId": "meta-business-news-discovered",
       "title": "How Meta's Ads System Matches Your Ad to the Right Person at the Right Time",
@@ -6994,6 +7430,77 @@
       ]
     },
     {
+      "id": "meta-engineering-discovered-3116ca1de796058b4695",
+      "sourceId": "meta-engineering-discovered",
+      "title": "GenRecs Tokenization: Transforming Ads Recommendation at Meta with Stable Model Vocabulary",
+      "url": "https://engineering.fb.com/2026/10/19/ml-applications/genrecs-tokenization-transforming-ads-recommendation-at-meta-with-stable-model-vocabulary/",
+      "publishedDate": "2026-10-19",
+      "updatedDate": null,
+      "firstObservedAt": "2027-01-01T02:15:25Z",
+      "lastObservedAt": "2027-01-01T02:15:25Z",
+      "platformIds": [
+        "meta-ads"
+      ],
+      "matchEvidence": [
+        "discovered-via:engineering-sitemap"
+      ],
+      "presentation": {
+        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
+        "sourceFingerprint": "3116ca1de796058b4695de7125f7a04621cc446d81ba3cd9cd75333fc90bd8ac",
+        "generatorRevision": "bilingual-v1",
+        "locales": {
+          "en": {
+            "status": "machine",
+            "shortHeadline": "GenRecs Tokenization: Transforming Ads Recommendation at Meta with Stable Model Vocabulary",
+            "summary": "GenRecs uses a stable vocabulary to represent ads as tokens for recommendation models.",
+            "inputHash": "0e058c03de164eea43a1cd6aadf110f97e8b5737d6d56462a2f973d881538b9e",
+            "generatedAt": "2027-01-01T05:58:30Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "GenRecs Tokenization: Transforming Ads Recommendation at Meta with Stable Model Vocabulary",
+                "inputHash": "0e058c03de164eea43a1cd6aadf110f97e8b5737d6d56462a2f973d881538b9e",
+                "generatedAt": "2027-01-01T05:58:30Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "GenRecs uses a stable vocabulary to represent ads as tokens for recommendation models.",
+                "inputHash": "0e058c03de164eea43a1cd6aadf110f97e8b5737d6d56462a2f973d881538b9e",
+                "generatedAt": "2027-01-01T05:58:30Z",
+                "reviewedAt": null
+              }
+            }
+          },
+          "ja": {
+            "status": "machine",
+            "shortHeadline": "GenRecsで広告推薦モデルの語彙を安定化",
+            "summary": "広告をモデルが扱える単位に変換する際に、表現の一貫性を保つGenRecsの仕組みを紹介しています。",
+            "inputHash": "96977a9be65ae316702d1f818b242e9b921b123004829f4989bc4c23dadaf7b6",
+            "generatedAt": "2027-01-01T05:58:30Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "GenRecsで広告推薦モデルの語彙を安定化",
+                "inputHash": "96977a9be65ae316702d1f818b242e9b921b123004829f4989bc4c23dadaf7b6",
+                "generatedAt": "2027-01-01T05:58:30Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "広告をモデルが扱える単位に変換する際に、表現の一貫性を保つGenRecsの仕組みを紹介しています。",
+                "inputHash": "96977a9be65ae316702d1f818b242e9b921b123004829f4989bc4c23dadaf7b6",
+                "generatedAt": "2027-01-01T05:58:30Z",
+                "reviewedAt": null
+              }
+            }
+          }
+        }
+      }
+    },
+    {
       "id": "meta-developer-blog-discovered-86864d2e57f05735882c",
       "sourceId": "meta-developer-blog-discovered",
       "title": "Choose an Audience for Each Ad Creative",
@@ -7550,6 +8057,77 @@
       }
     },
     {
+      "id": "meta-engineering-discovered-9f5fd94a6899fa9daa9b",
+      "sourceId": "meta-engineering-discovered",
+      "title": "Meta’s Generative Ads Model (GEM): Scaling the Central Model and Compute Engine for Frontier Ads AI",
+      "url": "https://engineering.fb.com/2026/10/13/ml-applications/generative-ads-model-gem-scaling-frontier-ads-ai/",
+      "publishedDate": "2026-10-13",
+      "updatedDate": null,
+      "firstObservedAt": "2027-01-01T02:15:25Z",
+      "lastObservedAt": "2027-01-01T02:15:25Z",
+      "platformIds": [
+        "meta-ads"
+      ],
+      "matchEvidence": [
+        "discovered-via:engineering-sitemap"
+      ],
+      "presentation": {
+        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
+        "sourceFingerprint": "9f5fd94a6899fa9daa9b6f966d082aa24afd491eaad7cd5a985ef1ee0232460d",
+        "generatorRevision": "bilingual-v1",
+        "locales": {
+          "en": {
+            "status": "machine",
+            "shortHeadline": "Meta’s Generative Ads Model (GEM): Scaling the Central Model and Compute Engine for Frontier Ads AI",
+            "summary": "Meta outlines how it scales GEM and its computing infrastructure for ads AI.",
+            "inputHash": "4784b63664e3f031cdef8f43952fcd771f2701c74464d9dcce2db426134d68ac",
+            "generatedAt": "2027-01-01T05:58:30Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "Meta’s Generative Ads Model (GEM): Scaling the Central Model and Compute Engine for Frontier Ads AI",
+                "inputHash": "4784b63664e3f031cdef8f43952fcd771f2701c74464d9dcce2db426134d68ac",
+                "generatedAt": "2027-01-01T05:58:30Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "Meta outlines how it scales GEM and its computing infrastructure for ads AI.",
+                "inputHash": "4784b63664e3f031cdef8f43952fcd771f2701c74464d9dcce2db426134d68ac",
+                "generatedAt": "2027-01-01T05:58:30Z",
+                "reviewedAt": null
+              }
+            }
+          },
+          "ja": {
+            "status": "machine",
+            "shortHeadline": "広告AIの中核モデルGEMを拡張",
+            "summary": "広告推薦を支えるGEMのモデル規模と計算基盤をどのように拡張しているかを説明しています。",
+            "inputHash": "fc639f9bbad9ff5924e36514f9a02226e838995c6b30cb750021f6130344c4a3",
+            "generatedAt": "2027-01-01T05:58:30Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "広告AIの中核モデルGEMを拡張",
+                "inputHash": "fc639f9bbad9ff5924e36514f9a02226e838995c6b30cb750021f6130344c4a3",
+                "generatedAt": "2027-01-01T05:58:30Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "広告推薦を支えるGEMのモデル規模と計算基盤をどのように拡張しているかを説明しています。",
+                "inputHash": "fc639f9bbad9ff5924e36514f9a02226e838995c6b30cb750021f6130344c4a3",
+                "generatedAt": "2027-01-01T05:58:30Z",
+                "reviewedAt": null
+              }
+            }
+          }
+        }
+      }
+    },
+    {
       "id": "jon-loomer-meta-ads-ced6b82ff8729175718e",
       "sourceId": "jon-loomer-meta-ads",
       "title": "Meta Adds Automatic Customer Exclusions",
@@ -7752,6 +8330,77 @@
                 "value": "Metaは自動広告配信システムの更新に伴い、エンゲージメント・リード・アプリプロモーション・販売目的の広告で手動の配置オプションを削除した。認知・トラフィック目的は残るが、将来的にすべての広告で配置制御が失われる可能性がある。代替策として、マルチメディア広告で配置ごとに画像・動画や比率・テキストをカスタマイズできる機能、配置価値ルールによる入札調整、目的別のアカウントレベル除外設定、Advantage+ 配置とパートナーシップでの媒体選択・配置管理を提供した。",
                 "inputHash": "64e37112cfd7114063fb639524ab5aee1bcfdd061e90039a3bc10b6b635b188c",
                 "generatedAt": "2026-10-15T19:54:50Z",
+                "reviewedAt": null
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "meta-engineering-discovered-0d13e2623c7e381cc7b4",
+      "sourceId": "meta-engineering-discovered",
+      "title": "Turning Opportunistic AI Inference Capacity Into Better Ads Recommendations",
+      "url": "https://engineering.fb.com/2026/10/12/ml-applications/turning-opportunistic-ai-inference-capacity-into-better-ads-recommendations/",
+      "publishedDate": "2026-10-12",
+      "updatedDate": null,
+      "firstObservedAt": "2027-01-01T02:15:25Z",
+      "lastObservedAt": "2027-01-01T02:15:25Z",
+      "platformIds": [
+        "meta-ads"
+      ],
+      "matchEvidence": [
+        "discovered-via:engineering-sitemap"
+      ],
+      "presentation": {
+        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
+        "sourceFingerprint": "0d13e2623c7e381cc7b47d8a93fa3c24aa7313fa603294285ec6c48c541ce19b",
+        "generatorRevision": "bilingual-v1",
+        "locales": {
+          "en": {
+            "status": "machine",
+            "shortHeadline": "Turning Opportunistic AI Inference Capacity Into Better Ads Recommendations",
+            "summary": "Meta uses temporarily available inference capacity to improve ad recommendations.",
+            "inputHash": "1acc55518c74ef0b901895dcdf7a36040ac3b50ba862e535001608d6986db393",
+            "generatedAt": "2027-01-01T05:58:30Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "Turning Opportunistic AI Inference Capacity Into Better Ads Recommendations",
+                "inputHash": "1acc55518c74ef0b901895dcdf7a36040ac3b50ba862e535001608d6986db393",
+                "generatedAt": "2027-01-01T05:58:30Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "Meta uses temporarily available inference capacity to improve ad recommendations.",
+                "inputHash": "1acc55518c74ef0b901895dcdf7a36040ac3b50ba862e535001608d6986db393",
+                "generatedAt": "2027-01-01T05:58:30Z",
+                "reviewedAt": null
+              }
+            }
+          },
+          "ja": {
+            "status": "machine",
+            "shortHeadline": "推論の余剰リソースを広告推薦に活用",
+            "summary": "AIの推論基盤に一時的な余力が生じたときに、その計算能力を広告推薦の改善に振り向ける方法を紹介しています。",
+            "inputHash": "7024834fcfa823bf80920bd22ee0e19081e5ab6a89c4ab290defce965a413699",
+            "generatedAt": "2027-01-01T05:58:30Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "推論の余剰リソースを広告推薦に活用",
+                "inputHash": "7024834fcfa823bf80920bd22ee0e19081e5ab6a89c4ab290defce965a413699",
+                "generatedAt": "2027-01-01T05:58:30Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "AIの推論基盤に一時的な余力が生じたときに、その計算能力を広告推薦の改善に振り向ける方法を紹介しています。",
+                "inputHash": "7024834fcfa823bf80920bd22ee0e19081e5ab6a89c4ab290defce965a413699",
+                "generatedAt": "2027-01-01T05:58:30Z",
                 "reviewedAt": null
               }
             }
@@ -11790,6 +12439,148 @@
       ]
     },
     {
+      "id": "meta-engineering-discovered-4b9695adf62f2b1680da",
+      "sourceId": "meta-engineering-discovered",
+      "title": "From User Sequences to Scaling Laws: A Multi-Stage Architecture for Meta’s Ads Ranking",
+      "url": "https://engineering.fb.com/2026/08/05/ml-applications/from-user-sequences-to-scaling-laws-a-multi-stage-architecture-for-metas-ads-ranking/",
+      "publishedDate": "2026-08-05",
+      "updatedDate": null,
+      "firstObservedAt": "2027-01-01T02:15:25Z",
+      "lastObservedAt": "2027-01-01T02:15:25Z",
+      "platformIds": [
+        "meta-ads"
+      ],
+      "matchEvidence": [
+        "discovered-via:engineering-sitemap"
+      ],
+      "presentation": {
+        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
+        "sourceFingerprint": "4b9695adf62f2b1680dabd4655ee03e208c2175a45bb8775516ad0dad3f13833",
+        "generatorRevision": "bilingual-v1",
+        "locales": {
+          "en": {
+            "status": "machine",
+            "shortHeadline": "From User Sequences to Scaling Laws: A Multi-Stage Architecture for Meta’s Ads Ranking",
+            "summary": "Meta explores how sequential behavior data and model scaling interact in multi-stage ads ranking.",
+            "inputHash": "cf7f9a27bce278c4302038c6cfe80ef89220111f545195185ead0b8b25b2b69b",
+            "generatedAt": "2027-01-01T05:58:30Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "From User Sequences to Scaling Laws: A Multi-Stage Architecture for Meta’s Ads Ranking",
+                "inputHash": "cf7f9a27bce278c4302038c6cfe80ef89220111f545195185ead0b8b25b2b69b",
+                "generatedAt": "2027-01-01T05:58:30Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "Meta explores how sequential behavior data and model scaling interact in multi-stage ads ranking.",
+                "inputHash": "cf7f9a27bce278c4302038c6cfe80ef89220111f545195185ead0b8b25b2b69b",
+                "generatedAt": "2027-01-01T05:58:30Z",
+                "reviewedAt": null
+              }
+            }
+          },
+          "ja": {
+            "status": "machine",
+            "shortHeadline": "行動履歴を使った多段階の広告ランキング",
+            "summary": "利用者の行動の順序を広告ランキングに取り入れる多段階モデルと、規模の拡大が性能に与える影響を説明しています。",
+            "inputHash": "935e0031ea4cd9a5a443e8d54e907745033d7267b499fdbe68513f8a8caf8f5f",
+            "generatedAt": "2027-01-01T05:58:30Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "行動履歴を使った多段階の広告ランキング",
+                "inputHash": "935e0031ea4cd9a5a443e8d54e907745033d7267b499fdbe68513f8a8caf8f5f",
+                "generatedAt": "2027-01-01T05:58:30Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "利用者の行動の順序を広告ランキングに取り入れる多段階モデルと、規模の拡大が性能に与える影響を説明しています。",
+                "inputHash": "935e0031ea4cd9a5a443e8d54e907745033d7267b499fdbe68513f8a8caf8f5f",
+                "generatedAt": "2027-01-01T05:58:30Z",
+                "reviewedAt": null
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "meta-engineering-discovered-b5bb788bfa604834c0e3",
+      "sourceId": "meta-engineering-discovered",
+      "title": "GEM Training: How Meta Doubled the Efficiency of Its LLM-Scale Ads Foundation Model",
+      "url": "https://engineering.fb.com/2026/08/03/ml-applications/training-gem-at-llm-scale-meta-ads-recommendation-foundation-model/",
+      "publishedDate": "2026-08-03",
+      "updatedDate": null,
+      "firstObservedAt": "2027-01-01T02:15:25Z",
+      "lastObservedAt": "2027-01-01T02:15:25Z",
+      "platformIds": [
+        "meta-ads"
+      ],
+      "matchEvidence": [
+        "discovered-via:engineering-sitemap"
+      ],
+      "presentation": {
+        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
+        "sourceFingerprint": "b5bb788bfa604834c0e3d1a5d330f16b6db7f5fbd7d053c7849b238d42c31ea5",
+        "generatorRevision": "bilingual-v1",
+        "locales": {
+          "en": {
+            "status": "machine",
+            "shortHeadline": "GEM Training: How Meta Doubled the Efficiency of Its LLM-Scale Ads Foundation Model",
+            "summary": "Meta reports doubling GEM training efficiency, a measure of model training rather than campaign performance.",
+            "inputHash": "33c472aa345b13a1c1682e38cdd18caa4dd32c5b28d8878d464430a22c384c1b",
+            "generatedAt": "2027-01-01T05:58:30Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "GEM Training: How Meta Doubled the Efficiency of Its LLM-Scale Ads Foundation Model",
+                "inputHash": "33c472aa345b13a1c1682e38cdd18caa4dd32c5b28d8878d464430a22c384c1b",
+                "generatedAt": "2027-01-01T05:58:30Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "Meta reports doubling GEM training efficiency, a measure of model training rather than campaign performance.",
+                "inputHash": "33c472aa345b13a1c1682e38cdd18caa4dd32c5b28d8878d464430a22c384c1b",
+                "generatedAt": "2027-01-01T05:58:30Z",
+                "reviewedAt": null
+              }
+            }
+          },
+          "ja": {
+            "status": "machine",
+            "shortHeadline": "広告基盤モデルGEMの学習効率を2倍に",
+            "summary": "Metaは大規模な広告推薦モデルGEMの学習効率を2倍にした技術を紹介しています。広告成果が2倍になったという意味ではありません。",
+            "inputHash": "51f6e9c9acd74df6852222fbad0545b6d0f4575d5842893fc33b0b9996a1ab9a",
+            "generatedAt": "2027-01-01T05:58:30Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "広告基盤モデルGEMの学習効率を2倍に",
+                "inputHash": "51f6e9c9acd74df6852222fbad0545b6d0f4575d5842893fc33b0b9996a1ab9a",
+                "generatedAt": "2027-01-01T05:58:30Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "Metaは大規模な広告推薦モデルGEMの学習効率を2倍にした技術を紹介しています。広告成果が2倍になったという意味ではありません。",
+                "inputHash": "51f6e9c9acd74df6852222fbad0545b6d0f4575d5842893fc33b0b9996a1ab9a",
+                "generatedAt": "2027-01-01T05:58:30Z",
+                "reviewedAt": null
+              }
+            }
+          }
+        }
+      }
+    },
+    {
       "id": "jon-loomer-meta-ads-152caae0169d70f7130e",
       "sourceId": "jon-loomer-meta-ads",
       "title": "Meta Can Now Rewrite the Text on Your Ad Images",
@@ -12127,6 +12918,77 @@
                 "value": "MetaはAudiencesセクションを大幅に再設計し、カスタム、類似、保存済みオーディエンスを「顧客」「エンゲージド」「未ラベル」「類似」「保存済み」などのラベルカテゴリでグループ化しました。ラベルは価値ルールによる入札に必須となり、ドロップダウンで追加・変更でき、カスタムオーディエンスにつき1つのラベルしか付けられません。",
                 "inputHash": "bec4171778d89c31f26049d9a9cbd26bc6049062b38d3f897be2cd3c38221fdf",
                 "generatedAt": "2026-09-03T04:35:39Z",
+                "reviewedAt": null
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "meta-engineering-discovered-ff763e9b28269b0dae7e",
+      "sourceId": "meta-engineering-discovered",
+      "title": "Exploring Hierarchical Interest Representation For Meta Ads Deep Funnel Optimization",
+      "url": "https://engineering.fb.com/2026/07/15/ai-research/exploring-hierarchical-interest-representation-for-meta-ads-deep-funnel-optimization/",
+      "publishedDate": "2026-07-15",
+      "updatedDate": null,
+      "firstObservedAt": "2027-01-01T02:15:25Z",
+      "lastObservedAt": "2027-01-01T02:15:25Z",
+      "platformIds": [
+        "meta-ads"
+      ],
+      "matchEvidence": [
+        "discovered-via:engineering-sitemap"
+      ],
+      "presentation": {
+        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
+        "sourceFingerprint": "ff763e9b28269b0dae7eac5fdf8e4f06a2acaf86eddb44dac7923cf9e7539a4f",
+        "generatorRevision": "bilingual-v1",
+        "locales": {
+          "en": {
+            "status": "machine",
+            "shortHeadline": "Exploring Hierarchical Interest Representation For Meta Ads Deep Funnel Optimization",
+            "summary": "Researchers explore hierarchical interest modeling for downstream ad outcomes. This is research, not a new advertiser setting.",
+            "inputHash": "01f40909d763518780d7bacdc9da41c6dda328b1fb35ad98b6fdef141887adee",
+            "generatedAt": "2027-01-01T05:58:30Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "Exploring Hierarchical Interest Representation For Meta Ads Deep Funnel Optimization",
+                "inputHash": "01f40909d763518780d7bacdc9da41c6dda328b1fb35ad98b6fdef141887adee",
+                "generatedAt": "2027-01-01T05:58:30Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "Researchers explore hierarchical interest modeling for downstream ad outcomes. This is research, not a new advertiser setting.",
+                "inputHash": "01f40909d763518780d7bacdc9da41c6dda328b1fb35ad98b6fdef141887adee",
+                "generatedAt": "2027-01-01T05:58:30Z",
+                "reviewedAt": null
+              }
+            }
+          },
+          "ja": {
+            "status": "machine",
+            "shortHeadline": "購入などを重視した広告最適化に向けた関心の階層化研究",
+            "summary": "利用者の関心を複数の階層で表現し、購入など広告接触後の行動の予測に役立てる研究です。広告設定の追加発表ではありません。",
+            "inputHash": "654e9661bb0daa4a2ee55e9a70b4fcb07821ec5a280103118631789a076ef420",
+            "generatedAt": "2027-01-01T05:58:30Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "購入などを重視した広告最適化に向けた関心の階層化研究",
+                "inputHash": "654e9661bb0daa4a2ee55e9a70b4fcb07821ec5a280103118631789a076ef420",
+                "generatedAt": "2027-01-01T05:58:30Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "利用者の関心を複数の階層で表現し、購入など広告接触後の行動の予測に役立てる研究です。広告設定の追加発表ではありません。",
+                "inputHash": "654e9661bb0daa4a2ee55e9a70b4fcb07821ec5a280103118631789a076ef420",
+                "generatedAt": "2027-01-01T05:58:30Z",
                 "reviewedAt": null
               }
             }
@@ -13190,498 +14052,6 @@
       }
     },
     {
-      "id": "jon-loomer-meta-ads-f9469b3198937ef22545",
-      "sourceId": "jon-loomer-meta-ads",
-      "title": "Customer Lifecycle Strategy Is Not What Advertisers Thought",
-      "url": "https://www.jonloomer.com/customer-lifecycle-strategy-not-what-advertisers-thought/",
-      "publishedDate": "2026-06-04",
-      "updatedDate": null,
-      "firstObservedAt": "2026-08-29T09:59:42Z",
-      "lastObservedAt": "2026-10-19T21:07:34Z",
-      "platformIds": [
-        "meta-ads"
-      ],
-      "matchEvidence": [],
-      "presentation": {
-        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
-        "sourceFingerprint": "f9469b3198937ef22545ded90eeefd3b8df281cd31ca19dd136e913d9c33a8e4",
-        "generatorRevision": "bilingual-v1",
-        "locales": {
-          "en": {
-            "status": "machine",
-            "shortHeadline": "Customer Lifecycle Strategy uses manual audience exclusions, not AI",
-            "summary": "Meta’s Customer Lifecycle Strategy feature does not automatically exclude existing customers. When “acquire new customers” is chosen, users must manually select custom audiences to exclude; it does not pull from predefined segments or labels. A new “Legal and Operational” exclusion option is also provided, separate from the lifecycle setting.",
-            "inputHash": "87eecd7da912f32427c1ce01ffb6e4e711c1dd259a93c291caa9376a1bd41efb",
-            "generatedAt": "2026-09-09T04:45:10Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Customer Lifecycle Strategy uses manual audience exclusions, not AI",
-                "inputHash": "87eecd7da912f32427c1ce01ffb6e4e711c1dd259a93c291caa9376a1bd41efb",
-                "generatedAt": "2026-09-09T04:45:10Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "Meta’s Customer Lifecycle Strategy feature does not automatically exclude existing customers. When “acquire new customers” is chosen, users must manually select custom audiences to exclude; it does not pull from predefined segments or labels. A new “Legal and Operational” exclusion option is also provided, separate from the lifecycle setting.",
-                "inputHash": "87eecd7da912f32427c1ce01ffb6e4e711c1dd259a93c291caa9376a1bd41efb",
-                "generatedAt": "2026-09-09T04:45:10Z",
-                "reviewedAt": null
-              }
-            }
-          },
-          "ja": {
-            "status": "machine",
-            "shortHeadline": "カスタマーライフサイクル戦略は手動でオーディエンス除外、AIなし",
-            "summary": "Meta のカスタマーライフサイクル戦略機能は、既存顧客を自動で除外しません。「新規顧客を獲得」を選択すると、カスタムオーディエンスを手動で選んで除外する必要があります。事前定義されたセグメントやラベルからは取得されません。また、「法的・運用上の」除外オプションが別途提供されています。",
-            "inputHash": "c65b9b8573e226c01a821a5471c7b4e139521bf378ae47c12af34d58f9ab4a10",
-            "generatedAt": "2026-09-09T04:45:10Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "カスタマーライフサイクル戦略は手動でオーディエンス除外、AIなし",
-                "inputHash": "c65b9b8573e226c01a821a5471c7b4e139521bf378ae47c12af34d58f9ab4a10",
-                "generatedAt": "2026-09-09T04:45:10Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "Meta のカスタマーライフサイクル戦略機能は、既存顧客を自動で除外しません。「新規顧客を獲得」を選択すると、カスタムオーディエンスを手動で選んで除外する必要があります。事前定義されたセグメントやラベルからは取得されません。また、「法的・運用上の」除外オプションが別途提供されています。",
-                "inputHash": "c65b9b8573e226c01a821a5471c7b4e139521bf378ae47c12af34d58f9ab4a10",
-                "generatedAt": "2026-09-09T04:45:10Z",
-                "reviewedAt": null
-              }
-            }
-          }
-        }
-      }
-    },
-    {
-      "id": "jon-loomer-meta-ads-92f06d7b808cb842157c",
-      "sourceId": "jon-loomer-meta-ads",
-      "title": "Meta Ads Attribution Reporting: What Your Results Really Mean",
-      "url": "https://www.jonloomer.com/meta-ads-attribution-reporting/",
-      "publishedDate": "2026-06-02",
-      "updatedDate": null,
-      "firstObservedAt": "2026-08-29T09:59:42Z",
-      "lastObservedAt": "2026-10-15T19:54:50Z",
-      "platformIds": [
-        "meta-ads"
-      ],
-      "matchEvidence": [],
-      "presentation": {
-        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
-        "sourceFingerprint": "92f06d7b808cb842157c0d970eef52f7c944d1a1b8dead5a4de2f275a3fec54d",
-        "generatorRevision": "bilingual-v1",
-        "locales": {
-          "en": {
-            "status": "machine",
-            "shortHeadline": "Understanding Meta Ads Attribution Reporting",
-            "summary": "The article explains Meta's standard attribution model (7‑day click‑through, 1‑day engage‑through, 1‑day view‑through) and how the Breakdown by Attribution Settings tool separates results into click, engagement and view rows. It contrasts standard with incremental models and stresses proper event setup and deduplication for accurate conversion insights.",
-            "inputHash": "77e9fd0e97035f1b3b7d749a734b17cf2de01d26357d4c82a3509ff8a6c74285",
-            "generatedAt": "2026-09-18T11:39:03Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Understanding Meta Ads Attribution Reporting",
-                "inputHash": "77e9fd0e97035f1b3b7d749a734b17cf2de01d26357d4c82a3509ff8a6c74285",
-                "generatedAt": "2026-09-18T11:39:03Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "The article explains Meta's standard attribution model (7‑day click‑through, 1‑day engage‑through, 1‑day view‑through) and how the Breakdown by Attribution Settings tool separates results into click, engagement and view rows. It contrasts standard with incremental models and stresses proper event setup and deduplication for accurate conversion insights.",
-                "inputHash": "77e9fd0e97035f1b3b7d749a734b17cf2de01d26357d4c82a3509ff8a6c74285",
-                "generatedAt": "2026-09-18T11:39:03Z",
-                "reviewedAt": null
-              }
-            }
-          },
-          "ja": {
-            "status": "machine",
-            "shortHeadline": "Meta広告の属性レポートで結果の意味を把握する方法",
-            "summary": "Meta広告の標準属性モデルは、クリック7日、エンゲージ1日、ビュー1日のウィンドウでコンバージョンを計測します。属性設定で「属性別ブレークダウン」を使用すると、クリック（1日・2‑7日）、エンゲージ、ビューの4行が表示され、各設定の貢献度が確認できます。正しくイベントを設定し重複を除去すれば、クリック経由のコンバージョンは広告効果を最も確実に示し、エンゲージやビューは他チャネルの影響も含む可能性があります。これにより、デフォルトレポートだけでは見えないコンバージョンやインクリメンタル効果を把握できます。",
-            "inputHash": "6f1b161e545c979330c31ad69de8bbd1da91d50e9d682478d6e815b72098957f",
-            "generatedAt": "2026-09-18T11:39:03Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Meta広告の属性レポートで結果の意味を把握する方法",
-                "inputHash": "6f1b161e545c979330c31ad69de8bbd1da91d50e9d682478d6e815b72098957f",
-                "generatedAt": "2026-09-18T11:39:03Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "Meta広告の標準属性モデルは、クリック7日、エンゲージ1日、ビュー1日のウィンドウでコンバージョンを計測します。属性設定で「属性別ブレークダウン」を使用すると、クリック（1日・2‑7日）、エンゲージ、ビューの4行が表示され、各設定の貢献度が確認できます。正しくイベントを設定し重複を除去すれば、クリック経由のコンバージョンは広告効果を最も確実に示し、エンゲージやビューは他チャネルの影響も含む可能性があります。これにより、デフォルトレポートだけでは見えないコンバージョンやインクリメンタル効果を把握できます。",
-                "inputHash": "6f1b161e545c979330c31ad69de8bbd1da91d50e9d682478d6e815b72098957f",
-                "generatedAt": "2026-09-18T11:39:03Z",
-                "reviewedAt": null
-              }
-            }
-          }
-        }
-      }
-    },
-    {
-      "id": "jon-loomer-meta-ads-f35b86ceb1facb612ff8",
-      "sourceId": "jon-loomer-meta-ads",
-      "title": "Website and Instant Forms Confusion",
-      "url": "https://www.jonloomer.com/qvt/website-and-instant-forms-confusion/",
-      "publishedDate": "2026-05-31",
-      "updatedDate": null,
-      "firstObservedAt": "2026-09-23T10:27:45Z",
-      "lastObservedAt": "2026-10-12T23:02:27Z",
-      "platformIds": [
-        "meta-ads"
-      ],
-      "matchEvidence": [],
-      "presentation": {
-        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
-        "sourceFingerprint": "f35b86ceb1facb612ff803b02e81a1641e7e48d13deec393e2a44fbb82cec060",
-        "generatorRevision": "bilingual-v1",
-        "locales": {
-          "en": {
-            "status": "machine",
-            "shortHeadline": "Leads campaigns default to Website and Instant Forms",
-            "summary": "Meta recently changed the Leads objective so its default conversion location is “Website and Instant Forms.” Advertisers are prompted for both a website URL and an instant form, and the combined options appear in the dropdown. A hidden “Single” option lets you choose only one location, either Website or Instant Forms, but it is not immediately visible.",
-            "inputHash": "b852ece32148a3f26d90b3cc14956984815a56da85c06a11dfc8ae644006c738",
-            "generatedAt": "2026-09-25T05:01:44Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Leads campaigns default to Website and Instant Forms",
-                "inputHash": "b852ece32148a3f26d90b3cc14956984815a56da85c06a11dfc8ae644006c738",
-                "generatedAt": "2026-09-25T05:01:44Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "Meta recently changed the Leads objective so its default conversion location is “Website and Instant Forms.” Advertisers are prompted for both a website URL and an instant form, and the combined options appear in the dropdown. A hidden “Single” option lets you choose only one location, either Website or Instant Forms, but it is not immediately visible.",
-                "inputHash": "b852ece32148a3f26d90b3cc14956984815a56da85c06a11dfc8ae644006c738",
-                "generatedAt": "2026-09-25T05:01:44Z",
-                "reviewedAt": null
-              }
-            }
-          },
-          "ja": {
-            "status": "machine",
-            "shortHeadline": "Metaリードキャンペーンで「WebsiteとInstant Forms」がデフォルトに、単一選択は隠しオプション",
-            "summary": "Metaはリード目的のキャンペーンで、デフォルトのコンバージョン先を「WebsiteとInstant Forms」に変更しました。そのため広告作成時にウェブURLとインスタントフォームの両方が求められ、単一の場所だけを設定したい広告主が混乱しています。ドロップダウンの下部にある「Single」を展開すると、WebsiteまたはInstant Formsのどちらか一方だけを選択できる隠しオプションが表示されます。",
-            "inputHash": "e34506c55a937e99bdfe690ca1c397b935ff2347b3677b5d172b168db1e3a6db",
-            "generatedAt": "2026-09-25T05:01:44Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Metaリードキャンペーンで「WebsiteとInstant Forms」がデフォルトに、単一選択は隠しオプション",
-                "inputHash": "e34506c55a937e99bdfe690ca1c397b935ff2347b3677b5d172b168db1e3a6db",
-                "generatedAt": "2026-09-25T05:01:44Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "Metaはリード目的のキャンペーンで、デフォルトのコンバージョン先を「WebsiteとInstant Forms」に変更しました。そのため広告作成時にウェブURLとインスタントフォームの両方が求められ、単一の場所だけを設定したい広告主が混乱しています。ドロップダウンの下部にある「Single」を展開すると、WebsiteまたはInstant Formsのどちらか一方だけを選択できる隠しオプションが表示されます。",
-                "inputHash": "e34506c55a937e99bdfe690ca1c397b935ff2347b3677b5d172b168db1e3a6db",
-                "generatedAt": "2026-09-25T05:01:44Z",
-                "reviewedAt": null
-              }
-            }
-          }
-        }
-      }
-    },
-    {
-      "id": "jon-loomer-meta-ads-27e2577b6c95fff7df80",
-      "sourceId": "jon-loomer-meta-ads",
-      "title": "7 Common Meta Ads Mistakes Agencies Make",
-      "url": "https://www.jonloomer.com/meta-ads-mistakes-agencies/",
-      "publishedDate": "2026-05-26",
-      "updatedDate": null,
-      "firstObservedAt": "2026-08-29T09:59:42Z",
-      "lastObservedAt": "2026-10-06T06:25:59Z",
-      "platformIds": [
-        "meta-ads"
-      ],
-      "matchEvidence": [],
-      "presentation": {
-        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
-        "sourceFingerprint": "27e2577b6c95fff7df80ebbdfa460346e938c8ec7ab21dd6efe8a5efc3ef362f",
-        "generatorRevision": "bilingual-v1",
-        "locales": {
-          "en": {
-            "status": "machine",
-            "shortHeadline": "7 Common Meta Ads Mistakes Agencies Make",
-            "summary": "The article lists seven frequent errors agencies make with Meta ads, such as giving agencies ownership of client assets instead of proper access, and failing to define or correctly set up audience segments, which can degrade campaign performance.",
-            "inputHash": "7bd325b701c641aeaa08ad65484e50b54103a4e3b4dc7e71baf6be3dc967811f",
-            "generatedAt": "2026-09-07T04:44:41Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "7 Common Meta Ads Mistakes Agencies Make",
-                "inputHash": "7bd325b701c641aeaa08ad65484e50b54103a4e3b4dc7e71baf6be3dc967811f",
-                "generatedAt": "2026-09-07T04:44:41Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "The article lists seven frequent errors agencies make with Meta ads, such as giving agencies ownership of client assets instead of proper access, and failing to define or correctly set up audience segments, which can degrade campaign performance.",
-                "inputHash": "7bd325b701c641aeaa08ad65484e50b54103a4e3b4dc7e71baf6be3dc967811f",
-                "generatedAt": "2026-09-07T04:44:41Z",
-                "reviewedAt": null
-              }
-            }
-          },
-          "ja": {
-            "status": "machine",
-            "shortHeadline": "エージェンシーが犯す7つのMeta広告ミス",
-            "summary": "この記事では、エージェンシーがMeta広告で犯す7つの一般的なミスを紹介しています。例えば、クライアント資産を所有させる代わりにアクセス権だけを付与しないことや、オーディエンスセグメントを定義せず不完全なままにすることが、キャンペーンの成果を悪化させます。",
-            "inputHash": "36420036e97fab7fa6cb919d25cbd41757396313fdb3b4d8a89afef1ecf40aa3",
-            "generatedAt": "2026-09-07T04:44:41Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "エージェンシーが犯す7つのMeta広告ミス",
-                "inputHash": "36420036e97fab7fa6cb919d25cbd41757396313fdb3b4d8a89afef1ecf40aa3",
-                "generatedAt": "2026-09-07T04:44:41Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "この記事では、エージェンシーがMeta広告で犯す7つの一般的なミスを紹介しています。例えば、クライアント資産を所有させる代わりにアクセス権だけを付与しないことや、オーディエンスセグメントを定義せず不完全なままにすることが、キャンペーンの成果を悪化させます。",
-                "inputHash": "36420036e97fab7fa6cb919d25cbd41757396313fdb3b4d8a89afef1ecf40aa3",
-                "generatedAt": "2026-09-07T04:44:41Z",
-                "reviewedAt": null
-              }
-            }
-          }
-        }
-      }
-    },
-    {
-      "id": "jon-loomer-meta-ads-df19403656263ac9e00d",
-      "sourceId": "jon-loomer-meta-ads",
-      "title": "One-Click CAPI Activated, New Meta Ads Features, and More",
-      "url": "https://www.jonloomer.com/one-click-capi-activated-new-meta-ads-features/",
-      "publishedDate": "2026-05-14",
-      "updatedDate": null,
-      "firstObservedAt": "2026-08-29T09:59:42Z",
-      "lastObservedAt": "2026-09-20T08:51:33Z",
-      "platformIds": [
-        "meta-ads"
-      ],
-      "matchEvidence": [
-        "category:Meta Advertising",
-        "keyword:meta ads"
-      ],
-      "presentation": {
-        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
-        "sourceFingerprint": "df19403656263ac9e00d4d6b0ba326faf03ae83fadc7c0ce7bfc212072f92d5d",
-        "generatorRevision": "bilingual-v1",
-        "locales": {
-          "en": {
-            "status": "missing",
-            "shortHeadline": null,
-            "summary": null,
-            "inputHash": "3f2afe9b6518c1f5385a7f6260600675a6331e7ed56919675a29a6408b23b086",
-            "generatedAt": null,
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "missing",
-                "value": null,
-                "inputHash": "3f2afe9b6518c1f5385a7f6260600675a6331e7ed56919675a29a6408b23b086",
-                "generatedAt": null,
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "missing",
-                "value": null,
-                "inputHash": "3f2afe9b6518c1f5385a7f6260600675a6331e7ed56919675a29a6408b23b086",
-                "generatedAt": null,
-                "reviewedAt": null
-              }
-            }
-          },
-          "ja": {
-            "status": "machine",
-            "shortHeadline": "Meta広告でOne-Click CAPIが有効化、フォーマット表示オプションや動画生成・AI翻訳機能が更新",
-            "summary": "Meta広告マネージャーで、約1か月前に発表された無償のOne‑Click Conversions APIがバグ修正により有効化された。フォーマット表示オプションが更新され、シングルメディア、カルーセル、コレクションの選択状態が確認できるようになった。動画生成機能が復活し、最大5枚の静止画から自動で動画コンセプトを3つ作成し選択できる。クリエイティブワークフローにAI翻訳ステップが追加され、最大12言語への翻訳が可能となった。",
-            "inputHash": "61576cf2983407f0faa71cb8b7fa806dd1fa1c99b598ac869605365e91c098fe",
-            "generatedAt": "2026-09-09T04:45:10Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Meta広告でOne-Click CAPIが有効化、フォーマット表示オプションや動画生成・AI翻訳機能が更新",
-                "inputHash": "61576cf2983407f0faa71cb8b7fa806dd1fa1c99b598ac869605365e91c098fe",
-                "generatedAt": "2026-09-09T04:45:10Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "Meta広告マネージャーで、約1か月前に発表された無償のOne‑Click Conversions APIがバグ修正により有効化された。フォーマット表示オプションが更新され、シングルメディア、カルーセル、コレクションの選択状態が確認できるようになった。動画生成機能が復活し、最大5枚の静止画から自動で動画コンセプトを3つ作成し選択できる。クリエイティブワークフローにAI翻訳ステップが追加され、最大12言語への翻訳が可能となった。",
-                "inputHash": "61576cf2983407f0faa71cb8b7fa806dd1fa1c99b598ac869605365e91c098fe",
-                "generatedAt": "2026-09-09T04:45:10Z",
-                "reviewedAt": null
-              }
-            }
-          }
-        }
-      }
-    },
-    {
-      "id": "jon-loomer-meta-ads-506108f10b4c1d594d43",
-      "sourceId": "jon-loomer-meta-ads",
-      "title": "The Future of the Meta Advertiser",
-      "url": "https://www.jonloomer.com/future-of-meta-advertiser/",
-      "publishedDate": "2026-05-12",
-      "updatedDate": null,
-      "firstObservedAt": "2026-08-29T09:59:42Z",
-      "lastObservedAt": "2026-09-15T04:56:51Z",
-      "platformIds": [
-        "meta-ads"
-      ],
-      "matchEvidence": [
-        "category:Meta Advertising",
-        "keyword:meta ads"
-      ],
-      "presentation": {
-        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
-        "sourceFingerprint": "506108f10b4c1d594d43e31993c5e9e0d98a75fdf46ae71f9884e802efed039d",
-        "generatorRevision": "bilingual-v1",
-        "locales": {
-          "en": {
-            "status": "machine",
-            "shortHeadline": "Meta Ads Automation: Split Opinions on AI's Future Impact",
-            "summary": "Meta is moving toward fully automated ad campaigns, where advertisers set objectives and budgets and AI handles the rest. Opinions fall into two extremes: some claim AI will make advertisers obsolete, others argue AI’s flaws ensure human roles remain. Large brands like Nike may be cautious, while small businesses see AI as an “easy button” for ad management.",
-            "inputHash": "14895787676ce43507ec2ea5ef5ce4c8a96759820a36a5452f831b3177ebb003",
-            "generatedAt": "2026-09-07T04:44:41Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Meta Ads Automation: Split Opinions on AI's Future Impact",
-                "inputHash": "14895787676ce43507ec2ea5ef5ce4c8a96759820a36a5452f831b3177ebb003",
-                "generatedAt": "2026-09-07T04:44:41Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "Meta is moving toward fully automated ad campaigns, where advertisers set objectives and budgets and AI handles the rest. Opinions fall into two extremes: some claim AI will make advertisers obsolete, others argue AI’s flaws ensure human roles remain. Large brands like Nike may be cautious, while small businesses see AI as an “easy button” for ad management.",
-                "inputHash": "14895787676ce43507ec2ea5ef5ce4c8a96759820a36a5452f831b3177ebb003",
-                "generatedAt": "2026-09-07T04:44:41Z",
-                "reviewedAt": null
-              }
-            }
-          },
-          "ja": {
-            "status": "machine",
-            "shortHeadline": "Meta広告自動化：AIの将来影響に分かれる見解",
-            "summary": "Metaは広告主が目的と予算を設定すれば、AIが残りを自動で処理する完全自動キャンペーンを目指しています。意見は二極化し、AIが広告主を不要にすると主張する側と、AIの欠点で人間の役割は残るとする側に分かれます。Nikeのような大企業は慎重になる可能性が高く、小規模事業者はAIを広告運用の「イージーボタン」と捉えています。",
-            "inputHash": "b6eff70fb675c5ff985f568864fe29173e465c47aa7faf6093bd6d6bcf72f3ef",
-            "generatedAt": "2026-09-07T04:44:41Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Meta広告自動化：AIの将来影響に分かれる見解",
-                "inputHash": "b6eff70fb675c5ff985f568864fe29173e465c47aa7faf6093bd6d6bcf72f3ef",
-                "generatedAt": "2026-09-07T04:44:41Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "Metaは広告主が目的と予算を設定すれば、AIが残りを自動で処理する完全自動キャンペーンを目指しています。意見は二極化し、AIが広告主を不要にすると主張する側と、AIの欠点で人間の役割は残るとする側に分かれます。Nikeのような大企業は慎重になる可能性が高く、小規模事業者はAIを広告運用の「イージーボタン」と捉えています。",
-                "inputHash": "b6eff70fb675c5ff985f568864fe29173e465c47aa7faf6093bd6d6bcf72f3ef",
-                "generatedAt": "2026-09-07T04:44:41Z",
-                "reviewedAt": null
-              }
-            }
-          }
-        }
-      }
-    },
-    {
-      "id": "jon-loomer-meta-ads-4bda6e29ffa378f20da5",
-      "sourceId": "jon-loomer-meta-ads",
-      "title": "Meta Ads AI Connectors and Claude: Setup, Uses, and Risks",
-      "url": "https://www.jonloomer.com/meta-ads-ai-connectors-claude/",
-      "publishedDate": "2026-05-05",
-      "updatedDate": null,
-      "firstObservedAt": "2026-08-29T09:59:42Z",
-      "lastObservedAt": "2026-09-07T04:44:41Z",
-      "platformIds": [
-        "meta-ads"
-      ],
-      "matchEvidence": [
-        "category:Meta Advertising",
-        "keyword:meta ads"
-      ],
-      "presentation": {
-        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
-        "sourceFingerprint": "4bda6e29ffa378f20da5718e67adb16b2431a61aa6e3f8a8191b17f7ce7d9590",
-        "generatorRevision": "bilingual-v1",
-        "locales": {
-          "en": {
-            "status": "missing",
-            "shortHeadline": null,
-            "summary": null,
-            "inputHash": "617699b925a43784a93ef763ce24fe4837e6930da2b9be3209a947019e183603",
-            "generatedAt": null,
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "missing",
-                "value": null,
-                "inputHash": "617699b925a43784a93ef763ce24fe4837e6930da2b9be3209a947019e183603",
-                "generatedAt": null,
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "missing",
-                "value": null,
-                "inputHash": "617699b925a43784a93ef763ce24fe4837e6930da2b9be3209a947019e183603",
-                "generatedAt": null,
-                "reviewedAt": null
-              }
-            }
-          },
-          "ja": {
-            "status": "missing",
-            "shortHeadline": "Meta Ads AI コネクタとClaude：設定、利用方法、リスク",
-            "summary": null,
-            "inputHash": "61576cf2983407f0faa71cb8b7fa806dd1fa1c99b598ac869605365e91c098fe",
-            "generatedAt": null,
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "Meta Ads AI コネクタとClaude：設定、利用方法、リスク",
-                "inputHash": "61576cf2983407f0faa71cb8b7fa806dd1fa1c99b598ac869605365e91c098fe",
-                "generatedAt": "2026-10-03T13:32:27Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "missing",
-                "value": null,
-                "inputHash": "61576cf2983407f0faa71cb8b7fa806dd1fa1c99b598ac869605365e91c098fe",
-                "generatedAt": null,
-                "reviewedAt": null
-              }
-            }
-          }
-        }
-      }
-    },
-    {
       "id": "meta-business-news-discovered-d2dc0dc1c4efc057c1c0",
       "sourceId": "meta-business-news-discovered",
       "title": "Removing Technical Barriers to Help Businesses of All Sizes Get More From Their Ads",
@@ -13745,6 +14115,77 @@
                 "value": "MetaはMeta PixelとConversions APIの更新を発表し、設定を簡素化し、連携を最新に保ち、あらゆる規模の企業が広告パフォーマンスを向上させることを支援します。",
                 "inputHash": "f5a39c99b364d38c501846dfbf094ce9141cee2e07077f69fe5902643b3f6c20",
                 "generatedAt": "2026-09-07T04:44:41Z",
+                "reviewedAt": null
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "meta-engineering-discovered-f10165a4c1c9f34dc80a",
+      "sourceId": "meta-engineering-discovered",
+      "title": "Ranking Engineer Agent (REA): The Autonomous AI Agent Accelerating Meta’s Ads Ranking Innovation",
+      "url": "https://engineering.fb.com/2026/03/17/developer-tools/ranking-engineer-agent-rea-autonomous-ai-system-accelerating-meta-ads-ranking-innovation/",
+      "publishedDate": "2026-03-17",
+      "updatedDate": null,
+      "firstObservedAt": "2027-01-01T02:15:25Z",
+      "lastObservedAt": "2027-01-01T02:15:25Z",
+      "platformIds": [
+        "meta-ads"
+      ],
+      "matchEvidence": [
+        "discovered-via:engineering-sitemap"
+      ],
+      "presentation": {
+        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
+        "sourceFingerprint": "f10165a4c1c9f34dc80a605ba799ff4f14d62f8dfb11cd28dc0dabf3cce4df6a",
+        "generatorRevision": "bilingual-v1",
+        "locales": {
+          "en": {
+            "status": "machine",
+            "shortHeadline": "Ranking Engineer Agent (REA): The Autonomous AI Agent Accelerating Meta’s Ads Ranking Innovation",
+            "summary": "Ranking Engineer Agent automates parts of the experimentation workflow for engineers improving ad ranking models.",
+            "inputHash": "4ef55bd937e6f62b93cd62e08f3842ab9bf17c804b1a23d985ed09c97c9192d3",
+            "generatedAt": "2027-01-01T05:58:30Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "Ranking Engineer Agent (REA): The Autonomous AI Agent Accelerating Meta’s Ads Ranking Innovation",
+                "inputHash": "4ef55bd937e6f62b93cd62e08f3842ab9bf17c804b1a23d985ed09c97c9192d3",
+                "generatedAt": "2027-01-01T05:58:30Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "Ranking Engineer Agent automates parts of the experimentation workflow for engineers improving ad ranking models.",
+                "inputHash": "4ef55bd937e6f62b93cd62e08f3842ab9bf17c804b1a23d985ed09c97c9192d3",
+                "generatedAt": "2027-01-01T05:58:30Z",
+                "reviewedAt": null
+              }
+            }
+          },
+          "ja": {
+            "status": "machine",
+            "shortHeadline": "広告ランキングの実験を支援するAIエージェントREA",
+            "summary": "Metaのエンジニアが広告ランキングモデルの改善案を試す工程を自動化する、Ranking Engineer Agentの役割を解説しています。",
+            "inputHash": "d8ad25844599d3de6400c5d5ebc43d7ea9fa34bc2fa460073fba3c8f8bc9e3cf",
+            "generatedAt": "2027-01-01T05:58:30Z",
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "広告ランキングの実験を支援するAIエージェントREA",
+                "inputHash": "d8ad25844599d3de6400c5d5ebc43d7ea9fa34bc2fa460073fba3c8f8bc9e3cf",
+                "generatedAt": "2027-01-01T05:58:30Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "machine",
+                "value": "Metaのエンジニアが広告ランキングモデルの改善案を試す工程を自動化する、Ranking Engineer Agentの役割を解説しています。",
+                "inputHash": "d8ad25844599d3de6400c5d5ebc43d7ea9fa34bc2fa460073fba3c8f8bc9e3cf",
+                "generatedAt": "2027-01-01T05:58:30Z",
                 "reviewedAt": null
               }
             }
