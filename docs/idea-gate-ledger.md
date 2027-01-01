@@ -3017,3 +3017,38 @@ must use `supersedes` instead of editing an earlier entry.
 
 - Action: Yas管理の本番サイトへCI後に反映
 - Revisit when: 保存や検索に問題があれば差し戻し
+
+<!-- idea-gate:20270101t163100-news-usage -->
+## Cloudflare版で同意後のみ3操作を計測
+
+- Record ID: `20270101t163100-news-usage`
+- Evaluated: 2027-01-01T16:31:00+08:00
+- Project: マレーシア生活ニュース
+- Rubric: 1.1.0
+- Decision: **BUILD**
+- Score: 85/100
+- Confidence: medium - 実機未検証、イベント動作は検証済み
+
+### Idea Card
+
+- Purpose: 記事や出典の見つけやすさの改善
+- First experience: カテゴリ、記事、原文の選択を個別に確認
+- Scope and cost: 専用GA4とGTMのみ。広告なし、追加課金なし
+- Continuation boundary: 重複、混入、同意前送信があれば停止
+
+### Assessment
+
+| Axis | Score |
+|---|---:|
+| `personal_value` | 18/20 |
+| `reason_to_make` | 13/15 |
+| `evidence_and_learning` | 13/15 |
+| `expected_outcome` | 12/15 |
+| `scope_and_fit` | 14/15 |
+| `ownership_and_reversibility` | 15/20 |
+| **Total** | **85/100** |
+
+### Next Step
+
+- Action: 本番専用プロパティと同意制御を検証後に導入
+- Revisit when: 本番で意図しない送信や重複が判明

@@ -15,10 +15,10 @@ class MalaysiaCloudflareBuildTests(unittest.TestCase):
                 (source / name).write_text(name, encoding="utf-8")
             (source / "index.html").write_text('<a href="./archive.html">archive</a><a href="#article-1">article</a><script src="./daily-page.js"></script><link rel="manifest" href="./site.webmanifest"><link rel="apple-touch-icon" href="./apple-touch-icon-180-v1.png">', encoding="utf-8")
             output = root / "output"
-            self.assertEqual(mirror.build(source, output), len(mirror.REQUIRED_FILES) + 2)
+            self.assertEqual(mirror.build(source, output), len(mirror.REQUIRED_FILES) + 3)
             target = output / "news" / "malaysia"
             self.assertEqual({path.name for path in target.iterdir()},
-                             {*mirror.REQUIRED_FILES, "2026-10-28.html", "2026-10-28.md"})
+                             {*mirror.REQUIRED_FILES, mirror.ANALYTICS.name, "2026-10-28.html", "2026-10-28.md"})
             root_home = (output / "index.html").read_text(encoding="utf-8")
             self.assertIn('href="/news/malaysia/archive.html"', root_home)
             self.assertIn('href="#article-1"', root_home)
@@ -58,6 +58,13 @@ class MalaysiaCloudflareBuildTests(unittest.TestCase):
             for asset in ("edition-reader.css", "edition-reader.js"):
                 self.assertTrue((target / asset).is_file())
                 self.assertIn(f'"/news/malaysia/{asset}"', root_home)
+            self.assertIn(f'"/news/malaysia/{mirror.ANALYTICS.name}"', root_home)
+            self.assertLess(index.index(mirror.ANALYTICS.name), index.index('src="./edition-reader.js"'))
+            latest = max(target.glob("20??-??-??.html"))
+            self.assertEqual(latest.read_text().count(mirror.ANALYTICS.name), 1)
+            for name in ("archive.html", latest.with_suffix(".md").name):
+                self.assertNotIn(mirror.ANALYTICS.name, (target / name).read_text())
+            self.assertNotIn(mirror.ANALYTICS.name, (mirror.SOURCE / "index.html").read_text())
             if 'id="news-map"' in index:
                 self.assertIn('href="#news-map" aria-label="地域から探す"', index)
                 self.assertLess(index.index('id="news-map"'), index.index('id="edition-stories"'))

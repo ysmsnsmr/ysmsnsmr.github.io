@@ -9,6 +9,7 @@ import shutil
 ROOT = Path(__file__).resolve().parent.parent
 SOURCE = ROOT / "news" / "malaysia"
 OUTPUT = ROOT / "cloudflare-malaysia-news-dist"
+ANALYTICS = ROOT / "scripts" / "malaysia-news-consent.js"
 DAILY_FILE = re.compile(r"\d{4}-\d{2}-\d{2}\.(?:html|md)\Z")
 ICON_FILES = (
     "site.webmanifest", "icon-v1.svg", "favicon-32-v1.png",
@@ -34,15 +35,25 @@ def build(source: Path, output: Path) -> int:
         path = source / name
         if path.is_symlink() or not path.is_file():
             raise ValueError(f"Public file missing or symbolic link: {name}")
+    if ANALYTICS.is_symlink() or not ANALYTICS.is_file():
+        raise ValueError("Missing news consent script")
     target = output / "news" / "malaysia"
     target.mkdir(parents=True, exist_ok=True)
+    shutil.copyfile(ANALYTICS, target / ANALYTICS.name)
+    loader = f'<script defer src="./{ANALYTICS.name}"></script>'
     for name in names:
-        shutil.copyfile(source / name, target / name)
-    home = (source / "index.html").read_text(encoding="utf-8")
+        if name.endswith(".html") and name != "archive.html":
+            page = (source / name).read_text(encoding="utf-8")
+            # Register article categories before the reader moves their DOM nodes.
+            page = page.replace("</head>", loader + "</head>", 1)
+            (target / name).write_text(page, encoding="utf-8")
+        else:
+            shutil.copyfile(source / name, target / name)
+    home = (target / "index.html").read_text(encoding="utf-8")
     home = home.replace('href="./', 'href="/news/malaysia/').replace('src="./', 'src="/news/malaysia/')
     (output / "index.html").write_text(home, encoding="utf-8")
-    print(f"Built {len(names)} Malaysia News public files in {output}")
-    return len(names)
+    print(f"Built {len(names) + 1} Malaysia News public files in {output}")
+    return len(names) + 1
 
 
 def main() -> None:
