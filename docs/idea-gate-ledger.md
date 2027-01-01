@@ -3052,3 +3052,38 @@ must use `supersedes` instead of editing an earlier entry.
 
 - Action: 本番専用プロパティと同意制御を検証後に導入
 - Revisit when: 本番で意図しない送信や重複が判明
+
+<!-- idea-gate:20270101t190000-news-feedback -->
+## 改善掲示板と専用フォームの分離
+
+- Record ID: `20270101t190000-news-feedback`
+- Evaluated: 2027-01-01T19:00:00+08:00
+- Project: マレーシア生活ニュース
+- Rubric: 1.1.0
+- Decision: **BUILD**
+- Score: 85/100
+- Confidence: medium - 既存実装を利用できるが投稿数は未知
+
+### Idea Card
+
+- Purpose: 読者の要望と改善状況を共有
+- First experience: トップから対応状況を確認
+- Scope and cost: 手動更新のみ、外部フォームは別途確認
+- Continuation boundary: 運営者の確認負担が大きければ受付を停止
+
+### Assessment
+
+| Axis | Score |
+|---|---:|
+| `personal_value` | 18/20 |
+| `reason_to_make` | 13/15 |
+| `evidence_and_learning` | 13/15 |
+| `expected_outcome` | 12/15 |
+| `scope_and_fit` | 14/15 |
+| `ownership_and_reversibility` | 15/20 |
+| **Total** | **85/100** |
+
+### Next Step
+
+- Action: 非公開で掲示板と受付前表示を確認
+- Revisit when: 専用フォーム確定時、管理負担増加時
