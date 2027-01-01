@@ -516,6 +516,12 @@ try {
   assert(await tagPage.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth <= 1), "all home tags must not overflow on mobile");
   assert(await tagPage.locator("#featured-tags .tag-chip:not(.tag-chip--all)").count() === homeTags.expected.length, "all home tags must remain available on mobile");
   await tagPage.setViewportSize({ width: 1440, height: 900 });
+  assert(await tagPage.evaluate(() => {
+    const hit = (title, id) => window.MetaAdsTags.matches({title}, id);
+    return hit("Lead ads", "lead-generation") && !hit("This leads to results", "lead-generation")
+      && hit("Reels", "reels") && hit("入札", "bidding") && hit("Ads ranking", "ads-ranking")
+      && hit("Andromeda", "andromeda") && hit("GEM", "gem") && !hit("Engagement", "gem");
+  }), "advertising and engineering tag boundaries");
   const summaryMatches = await tagPage.evaluate(() => {
     const matches = (presentation) => window.MetaAdsTags.matches({ title: "General update", presentation }, "meta-muse");
     return {

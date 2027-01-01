@@ -16,6 +16,12 @@
     { id: "attribution", en: "Attribution", ja: "アトリビューション", pattern: /\battribution\b|アトリビューション/i },
     { id: "partnership-ads", en: "Partnership Ads", ja: "パートナーシップ広告", pattern: /\b(?:partnership|branded[\s-]+content)[\s-]+ads?\b|パートナーシップ広告|ブランドコンテンツ広告/i },
     { id: "mcp", en: "MCP", ja: "MCP", pattern: /\bmcp\b|\bmodel[\s-]+context[\s-]+protocol\b/i },
+    { id: "lead-generation", en: "Lead generation", ja: "リード獲得", pattern: /\bleads\b(?!\s+to\b)|\blead[- ](?:gen(?:eration)?|ads?|quality|forms?)\b|リード(?:獲得|広告|の品質|品質|フォーム)|見込み客/i },
+    { id: "reels", en: "Reels", ja: "リール", pattern: /\breels?\b|リール/i },
+    { id: "bidding", en: "Bidding", ja: "入札", pattern: /\b(?:bidding|bids?)\b|入札/i },
+    { id: "ads-ranking", en: "Ads ranking", ja: "広告ランキング", pattern: /\bads?[- ]rankings?\b|広告の?ランキング/i },
+    { id: "andromeda", en: "Andromeda", ja: "Andromeda", pattern: /\bandromeda\b|アンドロメダ/i },
+    { id: "gem", en: "GEM", ja: "GEM", pattern: /\bGEM\b|\bgenerative ads model\b/i },
   ];
   function texts(item) {
     const p = item.presentation || {};
