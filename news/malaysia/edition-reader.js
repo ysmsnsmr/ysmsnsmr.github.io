@@ -73,13 +73,31 @@
     document.getElementById(section.getAttribute("aria-labelledby")).textContent
   )].map((label, index) => {
     const button = make("button", "", label);
-    button.onclick = () => { category = index - 1; render(); };
+    button.onclick = () => {
+      const changed = category !== index - 1;
+      category = index - 1;
+      render();
+      if (changed) track("category_select", sections[category]);
+    };
     tabs.append(button);
     return [button, label];
   });
   const source = article => article.querySelector(".source-link, .source-note")?.textContent.replace(/^出典:\s*/, "") || "";
   const sourceNames = new Map(rows.flatMap(row => row.articles.map(article => [article, source(article)])));
   const categoryLabel = row => buttons[row.category + 1][1];
+  function track(event, section) {
+    try {
+      window.trackMalaysiaNews?.(event, section?.getAttribute("aria-labelledby"));
+    } catch {
+      // Optional analytics must not affect the reader.
+    }
+  }
+
+  function selectManually(row, focus = false) {
+    const changed = row && row !== active;
+    select(row, focus);
+    if (changed) track("article_select", sections[row.category]);
+  }
 
   function select(row, focus = false) {
     if (active) stories.append(...active.articles);
@@ -111,8 +129,8 @@
       next.append(icon("right"));
       prev.disabled = index === 0;
       next.disabled = index === visible.length - 1;
-      prev.onclick = () => select(visible[index - 1], true);
-      next.onclick = () => select(visible[index + 1], true);
+      prev.onclick = () => selectManually(visible[index - 1], true);
+      next.onclick = () => selectManually(visible[index + 1], true);
       footer.append(prev, make("span", "", `見出し ${index + 1} / ${visible.length}`), next);
       body.append(footer);
       if (mobile.matches) row.button.after(body);
@@ -148,7 +166,7 @@
       title.append(meta, row.title);
       button.append(title, icon("right"));
       button.setAttribute("aria-controls", body.id);
-      button.onclick = () => select(active === row && mobile.matches ? null : row);
+      button.onclick = () => selectManually(active === row && mobile.matches ? null : row);
       list.append(button);
     }
     if (!visible.length) list.append(make("p", "edition-empty", "一致する記事はありません。"));
