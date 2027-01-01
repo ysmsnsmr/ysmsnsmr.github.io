@@ -3129,29 +3129,6 @@
         "error": null
       }
     },
-    "meta-business-sdk-releases-eed8ce943afb8409ed2f": {
-      "zh-Hans": {
-        "status": "machine",
-        "value": "v26.0.2",
-        "inputHash": "c8ee90b6d6c48cb5ed508db3a1d0c42e01cb933c462deadf6985678ed34f840c",
-        "generatedAt": "2027-01-01T03:12:08.255102Z",
-        "error": null
-      },
-      "es": {
-        "status": "machine",
-        "value": "v26.0.2",
-        "inputHash": "4f091194c74f367d442acb63b8cb67ce847eaca1c5055780d30a4b780ebf8a1e",
-        "generatedAt": "2027-01-01T03:12:08.255102Z",
-        "error": null
-      },
-      "ko": {
-        "status": "machine",
-        "value": "v26.0.2",
-        "inputHash": "354c6d361d111f39d05e382290147329423e15525d8667f093d6093a6269a95c",
-        "generatedAt": "2027-01-01T03:12:08.255102Z",
-        "error": null
-      }
-    },
     "jon-loomer-meta-ads-4aa58a1d9015c2e87532": {
       "zh-Hans": {
         "status": "machine",
@@ -3635,29 +3612,6 @@
         "error": null
       }
     },
-    "meta-business-sdk-releases-8ada906f14c5e1731d04": {
-      "zh-Hans": {
-        "status": "machine",
-        "value": "v26.0.1",
-        "inputHash": "0ec602d69437d84815e4f30a88c52ae3b60a72bada6880c043a57ced9f7f32b2",
-        "generatedAt": "2027-01-01T03:12:17.160835Z",
-        "error": null
-      },
-      "es": {
-        "status": "machine",
-        "value": "v26.0.1",
-        "inputHash": "16f71cf71f17d83917642216411528bfb76b917d28430e5d664d111b68f0871e",
-        "generatedAt": "2027-01-01T03:12:17.160835Z",
-        "error": null
-      },
-      "ko": {
-        "status": "machine",
-        "value": "v26.0.1",
-        "inputHash": "1c83a2b5dce39e78f416131a5b9865daa329d765b49ead59f182208cf6ea34cd",
-        "generatedAt": "2027-01-01T03:12:17.160835Z",
-        "error": null
-      }
-    },
     "jon-loomer-meta-ads-3ce7456cf5a0fb23730c": {
       "zh-Hans": {
         "status": "machine",
@@ -3911,29 +3865,6 @@
         "error": null
       }
     },
-    "meta-business-sdk-releases-408c6109ca988aaba7c0": {
-      "zh-Hans": {
-        "status": "machine",
-        "value": "Meta Business SDK v26.0.0",
-        "inputHash": "f7a4bf0f19492077c30a041070aacd7ac15faba2bb9e8fb4b2c354af582aa2a9",
-        "generatedAt": "2027-01-01T03:12:22.152308Z",
-        "error": null
-      },
-      "es": {
-        "status": "machine",
-        "value": "SDK de Meta Business v26.0.0",
-        "inputHash": "b96e6973706c7bd1a3c50f576defe6afed039db752e013b1a4950a3d34713254",
-        "generatedAt": "2027-01-01T03:12:22.152308Z",
-        "error": null
-      },
-      "ko": {
-        "status": "machine",
-        "value": "메타 비즈니스 SDK v26.0.0",
-        "inputHash": "2ed6e0b475a81d4caeac3c2e0c9f0f3ad8f526f595e516a6daf9f3e316c967e8",
-        "generatedAt": "2027-01-01T03:12:22.152308Z",
-        "error": null
-      }
-    },
     "jon-loomer-meta-ads-152caae0169d70f7130e": {
       "zh-Hans": {
         "status": "machine",
@@ -4026,29 +3957,6 @@
         "error": null
       }
     },
-    "meta-business-sdk-releases-b48f1577740a7f61cf2a": {
-      "zh-Hans": {
-        "status": "machine",
-        "value": "v25.0.3",
-        "inputHash": "85d018da165781dd416f00420798bab742b8aed13ea307ba0d01925a9749cf21",
-        "generatedAt": "2027-01-01T03:12:24.673665Z",
-        "error": null
-      },
-      "es": {
-        "status": "machine",
-        "value": "v25.0.3",
-        "inputHash": "a3a3533dd2d744adda6a6176cddd6fdc979bffb2b3b4d0210eb0b24bbbc98431",
-        "generatedAt": "2027-01-01T03:12:24.673665Z",
-        "error": null
-      },
-      "ko": {
-        "status": "machine",
-        "value": "v25.0.3",
-        "inputHash": "6ee5ee897f27937e56c514dbba02feaee42146f7a8db169f3f03d651b7bbe0d7",
-        "generatedAt": "2027-01-01T03:12:24.673665Z",
-        "error": null
-      }
-    },
     "jon-loomer-meta-ads-e09a122675845e3c27ec": {
       "zh-Hans": {
         "status": "machine",
@@ -4115,29 +4023,6 @@
         "value": "인스턴트 양식 등을 위한 잠재 고객 정보 수집 AI 에이전트",
         "inputHash": "6b99710d7d92d64c9ebf4b54ca6fb2ea5a24cb5140e1464c721c68abd9b247e9",
         "generatedAt": "2027-01-01T03:12:25.512114Z",
-        "error": null
-      }
-    },
-    "meta-business-sdk-releases-b95e254b06f33f760c08": {
-      "zh-Hans": {
-        "status": "machine",
-        "value": "v25.0.2",
-        "inputHash": "bca12507bb868d0760473569552fcf0f7dc6b8e37e040850847ae68e550b1e35",
-        "generatedAt": "2027-01-01T03:12:25.620248Z",
-        "error": null
-      },
-      "es": {
-        "status": "machine",
-        "value": "v25.0.2",
-        "inputHash": "e82385a12b98936d5b36fbed82589d377b692a00a8b27ef509dba252ef509d5c",
-        "generatedAt": "2027-01-01T03:12:25.620248Z",
-        "error": null
-      },
-      "ko": {
-        "status": "machine",
-        "value": "v25.0.2",
-        "inputHash": "f29b9abf14e31a25eaa3ebb7aad27e7e5465d2defa7c8dd61d1a72436b2fddb3",
-        "generatedAt": "2027-01-01T03:12:25.620248Z",
         "error": null
       }
     },
@@ -4598,6 +4483,29 @@
         "value": "Meta Ads AI 커넥터와 Claude: 설정, 활용 및 위험",
         "inputHash": "e1461a21961a168af56486f2afa1f11a2c60ba81dae8d562232669b9a19e2580",
         "generatedAt": "2027-01-01T03:14:46.797046Z",
+        "error": null
+      }
+    },
+    "meta-business-news-discovered-d2dc0dc1c4efc057c1c0": {
+      "zh-Hans": {
+        "status": "machine",
+        "value": "消除技术障碍，帮助各种规模的企业从广告中获得更多价值",
+        "inputHash": "3ff69ce4925030ac47348d20df3768c8ec81fbe474990a87804a5567b9a320f4",
+        "generatedAt": "2027-01-01T03:51:33.279583Z",
+        "error": null
+      },
+      "es": {
+        "status": "machine",
+        "value": "Eliminar las barreras técnicas para ayudar a empresas de todos los tamaños a sacar más partido de sus anuncios",
+        "inputHash": "abb96fe70153dcbba0cca31bc856f459887b5c55ea7c01be821e63b0f99d63a8",
+        "generatedAt": "2027-01-01T03:51:33.279583Z",
+        "error": null
+      },
+      "ko": {
+        "status": "machine",
+        "value": "모든 규모의 기업이 광고를 더 효과적으로 활용할 수 있도록 기술적 장벽 제거",
+        "inputHash": "1916c93632cbfbbb7fd39ab566cbfc9f18048fc91d0fe900336868cb3a7739db",
+        "generatedAt": "2027-01-01T03:51:33.279583Z",
         "error": null
       }
     }

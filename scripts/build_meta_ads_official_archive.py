@@ -17,7 +17,7 @@ OUTPUT = DEFAULT_OUTPUT.with_name("official-archive.json")
 def build_archive(state, config, manual_exclusions, as_of):
     dated, help_material, seen = [], [], set()
     for source in _all_sources(config):
-        if source["classification"] != "official":
+        if source["classification"] != "official" or not source.get("publishEnabled", True):
             continue
         for record in state["sources"].get(source["id"], {"items": {}})["items"].values():
             if record.get("publicationStatus") != PUBLICATION_INCLUDED:

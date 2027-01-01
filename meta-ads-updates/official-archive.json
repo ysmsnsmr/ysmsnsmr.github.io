@@ -73,14 +73,6 @@
       "kind": "published"
     },
     {
-      "url": "https://github.com/facebook/facebook-nodejs-business-sdk/releases/tag/v26.0.2",
-      "source": "Meta Business SDK Releases",
-      "en": "Version v26.0.2 released",
-      "ja": "Facebook Node.js Business SDK v26.0.2 がリリース",
-      "date": "2026-09-21",
-      "kind": "published"
-    },
-    {
       "url": "https://about.fb.com/news/2026/09/threads-expands-podcast-toolkit-for-creators-and-listeners/",
       "source": "Meta Newsroom Product News",
       "en": "Threads adds new podcast tools for creators and listeners",
@@ -97,44 +89,12 @@
       "kind": "published"
     },
     {
-      "url": "https://github.com/facebook/facebook-nodejs-business-sdk/releases/tag/v26.0.1",
-      "source": "Meta Business SDK Releases",
-      "en": "Version v26.0.1 released",
-      "ja": "バージョン v26.0.1 がリリースされました",
-      "date": "2026-08-25",
-      "kind": "published"
-    },
-    {
-      "url": "https://github.com/facebook/facebook-nodejs-business-sdk/releases/tag/v26.0.0",
-      "source": "Meta Business SDK Releases",
-      "en": "Meta Business SDK v26.0.0",
-      "ja": "Meta Business SDK バージョン 26.0.0",
-      "date": "2026-08-06",
-      "kind": "published"
-    },
-    {
       "url": "https://about.fb.com/news/2026/07/connecting-real-people-on-facebook/",
       "source": "Meta Newsroom Product News",
       "en": "Connecting Real People on Facebook",
       "ja": "Facebook Marketplace10周年とAI活用で実在ユーザーをつなぐ新機能",
       "date": "2026-07-24",
       "kind": "published"
-    },
-    {
-      "url": "https://github.com/facebook/facebook-nodejs-business-sdk/releases/tag/v25.0.3",
-      "source": "Meta Business SDK Releases",
-      "en": "Release v25.0.3 of Facebook Node.js Business SDK",
-      "ja": "Facebook Node.js Business SDK バージョン v25.0.3 のリリース",
-      "date": "2026-07-17",
-      "kind": "published"
-    },
-    {
-      "url": "https://github.com/facebook/facebook-nodejs-business-sdk/releases/tag/v25.0.2",
-      "source": "Meta Business SDK Releases",
-      "en": "v25.0.2 adds Conversions API Parameter Builder integration",
-      "ja": "v25.0.2 リリース：Conversions API パラメータビルダー統合で自動入力機能を追加",
-      "date": "2026-07-06",
-      "kind": "updated"
     },
     {
       "url": "https://www.facebook.com/business/news/cannes-2026-cross-ai-threshold",
@@ -158,22 +118,6 @@
       "en": "Meta updates Pixel and Conversions API to reduce technical barriers",
       "ja": "MetaがPixelとConversions APIを更新し、技術的障壁を削減",
       "date": "2026-04-15",
-      "kind": "published"
-    },
-    {
-      "url": "https://github.com/facebook/facebook-nodejs-business-sdk/releases/tag/v25.0.1",
-      "source": "Meta Business SDK Releases",
-      "en": "Version v25.0.1 released",
-      "ja": "バージョン v25.0.1 がリリースされました",
-      "date": "2026-03-30",
-      "kind": "published"
-    },
-    {
-      "url": "https://github.com/facebook/facebook-nodejs-business-sdk/releases/tag/v25.0.0",
-      "source": "Meta Business SDK Releases",
-      "en": "Meta Business SDK 25.0.0",
-      "ja": "Meta Business SDK 25.0.0 リリース概要",
-      "date": "2026-03-10",
       "kind": "published"
     }
   ],
