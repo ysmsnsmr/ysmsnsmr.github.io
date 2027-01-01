@@ -341,7 +341,8 @@
     const formId = "RWRZzK";
     // Manually reviewed summaries only: { status: "review" | "planned" | "done", en, ja }.
     const entries = [
-      { status: "done", en: "I’d like to save my frequently used tags.", ja: "よく使うタグを保存したい" }
+      { status: "done", en: "I’d like to save my frequently used tags.", ja: "よく使うタグを保存したい" },
+      { status: "done", en: "Include ads-related articles from Engineering at Meta in official Meta updates.", ja: "Engineering at Metaの広告関連記事をMeta公式ニュースに掲載してほしい" }
     ];
     const language = headingLocale || locale;
     const [title, send, pending, heading, empty, close, statuses, notice] = {
