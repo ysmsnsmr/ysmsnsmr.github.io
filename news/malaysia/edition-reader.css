@@ -6,6 +6,15 @@
 .edition-links { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 24px; font: 500 14px/1.65 Inter, "Noto Sans JP", "Hiragino Sans", sans-serif; }
 .edition-links a { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 44px; color: #39504c; text-decoration: none; }
 .edition-links a:hover { text-decoration: underline; }
+.edition-links .feedback-link { color: var(--accent); font-weight: 700; padding-inline: 6px; }
+.news-feedback { width: min(460px, 92%); padding: 22px; color: #142b29; background: #fff; border: 1px solid var(--line); border-radius: 8px; overflow-wrap: anywhere; }
+.news-feedback::backdrop { background: rgb(10 30 25 / 42%); }
+.feedback-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.feedback-top h2 { margin: 0; font-size: 20px; }
+.feedback-top button { color: var(--accent); background: transparent; border: none; min-height: 44px; cursor: pointer; font: inherit; }
+.news-feedback h3 { border-top: 1px solid var(--line); margin-top: 20px; padding-top: 16px; font-size: 16px; }
+.news-feedback p { margin: 10px 0; font-size: 14px; line-height: 1.7; }
+.news-feedback strong { color: var(--accent); }
 .edition-links svg { flex: none; width: 18px; height: 18px; }
 @media (max-width: 860px) {
   .edition-links { gap: 0; }

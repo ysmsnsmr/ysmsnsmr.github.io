@@ -193,4 +193,52 @@
   });
   render(rows.find(row => buttons[row.category + 1][1] === "暮らし"));
   reveal(location.hash);
+
+  const nav = document.querySelector(".edition-links");
+  if (!nav || !window.HTMLDialogElement) return;
+  // News-only Tally ID. Publish reviewed summaries, never raw responses.
+  const formId = "LDXB6v";
+  const requests = [];
+  const statuses = new Map([["review", "検討中"], ["planned", "対応予定"], ["done", "対応済み"]]);
+  const open = make("a", "feedback-link", "改善掲示板");
+  open.href = "#feedback";
+  open.setAttribute("aria-haspopup", "dialog");
+  nav.append(open);
+  const board = make("dialog", "news-feedback");
+  board.id = "feedback";
+  board.setAttribute("aria-labelledby", "feedback-title");
+  const title = make("h2", "", "改善掲示板");
+  title.id = "feedback-title";
+  const close = make("button", "", "閉じる");
+  close.onclick = () => board.close();
+  const top = make("div", "feedback-top");
+  top.append(title, close);
+  board.append(top);
+  if (/^[A-Za-z0-9]+$/.test(formId)) {
+    const send = make("a", "", "要望を送る（Tally）↗");
+    send.href = "https://tally.so/r/" + formId;
+    send.target = "_blank";
+    send.rel = "noopener noreferrer";
+    board.append(make("p", "", "個人情報は書かないでください。投稿は自動公開されません。"), send);
+  } else {
+    board.append(make("p", "", "要望の受付は準備中です。"));
+  }
+  board.append(make("h3", "", "対応状況"));
+  if (!requests.length) board.append(make("p", "", "公開中の要望はまだありません。"));
+  for (const { status, summary } of requests) {
+    const line = make("p");
+    line.append(make("strong", "", statuses.get(status)), "　", summary);
+    board.append(line);
+  }
+  document.body.append(board);
+  open.onclick = event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    board.showModal();
+  };
+  board.onclose = () => {
+    if (location.hash === "#feedback") history.replaceState(history.state, "", location.pathname + location.search);
+    open.focus({ preventScroll: true });
+  };
+  if (location.hash === "#feedback") board.showModal();
 })();
