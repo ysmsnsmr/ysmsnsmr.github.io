@@ -2876,3 +2876,38 @@ must use `supersedes` instead of editing an earlier entry.
 - Action: 状態にURLと更新情報を保持し、初回・差分・再開・引用限定をテストしてから公開
 - Revisit when: 索引の構造変更や保留の積み上がりが見られたとき
 - Supersedes: `20270101t072754-engineering-production`
+
+<!-- idea-gate:20270101t101245-meta-official-archive -->
+## Meta公式の過去365日を別画面で閲覧
+
+- Record ID: `20270101t101245-meta-official-archive`
+- Evaluated: 2027-01-01T10:12:45+08:00
+- Project: Meta Ads Update Feed
+- Rubric: 1.1.0
+- Decision: **BUILD**
+- Score: 82/100
+- Confidence: medium - 公式索引は取得済み。索引の改版や実行時間は定期運用で確認する
+
+### Idea Card
+
+- Purpose: 実務で必要な公式アップデートを1年分さかのぼる
+- First experience: 通常一覧とは別に日付付きの過去365日と日付不明のヘルプ資料を見られる
+- Scope and cost: 既存状態から生成、外部サービス追加なし。並行してEngineeringのみ既存予算内で手動検証
+- Continuation boundary: CIと表示確認まで。公開済みの通常一覧の上限や並びは変えない
+
+### Assessment
+
+| Axis | Score |
+|---|---:|
+| `personal_value` | 17/20 |
+| `reason_to_make` | 12/15 |
+| `evidence_and_learning` | 10/15 |
+| `expected_outcome` | 10/15 |
+| `scope_and_fit` | 15/15 |
+| `ownership_and_reversibility` | 18/20 |
+| **Total** | **82/100** |
+
+### Next Step
+
+- Action: アーカイブ生成・日英表示の回帰を確認して公開
+- Revisit when: アーカイブのデータ量や過去欠落が運用上問題になったとき
