@@ -45,9 +45,12 @@ def main():
     def process(item):
         return translations.build_state({**feed, "items": [item]}, None, generate=generate)["items"]
 
+    replacement = feed["items"][199:]
+    if [item["id"] for item in replacement] != ["jon-loomer-meta-ads-4bda6e29ffa378f20da5"]:
+        raise SystemExit("Unexpected replacement candidate")
     complete = 0
-    with ThreadPoolExecutor(max_workers=8) as pool:
-        for result in pool.map(process, feed["items"][100:]):
+    with ThreadPoolExecutor(max_workers=1) as pool:
+        for result in pool.map(process, replacement):
             previous["items"].update(result)
             for record in next(iter(result.values())).values():
                 if record["status"] == "machine":
@@ -55,8 +58,8 @@ def main():
                 else:
                     errors[record["error"]] += 1
     translations.save_state(Path(os.environ["RUNNER_TEMP"]) / "headline-translations.json", previous)
-    print(f"TRANSLATION_RESULT: {complete}/300 complete; errors={dict(errors)}", flush=True)
-    return 0 if complete == 300 else 1
+    print(f"TRANSLATION_RESULT: {complete}/3 complete; errors={dict(errors)}", flush=True)
+    return 0 if complete == 3 else 1
 
 
 if __name__ == "__main__":

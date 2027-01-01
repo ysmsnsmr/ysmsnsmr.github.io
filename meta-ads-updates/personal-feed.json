@@ -7065,75 +7065,6 @@
       }
     },
     {
-      "id": "jon-loomer-meta-ads-9c21e8eb6a68d8b37cf0",
-      "sourceId": "jon-loomer-meta-ads",
-      "title": "Restriction Period for Political Ads in the US",
-      "url": "https://www.jonloomer.com/qvt/restriction-period-political-ads/",
-      "publishedDate": "2026-10-19",
-      "updatedDate": null,
-      "firstObservedAt": "2026-10-19T21:07:34Z",
-      "lastObservedAt": "2026-12-31T21:55:07Z",
-      "platformIds": [
-        "meta-ads"
-      ],
-      "matchEvidence": [],
-      "presentation": {
-        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
-        "sourceFingerprint": "9c21e8eb6a68d8b37cf082dfcd35b8170238aa51547968578a1948b2b41ec384",
-        "generatorRevision": "bilingual-v1",
-        "locales": {
-          "en": {
-            "status": "machine",
-            "shortHeadline": "US Political Ad Restriction Period: October 27–November 3",
-            "summary": "Meta’s restriction period runs from 12:01 a.m. Pacific Time on October 27 through 11:59 p.m. on November 3. New ads are blocked during this period. Existing ads need approval and at least one impression beforehand to run. Edits are limited to bids, budgets, scheduled end dates, and pausing or unpausing.",
-            "inputHash": "f24b14822b28941e935f1107ba46ddf7bf47b5ee7fd00d1670d8d643c76a69c9",
-            "generatedAt": "2026-10-22T20:11:32Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "US Political Ad Restriction Period: October 27–November 3",
-                "inputHash": "f24b14822b28941e935f1107ba46ddf7bf47b5ee7fd00d1670d8d643c76a69c9",
-                "generatedAt": "2026-10-22T20:11:32Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "Meta’s restriction period runs from 12:01 a.m. Pacific Time on October 27 through 11:59 p.m. on November 3. New ads are blocked during this period. Existing ads need approval and at least one impression beforehand to run. Edits are limited to bids, budgets, scheduled end dates, and pausing or unpausing.",
-                "inputHash": "f24b14822b28941e935f1107ba46ddf7bf47b5ee7fd00d1670d8d643c76a69c9",
-                "generatedAt": "2026-10-22T20:11:32Z",
-                "reviewedAt": null
-              }
-            }
-          },
-          "ja": {
-            "status": "machine",
-            "shortHeadline": "米国の政治広告に制限期間",
-            "summary": "米国では10月27日午前0時1分（太平洋時間）から11月3日午後11時59分まで、新規広告の配信が制限されます。この期間に政治広告を配信するには、期間開始前に審査を通過し、少なくとも1回表示されている必要があります。期間中に変更できるのは入札額、予算、終了予定日、配信の一時停止・再開です。",
-            "inputHash": "0fb998ae157e1737c022275e273cb7ccb1d3a59b1942adcea854a775005c08a0",
-            "generatedAt": "2026-10-22T20:11:32Z",
-            "reviewedAt": null,
-            "fields": {
-              "shortHeadline": {
-                "status": "machine",
-                "value": "米国の政治広告に制限期間",
-                "inputHash": "0fb998ae157e1737c022275e273cb7ccb1d3a59b1942adcea854a775005c08a0",
-                "generatedAt": "2026-10-22T20:11:32Z",
-                "reviewedAt": null
-              },
-              "summary": {
-                "status": "machine",
-                "value": "米国では10月27日午前0時1分（太平洋時間）から11月3日午後11時59分まで、新規広告の配信が制限されます。この期間に政治広告を配信するには、期間開始前に審査を通過し、少なくとも1回表示されている必要があります。期間中に変更できるのは入札額、予算、終了予定日、配信の一時停止・再開です。",
-                "inputHash": "0fb998ae157e1737c022275e273cb7ccb1d3a59b1942adcea854a775005c08a0",
-                "generatedAt": "2026-10-22T20:11:32Z",
-                "reviewedAt": null
-              }
-            }
-          }
-        }
-      }
-    },
-    {
       "id": "adsuploader-blog-f02784ae8650dc3ae212",
       "sourceId": "adsuploader-blog",
       "title": "Facebook Ads for Gyms: Costs, Offers and the Math That Pays",
@@ -14021,6 +13952,78 @@
                 "value": "Metaは広告主が目的と予算を設定すれば、AIが残りを自動で処理する完全自動キャンペーンを目指しています。意見は二極化し、AIが広告主を不要にすると主張する側と、AIの欠点で人間の役割は残るとする側に分かれます。Nikeのような大企業は慎重になる可能性が高く、小規模事業者はAIを広告運用の「イージーボタン」と捉えています。",
                 "inputHash": "b6eff70fb675c5ff985f568864fe29173e465c47aa7faf6093bd6d6bcf72f3ef",
                 "generatedAt": "2026-09-07T04:44:41Z",
+                "reviewedAt": null
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "jon-loomer-meta-ads-4bda6e29ffa378f20da5",
+      "sourceId": "jon-loomer-meta-ads",
+      "title": "Meta Ads AI Connectors and Claude: Setup, Uses, and Risks",
+      "url": "https://www.jonloomer.com/meta-ads-ai-connectors-claude/",
+      "publishedDate": "2026-05-05",
+      "updatedDate": null,
+      "firstObservedAt": "2026-08-29T09:59:42Z",
+      "lastObservedAt": "2026-09-07T04:44:41Z",
+      "platformIds": [
+        "meta-ads"
+      ],
+      "matchEvidence": [
+        "category:Meta Advertising",
+        "keyword:meta ads"
+      ],
+      "presentation": {
+        "schemaVersion": "meta-ads-personal-feed-presentation/v3",
+        "sourceFingerprint": "4bda6e29ffa378f20da5718e67adb16b2431a61aa6e3f8a8191b17f7ce7d9590",
+        "generatorRevision": "bilingual-v1",
+        "locales": {
+          "en": {
+            "status": "missing",
+            "shortHeadline": null,
+            "summary": null,
+            "inputHash": "617699b925a43784a93ef763ce24fe4837e6930da2b9be3209a947019e183603",
+            "generatedAt": null,
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "missing",
+                "value": null,
+                "inputHash": "617699b925a43784a93ef763ce24fe4837e6930da2b9be3209a947019e183603",
+                "generatedAt": null,
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "missing",
+                "value": null,
+                "inputHash": "617699b925a43784a93ef763ce24fe4837e6930da2b9be3209a947019e183603",
+                "generatedAt": null,
+                "reviewedAt": null
+              }
+            }
+          },
+          "ja": {
+            "status": "missing",
+            "shortHeadline": "Meta Ads AI コネクタとClaude：設定、利用方法、リスク",
+            "summary": null,
+            "inputHash": "61576cf2983407f0faa71cb8b7fa806dd1fa1c99b598ac869605365e91c098fe",
+            "generatedAt": null,
+            "reviewedAt": null,
+            "fields": {
+              "shortHeadline": {
+                "status": "machine",
+                "value": "Meta Ads AI コネクタとClaude：設定、利用方法、リスク",
+                "inputHash": "61576cf2983407f0faa71cb8b7fa806dd1fa1c99b598ac869605365e91c098fe",
+                "generatedAt": "2026-10-03T13:32:27Z",
+                "reviewedAt": null
+              },
+              "summary": {
+                "status": "missing",
+                "value": null,
+                "inputHash": "61576cf2983407f0faa71cb8b7fa806dd1fa1c99b598ac869605365e91c098fe",
+                "generatedAt": null,
                 "reviewedAt": null
               }
             }
