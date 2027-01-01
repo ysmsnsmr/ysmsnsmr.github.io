@@ -415,6 +415,50 @@ try {
     assert(await multilingualPage.locator("html").getAttribute("lang") === lang, `Mobile returns to original language: ${lang}`);
   }
   await multilingualPage.close();
+  const olderItems = personalFeedReport.items.slice(100).filter((item) => item.sourceId !== "meta-business-sdk-releases");
+  if (olderItems.length) {
+    const overlay = JSON.parse(await fs.readFile(path.join(repositoryRoot, "meta-ads-updates/headline-translations.json"), "utf8"));
+    const mobile = await browser.newPage({ viewport: { width: 375, height: 800 }, hasTouch: true });
+    for (const lang of ["zh-Hans", "es", "ko"]) {
+      await mobile.goto(`${server.origin}/meta-ads-updates/?lang=${lang}`, { waitUntil: "networkidle" });
+      const links = mobile.locator(".update-title-link");
+      await links.first().waitFor();
+      assert(await links.count() === personalFeedReport.items.filter((item) => item.sourceId !== "meta-business-sdk-releases").length, `Mobile expanded list: ${lang}`);
+      assert(await mobile.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `Expanded list overflows: ${lang}`);
+      const { id, tag } = await mobile.evaluate(({ items, translated, lang }) => {
+        for (const item of items) {
+          if (translated[item.id]?.[lang]?.status !== "machine") continue;
+          const tag = [...document.querySelectorAll("#featured-tags [data-tag-id]")]
+            .map((element) => element.dataset.tagId).find((value) => window.MetaAdsTags.matches(item, value));
+          if (tag) return { id: item.id, tag };
+        }
+        return {};
+      }, { items: olderItems, translated: overlay.items, lang });
+      assert(id && tag, `Need an older article with a translated title and featured tag: ${lang}`);
+      const target = mobile.locator(`.update-title-link[href*="id=${id}"]`);
+      const title = overlay.items[id][lang].value;
+      assert(await target.getAttribute("lang") === lang && await target.textContent() === title, `Older translated headline: ${lang}`);
+      const olderSdk = personalFeedReport.items.slice(100).find((item) =>
+        item.sourceId === "meta-business-sdk-releases" && overlay.items[item.id]?.[lang]?.status === "machine");
+      if (olderSdk) {
+        const versions = mobile.locator(`.sdk-update-log-version[lang="${lang}"]`);
+        assert((await versions.allTextContents()).includes(overlay.items[olderSdk.id][lang].value), `Older SDK log headline: ${lang}`);
+      }
+      const search = mobile.locator("#query-filter");
+      await search.fill(title);
+      assert(await target.isVisible(), `An older article should be found by its translated headline: ${lang}`);
+      assert(await links.count() < personalFeedReport.items.length / 2, `Search must narrow the list: ${lang}`);
+      await search.fill("");
+      await mobile.locator(`#featured-tags [data-tag-id="${tag}"]`).tap();
+      assert(await mobile.locator(`#featured-tags [data-tag-id="${tag}"]`).getAttribute("aria-current") === "true", `Tag selected on mobile: ${lang}`);
+      assert(await target.isVisible() && await links.count() < personalFeedReport.items.length - 10, `Tag finds older articles and filters results: ${lang}`);
+      assert(new URL(mobile.url()).searchParams.get("lang") === lang, `Tag selection keeps language: ${lang}`);
+      if (artifactDirectory) {
+        await mobile.screenshot({ path: path.join(artifactDirectory, `expanded-feed-mobile-${lang}.png`) });
+      }
+    }
+    await mobile.close();
+  }
   const productionCards = await productionPage.locator(".update-card").count();
   const productionRegularItems = personalFeedReport.items.filter((item) => item.sourceId !== "meta-business-sdk-releases").length;
   const productionSdkItems = personalFeedReport.items.filter((item) => item.sourceId === "meta-business-sdk-releases").length;

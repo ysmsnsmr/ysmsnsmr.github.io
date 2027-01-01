@@ -2911,3 +2911,38 @@ must use `supersedes` instead of editing an earlier entry.
 
 - Action: アーカイブ生成・日英表示の回帰を確認して公開
 - Revisit when: アーカイブのデータ量や過去欠落が運用上問題になったとき
+
+<!-- idea-gate:20270101t111022-meta-feed-200 -->
+## 通常一覧で検索できる記事を最大200件に拡大
+
+- Record ID: `20270101t111022-meta-feed-200`
+- Evaluated: 2027-01-01T11:10:22+08:00
+- Project: Meta Ads Update Feed
+- Rubric: 1.1.0
+- Decision: **BUILD**
+- Score: 89/100
+- Confidence: high - 対象件数と運用範囲が明確で、公開前の検証が可能
+
+### Idea Card
+
+- Purpose: 既存の検索とタグでより過去の広告更新を探す
+- First experience: 追加100件の見出しが既存5言語の一覧で読め、スマホでも検索・タグ絞り込みができる
+- Scope and cost: 既存Luna接続で新規100記事×3言語。既存フィードから生成し、鮮度と保持期間を変えない
+- Continuation boundary: 全件の翻訳とスマホ実測、CIを通過した場合のみ公開
+
+### Assessment
+
+| Axis | Score |
+|---|---:|
+| `personal_value` | 18/20 |
+| `reason_to_make` | 13/15 |
+| `evidence_and_learning` | 13/15 |
+| `expected_outcome` | 13/15 |
+| `scope_and_fit` | 14/15 |
+| `ownership_and_reversibility` | 18/20 |
+| **Total** | **89/100** |
+
+### Next Step
+
+- Action: 隔離ブランチの翻訳結果とスマホ操作を検証し、CI通過後に公開
+- Revisit when: 初回表示や翻訳更新の負荷が実運用で問題になる場合は上限を再評価

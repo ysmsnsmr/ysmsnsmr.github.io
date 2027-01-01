@@ -306,14 +306,15 @@
   function sdkLogItem(item) {
     const li = make("li", "sdk-update-log-item");
     const date = item.updatedDate || item.publishedDate;
-    const version = make("span", "sdk-update-log-version", item.title);
+    const version = make("span", "sdk-update-log-version", translated.get(item.id) || item.title);
+    if (translated.has(item.id)) version.lang = headingLocale;
     const timestamp = make("time", "sdk-update-log-date", date || words.unknown);
     if (date) timestamp.dateTime = date;
     const link = make("a", "sdk-update-log-link", words.sdkLink);
     link.href = item.url;
     link.target = "_blank";
     link.rel = "noreferrer";
-    link.setAttribute("aria-label", `${item.title} — ${words.sdkLink}`);
+    link.setAttribute("aria-label", `${version.textContent} — ${words.sdkLink}`);
     li.append(version, timestamp, link);
     return li;
   }
