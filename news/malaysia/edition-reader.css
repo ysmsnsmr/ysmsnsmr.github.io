@@ -6,7 +6,6 @@
 .edition-links { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 24px; font: 500 14px/1.65 Inter, "Noto Sans JP", "Hiragino Sans", sans-serif; }
 .edition-links a { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 44px; color: #39504c; text-decoration: none; }
 .edition-links a:hover { text-decoration: underline; }
-.edition-links .feedback-link { color: var(--accent); font-weight: 700; padding-inline: 6px; }
 .news-feedback { width: min(460px, 92%); padding: 22px; color: #142b29; background: #fff; border: 1px solid var(--line); border-radius: 8px; overflow-wrap: anywhere; }
 .news-feedback::backdrop { background: rgb(10 30 25 / 42%); }
 .feedback-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }

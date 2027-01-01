@@ -9,7 +9,10 @@
     return node;
   };
   const icon = name => {
-    const paths = { left: "m15 18-6-6 6-6", right: "m9 18 6-6-6-6", external: "M7 17 17 7M7 7h10v10" };
+    const paths = {
+      left: "m15 18-6-6 6-6", right: "m9 18 6-6-6-6", external: "M7 17 17 7M7 7h10v10",
+      feedback: "M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2zM8 8h8M8 12h6",
+    };
     const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
     const path = document.createElementNS(svg.namespaceURI, "path");
     svg.setAttribute("viewBox", "0 0 24 24");
@@ -200,7 +203,10 @@
   const formId = "LDXB6v";
   const requests = [];
   const statuses = new Map([["review", "検討中"], ["planned", "対応予定"], ["done", "対応済み"]]);
-  const open = make("a", "feedback-link", "改善掲示板");
+  const open = make("a", "feedback-link");
+  open.setAttribute("aria-label", "改善掲示板");
+  open.title = "改善掲示板";
+  open.append(icon("feedback"), make("span", "", "改善掲示板"));
   open.href = "#feedback";
   open.setAttribute("aria-haspopup", "dialog");
   nav.append(open);
