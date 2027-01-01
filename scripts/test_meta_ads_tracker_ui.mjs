@@ -316,7 +316,10 @@ try {
     if (width === 375) await trigger.tap();
     else await trigger.press("Enter");
     await page.locator("#feedback[open]").waitFor({ timeout: 3000 });
-    assert(await page.locator("#feedback strong").textContent() === "対応済み", "tag feedback completed");
+    for (const request of ["よく使うタグを保存したい", "Engineering at Meta"]) {
+      const row = page.locator("#feedback p").filter({ hasText: request });
+      assert(await row.locator("strong").textContent() === "対応済み", request);
+    }
     const intake = page.locator("#feedback a");
     assert(await intake.getAttribute("href") === "https://tally.so/r/RWRZzK", "use the published respondent URL without parameters");
     assert(await intake.getAttribute("referrerpolicy") === "no-referrer", "do not send the feed URL");
@@ -331,6 +334,7 @@ try {
     assert(page.url().endsWith("?q=Meta"), "feedback preserves search");
     await page.goto(server.origin + "/meta-ads-updates/#feedback");
     assert(await page.getByRole("dialog", { name: "Feedback" }).isVisible(), "direct English feedback link");
+    assert(await page.locator("#feedback p").filter({ hasText: "Engineering at Meta" }).locator("strong").textContent() === "Done", "English engineering status");
     await page.goto(server.origin + "/meta-ads-updates/ja/?q=Meta#feedback");
     const [request] = await Promise.all([
       page.context().waitForEvent("request", { predicate: candidate => new URL(candidate.url()).hostname === "tally.so", timeout: 5000 }),
