@@ -316,6 +316,7 @@ try {
     if (width === 375) await trigger.tap();
     else await trigger.press("Enter");
     await page.locator("#feedback[open]").waitFor({ timeout: 3000 });
+    assert(await page.locator("#feedback strong").textContent() === "対応済み", "tag feedback completed");
     const intake = page.locator("#feedback a");
     assert(await intake.getAttribute("href") === "https://tally.so/r/RWRZzK", "use the published respondent URL without parameters");
     assert(await intake.getAttribute("referrerpolicy") === "no-referrer", "do not send the feed URL");
@@ -583,6 +584,22 @@ try {
   assert(await tagPage.locator('.tag-chip[aria-current="true"]').count() === 1, "selected tag must remain visible");
   await tagPage.locator('.tag-chip[aria-current="true"]').click();
   assert(!new URL(tagPage.url()).searchParams.has("tag"), "clicking the active tag must clear it");
+  await tagPage.locator(".tag-chip--all").click();
+  const pin = tagPage.locator(".pin").first();
+  await pin.press("Enter");
+  assert(await tagPage.locator("#chosen button").count() === 5 && await tagPage.locator("#hint").isVisible(), "sixth tag blocked");
+  await tagPage.locator("#chosen button").first().click();
+  await pin.click();
+  await tagPage.locator("#save").click();
+  await tagPage.locator("#featured-tags [data-tag-id='meta-muse']").waitFor();
+  await tagPage.reload();
+  await tagPage.locator("#featured-tags [data-tag-id='meta-muse']").waitFor();
+  const savedPins = await tagPage.locator("#featured-tags [data-tag-id]").evaluateAll(nodes => nodes.map(node => node.dataset.tagId));
+  assert(savedPins.join() === "campaign,creative,placements,audiences,meta-muse", "pins persist in selection order");
+  await tagPage.locator(".tag-chip--all").click();
+  await tagPage.locator("#reset").click();
+  await tagPage.locator("#save").click();
+  await tagPage.locator("#featured-tags [data-tag-id='ai']").waitFor();
   await tagPage.close();
 
   const summaryTagPage = await browser.newPage();

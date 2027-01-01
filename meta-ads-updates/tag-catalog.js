@@ -38,4 +38,13 @@
     return Boolean(tag && texts(item).some((text) => tag.pattern.test(text)));
   }
   window.MetaAdsTags = { tags, matches, texts };
+  const defaults = ["ai","campaign","creative","placements","audiences"];
+  const key = "meta-ads-updates:pinned-tags:v1";
+  window.MetaAdsPins = {defaults,key,read(){
+    try {
+      const ids = JSON.parse(localStorage.getItem(key));
+      if (Array.isArray(ids)) return [...new Set(ids)].filter(id=>tags.some(t=>t.id===id)).slice(0,5);
+    } catch {}
+    return defaults.slice();
+  }};
 })();
