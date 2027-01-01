@@ -289,6 +289,34 @@ const server = await startServer();
 const browser = await chromium.launch({ headless: true });
 let caseCount = 0;
 try {
+  for (const width of [375, 1440]) {
+    const page = await browser.newPage({ viewport: { width, height: 800 }, hasTouch: width === 375 });
+    const today = new Date().toISOString().slice(0, 10);
+    const resource = { url: "https://about.fb.com/news/", source: "Meta", en: "Verified update", ja: "確認済みの更新" };
+    await page.route("**/official-archive.json", (route) => route.fulfill({ json: {
+      dated: [{ ...resource, date: today, kind: "updated" }, { ...resource, date: "2000-01-01", kind: "published" }],
+      undatedHelp: [{ ...resource, en: "Help resource", ja: "ヘルプ資料" }]
+    } }));
+    await page.goto(server.origin + "/meta-ads-updates/ja/", { waitUntil: "networkidle" });
+    const entry = page.getByRole("link", { name: "Meta公式の過去1年" });
+    if (width === 375) await entry.tap();
+    else await entry.press("Enter");
+    await page.locator("#archive-dated time").waitFor();
+    assert(await page.locator("#archive-dated time").count() === 1, "archive should hide expired items");
+    assert(await page.locator("#archive-dated a").textContent() === "確認済みの更新", "localized title missing");
+    assert(await page.locator("#archive-help a").textContent() === "ヘルプ資料", "undated help should be separate");
+    assert(await page.locator("#archive-help time").count() === 0, "undated help must not receive a date");
+    assert(await page.locator("#archive-dated a").getAttribute("referrerpolicy") === "no-referrer", "original link must not send the feed URL");
+    assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), "archive must not overflow");
+    await page.addScriptTag({ content: axeSource });
+    const axe = await page.evaluate(() => globalThis.axe.run(document, { runOnly: ["wcag2a", "wcag2aa"] }));
+    assert(!axe.violations.length, "archive should pass the WCAG A/AA accessibility smoke test");
+    await page.getByRole("link", { name: "English" }).click();
+    await page.getByRole("link", { name: "Verified update" }).waitFor();
+    await page.getByRole("link", { name: "Back to updates" }).click();
+    await page.waitForURL("**/meta-ads-updates/");
+    await page.close();
+  }
   for (const width of [375, 1360]) {
     const page = await browser.newPage({ viewport: { width, height: 800 }, hasTouch: width === 375 });
     const tallyRequests = [];

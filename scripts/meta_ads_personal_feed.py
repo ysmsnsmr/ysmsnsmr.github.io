@@ -21,7 +21,7 @@ import sys
 import time
 import urllib.error
 import xml.etree.ElementTree as StandardElementTree
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from html.parser import HTMLParser
 from pathlib import Path
 from typing import Any, Callable
@@ -2184,6 +2184,21 @@ def _sort_key(item: dict[str, Any]) -> tuple[str, str]:
     return (max(dates) if dates else item["firstObservedAt"], item["id"])
 
 
+OFFICIAL_ARCHIVE_DAYS = 365
+
+
+def official_archive_date(record: dict[str, Any], as_of: date) -> tuple[date, str] | None:
+    dates = [
+        (date.fromisoformat(record[field]), label)
+        for field, label in (("publishedDate", "published"), ("updatedDate", "updated"))
+        if record[field] is not None
+    ]
+    cutoff = as_of - timedelta(days=OFFICIAL_ARCHIVE_DAYS)
+    available = [(value, kind) for value, kind in dates if cutoff <= value <= as_of]
+    # Use the newest known date, preferring publication if both dates coincide.
+    return max(available, key=lambda item: (item[0], item[1] == "published"), default=None)
+
+
 def build_feed(
     state: dict[str, Any],
     config: dict[str, Any],
@@ -2191,6 +2206,8 @@ def build_feed(
     manual_exclusions: frozenset[str] = frozenset(),
 ) -> dict[str, Any]:
     items: list[dict[str, Any]] = []
+    generated = datetime.fromisoformat(generated_at.replace("Z", "+00:00"))
+    normal_history_cutoff = generated - timedelta(days=config["policies"]["historyRetentionDays"])
     active_discovered_ids = {
         source["id"]
         for source in config["discoveredSources"]
@@ -2199,6 +2216,11 @@ def build_feed(
     for source in _all_sources(config):
         for key, record in state["sources"].get(source["id"], {"items": {}})["items"].items():
             if record.get("publicationStatus") != PUBLICATION_INCLUDED:
+                continue
+            if source["classification"] == "official" and source["id"] != ENGINEERING_SOURCE_ID and (
+                datetime.fromisoformat(record["lastObservedAt"].replace("Z", "+00:00")) < normal_history_cutoff
+            ):
+                # Retained for the archive only; do not grow the everyday feed.
                 continue
             if _canonical_url(record["url"]) in manual_exclusions:
                 continue
@@ -3507,7 +3529,11 @@ def collect(
             observed = datetime.fromisoformat(record["lastObservedAt"].replace("Z", "+00:00"))
             # Engineering keeps verified fresh articles without refetching them
             # just to advance lastObservedAt. Their published date is the deadline.
-            if source["id"] == ENGINEERING_SOURCE_ID or observed >= history_cutoff:
+            if (
+                source["id"] == ENGINEERING_SOURCE_ID or observed >= history_cutoff
+                or (source["classification"] == "official" and record["publicationStatus"] == PUBLICATION_INCLUDED
+                    and official_archive_date(record, scan_date) is not None)
+            ):
                 retained[key] = record
         next_state["sources"][source["id"]] = {"relevanceRevision": source["relevanceRevision"], "items": retained}
         pipeline["sources"][source["id"]]["retainedItems"] = len(retained)
