@@ -1556,6 +1556,11 @@ class PersonalFeedTest(unittest.TestCase):
             if source["id"] == "meta-engineering-discovered":
                 self.assertEqual(source["transport"]["maxRedirects"], 0)
                 self.assertLessEqual(timeout, 5)
+                if url.endswith("/sitemap_index.xml"):
+                    return ('<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><sitemap>'
+                            '<loc>https://engineering.fb.com/post-sitemap.xml</loc></sitemap></sitemapindex>'), "text/xml"
+                if url.endswith("/post-sitemap.xml"):
+                    return '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"/>', "text/xml"
                 requests.append(url)
                 if url == failed:
                     raise URLError("not available")
@@ -1580,6 +1585,15 @@ class PersonalFeedTest(unittest.TestCase):
         self.assertEqual(set(state["sources"]["meta-engineering-discovered"]["items"]), {fresh})
         self.assertNotIn(old, public)
         self.assertNotIn(noise, json.dumps(feed))
+        self.assertEqual(state["engineeringDiscovery"]["entries"][failed]["state"], "pending")
+        requests.clear()
+        judgments.clear()
+        replay, replay_state = collect(self.config, state, 15, NOW + timedelta(days=1), fetch, jev_classifier=classify)
+        self.assertEqual(requests, [failed])
+        self.assertEqual(judgments, [])
+        self.assertNotIn(fresh, {item["url"] for item in replay["items"]})
+        self.assertEqual(next(item for item in replay["items"] if item["url"] == origin)["officialReferences"], [fresh, old])
+        self.assertEqual(replay_state["engineeringDiscovery"]["entries"][old]["state"], "candidate")
 
         for settings in (
             {"article_page_discovery": False, "jev_classifier": classify},
@@ -1593,6 +1607,50 @@ class PersonalFeedTest(unittest.TestCase):
             )
             self.assertEqual(requests, [])
             self.assertNotIn("engineering.fb.com", json.dumps(result))
+
+    def test_engineering_sitemap_article_needs_no_unofficial_origin(self) -> None:
+        from test_meta_ads_engineering_article import HTML, URL
+
+        syndicated = "https://engineering.fb.com/2026/08/28/ml-applications/official-only/"
+        html = HTML.replace(URL, syndicated).replace("2026-10-28", "2026-08-28").replace("OCTOBER 28", "AUGUST 28")
+        ns = 'xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"'
+        fallback = self.fetcher()
+        fetched_articles = []
+
+        def fetch(source, timeout):
+            if source["id"] != "meta-engineering-discovered":
+                return fallback(source, timeout)
+            url = source["fetchUrl"]
+            if url.endswith("/sitemap_index.xml"):
+                return f'<sitemapindex {ns}><sitemap><loc>https://engineering.fb.com/post-sitemap.xml</loc></sitemap></sitemapindex>', "text/xml"
+            if url.endswith("/post-sitemap.xml"):
+                return f'<urlset {ns}><url><loc>{syndicated}</loc><lastmod>2026-08-28</lastmod></url></urlset>', "text/xml"
+            self.assertEqual(url, syndicated)
+            fetched_articles.append(url)
+            return html, "text/html"
+
+        def classify(_source, _raw):
+            return "included", ["jev:strategic_signal"]
+
+        feed, state = collect(
+            self.config, {"schemaVersion": STATE_SCHEMA_VERSION, "updatedAt": None, "sources": {}},
+            10, NOW, fetch, jev_classifier=classify,
+        )
+        item = next(item for item in feed["items"] if item["url"] == syndicated)
+        self.assertEqual(item["matchEvidence"], ["discovered-via:engineering-sitemap"])
+        self.assertFalse(any(item.get("officialReferences") for item in feed["items"]))
+        self.assertEqual(fetched_articles, [syndicated])
+
+        # An unchanged article stays eligible without faking a newer observation
+        # or losing it to the generic observation-history retention window.
+        replay, new_state = collect(
+            self.config, state, 10, NOW + timedelta(days=200), fetch, jev_classifier=classify,
+        )
+        previous = state["sources"]["meta-engineering-discovered"]["items"][syndicated]
+        retained = new_state["sources"]["meta-engineering-discovered"]["items"][syndicated]
+        self.assertEqual(previous["lastObservedAt"], retained["lastObservedAt"])
+        self.assertIn(syndicated, {item["url"] for item in replay["items"]})
+        self.assertEqual(fetched_articles, [syndicated])
 
     def test_official_discovery_runs_even_when_parent_relevance_is_excluded(self) -> None:
         social_without_ads_term = """<rss><channel>

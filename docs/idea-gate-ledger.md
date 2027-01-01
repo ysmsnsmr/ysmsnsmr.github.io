@@ -2840,3 +2840,39 @@ must use `supersedes` instead of editing an earlier entry.
 
 - Action: PRとCIで収集・表示の回帰を確認し、マージ後に配信を確認
 - Revisit when: 上限超過や本文取得失敗が続く; 既知のコーパス外で誤判定が見つかる
+
+<!-- idea-gate:20270101t074633-engineering-incremental -->
+## Engineering全カテゴリの差分収集と持ち越し
+
+- Record ID: `20270101t074633-engineering-incremental`
+- Evaluated: 2027-01-01T07:46:33+08:00
+- Project: Meta Ads Update Feed
+- Rubric: 1.1.0
+- Decision: **BUILD**
+- Score: 82/100
+- Confidence: medium - 公式索引は取得済み。索引の改版や実行時間は定期運用で確認する
+
+### Idea Card
+
+- Purpose: 非公式の引用を待たず新しい公式広告技術記事を拾う
+- First experience: サイトマップから直近365日を確認し、後続実行で差分と保留URLのみ取得
+- Scope and cost: 既存の週2回・Jevを利用。記事件数の固定上限なし、着手時間を制限。365日超は引用時のみ
+- Continuation boundary: CIと本番コードの確認まで。手動収集は起動しない
+
+### Assessment
+
+| Axis | Score |
+|---|---:|
+| `personal_value` | 17/20 |
+| `reason_to_make` | 12/15 |
+| `evidence_and_learning` | 10/15 |
+| `expected_outcome` | 10/15 |
+| `scope_and_fit` | 15/15 |
+| `ownership_and_reversibility` | 18/20 |
+| **Total** | **82/100** |
+
+### Next Step
+
+- Action: 状態にURLと更新情報を保持し、初回・差分・再開・引用限定をテストしてから公開
+- Revisit when: 索引の構造変更や保留の積み上がりが見られたとき
+- Supersedes: `20270101t072754-engineering-production`
