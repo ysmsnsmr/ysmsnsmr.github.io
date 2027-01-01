@@ -3,7 +3,7 @@
   "policies": {
     "persistRawResponseBody": false,
     "historyRetentionDays": 180,
-    "maxPublishedItems": 100,
+    "maxPublishedItems": 200,
     "freshness": {
       "maxItemAgeDays": 365
     },
