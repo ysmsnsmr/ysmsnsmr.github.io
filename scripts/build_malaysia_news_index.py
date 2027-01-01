@@ -811,22 +811,12 @@ def render_source_only_section(day: NewsDay) -> str:
             '''
 
 
-def render_edition_header(day: NewsDay, *, has_map: bool) -> str:
+def render_edition_header() -> str:
     air_icon = '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12.8 19.6A2 2 0 1 0 14 16H2"/><path d="M17.5 8a2.5 2.5 0 1 1 2 4H2"/><path d="M9.8 4.4A2 2 0 1 1 11 8H2"/></svg>'
-    links = []
     air_menu = f'''
       <button type="button" class="edition-air-trigger" popovertarget="edition-air" aria-label="大気情報" title="大気情報">{air_icon}<span>大気情報</span></button>
       <div id="edition-air" class="edition-air-menu" popover>{render_air_quality_links()}</div>'''
-    if has_map:
-        links.append(("#news-map", "地域から探す", '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>'))
-    links.extend([
-        ("./archive.html", "過去のニュース", '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="5" x="2" y="3" rx="1"/><path d="M4 8v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8"/><path d="M10 12h4"/></svg>'),
-        (markdown_link(day), "Markdown版", '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>'),
-    ])
-    actions = "".join(
-        f'<a href="{esc(url)}" aria-label="{label}" title="{label}">{icon}<span>{label.removesuffix("版")}</span></a>'
-        for url, label, icon in links
-    )
+    actions = '<a href="./archive.html" aria-label="過去のニュース" title="過去のニュース"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="5" x="2" y="3" rx="1"/><path d="M4 8v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8"/><path d="M10 12h4"/></svg><span>過去のニュース</span></a>'
     return f'''
   <header class="edition-masthead">
     <div class="edition-masthead-inner">
@@ -979,7 +969,7 @@ def render_daily_page(day: NewsDay, *, is_home: bool = False) -> str:
 {home_layout_styles}{group_styles}  </style>
 {reader_css}</head>
 <body>
-  {render_edition_header(day, has_map=bool(location_map)) if is_home else ''}
+  {render_edition_header() if is_home else ''}
   <main id="page-top" tabindex="-1">
     <header class="page-header">
       {'' if is_home else daily_nav}
