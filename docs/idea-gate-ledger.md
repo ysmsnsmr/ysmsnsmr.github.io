@@ -2946,3 +2946,39 @@ must use `supersedes` instead of editing an earlier entry.
 
 - Action: 隔離ブランチの翻訳結果とスマホ操作を検証し、CI通過後に公開
 - Revisit when: 初回表示や翻訳更新の負荷が実運用で問題になる場合は上限を再評価
+
+<!-- idea-gate:20270101t135444-unified-official -->
+## 公式1年分を既存タブに統合
+
+- Record ID: `20270101t135444-unified-official`
+- Evaluated: 2027-01-01T13:54:44+08:00
+- Project: Meta Ads
+- Rubric: 1.1.0
+- Decision: **BUILD**
+- Score: 89/100
+- Confidence: high - 既存の公式判定と詳細表示を再利用可能
+
+### Idea Card
+
+- Purpose: 公式ニュースの一元閲覧
+- First experience: Engineering記事を一覧から詳細まで読む
+- Scope and cost: 既存データと既存の収集経路のみ。新規サービスなし
+- Continuation boundary: 除外と期限を維持できなければ差し戻す
+
+### Assessment
+
+| Axis | Score |
+|---|---:|
+| `personal_value` | 18/20 |
+| `reason_to_make` | 14/15 |
+| `evidence_and_learning` | 13/15 |
+| `expected_outcome` | 14/15 |
+| `scope_and_fit` | 13/15 |
+| `ownership_and_reversibility` | 17/20 |
+| **Total** | **89/100** |
+
+### Next Step
+
+- Action: 公式タブに統合し検証後に公開
+- Revisit when: サイト管理者Yasが欠落や表示負荷を確認したらPRを戻す
+- Supersedes: `20270101t101245-meta-official-archive`
