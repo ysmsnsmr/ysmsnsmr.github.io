@@ -41,20 +41,17 @@ jobs:
         if: steps.kill_switch.outputs.enabled == 'true'
         with:
           python-version: "3.12"
-      - name: Classify current public feed without routing effect
+      - name: Install collector dependencies
+        if: steps.kill_switch.outputs.enabled == 'true'
+        run: python3 -m pip install -r requirements-meta-ads-tracker.txt
+      - name: Collect only Engineering at Meta in isolation
         id: classify
         if: steps.kill_switch.outputs.enabled == 'true'
         continue-on-error: true
         env:
           TYPESAFE_API_KEY: ${{ secrets.TYPESAFE_API_KEY }}
           JEV_SHADOW_LIMIT: ${{ inputs.limit }}
-        run: |
-          python3 scripts/meta_ads_jev_production_shadow.py \
-            --live \
-            --feed meta-ads-updates/personal-feed.json \
-            --artifact-directory "${RUNNER_TEMP}" \
-            --output-name meta-ads-jev-production-shadow.json \
-            --limit "${JEV_SHADOW_LIMIT}"
+        run: python3 scripts/engineering_manual_preview.py
       - name: Upload Jev production shadow artifact
         if: always() && steps.kill_switch.outputs.enabled == 'true'
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7
