@@ -65,8 +65,9 @@ class MalaysiaCloudflareBuildTests(unittest.TestCase):
             for name in ("archive.html", latest.with_suffix(".md").name):
                 self.assertNotIn(mirror.ANALYTICS.name, (target / name).read_text())
             self.assertNotIn(mirror.ANALYTICS.name, (mirror.SOURCE / "index.html").read_text())
+            self.assertNotIn('aria-label="地域から探す"', index)
+            self.assertNotIn('aria-label="Markdown版"', index)
             if 'id="news-map"' in index:
-                self.assertIn('href="#news-map" aria-label="地域から探す"', index)
                 self.assertLess(index.index('id="news-map"'), index.index('id="edition-stories"'))
             self.assertTrue((target / "archive.html").is_file())
             self.assertIn('href="/news/malaysia/archive.html"', (output / "index.html").read_text(encoding="utf-8"))
