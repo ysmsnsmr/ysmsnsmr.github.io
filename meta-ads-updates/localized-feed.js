@@ -341,7 +341,7 @@
     const formId = "RWRZzK";
     // Manually reviewed summaries only: { status: "review" | "planned" | "done", en, ja }.
     const entries = [
-      { status: "review", en: "I’d like to save my frequently used tags.", ja: "よく使うタグを保存したい" }
+      { status: "done", en: "I’d like to save my frequently used tags.", ja: "よく使うタグを保存したい" }
     ];
     const language = headingLocale || locale;
     const [title, send, pending, heading, empty, close, statuses, notice] = {
@@ -484,11 +484,14 @@
     function render() {
       const items = visible();
       if (el.tags && personal && !demoMode && window.MetaAdsTags) {
-        const featuredIds = ["ai", "campaign", "creative", "placements", "audiences"];
+        const featuredIds = window.MetaAdsPins?.read() ?? ["ai", "campaign", "creative", "placements", "audiences"];
         const shownTags = featuredIds.map((id) => window.MetaAdsTags.tags.find((tag) => tag.id === id)).filter(Boolean);
         if (state.tag && !featuredIds.includes(state.tag)) {
           const selected = window.MetaAdsTags.tags.find((tag) => tag.id === state.tag);
-          if (selected) shownTags.push(selected);
+          if (selected) {
+            if (shownTags.length === 5) shownTags.pop();
+            shownTags.push(selected);
+          }
         }
         const featured = shownTags.map((tag) => {
           const active = tag.id === state.tag;
@@ -561,6 +564,7 @@
           : `${words.shown}${items.length}${demoMode ? words.demoResult : ""}`;
     }
     el.form.addEventListener("submit", (event) => event.preventDefault());
+    window.addEventListener("pageshow", event => { if (event.persisted) render(); });
     el.query.addEventListener("input", () => { state.q = el.query.value; updateAddress(); render(); });
     el.query.value = state.q;
     render();

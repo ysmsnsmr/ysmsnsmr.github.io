@@ -2982,3 +2982,38 @@ must use `supersedes` instead of editing an earlier entry.
 - Action: 公式タブに統合し検証後に公開
 - Revisit when: サイト管理者Yasが欠落や表示負荷を確認したらPRを戻す
 - Supersedes: `20270101t101245-meta-official-archive`
+
+<!-- idea-gate:20270101t144244-tag-pins -->
+## タグのピン留め
+
+- Record ID: `20270101t144244-tag-pins`
+- Evaluated: 2027-01-01T14:42:44+08:00
+- Project: Meta Ads
+- Rubric: 1.1.0
+- Decision: **BUILD**
+- Score: 83/100
+- Confidence: high - 既存のタグとブラウザ保存を利用
+
+### Idea Card
+
+- Purpose: よく見るタグに直行
+- First experience: 5件選択してTOPで確認
+- Scope and cost: 既存サイトのブラウザ内設定のみ、追加APIなし
+- Continuation boundary: PCとスマホで検証、問題時は固定5件に戻す
+
+### Assessment
+
+| Axis | Score |
+|---|---:|
+| `personal_value` | 17/20 |
+| `reason_to_make` | 12/15 |
+| `evidence_and_learning` | 10/15 |
+| `expected_outcome` | 12/15 |
+| `scope_and_fit` | 14/15 |
+| `ownership_and_reversibility` | 18/20 |
+| **Total** | **83/100** |
+
+### Next Step
+
+- Action: Yas管理の本番サイトへCI後に反映
+- Revisit when: 保存や検索に問題があれば差し戻し

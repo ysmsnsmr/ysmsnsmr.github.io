@@ -409,6 +409,25 @@ h1 {
 .tags-navigation { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; }
 .tags-header { margin: 2rem 0 1.5rem; }
 .tags-header p, #tags-status { color: var(--tracker-muted); }
+#editor{border:1px solid var(--tracker-line);border-radius:12px;padding:clamp(14px,2vw,24px);background:white}
+#editor h2{display:flex;align-items:center;gap:12px;font-size:20px;margin:0}
+#editor small{font-size:14px;color:var(--tracker-navy);background:var(--tracker-surface-muted);border-radius:16px;padding:4px 10px}
+#editor p{font-size:14px;color:var(--tracker-muted);margin:8px 0 16px}
+#chosen,.bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+#editor button,.tags-list .pin{cursor:pointer;min-height:44px;font-family:inherit;font-size:14px;font-weight:650}
+#chosen button{background:#edf4ff;border-color:#c7dbf7;white-space:pre}
+.bar{justify-content:space-between;border-top:1px solid var(--tracker-line);margin-top:18px;padding-top:14px}
+.bar button{background:white;border:0;color:var(--tracker-navy);border-radius:8px;padding:0 6px}
+#save{background:var(--tracker-navy);color:white;padding:0 14px}
+#editor #hint{color:#963c15;margin:8px 0 0}
+#hint:empty{display:none}
+.tags-list li{display:flex;background:white;border:1px solid var(--tracker-line);border-radius:8px;align-items:center;padding:4px}
+#tags-list a{flex:1;align-items:center;min-height:46px;padding:8px;gap:6px;border:0;font-size:15px}
+.tags-list .pin{display:grid;place-items:center;width:44px;border:none;color:var(--tracker-muted);background:transparent;border-radius:6px}
+.pin[aria-pressed=true] svg{fill:var(--tracker-navy);color:var(--tracker-navy)}
+.tags-list .pin[aria-pressed=true],.tags-list .pin:hover{background:#e8f1ff}
+#editor button:focus-visible,.tags-list button:focus-visible{outline:3px solid var(--tracker-blue);outline-offset:2px}
+@media(max-width:500px){.tags-header{margin:16px 0}.tags-header p{font-size:14px}.tags-navigation{gap:8px}#editor .bar button{font-size:13px}}
 .tags-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 0.75rem; list-style: none; padding: 0; }
 .tags-list a { display: flex; justify-content: space-between; gap: 1rem; padding: 1rem; border: 1px solid var(--tracker-line); border-radius: 0.5rem; background: #fff; color: var(--tracker-navy); font-weight: 700; text-decoration: none; }
 .tag-count { color: var(--tracker-muted); font-size: 0.875rem; font-weight: 500; white-space: nowrap; }
